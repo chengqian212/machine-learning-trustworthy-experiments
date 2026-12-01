@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>5.4 模型定型、预测交付与实验复盘</title><style>
+:root{color-scheme:light;--ink:#183044;--muted:#536879;--line:#dce5eb;--blue:#1667aa}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;color:var(--ink);background:#f5f8fb;font:16px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+nav{padding:14px max(24px,calc((100vw - 1080px)/2));border-bottom:1px solid var(--line);background:#fff;display:flex;gap:24px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--blue);font-size:14px}
+main{max-width:1080px;margin:32px auto;padding:36px 48px 56px;background:#fff;border:1px solid var(--line);border-radius:12px}
+h1,h2,h3,h4{line-height:1.45;color:#123c5b;scroll-margin-top:28px}h1{font-size:30px;margin-top:0;padding-bottom:18px;border-bottom:2px solid #deebf5}h2{font-size:23px;margin-top:38px}h3{font-size:19px;margin-top:28px}
+a{color:var(--blue);overflow-wrap:anywhere}a:hover{text-decoration:underline}p{margin:16px 0}
+img,svg,video{max-width:100%;height:auto}figure{margin:24px 0}figcaption{color:var(--muted);font-size:14px}
+.table-wrap{overflow:auto;margin:22px 0}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65}th,td{padding:10px 13px;border:1px solid var(--line);vertical-align:top;text-align:left}th{background:#edf4fa}tr:nth-child(even){background:#f8fafc}
+pre{overflow:auto;padding:18px 20px;background:#f2f5f8;border:1px solid var(--line);border-radius:8px;line-height:1.65;font-size:13px}code{font-family:Consolas,"SFMono-Regular",monospace;font-size:.9em}p code,li code,td code{background:#edf2f7;padding:2px 5px;border-radius:4px}
+blockquote{margin:24px 0;padding:10px 22px;border-left:4px solid #4a8dc2;background:#f3f8fc}blockquote p{margin:8px 0}hr{border:0;border-top:1px solid var(--line);margin:32px 0}.math{overflow:auto;padding:8px 0}
+@media(max-width:700px){body{font-size:15px}main{margin:0;padding:25px 20px;border:0;border-radius:0}nav{padding:12px 20px;gap:16px}h1{font-size:25px}h2{font-size:21px}th,td{min-width:110px;padding:8px 10px}}
+</style></head><body><nav aria-label="阅读导航"><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/">全书导航</a><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html">本章正文</a></nav><main><article><h1 id="54-模型定型预测交付与实验复盘">5.4 模型定型、预测交付与实验复盘</h1>
+<p>先读整章<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html">阅读预览</a>，根据固定验证证据说明 L1 方案的选择，再完成预测交付与证据复盘。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>材料</th>
+<th>学习动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/5.4_%E6%A8%A1%E5%9E%8B%E5%AE%9A%E5%9E%8B%E9%A2%84%E6%B5%8B%E4%BA%A4%E4%BB%98%E4%B8%8E%E5%AE%9E%E9%AA%8C%E5%A4%8D%E7%9B%98/%E4%BA%92%E5%8A%A8/01_%E9%A2%84%E6%B5%8B%E7%BB%84%E8%A3%85%E4%B8%8E%E6%8F%90%E4%BA%A4%E8%87%AA%E6%A3%80.html">预测组装与提交自检</a></td>
+<td>重排全部预测、选择拼接方法、注入错误或导入 CSV，用 24 条真实记录的对应图追查编号，再修复并下载。</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/5.4_%E6%A8%A1%E5%9E%8B%E5%AE%9A%E5%9E%8B%E9%A2%84%E6%B5%8B%E4%BA%A4%E4%BB%98%E4%B8%8E%E5%AE%9E%E9%AA%8C%E5%A4%8D%E7%9B%98/%E4%BA%92%E5%8A%A8/02_%E8%AF%84%E5%88%86%E6%8D%A2%E7%AE%97%E4%B8%8E%E6%AE%8B%E5%B7%AE%E5%A4%8D%E7%9B%98.html">评分换算与残差复盘</a></td>
+<td>改变指标与评分参照，计算三任务汇总；对真实预测施加偏移，比较平均残差与 MAE。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E7%AC%AC%E4%BA%94%E7%AB%A0/5.4_%E6%A8%A1%E5%9E%8B%E5%AE%9A%E5%9E%8B%E9%A2%84%E6%B5%8B%E4%BA%A4%E4%BB%98%E4%B8%8E%E5%AE%9E%E9%AA%8C%E5%A4%8D%E7%9B%98/%E5%AE%9E%E9%AA%8C/%E6%A8%A1%E5%9E%8B%E5%AE%9A%E5%9E%8B%E4%B8%8E%E6%8F%90%E4%BA%A4%E8%87%AA%E6%A3%80.ipynb">模型定型与提交自检</a></td>
+<td>主实验；用完整有标签数据重拟合，生成全部预测并读回检查</td>
+</tr>
+<tr>
+<td><a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E7%AC%AC%E4%BA%94%E7%AB%A0/5.4_%E6%A8%A1%E5%9E%8B%E5%AE%9A%E5%9E%8B%E9%A2%84%E6%B5%8B%E4%BA%A4%E4%BB%98%E4%B8%8E%E5%AE%9E%E9%AA%8C%E5%A4%8D%E7%9B%98/%E5%AE%9E%E9%AA%8C/%E5%AE%9E%E9%AA%8C%E5%A4%8D%E7%9B%98%E4%B8%8E%E8%AF%81%E6%8D%AE%E6%8A%A5%E5%91%8A.ipynb">实验复盘与证据报告</a></td>
+<td>扩展实验；重算验证指标、检查年龄组与消融差异、分析真实意愿残差并形成报告</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/5.4_%E6%A8%A1%E5%9E%8B%E5%AE%9A%E5%9E%8B%E9%A2%84%E6%B5%8B%E4%BA%A4%E4%BB%98%E4%B8%8E%E5%AE%9E%E9%AA%8C%E5%A4%8D%E7%9B%98/%E7%BB%93%E6%9E%9C/submission.csv">完整预测文件</a></td>
+<td>12 954 行、6 列，按模板编号顺序排列</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/5.4_%E6%A8%A1%E5%9E%8B%E5%AE%9A%E5%9E%8B%E9%A2%84%E6%B5%8B%E4%BA%A4%E4%BB%98%E4%B8%8E%E5%AE%9E%E9%AA%8C%E5%A4%8D%E7%9B%98/%E7%BB%93%E6%9E%9C/%E5%AE%9A%E5%9E%8B%E8%AE%B0%E5%BD%95.json">定型记录</a></td>
+<td>查看候选版本、完整训练样本数、预测样本数与输出列</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/5.4_%E6%A8%A1%E5%9E%8B%E5%AE%9A%E5%9E%8B%E9%A2%84%E6%B5%8B%E4%BA%A4%E4%BB%98%E4%B8%8E%E5%AE%9E%E9%AA%8C%E5%A4%8D%E7%9B%98/%E7%BB%93%E6%9E%9C/%E5%A4%8D%E7%9B%98%E6%8A%A5%E5%91%8A.html">复盘报告</a></td>
+<td>查看实际计算得到的结论和限制，再补充自己的解释</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/5.4_%E6%A8%A1%E5%9E%8B%E5%AE%9A%E5%9E%8B%E9%A2%84%E6%B5%8B%E4%BA%A4%E4%BB%98%E4%B8%8E%E5%AE%9E%E9%AA%8C%E5%A4%8D%E7%9B%98/%E7%BB%93%E6%9E%9C/%E6%84%8F%E6%84%BF%E6%AE%8B%E5%B7%AE.csv">意愿残差</a></td>
+<td>按真实编号追溯 2 587 条验证记录的偏差</td>
+</tr>
+</tbody>
+</table></div>
+<p>运行环境见章根目录<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/requirements.txt">依赖清单</a>。从本节“实验”目录打开 Notebook，重新启动内核后从头顺序执行；运行会重建本节相应结果文件。两份 Notebook 相互独立，按表格顺序学习即可。</p>
+<p>主实验输入为同章共享的完整训练表、无标签测试表、模板和任务配置。意愿使用线性回归，两个接种目标使用逻辑回归，三条处理流程分别在 12 934 条有标签记录上重新拟合。输出连续概率，按编号关联后写出和读回全部文件。它不计算未知测试标签上的成绩。</p>
+<p>扩展实验的消融表使用删除代价：MAE 取删除减保留，AUC 取保留减删除，正数统一表示退步。扩展实验读取 5.1 与 5.2 保存的六份验证预测，核对相同编号与标签后重算四项指标。残差来自定型前的线性方案验证预测，未使用完整重训模型回看原验证记录。误差较大的记录用于检查和解释，不因误差较大而自动删除。</p>
+<p>两页互动可独立打开。组装页使用已保存的完整预测，操作编号关联、错误注入和 CSV 读回；复盘页重算验证指标、评分与偏移后的残差。完整实验台仍提供全部 Train 的重新拟合与预测。页面刷新前应导出所需记录。浏览器模型与正文 sklearn 模型的求解器不同，不能混用两者的成绩。固定参照换算见正文和扩展 Notebook，它不代表平台最终成绩或名次。</p>
+</article></main></body></html>

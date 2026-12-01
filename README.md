@@ -1,14 +1,18 @@
 # 机器学习与可信实验
 
-机器学习教学资料、可上传奇点课堂的 Notebook、交互实验与配套文档。
+机器学习教学资料、章节正文 Notebook、交互实验与配套文档。
 
 - [在线阅读与交互实验](https://chengqian212.github.io/machine-learning-trustworthy-experiments/)
 - [上传到奇点课堂的 Notebook 合集](上传到奇点课堂的notebook合集/)
+- [第一章学习导航](https://chengqian212.github.io/machine-learning-trustworthy-experiments/第一章/README.html)
+- [第二章学习导航](https://chengqian212.github.io/machine-learning-trustworthy-experiments/第二章/README.html)
+- [第三章学习导航](https://chengqian212.github.io/machine-learning-trustworthy-experiments/第三章/README.html)
+- [第四章学习导航](https://chengqian212.github.io/machine-learning-trustworthy-experiments/第四章/README.html)
+- [第五章学习导航](https://chengqian212.github.io/machine-learning-trustworthy-experiments/第五章/README.html)
 - [全部资源链接清单](资源链接清单.csv)
-- [Notebook 链接替换清单](链接替换清单.csv)
 
-正文 Notebook 的目录链接直达在线正文对应小节。第一至三章已对照 Markdown 原稿核对全部 147 张图片，保留核对正确的玻尔图片地址，修正错图、缺图、图片顺序、重复引用及断裂网址；第四、五章的图片、交互页和文档跳转均为在线链接。各章目录中的正文 Notebook 与上传合集中的对应版本保持一致。详见[图片位置核对清单](图片位置核对清单.csv)。
+章节目录链接可打开在线正文的相应小节。配套导航、数据集说明与图片索引以网页形式阅读；实验 Notebook 可在 GitHub 查看或下载。各章目录中的正文 Notebook 与上传合集内容一致。
 
-HTML、图片及其运行依赖通过 GitHub Pages 访问；Markdown、实验 Notebook 和算法源码通过 GitHub 文件页访问。原资料中的目录层级保留。全书 PDF 也随资料发布；运行环境、缓存和本地迁移备份不在仓库中。
+全书 PDF 随资料发布。原资料的目录层级保留；运行环境、缓存和本地备份不在仓库中。
 
-本仓库为公有仓库。各数据集、参考图片和引用材料的来源及使用说明见各章“图片与数据来源”和数据集说明文件。
+各数据集、参考图片和引用材料的来源及使用说明见各章的图片与数据来源、数据集说明。

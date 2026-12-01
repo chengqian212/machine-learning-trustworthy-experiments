@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>1.2 鸢尾花数据与学习任务类型</title><style>
+:root{color-scheme:light;--ink:#183044;--muted:#536879;--line:#dce5eb;--blue:#1667aa}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;color:var(--ink);background:#f5f8fb;font:16px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+nav{padding:14px max(24px,calc((100vw - 1080px)/2));border-bottom:1px solid var(--line);background:#fff;display:flex;gap:24px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--blue);font-size:14px}
+main{max-width:1080px;margin:32px auto;padding:36px 48px 56px;background:#fff;border:1px solid var(--line);border-radius:12px}
+h1,h2,h3,h4{line-height:1.45;color:#123c5b;scroll-margin-top:28px}h1{font-size:30px;margin-top:0;padding-bottom:18px;border-bottom:2px solid #deebf5}h2{font-size:23px;margin-top:38px}h3{font-size:19px;margin-top:28px}
+a{color:var(--blue);overflow-wrap:anywhere}a:hover{text-decoration:underline}p{margin:16px 0}
+img,svg,video{max-width:100%;height:auto}figure{margin:24px 0}figcaption{color:var(--muted);font-size:14px}
+.table-wrap{overflow:auto;margin:22px 0}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65}th,td{padding:10px 13px;border:1px solid var(--line);vertical-align:top;text-align:left}th{background:#edf4fa}tr:nth-child(even){background:#f8fafc}
+pre{overflow:auto;padding:18px 20px;background:#f2f5f8;border:1px solid var(--line);border-radius:8px;line-height:1.65;font-size:13px}code{font-family:Consolas,"SFMono-Regular",monospace;font-size:.9em}p code,li code,td code{background:#edf2f7;padding:2px 5px;border-radius:4px}
+blockquote{margin:24px 0;padding:10px 22px;border-left:4px solid #4a8dc2;background:#f3f8fc}blockquote p{margin:8px 0}hr{border:0;border-top:1px solid var(--line);margin:32px 0}.math{overflow:auto;padding:8px 0}
+@media(max-width:700px){body{font-size:15px}main{margin:0;padding:25px 20px;border:0;border-radius:0}nav{padding:12px 20px;gap:16px}h1{font-size:25px}h2{font-size:21px}th,td{min-width:110px;padding:8px 10px}}
+</style></head><body><nav aria-label="阅读导航"><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/">全书导航</a><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html">本章正文</a></nav><main><article><h1 id="12-鸢尾花数据与学习任务类型">1.2 鸢尾花数据与学习任务类型</h1>
+<p>阅读<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section2">正文</a>后，先安排字段角色，再将记录映射到坐标。最后运行本节唯一的 Notebook，提交角色对照表、两张散点图和一段有边界的观察。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>材料</th>
+<th>主要操作</th>
+<th>学习产出</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/1.2_%E9%B8%A2%E5%B0%BE%E8%8A%B1%E6%95%B0%E6%8D%AE%E4%B8%8E%E5%AD%A6%E4%B9%A0%E4%BB%BB%E5%8A%A1%E7%B1%BB%E5%9E%8B/%E4%BA%92%E5%8A%A8/01_%E5%88%97%E8%A7%92%E8%89%B2%E5%88%86%E7%B1%BB.html">列角色分类</a></td>
+<td>切换分类、回归、聚类，给字段选择角色</td>
+<td>解释品类与价格为什么会改变角色</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/1.2_%E9%B8%A2%E5%B0%BE%E8%8A%B1%E6%95%B0%E6%8D%AE%E4%B8%8E%E5%AD%A6%E4%B9%A0%E4%BB%BB%E5%8A%A1%E7%B1%BB%E5%9E%8B/%E4%BA%92%E5%8A%A8/02_%E8%A1%A8%E6%A0%BC%E4%B8%8E%E6%95%A3%E7%82%B9%E8%81%94%E5%8A%A8.html">表格与散点联动</a></td>
+<td>选两列、移动记录滑块、按ID定位</td>
+<td>说明同一记录对应的坐标以及换轴后的变化</td>
+</tr>
+<tr>
+<td><a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E7%AC%AC%E4%B8%80%E7%AB%A0/1.2_%E9%B8%A2%E5%B0%BE%E8%8A%B1%E6%95%B0%E6%8D%AE%E4%B8%8E%E5%AD%A6%E4%B9%A0%E4%BB%BB%E5%8A%A1%E7%B1%BB%E5%9E%8B/%E5%AE%9E%E9%AA%8C/01_%E9%B8%A2%E5%B0%BE%E8%8A%B1%E6%95%B0%E6%8D%AE%E4%B8%8E%E4%BB%BB%E5%8A%A1%E7%B1%BB%E5%9E%8B.ipynb">鸢尾花数据与任务类型</a></td>
+<td>读取真实前五行、完成角色表、绘图并准备无标签输入</td>
+<td>字段角色表、两张散点图、观察与限制</td>
+</tr>
+</tbody>
+</table></div>
+<p>建议在角色页先完成价格任务，再切换花卉分类比较品类列的变化；在散点页定位 IR001 和 IR150，并尝试两轴同列。记录可用 Tab 键聚焦，按 Enter 或空格选中，编号输入也支持 Enter 定位。</p>
+<p>两份 HTML 可离线双击打开，不需要登录或网络服务；支持重置与键盘操作。散点页价格视图默认横轴花瓣长、纵轴单价，并内嵌统一表的4列投影：<code>sample_id</code>、<code>species</code>、<code>petal_length_cm</code>、<code>price_yuan</code>。</p>
+<h2 id="运行实验">运行实验</h2>
+<p>保留整个第一章目录结构。在本节 <code>实验</code> 目录打开 Notebook，选择具有 <code>pandas</code>、<code>numpy</code>、<code>matplotlib</code>、<code>scikit-learn</code>、<code>IPython</code> 和 <code>ipykernel</code> 的 Python 内核，然后重启内核并运行全部。Notebook 使用通用 <code>python3</code> 内核标识，相对路径读取共享数据，不改写 CSV。</p>
+<p>数据文件：<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/iris_features.csv">四项测量与编号</a>、<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/iris_labels.csv">对应类别</a>、<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/iris_with_price.csv">统一表</a>、<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/price_plot_points.csv">价格绘图投影</a>。数据版本及模拟来源见<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/README.html">共享说明</a>。</p>
+<h2 id="核对结果与解释边界">核对结果与解释边界</h2>
+<ul>
+<li>统一表为150行、7列，三品类各50条；真实前5行的编号是 IR001 至 IR005，恰好都为 virginica。显示索引0至4不是 CSV 列。</li>
+<li>四项测量和类别来自真实 Iris；价格为人工模拟值，范围8.49至29.11元/株，不是真实成交记录。前两行价格为24.35、25.63元/株。</li>
+<li>分类以品类为目标；价格回归以单价为目标；本章无标签聚类只输入四项测量，编号、品类和价格均不参与相似性计算。</li>
+<li>测量散点不按已知花名着色；价格图的蓝圆、橙三角、绿方分别表示 setosa、versicolor、virginica。紫圈只追踪当前记录。</li>
+<li><code>StandardScaler</code> 仅用于准备后续无监督探索的四项测量。本节不训练预测模型；监督实验中的预处理应只在训练部分拟合。</li>
+<li>已经介绍过三类花，因此后续遮住标签是一种课堂流程演示。二维图不能替代四项测量的整体关系，价格也不能支持真实市场因果结论。</li>
+</ul>
+<p>每个修改任务都应保留“看到了什么”与“还不能说明什么”两部分回答。</p>
+<p>本节自绘示意图和数据图提供SVG与同名PNG；参考图按原有格式保存。图1-2-1为真实照片的紧凑拼图；图1-2-6展示与下一节相同设置的 KMeans 结果，使用四项标准化测量、3簇、20次初始化和随机种子20261004。两张坐标图只显示原始花瓣厘米投影；簇1、簇2、簇3各有50、53、47条记录。算法复现见下一节实验。</p>
+<p>列角色分类嵌入同一份 iris_with_price.csv 的 150 条记录。可切换样本或点击散点，查看字段数值怎样流向自己安排的角色；角色图不预先代替学生作答。</p>
+</article></main></body></html>

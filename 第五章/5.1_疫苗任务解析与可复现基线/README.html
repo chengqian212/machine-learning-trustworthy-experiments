@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>5.1 疫苗任务解析与可复现基线</title><style>
+:root{color-scheme:light;--ink:#183044;--muted:#536879;--line:#dce5eb;--blue:#1667aa}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;color:var(--ink);background:#f5f8fb;font:16px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+nav{padding:14px max(24px,calc((100vw - 1080px)/2));border-bottom:1px solid var(--line);background:#fff;display:flex;gap:24px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--blue);font-size:14px}
+main{max-width:1080px;margin:32px auto;padding:36px 48px 56px;background:#fff;border:1px solid var(--line);border-radius:12px}
+h1,h2,h3,h4{line-height:1.45;color:#123c5b;scroll-margin-top:28px}h1{font-size:30px;margin-top:0;padding-bottom:18px;border-bottom:2px solid #deebf5}h2{font-size:23px;margin-top:38px}h3{font-size:19px;margin-top:28px}
+a{color:var(--blue);overflow-wrap:anywhere}a:hover{text-decoration:underline}p{margin:16px 0}
+img,svg,video{max-width:100%;height:auto}figure{margin:24px 0}figcaption{color:var(--muted);font-size:14px}
+.table-wrap{overflow:auto;margin:22px 0}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65}th,td{padding:10px 13px;border:1px solid var(--line);vertical-align:top;text-align:left}th{background:#edf4fa}tr:nth-child(even){background:#f8fafc}
+pre{overflow:auto;padding:18px 20px;background:#f2f5f8;border:1px solid var(--line);border-radius:8px;line-height:1.65;font-size:13px}code{font-family:Consolas,"SFMono-Regular",monospace;font-size:.9em}p code,li code,td code{background:#edf2f7;padding:2px 5px;border-radius:4px}
+blockquote{margin:24px 0;padding:10px 22px;border-left:4px solid #4a8dc2;background:#f3f8fc}blockquote p{margin:8px 0}hr{border:0;border-top:1px solid var(--line);margin:32px 0}.math{overflow:auto;padding:8px 0}
+@media(max-width:700px){body{font-size:15px}main{margin:0;padding:25px 20px;border:0;border-radius:0}nav{padding:12px 20px;gap:16px}h1{font-size:25px}h2{font-size:21px}th,td{min-width:110px;padding:8px 10px}}
+</style></head><body><nav aria-label="阅读导航"><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/">全书导航</a><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html">本章正文</a></nav><main><article><h1 id="51-疫苗任务解析与可复现基线">5.1 疫苗任务解析与可复现基线</h1>
+<p><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section1">返回正文</a> · <a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/README.html">本章导航</a></p>
+<p>先明确三个目标与四项原始指标，再建立可复算的初始方案。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>配套</th>
+<th>学习动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/5.1_%E7%96%AB%E8%8B%97%E4%BB%BB%E5%8A%A1%E8%A7%A3%E6%9E%90%E4%B8%8E%E5%8F%AF%E5%A4%8D%E7%8E%B0%E5%9F%BA%E7%BA%BF/%E4%BA%92%E5%8A%A8/01_%E9%97%AE%E5%8D%B7%E9%A2%84%E5%A4%84%E7%90%86%E5%B7%A5%E5%9D%8A.html">问卷预处理工坊</a></td>
+<td>修改记录副本与填补方式，联动查看全体训练与验证分布、训练统计、标准化和独热编码，比较训练与验证的职责。</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/5.1_%E7%96%AB%E8%8B%97%E4%BB%BB%E5%8A%A1%E8%A7%A3%E6%9E%90%E4%B8%8E%E5%8F%AF%E5%A4%8D%E7%8E%B0%E5%9F%BA%E7%BA%BF/%E4%BA%92%E5%8A%A8/02_%E5%9F%BA%E7%BA%BF%E8%AE%AD%E7%BB%83%E4%B8%8E%E5%88%86%E7%BB%84%E8%AF%8A%E6%96%AD.html">基线训练与分组诊断</a></td>
+<td>实际训练两种基线，观察损失曲线、四项指标、年龄组与逐条预测，并导出证据。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E7%AC%AC%E4%BA%94%E7%AB%A0/5.1_%E7%96%AB%E8%8B%97%E4%BB%BB%E5%8A%A1%E8%A7%A3%E6%9E%90%E4%B8%8E%E5%8F%AF%E5%A4%8D%E7%8E%B0%E5%9F%BA%E7%BA%BF/%E5%AE%9E%E9%AA%8C/%E7%96%AB%E8%8B%97%E4%BB%BB%E5%8A%A1%E8%A7%A3%E6%9E%90%E4%B8%8E%E5%8F%AF%E5%A4%8D%E7%8E%B0%E5%9F%BA%E7%BA%BF.ipynb">可运行Notebook</a></td>
+<td>读取共享数据、训练两个基线、保存逐条预测、画指标图并重复训练核对结果。</td>
+</tr>
+</tbody>
+</table></div>
+<p>两页互动可独立离线打开：工坊操作单条记录的副本，基线页实际重新训练完整数据。浏览器线性方案使用全批 Adam，结果以本次运行为准；正文采用 Notebook 的 sklearn 结果。Notebook 从当前“实验”目录顺序运行，依赖见<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/requirements.txt">本章 requirements.txt</a>。</p>
+<p>输入为<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/tree/main/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE">共享数据</a>的Train.csv、划分.csv及任务配置.json；10347条训练、2587条验证固定不变。本节不读取Test，也不向外部平台提交。输出保存在“结果”文件夹，包括基线指标、年龄组表和逐条验证预测。</p>
+<p>检查点：目标不进入输入；编号顺序一致；分类输出保留概率；最小年龄组AUC必须由同一预测的五个组计算。线性基线的MAE约0.1229，两种AUC约0.8678和0.8487，最小组AUC约0.8375；这些是本章固定划分的验证结果。</p>
+</article></main></body></html>

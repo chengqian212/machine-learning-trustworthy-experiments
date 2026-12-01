@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>第五章数据集附录</title><style>
+:root{color-scheme:light;--ink:#183044;--muted:#536879;--line:#dce5eb;--blue:#1667aa}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;color:var(--ink);background:#f5f8fb;font:16px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+nav{padding:14px max(24px,calc((100vw - 1080px)/2));border-bottom:1px solid var(--line);background:#fff;display:flex;gap:24px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--blue);font-size:14px}
+main{max-width:1080px;margin:32px auto;padding:36px 48px 56px;background:#fff;border:1px solid var(--line);border-radius:12px}
+h1,h2,h3,h4{line-height:1.45;color:#123c5b;scroll-margin-top:28px}h1{font-size:30px;margin-top:0;padding-bottom:18px;border-bottom:2px solid #deebf5}h2{font-size:23px;margin-top:38px}h3{font-size:19px;margin-top:28px}
+a{color:var(--blue);overflow-wrap:anywhere}a:hover{text-decoration:underline}p{margin:16px 0}
+img,svg,video{max-width:100%;height:auto}figure{margin:24px 0}figcaption{color:var(--muted);font-size:14px}
+.table-wrap{overflow:auto;margin:22px 0}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65}th,td{padding:10px 13px;border:1px solid var(--line);vertical-align:top;text-align:left}th{background:#edf4fa}tr:nth-child(even){background:#f8fafc}
+pre{overflow:auto;padding:18px 20px;background:#f2f5f8;border:1px solid var(--line);border-radius:8px;line-height:1.65;font-size:13px}code{font-family:Consolas,"SFMono-Regular",monospace;font-size:.9em}p code,li code,td code{background:#edf2f7;padding:2px 5px;border-radius:4px}
+blockquote{margin:24px 0;padding:10px 22px;border-left:4px solid #4a8dc2;background:#f3f8fc}blockquote p{margin:8px 0}hr{border:0;border-top:1px solid var(--line);margin:32px 0}.math{overflow:auto;padding:8px 0}
+@media(max-width:700px){body{font-size:15px}main{margin:0;padding:25px 20px;border:0;border-radius:0}nav{padding:12px 20px;gap:16px}h1{font-size:25px}h2{font-size:21px}th,td{min-width:110px;padding:8px 10px}}
+</style></head><body><nav aria-label="阅读导航"><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/">全书导航</a><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html">本章正文</a></nav><main><article><h1 id="第五章数据集附录">第五章数据集附录</h1>
+<h2 id="数据背景与文件">数据背景与文件</h2>
+<p>本章使用本地保存的 <strong>IAIO Public Health Challenge（2026）</strong> 任务及“最新版数据”。来源目录相对书稿项目根目录为 ../202602IAIO 比赛现场资料/机试轮翻译/最新版数据；Train (1).csv、Test (1).csv、SampleSubmission.csv 和 Dataset_Variable_Description-English_Original.csv 原样复制到共享数据，并仅简化文件名。题面“Data Sharing”标示 <strong>CC-BY-SA 4.0</strong>，数据及其衍生整理应保留来源并遵循该许可；<a href="https://creativecommons.org/licenses/by-sa/4.0/">许可文本</a>。</p>
+<p>这是一项表格预测教学任务，不据此作医学判断、个体健康建议或现实干预效果推断。字段字典把意愿目标描述为倾向指标（latent propensity index）；本章沿用给定值，不把它解释成临床量表，也不自行重建目标。v1 和 v2 保留匿名含义，不推测具体疫苗名称。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>文件</th>
+<th style="text-align:right">行数</th>
+<th style="text-align:right">列数</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/Train.csv">Train.csv</a></td>
+<td style="text-align:right">12934</td>
+<td style="text-align:right">39</td>
+<td>编号、35 输入与 3 目标</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/Test.csv">Test.csv</a></td>
+<td style="text-align:right">12954</td>
+<td style="text-align:right">36</td>
+<td>编号与 35 输入，无目标标签</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/SampleSubmission.csv">SampleSubmission.csv</a></td>
+<td style="text-align:right">12954</td>
+<td style="text-align:right">6</td>
+<td>列名、列序、编号顺序和年龄编码模板</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E5%AD%97%E6%AE%B5%E5%AD%97%E5%85%B8.csv">字段字典.csv</a></td>
+<td style="text-align:right">39 个字段条目</td>
+<td style="text-align:right">分号分隔</td>
+<td>原英文变量说明</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E5%88%92%E5%88%86.csv">划分.csv</a></td>
+<td style="text-align:right">12934</td>
+<td style="text-align:right">2</td>
+<td>ID 与 train/validation 职责</td>
+</tr>
+</tbody>
+</table></div>
+<p>原字典把编号称为 respondent_id，实际文件使用 ID。本章以实际 CSV 列名为准；模板中的示例预测值只说明格式，不是测试答案。原数据字节摘要、尺寸和准备环境见<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E6%95%B0%E6%8D%AE%E7%89%88%E6%9C%AC.json">数据版本</a>。</p>
+<h2 id="字段与处理约定">字段与处理约定</h2>
+<p>除目标和 ID 外，35 列全部进入完整模型。二元行为字段 0 表示否、1 表示是；6 项意见字段使用 1—5 编码，但 3 表示未知，不能当作态度强弱的中点。它们在本章与匿名类别一起编码；其余数值列用中位数填补、缺失标记和标准化。各步骤仅在当次允许训练的数据拟合。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>字段组</th>
+<th>含义与编码</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>concern_level、knowledge_level</td>
+<td>关注程度 0—3；自报知识程度 0—2</td>
+</tr>
+<tr>
+<td>prev_开头的 7 列</td>
+<td>用药、避免接触、口罩、洗手、减少聚集、减少外部接触、避免触碰面部</td>
+</tr>
+<tr>
+<td>prof_rec_v1、prof_rec_v2</td>
+<td>专业人士是否推荐两项干预，0 否、1 是</td>
+</tr>
+<tr>
+<td>vulnerability_idx、household_infant</td>
+<td>慢性呼吸道或免疫状况；是否经常接触不足六个月婴儿</td>
+</tr>
+<tr>
+<td>industry_worker、insurance_status</td>
+<td>医疗或一线工作人员；健康保险情况</td>
+</tr>
+<tr>
+<td>opinion_开头的 6 列</td>
+<td>对两项干预效果、未干预时风险及副作用的意见；3 表示未知</td>
+</tr>
+<tr>
+<td>age_tier</td>
+<td>五个匿名年龄组 CAT_00 至 CAT_04</td>
+</tr>
+<tr>
+<td>edu_level、demographic_group、gender_id</td>
+<td>匿名教育、族群和性别类别</td>
+</tr>
+<tr>
+<td>economic_status、social_status、housing_type</td>
+<td>匿名收入、婚姻和住房类别</td>
+</tr>
+<tr>
+<td>employment_type、region_id、residence_type</td>
+<td>匿名就业、地理和居住区域类别</td>
+</tr>
+<tr>
+<td>adults_in_res、children_in_res</td>
+<td>同住的其他成年人及儿童数，3 为封顶编码</td>
+</tr>
+<tr>
+<td>ind_code、occ_code</td>
+<td>匿名行业、职业代码</td>
+</tr>
+<tr>
+<td>willingness_score</td>
+<td>意愿倾向指标，0 高度犹豫、10 高度意愿</td>
+</tr>
+<tr>
+<td>outcome_v1、outcome_v2</td>
+<td>两项接种结果，0 未接种、1 接种</td>
+</tr>
+</tbody>
+</table></div>
+<p>类别输入共 18 列，数值输入共 17 列。类别列读取后把非缺失值统一为字符串，缺失保留为缺失，再用独立 missing 类别填补；独热编码允许预测时出现新类别。数值中的缺失标记是训练流程的一部分，编码后列数与原始 35 字段数不同。</p>
+<p>年龄代码不提供真实年龄区间；不能推断 CAT_00 最年轻或 CAT_04 最年长。提交时仅按模板映射：CAT_00→0、CAT_01→1、CAT_02→2、CAT_03→3、CAT_04→4。年龄既是允许输入，又是指定评价分组；这不等于已经完成所有意义上的公平性检查。</p>
+<h2 id="缺失情况与完整字段清单">缺失情况与完整字段清单</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>字段</th>
+<th>本章角色</th>
+<th style="text-align:right">Train 缺失数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ID</td>
+<td>关联编号</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>concern_level</td>
+<td>数值输入</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>knowledge_level</td>
+<td>数值输入</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>prev_medication</td>
+<td>数值输入</td>
+<td style="text-align:right">25</td>
+</tr>
+<tr>
+<td>prev_avoidance</td>
+<td>数值输入</td>
+<td style="text-align:right">87</td>
+</tr>
+<tr>
+<td>prev_mask</td>
+<td>数值输入</td>
+<td style="text-align:right">6</td>
+</tr>
+<tr>
+<td>prev_sanitizing</td>
+<td>数值输入</td>
+<td style="text-align:right">18</td>
+</tr>
+<tr>
+<td>prev_distancing_gatherings</td>
+<td>数值输入</td>
+<td style="text-align:right">39</td>
+</tr>
+<tr>
+<td>prev_distancing_external</td>
+<td>数值输入</td>
+<td style="text-align:right">33</td>
+</tr>
+<tr>
+<td>prev_avoid_touch</td>
+<td>数值输入</td>
+<td style="text-align:right">51</td>
+</tr>
+<tr>
+<td>prof_rec_v1</td>
+<td>数值输入</td>
+<td style="text-align:right">946</td>
+</tr>
+<tr>
+<td>prof_rec_v2</td>
+<td>数值输入</td>
+<td style="text-align:right">946</td>
+</tr>
+<tr>
+<td>vulnerability_idx</td>
+<td>数值输入</td>
+<td style="text-align:right">240</td>
+</tr>
+<tr>
+<td>household_infant</td>
+<td>数值输入</td>
+<td style="text-align:right">175</td>
+</tr>
+<tr>
+<td>industry_worker</td>
+<td>数值输入</td>
+<td style="text-align:right">161</td>
+</tr>
+<tr>
+<td>insurance_status</td>
+<td>数值输入</td>
+<td style="text-align:right">5773</td>
+</tr>
+<tr>
+<td>opinion_v1_eff</td>
+<td>类别输入</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>opinion_v1_risk</td>
+<td>类别输入</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>opinion_v1_sick</td>
+<td>类别输入</td>
+<td style="text-align:right">6</td>
+</tr>
+<tr>
+<td>opinion_v2_eff</td>
+<td>类别输入</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>opinion_v2_risk</td>
+<td>类别输入</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>opinion_v2_sick</td>
+<td>类别输入</td>
+<td style="text-align:right">21</td>
+</tr>
+<tr>
+<td>age_tier</td>
+<td>类别输入</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>edu_level</td>
+<td>类别输入</td>
+<td style="text-align:right">458</td>
+</tr>
+<tr>
+<td>demographic_group</td>
+<td>类别输入</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>gender_id</td>
+<td>类别输入</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>economic_status</td>
+<td>类别输入</td>
+<td style="text-align:right">1884</td>
+</tr>
+<tr>
+<td>social_status</td>
+<td>类别输入</td>
+<td style="text-align:right">449</td>
+</tr>
+<tr>
+<td>housing_type</td>
+<td>类别输入</td>
+<td style="text-align:right">759</td>
+</tr>
+<tr>
+<td>employment_type</td>
+<td>类别输入</td>
+<td style="text-align:right">483</td>
+</tr>
+<tr>
+<td>region_id</td>
+<td>类别输入</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>residence_type</td>
+<td>类别输入</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>adults_in_res</td>
+<td>数值输入</td>
+<td style="text-align:right">61</td>
+</tr>
+<tr>
+<td>children_in_res</td>
+<td>数值输入</td>
+<td style="text-align:right">61</td>
+</tr>
+<tr>
+<td>ind_code</td>
+<td>类别输入</td>
+<td style="text-align:right">6272</td>
+</tr>
+<tr>
+<td>occ_code</td>
+<td>类别输入</td>
+<td style="text-align:right">6325</td>
+</tr>
+<tr>
+<td>outcome_v1</td>
+<td>预测目标</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>outcome_v2</td>
+<td>预测目标</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>willingness_score</td>
+<td>预测目标</td>
+<td style="text-align:right">0</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="固定划分与实验配置">固定划分与实验配置</h2>
+<p>随机种子为 20261013，按年龄组、outcome_v1 与 outcome_v2 的联合类别分层划分 20%验证记录，得到 10347 条训练、2587 条验证。所有目标和所有候选使用相同编号划分。没有额外声称独立的本地盲测集；无标签 Test 只在定型后生成预测，未产生本地测试成绩。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>验证年龄组</th>
+<th style="text-align:right">记录数</th>
+<th style="text-align:right">第一目标正类</th>
+<th style="text-align:right">第一目标负类</th>
+<th style="text-align:right">第二目标正类</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CAT_00</td>
+<td style="text-align:right">531</td>
+<td style="text-align:right">136</td>
+<td style="text-align:right">395</td>
+<td style="text-align:right">274</td>
+</tr>
+<tr>
+<td>CAT_01</td>
+<td style="text-align:right">371</td>
+<td style="text-align:right">75</td>
+<td style="text-align:right">296</td>
+<td style="text-align:right">138</td>
+</tr>
+<tr>
+<td>CAT_02</td>
+<td style="text-align:right">504</td>
+<td style="text-align:right">94</td>
+<td style="text-align:right">410</td>
+<td style="text-align:right">143</td>
+</tr>
+<tr>
+<td>CAT_03</td>
+<td style="text-align:right">667</td>
+<td style="text-align:right">147</td>
+<td style="text-align:right">520</td>
+<td style="text-align:right">450</td>
+</tr>
+<tr>
+<td>CAT_04</td>
+<td style="text-align:right">514</td>
+<td style="text-align:right">100</td>
+<td style="text-align:right">414</td>
+<td style="text-align:right">205</td>
+</tr>
+</tbody>
+</table></div>
+<p>比较版本为 D0 朴素参照、L1 线性方案、F1 完整森林、F2 移除态度字段、F3 移除推荐字段、F4 同时移除两块。回归采用训练中位数、线性回归或随机森林回归；分类采用训练先验比例、逻辑回归或随机森林分类。森林统一 100 棵树、最大深度 10、叶节点最少 10 条、max_features=1.0；逻辑回归 C=1、max_iter=3000。</p>
+<p>意见块含全部 6 个 opinion 字段，推荐块为 prof_rec_v1 和 prof_rec_v2。4 个森林版本保持相同配置，不追加参数搜索；比较范围仅覆盖这些配置。回归输出统一裁至 0—10；分类使用 classes_中正类 1 对应的概率列，不作阈值化。处理、字段与模型参数完整列在<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E4%BB%BB%E5%8A%A1%E9%85%8D%E7%BD%AE.json">任务配置</a>。</p>
+<p>L1 在本次四项验证指标上均优于 4 个森林版本，故定型后使用全部 12934 条有标签记录重新拟合 L1 的三个模型和处理步骤，再预测 12954 条 Test 记录。冻结前的验证预测保留为选择证据；不把重新拟合后的训练内分数冒充独立验证。</p>
+<h2 id="评价指标与评分澄清">评价指标与评分澄清</h2>
+<p>意愿预测用 MAE，两项接种概率分别用 ROC-AUC。分组目标沿用 outcome_v1 真值，按五个年龄组各算 AUC 后取最小值；outcome_v1fairness 没有第四列真实标签。本章的该列复用 outcome_v1 预测概率，因此无需另训练一个目标。</p>
+<p>有效 AUC 取值为 0—1，可能低于 0.5。原题声称最差组 AUC 必在 0.5—1 之间的表述不适用于一般情况；本章不截断正常计算出的低 AUC。只有组内真实标签仅含一个类别、AUC 无法正常定义时，按题面规则记 0.5，并说明该组无法提供完整排序评价。</p>
+<p>评分换算依据本地《Scoring Clarification (2).pdf》，优先于早期题面的含糊说明。下表是该文件给出的历史参考，不是本章测得的成绩，也不是保证不变的最终比赛边界。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>原始指标</th>
+<th style="text-align:right">较差参考边界</th>
+<th style="text-align:right">文件所列较好参考值</th>
+<th>改善方向</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MAE</td>
+<td style="text-align:right">0.6108</td>
+<td style="text-align:right">0.1250</td>
+<td>减小</td>
+</tr>
+<tr>
+<td>第一目标 AUC</td>
+<td style="text-align:right">0.7675</td>
+<td style="text-align:right">0.8650</td>
+<td>增大</td>
+</tr>
+<tr>
+<td>第二目标 AUC</td>
+<td style="text-align:right">0.7894</td>
+<td style="text-align:right">0.8560</td>
+<td>增大</td>
+</tr>
+<tr>
+<td>最小年龄组 AUC</td>
+<td style="text-align:right">0.7459</td>
+<td style="text-align:right">0.8309</td>
+<td>增大</td>
+</tr>
+</tbody>
+</table></div>
+<p>每项原始指标按参考边界线性映射到 0—100，超出范围时截至 0 或 100；两项分类换算分先求平均，然后与回归换算分、分组换算分三等分。较好边界会依据规则比较组织者与参赛者最好成绩而更新，不能用历史数值计算后声称得到了真实最终总分。正文图与扩展 Notebook 采用明确标注的固定边界，只用于说明方向和汇总顺序。</p>
+<h2 id="输出文件">输出文件</h2>
+<p>最终 CSV 的准确列序为：</p>
+<p>ID, age_tier, willingness_score, outcome_v1, outcome_v2, outcome_v1fairness</p>
+<p>以模板 ID 顺序输出 12954 行，年龄组为对应整数，意愿值为 0—10，三条概率列为 0—1 且保留连续精度，不另写索引。Notebook 生成文件后重新读取并核查编号唯一性、顺序、列序、年龄对应、缺失、有限值和范围。没有上传平台，也没有获取私有标签或真实名次。</p>
+<h2 id="分节互动的计算与数据">分节互动的计算与数据</h2>
+<p>每节有两页可独立操作的互动，入口见<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/README.html">本章学习导航</a>。5.1 的预处理工坊只改变记录副本，用训练或验证职责观察填补、标准化与独热编码；基线诊断页真实训练。5.2 的 A/B 对照和四格消融均在浏览器中从头拟合，具体轮数与惩罚以页面设置和导出记录为准。</p>
+<p>5.3 的 AUC 互动页保留正文四条记录，再按 L1 验证文件顺序补齐到正例与负例各 12 条，共 24 条不同记录，比较 144 个正负配对。均衡选样用于观察计算机制，不代表整体接种比例；允许编辑预测值，真实标签保留用于检验排序，修改后的概率属于计算练习。建议修复页使用全部 2587 条 L1 验证预测，现场改变标签列、概率列、对齐方式及汇总操作并重算；错误流程的数值标为诊断结果，不作为有效模型成绩。数据副本保存原预测 CSV 的 SHA-256。</p>
+<p>5.4 的组装页读取全部 12954 条已保存的最终预测，可重排、按编号拼接、注入错误、读入本地 CSV 并导出副本。它把格式检查、与本页原模型的对应检查、本章公平性概率复用约定分开；其他模型的预测数值不同，并不自动构成错误。评分与残差页从正文五个实际版本的逐条验证预测重算指标，参照调整与统一预测偏移均属于课堂试算，不重新训练，也不报告未知 Test 成绩。</p>
+<p>八页均离线运行；页面、专属脚本与章级共享资源应保留相对目录。设置变化后清除或明确标注旧结果，原 CSV 不受操作影响。导出的配置、逐条结果与计算记录可用于复核。</p>
+<h2 id="浏览器实验台">浏览器实验台</h2>
+<p><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E4%BA%92%E5%8A%A8/%E7%96%AB%E8%8B%97%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E5%AE%9E%E9%AA%8C%E5%8F%B0.html">疫苗机器学习实验台</a>使用全部 12934 条 Train、12954 条 Test 与同一固定划分。<code>vaccine-data.js</code> 是原 CSV 的浏览器可读副本：字段类型按任务配置转换，缺失值为 <code>null</code>，Test 的三个目标均为 <code>null</code>；只从提交模板读取编号，不使用模板中的示例预测。数据包元信息包含原 CSV 的 SHA-256。</p>
+<p>页面在本机计算线程中重新拟合处理规则与模型。数值可选择训练中位数或零填补，可选训练中确有缺失的数值指示列，然后按训练统计量标准化；类别按训练词表独热编码，未知类别全零。六项态度按类别处理，编号与所有目标排除在输入外。编码列数会随消融及训练范围变化。</p>
+<p>常数模型学习训练意愿中位数与两项接种比例。线性方案联合计算三个互不共享参数的模型：意愿使用线性输出，两种接种使用 sigmoid 概率；全批 Adam 学习率为 0.035，β₁ 为 0.9、β₂ 为 0.999，分母稳定项为 10⁻⁸，截距不加权重惩罚。训练轮数可选 40、120、240，默认惩罚强度为 0.001。显示的回归曲线为均方误差，分类曲线为交叉熵，均不含惩罚项；参数更新中的回归数据项为半均方误差。验证损失只用于显示，不用于更新或自动选轮数。回归交付值裁至 0—10。</p>
+<p>浏览器模型与 Notebook 的 sklearn 求解器、正则化约定不同，结果分别记录。默认线性方案在本机复核的验证 MAE 约为 0.123176，两项 AUC 约为 0.867419、0.848672，最差组 AUC 约为 0.833861；页面始终显示实际运行值。森林消融仍由配套 Notebook 完成，浏览器四格实验检验浏览器方案对相同字段组的依赖。</p>
+<p>每次变更输入或训练设置都会使当前处理、模型选择及交付结果失效；已完成实验保留在历史中，可以明确载入。消融前的假设、主要判据、四个运行编号连同配置与指标写入可下载日志。定型后重新使用全部 Train 拟合，再按模板编号生成 12954 行、6 列 CSV，保留完整数值精度。实验台不计算未知 Test 标签上的成绩，不上传数据；页面刷新或重新开始会清空会话，因此应及时下载预测与实验记录。</p>
+<h2 id="ai-辅助练习的使用边界">AI 辅助练习的使用边界</h2>
+<p>原 IAIO 2026 FAQ 明确禁止在正式奥林匹克活动中使用外部 AI 助手。本章 5.3 是课堂延伸训练：使用事先编写的本地建议与错误例子，学习核查假设、代码和证据，不表示原赛事允许使用 AI，也不伪造与在线助手的实际交互记录。</p>
+<p>全部互动与 Notebook 在本地运行，不调用付费 API，不向外部模型发送数据。进入其他活动时，应另外核对当时规则；课堂实验的许可不能代替具体赛事许可。</p>
+</article></main></body></html>

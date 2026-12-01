@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>第 4 章图片与数据来源</title><style>
+:root{color-scheme:light;--ink:#183044;--muted:#536879;--line:#dce5eb;--blue:#1667aa}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;color:var(--ink);background:#f5f8fb;font:16px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+nav{padding:14px max(24px,calc((100vw - 1080px)/2));border-bottom:1px solid var(--line);background:#fff;display:flex;gap:24px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--blue);font-size:14px}
+main{max-width:1080px;margin:32px auto;padding:36px 48px 56px;background:#fff;border:1px solid var(--line);border-radius:12px}
+h1,h2,h3,h4{line-height:1.45;color:#123c5b;scroll-margin-top:28px}h1{font-size:30px;margin-top:0;padding-bottom:18px;border-bottom:2px solid #deebf5}h2{font-size:23px;margin-top:38px}h3{font-size:19px;margin-top:28px}
+a{color:var(--blue);overflow-wrap:anywhere}a:hover{text-decoration:underline}p{margin:16px 0}
+img,svg,video{max-width:100%;height:auto}figure{margin:24px 0}figcaption{color:var(--muted);font-size:14px}
+.table-wrap{overflow:auto;margin:22px 0}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65}th,td{padding:10px 13px;border:1px solid var(--line);vertical-align:top;text-align:left}th{background:#edf4fa}tr:nth-child(even){background:#f8fafc}
+pre{overflow:auto;padding:18px 20px;background:#f2f5f8;border:1px solid var(--line);border-radius:8px;line-height:1.65;font-size:13px}code{font-family:Consolas,"SFMono-Regular",monospace;font-size:.9em}p code,li code,td code{background:#edf2f7;padding:2px 5px;border-radius:4px}
+blockquote{margin:24px 0;padding:10px 22px;border-left:4px solid #4a8dc2;background:#f3f8fc}blockquote p{margin:8px 0}hr{border:0;border-top:1px solid var(--line);margin:32px 0}.math{overflow:auto;padding:8px 0}
+@media(max-width:700px){body{font-size:15px}main{margin:0;padding:25px 20px;border:0;border-radius:0}nav{padding:12px 20px;gap:16px}h1{font-size:25px}h2{font-size:21px}th,td{min-width:110px;padding:8px 10px}}
+</style></head><body><nav aria-label="阅读导航"><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/">全书导航</a><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html">本章正文</a></nav><main><article><h1 id="第-4-章图片与数据来源">第 4 章图片与数据来源</h1>
+<p>数据背景、字段、标签映射与划分见<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E9%99%84%E5%BD%95_%E6%95%B0%E6%8D%AE%E9%9B%86%E8%AF%B4%E6%98%8E.html">数据集附录</a>。本章数字、筛查实测图以随章开发记录及各节结果 CSV 为依据。图 4-2-1 的二维分类点集、图 4-2-8 的多项式学习曲线及图 4-4-2 的多项式拟合是明确标注的教学构造；消息分诊为正文给定的计数案例。等高线与复杂度关系为函数或流程示意。参考 Notebook 中保存的回归训练曲线留在候选图库，未进入正文。</p>
+<h2 id="概念与文字参考">概念与文字参考</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>资料</th>
+<th>阅读范围与采用内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>姚期智《人工智能》第 3 章</td>
+<td>3.2—3.4：平均损失、泛化与拟合；按本书训练/验证/测试职责使用术语，不据测试结果训练或调参</td>
+</tr>
+<tr>
+<td>交大《机器学习的基本思想》</td>
+<td>物理第 1—7、10—12 页：模式与噪声、欠拟合、平方惩罚、数据划分</td>
+</tr>
+<tr>
+<td>交大《逻辑斯谛回归》</td>
+<td>物理第 5—9 页：分类指标、阈值与错误取舍；阈值方向与公式重新核查，降低正类阈值减少漏报而增加或保持误报</td>
+</tr>
+<tr>
+<td>交大《学习理论与模型选择》</td>
+<td>第 31—38、44—48 张：复杂度、正则化、输入表示；不把训练误差直接等同统计偏差</td>
+</tr>
+<tr>
+<td>清华营《监督学习，贝叶斯分类器与感知机》</td>
+<td>物理第 11—16 页：拟合、正则化与验证分工</td>
+</tr>
+<tr>
+<td>《鸢尾花书》Book7 第 5 章</td>
+<td>平方惩罚与参数收缩；正文统一使用 lambda，目标为平均数据损失加 lambda/2 乘系数平方和</td>
+</tr>
+<tr>
+<td><a href="https://scikit-learn.org/stable/modules/learning_curve.html">scikit-learn 学习与验证曲线</a></td>
+<td>验证曲线改变模型设置，学习曲线改变训练样本量；访问日期 2026-10-15</td>
+</tr>
+</tbody>
+</table></div>
+<p>本地参考资料的来源文件名、位置与图号保留在图库结构化清单中；本文档在独立章节包内提供概念和图像来源说明。</p>
+<h2 id="历史场景照片当前正文未采用">历史场景照片（当前正文未采用）</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>文件</th>
+<th>摄影者</th>
+<th>来源与许可</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E7%85%A7%E7%89%87%E7%B4%A0%E6%9D%90/%E4%B9%A6%E5%86%99%E5%AE%9E%E6%99%AF.jpg">书写实景.jpg</a></td>
+<td>Øyvind Holmstad</td>
+<td><a href="https://commons.wikimedia.org/wiki/File:November-grythengen_01.jpg">原页面</a>；<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E7%85%A7%E7%89%87%E7%B4%A0%E6%9D%90/%E6%A3%80%E9%AA%8C%E6%A0%B7%E6%9C%AC%E5%AE%B9%E5%99%A8.jpg">检验样本容器.jpg</a></td>
+<td>Sarka Na kopci</td>
+<td><a href="https://commons.wikimedia.org/wiki/File:Test_tubes_in_a_laboratory.jpg">原页面</a>；<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>两张照片保留供历史版本核查，现已由图 4-0-1 的真实样本对照替代；数字图像为本章开发数据的真实 8×8 灰度。</p>
+<h2 id="指定参考材料与图像采用">指定参考材料与图像采用</h2>
+<p>本章补充参考 D2L 中文 PyTorch 版 <code>underfit-overfit.ipynb</code>、<code>weight-decay.ipynb</code>，以及第九次课《过拟合和正则化》讲义 Notebook。共保留 24 个原图版本、29 个出现位置，包含 checkpoint 的 8 个独有图；同图变体及与旧图库的重复分别登记，不按文件数虚增独立素材数。其中 C4REF101、C4REF110、C4REF114、C4REF116 的统一概念图进入正文，其余版本供查阅。源文件、单元编号、附件/输出位置、原图摘要、去重关系和采用路径见新增参考插图清单。</p>
+<p>参考 Notebook 中的多项式训练曲线、高维回归权重衰减曲线，保留原图及历史改绘版供来源核查，不再作为正文数据证据。正文图 4-2-2、图 4-4-5 直接读取本章权重衰减训练过程 CSV，纵轴为未加惩罚的平均交叉熵。</p>
+<p>图 4-2-8 采用构造回归数据及一次、五次多项式，显示 50 次模拟的平均 MSE；图 4-4-2 采用同一批构造的带噪观测与 12 次多项式，只改变约束强度。两图用于解释机制，不作为数字或筛查实测证据。</p>
+<p>图 4-2-1 依据 C4REF114 的分类边界机制重新构造二维点集与三种边界。图中不是原资料点坐标，也不是数字任务的样本；中间边界只表示相对折中的形状，不表示已经通过独立验证证明最优。</p>
+<p>课件原损失曲线的训练损失累加使用固定 batch_size 而非实际批大小，造成 C4REF112/118 的训练曲线尺度失真。这两张仅保留原图供作者核查，不进入正文证据。</p>
+<p>4.1 节消息分诊案例依据 2026 年 IAIO 笔试 <code>questions with marking.pdf</code> 第 6 题（物理第 11–14 页）。训练混淆矩阵、两组类别比例、条件行为稳定假设与代价矩阵保留题设。原评分答案第 13 页部署紧急类查准率分母误用了全部正确预测概率；本章按预测紧急类的整列重新核算，结果为 28/51≈54.90%，训练为 83.33%，两者查全率均为 80%。14 000 条消息表是题设下的期望计数演示，并非新增采集数据。</p>
+<p>原资料图像及内容的权利归原作者或权利人；本地副本未统一提供逐图再分发许可。原图均保留在图库，统一改绘与原图的对应关系可追溯。</p>
+<h2 id="正文采用的参考图">正文采用的参考图</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>素材</th>
+<th>当前图号</th>
+<th>采用图</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C4REF101 模型复杂度与误差的典型关系</td>
+<td>图 4-2-9</td>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E5%9B%BE%E7%89%87/%E6%96%B0%E5%A2%9E%E5%8F%82%E8%80%83%E5%9B%BE/%E6%AD%A3%E6%96%87%E9%87%87%E7%94%A8/R101.png">统一图</a></td>
+</tr>
+<tr>
+<td>C4REF110 训练、验证与测试三类数据的职责</td>
+<td>图 4-1-7</td>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E5%9B%BE%E7%89%87/%E6%96%B0%E5%A2%9E%E5%8F%82%E8%80%83%E5%9B%BE/%E6%AD%A3%E6%96%87%E9%87%87%E7%94%A8/R110.png">统一图</a></td>
+</tr>
+<tr>
+<td>C4REF114 欠拟合、适当拟合与过拟合的分类边界</td>
+<td>图 4-2-1</td>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E5%9B%9B%E7%AB%A0/4.2_%E6%AC%A0%E6%8B%9F%E5%90%88%E3%80%81%E8%BF%87%E6%8B%9F%E5%90%88%E4%B8%8E%E4%B8%A4%E7%B1%BB%E6%9B%B2%E7%BA%BF/%E5%9B%BE%E7%89%87/%E5%9B%BE4-2-1_%E5%88%86%E7%B1%BB%E8%BE%B9%E7%95%8C%E6%9C%BA%E5%88%B6.png">统一机制图</a></td>
+</tr>
+<tr>
+<td>C4REF116 数据损失、L2 与 L1 约束的等高线</td>
+<td>图 4-4-3</td>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E5%9B%BE%E7%89%87/%E6%96%B0%E5%A2%9E%E5%8F%82%E8%80%83%E5%9B%BE/%E6%AD%A3%E6%96%87%E9%87%87%E7%94%A8/R116.png">统一图</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="实测与新绘图依据">实测与新绘图依据</h2>
+<p>图 4-0-1 为原创 SVG 数据图。左侧验证样本编号 77、1530 的真实标签均为 8，既定基线预测分别为 8、5；读取 <code>共享数据/手写数字_开发.csv</code> 与作者构建区 <code>基础实验/digits_validation_predictions.csv</code>。右侧摘录筛查训练记录 2、3、5、16 的原字段，比例条读取全部 2800 条开发记录（阴性 2580、阳性 220）。没有使用保留测试预测，也未以展示行估计比例。SVG 与 PNG 均随章保存。</p>
+<p>数字树深与训练量图沿用固定划分的实际预测。表示对照复算为共同正确 319、均值新增错误 30、均值修正错误 3、共同错误 8；旧表示错 11，新表示错 38。图 4-2-8 的构造回归学习曲线使用一次与五次多项式、50 次模拟平均；生成脚本与模拟数据保留在作者构建区。图 4-4-2 的构造回归例取局部数据损失 L=MSE/2，总目标再加 lambda/2 乘非截距系数平方和；MSE 的全书定义仍是完整的平方误差平均值。</p>
+<p>权重衰减数字实验由当前 PyTorch Notebook 运行，六组强度使用相同初始化、输入标准化和 2000 步更新。图 4-4-4 的系数来自同一数字权重衰减实验保存的六组模型；左侧固定追踪无衰减时数字 0 类别绝对值最大的四个像素系数，右侧幅度与 <code>正则化对照.csv</code> 一致。四个像素、六档强度的数值保存在 <code>图用数字系数对照.csv</code>；平方惩罚为 lambda/2 乘非截距系数平方和，不改变 MSE 定义。类别权重和阈值图使用同一 560 条筛查验证记录，每个权重重新训练、每条折线只改变判定阈值；数据与原基线配对核算一致。</p>
+<p>人工平移保留原始验证记录作为配对，边缘裁去、空位补零。比例演算固定类内识别率，只说明假设成立时的指标变化。错误到核查、受控比较和诊断路线为本章新绘机制图。图 4-3-6 为本次原创 SVG 示意，使用本章数字训练样本及人工右移副本、筛查训练记录编号 3 的 T3 缺失与测量标志、编号 1365 的 age=455 原值。人工副本明确标注，不覆盖数据；缺失与可疑录入不被直接判为错误。旧四格场景原图和改绘版保留为历史素材，C4REF009 不再进入正文。</p>
+<p>图像核对了第一至第三章实际正文中的可解码图像及来源登记，没有采用跨章相同图片。完整原图版本、出现位置、重复映射与当前采用状态见<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E5%9B%BE%E7%89%87/%E5%8F%82%E8%80%83%E6%8F%92%E5%9B%BE%E7%B4%A2%E5%BC%95.html">图库索引</a>。</p>
+<h2 id="互动页的模型数据与复算">互动页的模型、数据与复算</h2>
+<p>4.1、4.4、4.5 的数字、筛查、平移和参数比较来自随章开发数据及实际模型输出；互动中的矩阵、指标和记录按相同样本配对计算。4.3 的表示编辑使用实际训练系数、截距与训练缩放参数，在浏览器内重新计算十类概率。用户编辑或人工构造的图像没有已知真实标签，不能据其预测核算准确率。</p>
+<p>4.3 归一化页面的长度/质量数据是明确标注的近邻机制例子，支持原值、训练 Min-Max 与训练标准化；样本真实分类与无标签查询点分别显示。另一张实际数字对照表由相同 1077/360 划分、64 像素与 LogisticRegression(C=1, max_iter=3000) 复算：原值、Min-Max、StandardScaler 分别有 20、12、11 条验证错误。结果见本节 Notebook 和 <code>Notebook_归一化对照.csv</code>。不同输入尺度下，相同 C 不代表相同的原始系数约束。</p>
+<p>4.2 的全局最优点页面使用构造的严格凸二次数据损失 L(a)=(a−a₀)ᵀH(a−a₀)/2，a₀=(2.4,1.4)，H 为正定矩阵；加入 λ‖a‖²/2 后，以解析解 (H+λI)⁻¹Ha₀ 绘制移动路径。λ、曲率及方向可交互改变。这是可证明唯一全局最优的机制演示。</p>
+<p>4.2 选做机制互动的 MLP 数据使用 make_moons(n_samples=420, noise=0.23, random_state=20261018)，按类别分层划分训练 240、验证 180 条；StandardScaler 仅拟合训练部分。40 种架构均采用 tanh 隐层与 sigmoid 输出，训练目标为平均二元交叉熵加 λ/2 倍各层连接系数平方和，不惩罚偏置。λ 对应本页的 weight_decay，候选为 0、0.0001、0.0005、0.005、0.05；L-BFGS-B 通过目标及其梯度直接实现这项平方惩罚。</p>
+<p>每个架构与强度组合都使用 17、29、43 三个初始化，按该组合内的训练总目标选择展示运行，验证标签不参与选择初始化。200 个配置共保留 600 次独立初始化的训练摘要，其中 0.0005 的 120 次沿用此前已核验结果，其余 480 次新增优化。固定的是初始化候选和选择规则，各强度最终获选的种子可能不同。页面同时显示纯训练/验证交叉熵、系数范数及惩罚；不同 λ 的总目标不可直接比较为拟合表现或用作 λ 排名。</p>
+<p>600 条记录中，350 条按梯度条件停止、249 条按目标变化停止，1 条未被采用的初始化触及预算。9 个无正则所选模型在追加优化后仍有大于 10⁻⁵ 的梯度残差，页面保留相应数值局限。页面保留各次运行的目标、迭代、梯度和停止记录；满足数值停止条件不证明非凸目标的全局最优。无正则时，若模型已将训练记录分开，交叉熵还可能随系数增大继续降低，不应将停止点解释为有限全局最优。<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E7%AC%AC%E5%9B%9B%E7%AB%A0/4.2_%E6%AC%A0%E6%8B%9F%E5%90%88%E3%80%81%E8%BF%87%E6%8B%9F%E5%90%88%E4%B8%8E%E4%B8%A4%E7%B1%BB%E6%9B%B2%E7%BA%BF/%E5%AE%9E%E9%AA%8C/MLP%E8%BE%B9%E7%95%8C%E5%A4%8D%E7%AE%97.py">复算源码</a>可通过 <code>--hidden</code> 和 <code>--weight-decay</code> 重建指定架构与强度的三次初始化；默认强度为 0.0005。</p>
+<p>这些离线页面的曲线、类别分界线与数值计算由本章代码生成；形状机制、实际训练输出和人工编辑样本均在界面中分别说明。</p>
+<h2 id="拓展阅读史料与配图">拓展阅读：史料与配图</h2>
+<p>以下资料按正文板块对应列出，网络核验日期为 2026 年 10 月 23 日。历史介绍为原创概述；人物图片按各文件页所列许可使用。</p>
+<h3 id="41-smote为少数类补充怎样的样本">4.1 SMOTE：为少数类补充怎样的样本</h3>
+<!-- history-image-4-1 -->
+<ul>
+<li><p>配图：<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E5%9B%BE%E7%89%87/%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E6%9F%A5%E7%93%A6%E6%8B%89_2016.jpg">拓展图 4-1</a>；尼泰什·查瓦拉，2016 年。他与合作者在 2002 年发表 SMOTE，为少数类构造合成样本。</p>
+</li>
+<li><p>图像作者／收藏机构：Matt Cashore / University of Notre Dame；Commons 页面来源署名 Lucy Family Institute for Data and Society。年代：2016-05-06。</p>
+</li>
+<li><p>许可：CC BY-SA 4.0（Commons 文件页明确标示）；https://creativecommons.org/licenses/by-sa/4.0/。来源：<a href="https://commons.wikimedia.org/wiki/File:Nitesh_chawla.jpg">原始资料页</a>。</p>
+</li>
+<li><p>原始文件：<a href="https://upload.wikimedia.org/wikipedia/commons/2/2d/Nitesh_chawla.jpg">下载来源</a>。</p>
+</li>
+<li><p>说明：600×600 JPEG；已逐张 view_image 确认是人物肖像，与 Notre Dame 官方个人页 https://niteshchawla.nd.edu/bio/ 的身份对应。拍摄日期由 Commons 描述和原始 EXIF 双重核对；摄影者以 EXIF 的 Matt Cashore 及 University of Notre Dame 署名保留，不仅照抄上传者提供的机构名。直接使用 Commons 原文件，未裁切、未改色。2016 年肖像并非 2002 年发表时的照片。SHA256=541637ac666a2e04f935e9828517530a65bb891dc743ef5802f76d7e9224ffc4；与调研报告/插图使用登记.json 的全部现用图摘要无重复，登记中也无该作者或同源肖像。</p>
+</li>
+<li><p><a href="https://arxiv.org/pdf/1106.1813">Chawla, Bowyer, Hall &amp; Kegelmeyer (2002), SMOTE: Synthetic Minority Over-sampling Technique</a>：原论文再存档，首页明确 JAIR 16 (2002) 321–357，非 2011 年提出。第 1 节以乳腺影像类别比例解释准确率局限；第 4.2 节解释少数类近邻线段插值；第 6.1 节讨论合成点与多数类区域重叠而增加误报。</p>
+</li>
+<li><p><a href="https://link.springer.com/chapter/10.1007/11538059_91">Han, Wang &amp; Mao (2005), Borderline-SMOTE: A New Over-Sampling Method in Imbalanced Data Sets Learning</a>：出版社原会议论文页，确认 2005 年、三位作者及仅对边界附近少数类样本过采样的改进。</p>
+</li>
+<li><p><a href="https://imbalanced-learn.org/stable/common_pitfalls.html">imbalanced-learn 官方文档：Common pitfalls and recommended practices</a>：9.1 节说明先对全数据采样再划分造成数据泄漏，并改变评价数据的类别分布；支持只在训练部分采样的边界。</p>
+</li>
+</ul>
+<h3 id="43-主成分分析从寻找直线到压缩特征">4.3 主成分分析：从寻找直线到压缩特征</h3>
+<ul>
+<li><a href="https://www.tandfonline.com/doi/abs/10.1080/14786440109462720">Pearson (1901), On lines and planes of closest fit to systems of points in space</a>：出版社原论文元数据确认 1901 年、作者与题名。原文开篇讨论物理、统计、生物研究中的最佳拟合直线或平面，以及各变量均含测量误差时的对称处理。</li>
+<li><a href="https://pca.narod.ru/pearson1901.pdf">Pearson (1901) 原论文转录</a>：原论文全文转录，附里昂第一大学原转录地址；用于核对原问题的表述，不采用站点的额外评论。</li>
+<li><a href="https://www.cis.rit.edu/~rlepci/Erho/Derek/Useful_References/Principal%20Components%20Analysis/Hotelling_PCA_part1.pdf">Hotelling (1933), Analysis of a complex of statistical variables into principal components, Part I</a>：大学保存的原论文；开篇以学生算术与阅读测验、物理测量、汇率为例提出由少数成分解释相关变量的问题。出版信息 DOI 10.1037/h0071325，Journal of Educational Psychology 24, 417–441 (1933)。原文可被搜索索引读取，直接打开偶有失败。</li>
+<li><a href="https://alex.smola.org/papers/1998/SchSmoMul98.pdf">Schölkopf, Smola &amp; Müller (1998), Nonlinear Component Analysis as a Kernel Eigenvalue Problem</a>：作者网站原论文，Neural Computation 10, 1299–1319 (1998)；确认核方法对 PCA 的非线性扩展、无监督特征提取用途。最后一段亮度与笔画对照为本章教学解释，不声称原论文实验采用本章数据。</li>
+</ul>
+<p><strong>拓展图 4-3</strong>：<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E5%9B%BE%E7%89%87/%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/karl_pearson_1910.jpg">卡尔·皮尔逊的肖像。他在 1901 年讨论了用直线和平面近似表示空间点群的问题。</a></p>
+<ul>
+<li>作者／制作者：Unknown author（作者不详）；Commons 标注为 1910 年凹版肖像。</li>
+<li>使用条件：Public domain；Commons 标注 PD-old，并附 Creative Commons Public Domain Mark 1.0。</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Karl_Pearson.jpg">图源与许可页面</a> · <a href="https://upload.wikimedia.org/wikipedia/commons/7/7f/Karl_Pearson.jpg">原始图像</a>。</li>
+<li>图像保持原文件内容，版面中等比缩小显示。</li>
+</ul>
+<h3 id="44-正则化为什么允许一点偏差">4.4 正则化：为什么允许一点偏差</h3>
+<!-- history-image-4-4 -->
+<ul>
+<li><p>配图：<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E5%9B%BE%E7%89%87/%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E5%90%89%E6%B4%AA%E8%AF%BA%E5%A4%AB_1975.jpg">拓展图 4-4</a>；安德烈·吉洪诺夫，1975 年。他的正则化研究把解的稳定性纳入带误差问题的求解。</p>
+</li>
+<li><p>图像作者／收藏机构：Konrad Jacobs, Archives of the Mathematisches Forschungsinstitut Oberwolfach。年代：1975-02-21。</p>
+</li>
+<li><p>许可：CC BY-SA 2.0 Germany；https://creativecommons.org/licenses/by-sa/2.0/de/deed.en；Commons VRT 授权记录 #2008042410024381。来源：<a href="https://commons.wikimedia.org/wiki/File:Tychonoff.jpg">原始资料页</a>。</p>
+</li>
+<li><p>原始文件：<a href="https://upload.wikimedia.org/wikipedia/commons/b/bd/Tychonoff.jpg">下载来源</a>。</p>
+</li>
+<li><p>说明：285×400 JPEG；已逐张 view_image 确认人物肖像清楚、底部右侧 MFO 标记完整。身份、作者及日期另由 MFO 原始档案 https://opc.mfo.de/detail?photoID=4215 核对（Annotation: 21.2.75；Author: Konrad Jacobs；Copyright: MFO）。使用 Commons 早已按 CC BY-SA 2.0 DE 发布的原始低分辨率版本，无裁切、无改色，不移除标记。MFO 当前条款 https://opc.mfo.de/terms_of_use 仍允许其拥有版权的低分辨率带标记图按该许可使用；按要求完整署名作者及档案馆。适合以约 180—220 CSS 像素宽显示，不放大为整栏大图。SHA256=bd74643c8fc8197c34451a34e0bb1d81492ffad1f0e039611bd96c78030600ca；与调研报告/插图使用登记.json 的全部现用图摘要无重复，登记中也无该作者或同源肖像。</p>
+</li>
+<li><p><a href="https://www.mathnet.ru/eng/dan28329">Tikhonov (1963), On the solution of ill-posed problems and the method of regularization</a>：俄罗斯科学院数学文献平台记录原论文，Dokl. Akad. Nauk SSSR 151(3), 501–504 (1963)；确认作者、年份与不适定问题背景。直接页面偶有超时，俄文全文 https://www.mathnet.ru/links/35d21182343c839917ed4c911ad161fd/dan28329.pdf 可检索。</p>
+</li>
+<li><p><a href="https://www.stat.cmu.edu/technometrics/90-00/vol-42-01/v4201080.pdf">Hoerl &amp; Kennard (1970), Ridge Regression: Biased Estimation for Nonorthogonal Problems</a>：卡内基梅隆大学托管的原论文 2000 年重印；明确原始版权 1970 年。摘要及第 1–2 节支持相关输入下最小二乘系数不稳、引入有偏估计可减小均方误差；文中提及 Hoerl 1962 年已提出思路，故正文用 1970 年系统论述，而不写首次发明。</p>
+</li>
+<li><p><a href="https://arxiv.org/abs/1711.05101">Loshchilov &amp; Hutter, Decoupled Weight Decay Regularization</a>：作者预印本记录 2017-11-14 首发，正式发表于 ICLR 2019。摘要区分普通 SGD 中 L2 惩罚与衰减的等价性、Adam 等自适应算法中的非等价性，以及分离更新的改进。</p>
+</li>
+</ul>
+</article></main></body></html>

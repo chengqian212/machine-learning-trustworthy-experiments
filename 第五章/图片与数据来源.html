@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>第五章图片与数据来源</title><style>
+:root{color-scheme:light;--ink:#183044;--muted:#536879;--line:#dce5eb;--blue:#1667aa}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;color:var(--ink);background:#f5f8fb;font:16px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+nav{padding:14px max(24px,calc((100vw - 1080px)/2));border-bottom:1px solid var(--line);background:#fff;display:flex;gap:24px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--blue);font-size:14px}
+main{max-width:1080px;margin:32px auto;padding:36px 48px 56px;background:#fff;border:1px solid var(--line);border-radius:12px}
+h1,h2,h3,h4{line-height:1.45;color:#123c5b;scroll-margin-top:28px}h1{font-size:30px;margin-top:0;padding-bottom:18px;border-bottom:2px solid #deebf5}h2{font-size:23px;margin-top:38px}h3{font-size:19px;margin-top:28px}
+a{color:var(--blue);overflow-wrap:anywhere}a:hover{text-decoration:underline}p{margin:16px 0}
+img,svg,video{max-width:100%;height:auto}figure{margin:24px 0}figcaption{color:var(--muted);font-size:14px}
+.table-wrap{overflow:auto;margin:22px 0}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65}th,td{padding:10px 13px;border:1px solid var(--line);vertical-align:top;text-align:left}th{background:#edf4fa}tr:nth-child(even){background:#f8fafc}
+pre{overflow:auto;padding:18px 20px;background:#f2f5f8;border:1px solid var(--line);border-radius:8px;line-height:1.65;font-size:13px}code{font-family:Consolas,"SFMono-Regular",monospace;font-size:.9em}p code,li code,td code{background:#edf2f7;padding:2px 5px;border-radius:4px}
+blockquote{margin:24px 0;padding:10px 22px;border-left:4px solid #4a8dc2;background:#f3f8fc}blockquote p{margin:8px 0}hr{border:0;border-top:1px solid var(--line);margin:32px 0}.math{overflow:auto;padding:8px 0}
+@media(max-width:700px){body{font-size:15px}main{margin:0;padding:25px 20px;border:0;border-radius:0}nav{padding:12px 20px;gap:16px}h1{font-size:25px}h2{font-size:21px}th,td{min-width:110px;padding:8px 10px}}
+</style></head><body><nav aria-label="阅读导航"><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/">全书导航</a><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html">本章正文</a></nav><main><article><h1 id="第五章图片与数据来源">第五章图片与数据来源</h1>
+<p>本文件集中登记数据、照片、参考插图及原创图的依据。正文中的实际指标由本章保存的预测与 Notebook 计算；正文中的流程图按本章任务重绘，外部参考图仅在素材库中备查，不进入正文。</p>
+<h2 id="任务数据与规则">任务、数据与规则</h2>
+<p>采用本地 IAIO Public Health Challenge 任务，文件位置相对书稿项目根目录为 ../202602IAIO 比赛现场资料/机试轮翻译/IAIO Public Health Challenge.md。与其配套阅读 FAQ.md、Scoring Clarification (2).pdf 及最新版数据目录的原始 CSV、提交模板和字段字典。准备与核查日期为 2026 年 10 月 13 日。</p>
+<p>题面标示数据共享采用<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC-BY-SA 4.0</a>。共享数据中的 Train、Test、模板与字典是原文件的原样副本，仅文件名简化；划分、配置、验证预测和最终预测为本章实验生成。详见<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E9%99%84%E5%BD%95_%E6%95%B0%E6%8D%AE%E9%9B%86%E8%AF%B4%E6%98%8E.html">数据集附录</a>与<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E6%95%B0%E6%8D%AE%E7%89%88%E6%9C%AC.json">数据版本</a>。</p>
+<p><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E4%BA%92%E5%8A%A8/%E7%96%AB%E8%8B%97%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E5%AE%9E%E9%AA%8C%E5%8F%B0.html">疫苗机器学习实验台</a>的浏览器数据包由上述原文件转换，保留完整记录、固定划分与原文件摘要。页面中的曲线、指标和下载预测由浏览器实际训练产生；模型实现与正文 sklearn 结果的区别见数据集附录。实验台代码及界面为本章编写，数据沿用上述来源与许可。</p>
+<p>每节另附两项独立互动：5.1、5.2 的训练使用同一完整数据与浏览器引擎；5.3 的核查、5.4 的组装与复盘读取正文保存的逐条预测，再执行实际评价、对齐或试算。专属结果数据包记录来源 CSV 的摘要，图中练习值与原始实测值分别标注。详见<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E9%99%84%E5%BD%95_%E6%95%B0%E6%8D%AE%E9%9B%86%E8%AF%B4%E6%98%8E.html">分节互动说明</a>。</p>
+<p>原题最差组 AUC 范围、评分换算边界与 AI 工具规则均单独核对。有效 AUC 可能低于 0.5；本章 5.3 是课堂延伸练习，不声称原赛事允许外部 AI 助手，也不实际调用在线服务。</p>
+<h2 id="文字与实验组织参考">文字与实验组织参考</h2>
+<p>依据最新细化目录第五章及附录 A.5，主要参考 NOAI2026 备考课程《人工智能课程讲义汇总》、人工智能课四次课整理、《第 1 讲_数据处理与评分标准》§4、6、7、《第 2 讲_特征提取与随机森林 Boost》§9—10、《第 3 讲_序列预测与时序建模》§7 的数据边界、《第 4 讲_文本意图识别与 LLM 数据增强》§9 的建议核查及第 5 次课代码 README。</p>
+<p>清华 AI 营 CO2EmissionPrediction_Base 与 CO2EmissionPrediction_Ans 中的指定单元仅用于参考实验组织、日志和结果解释，不复用其数据或训练结果。对深度网络、文本等其他任务的图像候选只作作者查阅资料，不据此扩张本章算法范围。</p>
+<p>方法核对<a href="https://scikit-learn.org/stable/modules/compose.html">组合估计器与 Pipeline</a>和<a href="https://scikit-learn.org/stable/modules/generated/sklearn.metrics.roc_auc_score.html">ROC-AUC 定义与接口</a>，访问日期 2026 年 10 月 13 日。验证数据不参与拟合预处理；AUC 接收连续正类分数，单类组按本任务约定处理。</p>
+<h2 id="真实照片">真实照片</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>正文图号</th>
+<th>文件与原页面</th>
+<th>作者</th>
+<th>权利状态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>图 5-0-1</td>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E7%AB%A0%E6%9C%AB%E5%9B%BE%E7%89%87/%E7%96%AB%E8%8B%97%E6%8E%A5%E7%A7%8D%E7%94%A8%E5%93%81.jpg">疫苗接种用品.jpg</a>；<a href="https://commons.wikimedia.org/wiki/File:Smallpox_vaccine.jpg">原页面</a></td>
+<td>James Gathany / CDC</td>
+<td>Public domain (PD-USGov-HHS-CDC)</td>
+</tr>
+<tr>
+<td>图 5-0-2</td>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E7%AB%A0%E6%9C%AB%E5%9B%BE%E7%89%87/%E5%A1%AB%E5%86%99%E9%97%AE%E5%8D%B7%E5%AE%9E%E6%99%AF.jpg">填写问卷实景.jpg</a>；<a href="https://commons.wikimedia.org/wiki/File:Questionnaire_0001.jpg">原页面</a></td>
+<td>roger_mommaerts</td>
+<td>CC BY-SA 2.0</td>
+</tr>
+</tbody>
+</table></div>
+<p>疫苗用品照片为 2002 年的天花疫苗套件，不对应数据中的匿名 v1 或 v2；问卷照片为 2011 年的登记填写情境，不是本章实际采集现场。两幅原始文件未裁切、改色或修改内容，页面等比显示；第二幅遵循<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>。原下载地址、尺寸、访问日期和文件摘要见<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E7%AB%A0%E6%9C%AB%E5%9B%BE%E7%89%87/%E7%85%A7%E7%89%87%E6%9D%A5%E6%BA%90.json">照片来源记录</a>。</p>
+<h2 id="本章图文采用依据">本章图文采用依据</h2>
+<p>当前正文的公式、样本与实验图均围绕疫苗问卷组织。ROC 使用 L1 的全部 2587 条验证预测；手算 AUC 选用其中四条真实记录。四格消融从各版本保存的同一批验证预测复算；残差为真实意愿减去对应预测。图表显示适量小数，计算保留文件精度。</p>
+<p>评分依据 <code>../202602IAIO比赛现场资料/机试轮翻译/Scoring Clarification (2).pdf</code> 第 1 页图内公式，优先于题面概述。图中的参考边界用于本地换算演示，正式上界还需结合参赛者最佳私榜结果；不据本地指标报告正式分数或名次。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>重点资料</th>
+<th>阅读位置与本章用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>中学机器学习十五讲 课件汇总 v14(1).pdf</td>
+<td>物理第 148—153 页：训练、留出反馈与验证职责；重绘为疫苗数据流程</td>
+</tr>
+<tr>
+<td>人工智能课程讲义汇总.pdf</td>
+<td>分类任务与训练输出部分：区分目标、概率与类别；不移植其他任务的成绩</td>
+</tr>
+<tr>
+<td>practice_challenge / test6_errorAnalysis.py</td>
+<td>误差分布、逐条核查的组织方式；其预处理顺序不直接沿用，本章保持训练内拟合</td>
+</tr>
+<tr>
+<td>IOAI2025T4 / Ref Result.md</td>
+<td>训练与预测分离、配置与输出对应；不引入图像检索模型</td>
+</tr>
+<tr>
+<td>NOAI 复赛赛题及比赛相关文档</td>
+<td>提交过程、运行与文件错误的分类；不把其他赛事规则替代本章题面</td>
+</tr>
+<tr>
+<td>NOAI 第 01 次课讲义 §§4、6、7</td>
+<td>数据职责、定型后全量训练及预测交付</td>
+</tr>
+<tr>
+<td>NOAI 第 05 次课代码 README</td>
+<td>先建立可运行基线，再验证改进，最后检查输出</td>
+</tr>
+<tr>
+<td>人工智能课四次课整理，第 1、2 次课</td>
+<td>提交自检、实验日志和比较证据的教学组织</td>
+</tr>
+</tbody>
+</table></div>
+<p>详细逐图路径、图号及实验依据见<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E5%9B%BE%E7%89%87/%E7%B2%BE%E9%80%89%E6%8F%92%E5%9B%BE%E7%B4%A2%E5%BC%95.html">正文插图索引</a>。绘制图保留 SVG 与 PNG；100 张参考素材及其原权利状态保留在<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E5%9B%BE%E7%89%87/%E5%8F%82%E8%80%83%E6%8F%92%E5%9B%BE%E7%B4%A2%E5%BC%95.html">参考素材索引</a>。正文不再以外部多项式拟合、词语翻译、手写数字或时间序列示意替代疫苗实验。</p>
+<p>正文绘制图统一采用 Microsoft YaHei 字体，以及蓝色 <code>#2474B5</code>、橙色 <code>#E38A34</code>、绿色 <code>#2E9A76</code>、紫色 <code>#8662AA</code>；真实情境照片保留自然色彩。</p>
+<h2 id="拓展阅读史料与配图">拓展阅读：史料与配图</h2>
+<p>以下资料按正文板块对应列出，网络核验日期为 2026 年 10 月 23 日。历史介绍为原创概述；人物图片按各文件页所列许可使用。</p>
+<h3 id="51-自助法只有一份样本怎样估计结果的波动">5.1 自助法：只有一份样本，怎样估计结果的波动</h3>
+<ul>
+<li><a href="https://doi.org/10.1214/aos/1176344552">Efron, B. (1979). Bootstrap Methods: Another Look at the Jackknife. The Annals of Statistics, 7(1), 1–26.</a>：原始论文，提出估计未知总体下统计量抽样分布的问题，讨论中位数、判别误差、比值和回归等例子。出版商页面当前返回框架，发表信息和内容另以作者网站材料交叉核实。</li>
+<li><a href="https://doi.org/10.1080/01621459.1987.10478410">Efron, B. (1987). Better Bootstrap Confidence Intervals. Journal of the American Statistical Association, 82(397), 171–185.</a>：出版商原论文摘要核实偏差、变换和偏斜修正，以及提高区间精度的目的；出版年份为 1987，网页在线日期 2012 不是论文提出年份。</li>
+<li><a href="https://statistics.stanford.edu/efron80">Stanford Department of Statistics: Efron@80</a>：斯坦福统计系记录埃弗龙关于研究刀切法、简化组合分布而得到自助法的本人回忆。</li>
+<li><a href="https://efron.ckirby.su.domains/interviews/2010Significance.pdf">Bradley Efron interview, Significance (2010), hosted on Efron's website</a>：作者本人访谈，核实 1979 年报告及方法逐步简化的历史。</li>
+<li><a href="https://efron.ckirby.su.domains/papers/2013ModelSelection.pdf">Efron (2013), Estimation and Accuracy after Model Selection</a>：作者网站论文，用于核对自助估计的不确定性用途与 bagging 预测平均用途的区别，并列有 1979、1987 年原论文参考。正文的验证标签—预测成对重抽是面向本章的教学延伸，不声称本章已实施。</li>
+</ul>
+<p><strong>拓展图 5-1</strong>：<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E5%9B%BE%E7%89%87/%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E5%B8%83%E6%8B%89%E5%BE%B7%E5%88%A9%E5%9F%83%E5%BC%97%E9%BE%99_2007.jpg">布拉德利·埃弗龙，2007 年。自助法把复杂统计量的不确定性估计转化为重复计算。</a></p>
+<ul>
+<li>作者／制作者：Ryan K. Morris, National Science and Technology Medals Foundation；裁切版本由 Wikimedia Commons 用户 Dudek1337 提供。</li>
+<li>使用条件：Public domain（Wikimedia Commons 文件说明标为 PD-US-NSF）；241 × 269 像素，宜作为小幅人物图。</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Bradley_Efron_National_Medal_of_Science_2007_(cropped).jpg">图源与许可页面</a> · <a href="https://upload.wikimedia.org/wikipedia/commons/8/81/Bradley_Efron_National_Medal_of_Science_2007_%28cropped%29.jpg">原始图像</a>。</li>
+<li>图像保持原文件内容，版面中等比缩小显示。</li>
+</ul>
+<h3 id="52-从田间试验到四格消融比较条件为什么重要">5.2 从田间试验到四格消融：比较条件为什么重要</h3>
+<!-- history-image-5-2 -->
+<ul>
+<li><p>配图：<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E5%9B%BE%E7%89%87/%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E6%B4%9B%E6%A1%91%E8%8D%89%E5%9C%B0%E8%AF%95%E9%AA%8C_%E6%9C%AA%E6%96%BD%E8%82%A5%E4%B8%8E%E9%93%B5%E7%9B%90_1905.jpg">拓展图 5-2</a>；1905 年书中的洛桑草地试验样本：左为未施肥的 3 号地块，右为仅施铵盐的 5 号地块。这是费希尔到来前的长期试验背景，并非他后来提出的随机化设计。</p>
+</li>
+<li><p>图像作者／收藏机构：原照片摄影者未署名；载于 A. Daniel Hall 著《The book of the Rothamsted experiments》（1905）；扫描：Internet Archive / California Digital Library。年代：1905（出版年；原书第 156 页说明左侧图 17 的草皮采于 1903 年 6 月底；右图确切拍摄日期未注明）。</p>
+</li>
+<li><p>许可：公有领域（Wikimedia Commons 文件页标注 PD-US-expired；原书 1905 年出版）。来源：<a href="https://commons.wikimedia.org/wiki/File:The_book_of_the_Rothamsted_experiments_(IA_bookofrothamsted00hallrich).pdf">原始资料页</a>。</p>
+</li>
+<li><p>原始文件：<a href="https://iiif.archive.org/iiif/bookofrothamsted00hallrich$217/full/1600,/90/default.jpg">下载来源</a>。</p>
+</li>
+<li><p>说明：从 Internet Archive 公有领域原书图版提取，leaf 217，图 17–18，对开印刷页码 156；原照片中的地块标签清楚可辨，分别为 PLOT 3 WITHOUT MANURE、PLOT 5 AMM. SALTS ALONE。已逐张 view_image 确认是草皮实物历史照片而非示意图；经 IA IIIF 服务顺时针旋转 90 度使原始横图方向正确，完整保留图版及标签，未重绘、未内容修饰。尺寸 2415×1600，SHA256 9174c05faeb787d396c4c17d945b6ead0af345ecb835f7e5154757b87918009e。原书正文第 156 页（OCR 第 20832–20833 行）明确图 17 草皮取于 1903 年 6 月底；第 158 页（OCR 第 21073–21075 行）确认图 18 为只施铵盐的 5 号地块。原书序言未发现这组照片的摄影者署名，因此不把 Hall 或扫描机构误标为摄影者。版权标示按 Commons 原文登记，不将整本书作者身份等同于照片摄影者。图注必须保留早于费希尔、非其随机化设计的年代边界。已比对全书插图登记，无相同图、无既有 Rothamsted 田间史料重复。备查原始 OCR：https://archive.org/download/bookofrothamsted00hallrich/bookofrothamsted00hallrich_djvu.txt；整本 PDF：https://archive.org/download/bookofrothamsted00hallrich/bookofrothamsted00hallrich.pdf。</p>
+</li>
+<li><p><a href="https://pdixon.stat.iastate.edu/stat571/readings/Fisher%201926.pdf">Fisher, R. A. (1926). The Arrangement of Field Experiments.</a>：原始论文扫描件，核实提高精度、有效误差估计、随机化和区组设计；存于 Iowa State University 教学站点。</p>
+</li>
+<li><p><a href="https://www.era.rothamsted.ac.uk/eradoc/article/Conf13-10-12">Fisher, R. A. (1932). Principles of Plot Experimentation in Relation to the Statistical Interpretation of the Results.</a>：洛桑试验站保存的原始会议报告，出版物 The Technique of Field Experiments，第 11–13 页；同书前言说明重复、随机化、随机区组与拉丁方的作用。</p>
+</li>
+<li><p><a href="https://www.rothamsted.ac.uk/news/surprising-birthplace-modern-data-analysis-celebrates-100-years">Rothamsted Research: Surprising birthplace of modern data analysis celebrates 100 years</a>：研究机构自述，核实 1919 年入职及分析长年作物试验、推动实验设计的原始任务。</p>
+</li>
+<li><p><a href="https://repository.rothamsted.ac.uk/download/01f6cc2bb13b1a89eb991d49b56ff52d75147813ba20e2d8688f3e0f650682ce/11444287/Yates-1963-Ronald-aylmer-fisher--.pdf">Yates and Mather (1963). Ronald Aylmer Fisher, 1890–1962.</a>：费希尔同事撰写、洛桑机构库保存的传记，核实 1935 年 Experimental Design 及因素组合、交互作用。未把单因素逐个改变误称为费希尔唯一主张。正文四格与田间试验的比较是教学解释。</p>
+</li>
+</ul>
+<h3 id="54-排行榜也会过拟合从分数反馈到阶梯算法">5.4 排行榜也会过拟合：从分数反馈到阶梯算法</h3>
+<!-- history-image-5-3 -->
+<ul>
+<li><p>配图：<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E5%9B%BE%E7%89%87/%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E6%8E%92%E8%A1%8C%E6%A6%9C_Ladder%E9%98%B6%E6%A2%AF%E5%8F%8D%E9%A6%88.svg">拓展图 5-3</a>；Ladder 的反馈机制示意。只有足够大的改善才触发更新，并控制分数精度；蓝色阶梯表示公开成绩的变化方式，不是实际比赛数据。</p>
+</li>
+<li><p>图像作者／收藏机构：本书原创绘制。年代：2026-10-23。</p>
+</li>
+<li><p>许可：原创示意图；未使用外部图像。来源：<a href="https://proceedings.mlr.press/v37/blum15.html">原始资料页</a>。</p>
+</li>
+<li><p>说明：依据 Blum &amp; Hardt (2015), The Ladder: A Reliable Leaderboard for Machine Learning Competitions；Hardt 2017 随机化后续工作沿用第五章史料记录。阶梯无数值刻度，仅解释更新门槛与有限精度，不宣称为完整算法或定量实验。</p>
+</li>
+<li><p><a href="https://proceedings.mlr.press/v37/blum15.html">Blum, A. and Hardt, M. (2015). The Ladder: A Reliable Leaderboard for Machine Learning Competitions.</a>：ICML 原论文及全文，核实作者、年份、适应性提交问题；正文第 1、3 节说明只在显著改善时更新成绩并控制精度。论文讨论公众榜、私榜与前者仍可能过拟合的区别。</p>
+</li>
+<li><p><a href="https://arxiv.org/abs/1706.02733">Hardt, M. (2017). Climbing a shaky ladder: Better adaptive risk estimation.</a>：作者原始预印本，核实随机化 Ladder 改进及理论误差界改进；正文不引入复杂渐近公式，也不声称平台已经部署。</p>
+</li>
+</ul>
+<h2 id="训练数据分布图2026-年-10-月">训练数据分布图（2026 年 10 月）</h2>
+<p>新增的三幅图均使用 <code>共享数据/Train.csv</code> 与 <code>共享数据/划分.csv</code> 按 <code>ID</code> 一一关联后、<code>role=train</code> 的 10347 条原始记录；不使用验证记录来统计这些分布，不读取或推定 Test 的真实标签，也不重新训练模型。SVG 与 PNG 内容一致，使用全书的微软雅黑及蓝、橙、绿、紫配色。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>正文图号</th>
+<th>内容与计算口径</th>
+<th>可编辑图</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>图 5-1-5</td>
+<td>意愿分数按宽度为 1 的区间统计；接种正类 v1 为 2207 条（21.3%），v2 为 4846 条（46.8%），比例分母均为 10347</td>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/5.1_%E7%96%AB%E8%8B%97%E4%BB%BB%E5%8A%A1%E8%A7%A3%E6%9E%90%E4%B8%8E%E5%8F%AF%E5%A4%8D%E7%8E%B0%E5%9F%BA%E7%BA%BF/%E5%9B%BE%E7%89%87/%E5%9B%BE5-1-5_%E8%AE%AD%E7%BB%83%E7%9B%AE%E6%A0%87%E5%88%86%E5%B8%83.svg">训练目标分布</a></td>
+</tr>
+<tr>
+<td>图 5-1-6</td>
+<td>35 个输入字段按原始空值统计；至少一项缺失 7736 条，全部有记录 2611 条；态度代码 3 不计作缺失</td>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/5.1_%E7%96%AB%E8%8B%97%E4%BB%BB%E5%8A%A1%E8%A7%A3%E6%9E%90%E4%B8%8E%E5%8F%AF%E5%A4%8D%E7%8E%B0%E5%9F%BA%E7%BA%BF/%E5%9B%BE%E7%89%87/%E5%9B%BE5-1-6_%E8%AE%AD%E7%BB%83%E5%AD%97%E6%AE%B5%E7%BC%BA%E5%A4%B1%E5%88%86%E5%B8%83.svg">训练字段缺失分布</a></td>
+</tr>
+<tr>
+<td>图 5-2-2</td>
+<td>每种疫苗按自己的推荐字段 0、1、缺失三组统计接种人数与组内总人数；显示的是描述性关联，不是因果效果或模型重要性</td>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/5.2_%E6%8E%A7%E5%88%B6%E5%8F%98%E9%87%8F%E4%B8%8E%E6%B6%88%E8%9E%8D%E5%AE%9E%E9%AA%8C/%E5%9B%BE%E7%89%87/%E5%9B%BE5-2-2_%E4%B8%93%E4%B8%9A%E6%8E%A8%E8%8D%90%E4%B8%8E%E6%8E%A5%E7%A7%8D%E6%AF%94%E4%BE%8B.svg">专业推荐与接种比例</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>计算脚本、原始数据摘要、完整统计值与 CSV 依据保存于作者构建区 <code>_book_edit/narrative_figures_20261028/ch5/</code> 的 <code>make_figures.py</code>、<code>figure_facts.json</code> 及三份统计表。既有图片资源文件名保持稳定，显示图号以当前正文和插图索引为准。</p>
+</article></main></body></html>

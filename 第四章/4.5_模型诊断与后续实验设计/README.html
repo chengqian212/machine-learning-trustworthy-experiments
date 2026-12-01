@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>4.5 模型诊断与后续实验设计</title><style>
+:root{color-scheme:light;--ink:#183044;--muted:#536879;--line:#dce5eb;--blue:#1667aa}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;color:var(--ink);background:#f5f8fb;font:16px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+nav{padding:14px max(24px,calc((100vw - 1080px)/2));border-bottom:1px solid var(--line);background:#fff;display:flex;gap:24px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--blue);font-size:14px}
+main{max-width:1080px;margin:32px auto;padding:36px 48px 56px;background:#fff;border:1px solid var(--line);border-radius:12px}
+h1,h2,h3,h4{line-height:1.45;color:#123c5b;scroll-margin-top:28px}h1{font-size:30px;margin-top:0;padding-bottom:18px;border-bottom:2px solid #deebf5}h2{font-size:23px;margin-top:38px}h3{font-size:19px;margin-top:28px}
+a{color:var(--blue);overflow-wrap:anywhere}a:hover{text-decoration:underline}p{margin:16px 0}
+img,svg,video{max-width:100%;height:auto}figure{margin:24px 0}figcaption{color:var(--muted);font-size:14px}
+.table-wrap{overflow:auto;margin:22px 0}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65}th,td{padding:10px 13px;border:1px solid var(--line);vertical-align:top;text-align:left}th{background:#edf4fa}tr:nth-child(even){background:#f8fafc}
+pre{overflow:auto;padding:18px 20px;background:#f2f5f8;border:1px solid var(--line);border-radius:8px;line-height:1.65;font-size:13px}code{font-family:Consolas,"SFMono-Regular",monospace;font-size:.9em}p code,li code,td code{background:#edf2f7;padding:2px 5px;border-radius:4px}
+blockquote{margin:24px 0;padding:10px 22px;border-left:4px solid #4a8dc2;background:#f3f8fc}blockquote p{margin:8px 0}hr{border:0;border-top:1px solid var(--line);margin:32px 0}.math{overflow:auto;padding:8px 0}
+@media(max-width:700px){body{font-size:15px}main{margin:0;padding:25px 20px;border:0;border-radius:0}nav{padding:12px 20px;gap:16px}h1{font-size:25px}h2{font-size:21px}th,td{min-width:110px;padding:8px 10px}}
+</style></head><body><nav aria-label="阅读导航"><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/">全书导航</a><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html">本章正文</a></nav><main><article><h1 id="45-模型诊断与后续实验设计">4.5 模型诊断与后续实验设计</h1>
+<p><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section5">返回整章阅读</a></p>
+<ul>
+<li><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E5%9B%9B%E7%AB%A0/4.5_%E6%A8%A1%E5%9E%8B%E8%AF%8A%E6%96%AD%E4%B8%8E%E5%90%8E%E7%BB%AD%E5%AE%9E%E9%AA%8C%E8%AE%BE%E8%AE%A1/%E4%BA%92%E5%8A%A8/01_%E5%B9%B3%E7%A7%BB%E6%89%B0%E5%8A%A8%E4%B8%8E%E9%A2%84%E6%B5%8B.html">互动一：平移扰动与预测</a></li>
+<li><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E5%9B%9B%E7%AB%A0/4.5_%E6%A8%A1%E5%9E%8B%E8%AF%8A%E6%96%AD%E4%B8%8E%E5%90%8E%E7%BB%AD%E5%AE%9E%E9%AA%8C%E8%AE%BE%E8%AE%A1/%E4%BA%92%E5%8A%A8/02_%E8%AF%8A%E6%96%AD%E4%B8%8E%E5%AE%9E%E9%AA%8C%E9%80%89%E6%8B%A9.html">互动二：诊断与实验选择</a>：在 A/B 分支示意图中检查固定条件，先作预测，再揭示同一验证集上的实际结果。</li>
+<li><a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E7%AC%AC%E5%9B%9B%E7%AB%A0/4.5_%E6%A8%A1%E5%9E%8B%E8%AF%8A%E6%96%AD%E4%B8%8E%E5%90%8E%E7%BB%AD%E5%AE%9E%E9%AA%8C%E8%AE%BE%E8%AE%A1/%E5%AE%9E%E9%AA%8C/%E8%AF%8A%E6%96%AD%E4%B8%8E%E6%9C%80%E5%B0%8F%E5%AE%9E%E9%AA%8C.ipynb">Notebook：诊断与最小实验</a></li>
+</ul>
+<p>先读正文对应的机制与比较条件，再操作互动或从干净内核运行 Notebook。实验路径相对于本节的“实验”目录；输入来自共享开发数据，保留测试不参加选择。</p>
+<p>平移页面显示原图、移位图、裁切像素、预测概率及配对错误。实验设计页面按候选原因选择 A/B 实验、锁定比较条件、先作预测再揭示实际证据，并支持保存证据板。人工扰动与真实部署变化的解释范围分别注明。</p>
+</article></main></body></html>

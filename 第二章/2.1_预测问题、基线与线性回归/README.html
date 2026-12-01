@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2.1 学习导航：预测问题、基线与线性回归</title><style>
+:root{color-scheme:light;--ink:#183044;--muted:#536879;--line:#dce5eb;--blue:#1667aa}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;color:var(--ink);background:#f5f8fb;font:16px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+nav{padding:14px max(24px,calc((100vw - 1080px)/2));border-bottom:1px solid var(--line);background:#fff;display:flex;gap:24px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--blue);font-size:14px}
+main{max-width:1080px;margin:32px auto;padding:36px 48px 56px;background:#fff;border:1px solid var(--line);border-radius:12px}
+h1,h2,h3,h4{line-height:1.45;color:#123c5b;scroll-margin-top:28px}h1{font-size:30px;margin-top:0;padding-bottom:18px;border-bottom:2px solid #deebf5}h2{font-size:23px;margin-top:38px}h3{font-size:19px;margin-top:28px}
+a{color:var(--blue);overflow-wrap:anywhere}a:hover{text-decoration:underline}p{margin:16px 0}
+img,svg,video{max-width:100%;height:auto}figure{margin:24px 0}figcaption{color:var(--muted);font-size:14px}
+.table-wrap{overflow:auto;margin:22px 0}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65}th,td{padding:10px 13px;border:1px solid var(--line);vertical-align:top;text-align:left}th{background:#edf4fa}tr:nth-child(even){background:#f8fafc}
+pre{overflow:auto;padding:18px 20px;background:#f2f5f8;border:1px solid var(--line);border-radius:8px;line-height:1.65;font-size:13px}code{font-family:Consolas,"SFMono-Regular",monospace;font-size:.9em}p code,li code,td code{background:#edf2f7;padding:2px 5px;border-radius:4px}
+blockquote{margin:24px 0;padding:10px 22px;border-left:4px solid #4a8dc2;background:#f3f8fc}blockquote p{margin:8px 0}hr{border:0;border-top:1px solid var(--line);margin:32px 0}.math{overflow:auto;padding:8px 0}
+@media(max-width:700px){body{font-size:15px}main{margin:0;padding:25px 20px;border:0;border-radius:0}nav{padding:12px 20px;gap:16px}h1{font-size:25px}h2{font-size:21px}th,td{min-width:110px;padding:8px 10px}}
+</style></head><body><nav aria-label="阅读导航"><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/">全书导航</a><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html">本章正文</a></nav><main><article><h1 id="21-学习导航预测问题基线与线性回归">2.1 学习导航：预测问题、基线与线性回归</h1>
+<p>阅读顺序：<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section1">本节正文</a> → 直线与损失工作台 → 参数下降实验 → Notebook。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>材料</th>
+<th>学习任务</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%8C%E7%AB%A0/2.1_%E9%A2%84%E6%B5%8B%E9%97%AE%E9%A2%98%E3%80%81%E5%9F%BA%E7%BA%BF%E4%B8%8E%E7%BA%BF%E6%80%A7%E5%9B%9E%E5%BD%92/%E4%BA%92%E5%8A%A8/01_%E7%9B%B4%E7%BA%BF%E4%B8%8E%E6%8D%9F%E5%A4%B1%E5%B7%A5%E4%BD%9C%E5%8F%B0.html">直线与损失工作台</a></td>
+<td>默认用 4 个正文教学点核对直线与损失；可切换 20 点探索模式，观察更密点集中的更新</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%8C%E7%AB%A0/2.1_%E9%A2%84%E6%B5%8B%E9%97%AE%E9%A2%98%E3%80%81%E5%9F%BA%E7%BA%BF%E4%B8%8E%E7%BA%BF%E6%80%A7%E5%9B%9E%E5%BD%92/%E4%BA%92%E5%8A%A8/02_%E5%8F%82%E6%95%B0%E4%B8%8B%E9%99%8D%E5%AE%9E%E9%AA%8C.html">参数下降实验</a></td>
+<td>在90条训练记录上比较学习率，回看每步参数、预测直线、损失等高线轨迹及训练/验证MSE</td>
+</tr>
+<tr>
+<td><a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E7%AC%AC%E4%BA%8C%E7%AB%A0/2.1_%E9%A2%84%E6%B5%8B%E9%97%AE%E9%A2%98%E3%80%81%E5%9F%BA%E7%BA%BF%E4%B8%8E%E7%BA%BF%E6%80%A7%E5%9B%9E%E5%BD%92/%E5%AE%9E%E9%AA%8C/%E7%BA%BF%E6%80%A7%E5%9B%9E%E5%BD%92%E4%B8%8E%E5%9F%BA%E7%BA%BF.ipynb">线性回归与基线Notebook</a></td>
+<td>从读取数据到拟合、预测、评价，再拓展四特征输入</td>
+</tr>
+</tbody>
+</table></div>
+<p>两个 HTML 可离线打开。<strong>必做：</strong> 先在默认“四点正文核对”模式中点击“下一步”，观察直线、参数与 MSE；再自动播放、批量计算或回看历史。<strong>选做：</strong> 展开“核对一步的梯度与更新”，手算核对；也可切换 20 点探索模式。四点默认首步为 a = 0.14、b = 4.5、MSE = 2.6424；20 点首步为 a = 0.14056、b = 4.5、MSE ≈ 2.648910，两者按各自点集实际计算。两页均同时更新斜率与截距；修改初值、学习率或样本模式后重新开始。达到 1000 步上限不代表已经收敛。第二页的验证记录只用于评价。</p>
+<p>Notebook使用Python及numpy、pandas、matplotlib、scikit-learn，在Notebook所在的“实验”目录运行，按顺序执行所有单元；已保存一轮完整运行输出。显示中文图形时需要系统中可用的中文字体。</p>
+<p>数据位于本章<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/iris_with_price.csv">共享数据</a>，以<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E4%BB%B7%E6%A0%BC%E4%BB%BB%E5%8A%A1%E5%88%92%E5%88%86.csv">价格任务划分</a>固定训练90条、验证30条、保留测试30条。编号只用于对齐；本节主模型只输入花瓣长度，价格为标签。数据背景统一见章末来源与数据附录。</p>
+<p>结果检查：均值基线验证MSE约26.3341；单特征线性回归约3.4488，MAE约1.5283元；四特征扩展验证MSE约3.0610。数值只描述本次数据与划分，不是未来批次的保证。实际验证结果见<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%8C%E7%AB%A0/2.1_%E9%A2%84%E6%B5%8B%E9%97%AE%E9%A2%98%E3%80%81%E5%9F%BA%E7%BA%BF%E4%B8%8E%E7%BA%BF%E6%80%A7%E5%9B%9E%E5%BD%92/%E7%BB%93%E6%9E%9C/%E9%AA%8C%E8%AF%81%E9%A2%84%E6%B5%8B.csv">验证预测表</a>和<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%8C%E7%AB%A0/2.1_%E9%A2%84%E6%B5%8B%E9%97%AE%E9%A2%98%E3%80%81%E5%9F%BA%E7%BA%BF%E4%B8%8E%E7%BA%BF%E6%80%A7%E5%9B%9E%E5%BD%92/%E7%BB%93%E6%9E%9C/%E6%A8%A1%E5%9E%8B%E6%AF%94%E8%BE%83.json">模型比较</a>。</p>
+<p>完成后应能解释参数如何影响预测、损失如何指导拟合，以及为什么需要在相同验证条件下比较模型。</p>
+</article></main></body></html>

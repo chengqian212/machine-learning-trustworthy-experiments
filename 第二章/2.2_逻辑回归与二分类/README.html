@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2.2 学习导航：逻辑回归与二分类</title><style>
+:root{color-scheme:light;--ink:#183044;--muted:#536879;--line:#dce5eb;--blue:#1667aa}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;color:var(--ink);background:#f5f8fb;font:16px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+nav{padding:14px max(24px,calc((100vw - 1080px)/2));border-bottom:1px solid var(--line);background:#fff;display:flex;gap:24px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--blue);font-size:14px}
+main{max-width:1080px;margin:32px auto;padding:36px 48px 56px;background:#fff;border:1px solid var(--line);border-radius:12px}
+h1,h2,h3,h4{line-height:1.45;color:#123c5b;scroll-margin-top:28px}h1{font-size:30px;margin-top:0;padding-bottom:18px;border-bottom:2px solid #deebf5}h2{font-size:23px;margin-top:38px}h3{font-size:19px;margin-top:28px}
+a{color:var(--blue);overflow-wrap:anywhere}a:hover{text-decoration:underline}p{margin:16px 0}
+img,svg,video{max-width:100%;height:auto}figure{margin:24px 0}figcaption{color:var(--muted);font-size:14px}
+.table-wrap{overflow:auto;margin:22px 0}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65}th,td{padding:10px 13px;border:1px solid var(--line);vertical-align:top;text-align:left}th{background:#edf4fa}tr:nth-child(even){background:#f8fafc}
+pre{overflow:auto;padding:18px 20px;background:#f2f5f8;border:1px solid var(--line);border-radius:8px;line-height:1.65;font-size:13px}code{font-family:Consolas,"SFMono-Regular",monospace;font-size:.9em}p code,li code,td code{background:#edf2f7;padding:2px 5px;border-radius:4px}
+blockquote{margin:24px 0;padding:10px 22px;border-left:4px solid #4a8dc2;background:#f3f8fc}blockquote p{margin:8px 0}hr{border:0;border-top:1px solid var(--line);margin:32px 0}.math{overflow:auto;padding:8px 0}
+@media(max-width:700px){body{font-size:15px}main{margin:0;padding:25px 20px;border:0;border-radius:0}nav{padding:12px 20px;gap:16px}h1{font-size:25px}h2{font-size:21px}th,td{min-width:110px;padding:8px 10px}}
+</style></head><body><nav aria-label="阅读导航"><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/">全书导航</a><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html">本章正文</a></nav><main><article><h1 id="22-学习导航逻辑回归与二分类">2.2 学习导航：逻辑回归与二分类</h1>
+<p>阅读顺序：<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section2">本节正文</a> → 概率与阈值工作台 → 交叉熵实验 → Notebook；“交叉熵与有限最优点”为选做拓展。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>材料</th>
+<th>学习任务</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%8C%E7%AB%A0/2.2_%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92%E4%B8%8E%E4%BA%8C%E5%88%86%E7%B1%BB/%E4%BA%92%E5%8A%A8/01_%E6%A6%82%E7%8E%87%E4%B8%8E%E9%98%88%E5%80%BC%E5%B7%A5%E4%BD%9C%E5%8F%B0.html">概率与阈值工作台</a></td>
+<td>在花瓣长、宽二维平面中选择样本、调整阈值，观察决策边界，并核对两项特征形成的分数和概率</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%8C%E7%AB%A0/2.2_%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92%E4%B8%8E%E4%BA%8C%E5%88%86%E7%B1%BB/%E4%BA%92%E5%8A%A8/02_%E4%BA%A4%E5%8F%89%E7%86%B5%E5%AE%9E%E9%AA%8C.html">交叉熵实验</a></td>
+<td>先比较错误率与交叉熵的参数曲线并执行更新，再控制标签与概率解释损失</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%8C%E7%AB%A0/2.2_%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92%E4%B8%8E%E4%BA%8C%E5%88%86%E7%B1%BB/%E4%BA%92%E5%8A%A8/03_%E4%BA%A4%E5%8F%89%E7%86%B5%E4%B8%8E%E6%9C%89%E9%99%90%E6%9C%80%E4%BC%98%E7%82%B9.html">交叉熵与有限最优点</a></td>
+<td>调整斜率初值、学习率与正则系数，逐步查看概率、梯度和目标轨迹，区分趋近下界与有限最优点。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E7%AC%AC%E4%BA%8C%E7%AB%A0/2.2_%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92%E4%B8%8E%E4%BA%8C%E5%88%86%E7%B1%BB/%E5%AE%9E%E9%AA%8C/%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92%E4%B8%8E%E4%BA%8C%E5%88%86%E7%B1%BB.ipynb">逻辑回归与二分类Notebook</a></td>
+<td>先观察两条损失曲线，再训练四特征主模型并解释概率；完整梯度与有限差分核对为选做</td>
+</tr>
+</tbody>
+</table></div>
+<p>三个 HTML 可离线打开，无需安装。Notebook使用Python及numpy、pandas、matplotlib、scikit-learn，在Notebook所在的“实验”目录运行，可按顺序执行全部单元，也可跳过标出的选做计算；已保存一轮完整运行输出。显示中文图形时需要系统中可用的中文字体。</p>
+<p>从本章<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/iris_with_price.csv">共享数据</a>筛出versicolor和virginica，以<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E5%88%86%E7%B1%BB%E4%BB%BB%E5%8A%A1%E5%88%92%E5%88%86.csv">分类任务划分</a>固定训练60条、验证20条、保留测试20条。versicolor=0、virginica=1；主模型使用萼片长、萼片宽、花瓣长、花瓣宽，不使用编号、类别字段或价格作输入。初始归一化只由训练集确定。</p>
+<p>结果检查：Notebook 的四特征主模型在本次 20 条验证记录上，以 0.5 为阈值全部判断正确，平均交叉熵约 0.051692。实际结果见<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%8C%E7%AB%A0/2.2_%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92%E4%B8%8E%E4%BA%8C%E5%88%86%E7%B1%BB/%E7%BB%93%E6%9E%9C/%E9%AA%8C%E8%AF%81%E9%A2%84%E6%B5%8B.csv">验证预测表</a>及<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%8C%E7%AB%A0/2.2_%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92%E4%B8%8E%E4%BA%8C%E5%88%86%E7%B1%BB/%E7%BB%93%E6%9E%9C/%E6%A8%A1%E5%9E%8B%E5%8F%82%E6%95%B0%E4%B8%8E%E9%AA%8C%E8%AF%81.json">模型参数与验证</a>。全对不构成对未来样本的保证。</p>
+<p>概率与阈值工作台使用 Notebook 中另行训练的花瓣长、宽二维模型，验证平均交叉熵约 0.060561，0.5 阈值下同样判对 20 条。图中两条坐标轴是原始测量值，概率背景由固定模型计算；改变阈值只移动决策边界、改变判断，不改变样本位置和概率。选择 IR021，将阈值从 0.10 调到 0.50，观察判断翻转；勾选显示训练记录，可查看模型学习时使用的 60 条样本，页面指标仍只统计 20 条验证记录。阈值 0.3、0.5、0.7 下判断相同，是因为这些阈值之间没有验证样本的预测概率。</p>
+<p>二维模型的边界与概率不能代替四特征主模型的完整结果。交叉熵页面包含可控教学样本计算，不声称所选概率来自具体花朵。</p>
+<p>第三个互动使用正文中的小样本例子。调整初始斜率、学习率和正则系数，逐步查看参数、预测概率及损失曲线上的轨迹。先比较无正则与正则系数 0.05，再尝试过大的学习率，解释损失下降与参数收敛为何不能混为一谈。页面在浏览器中实际计算，支持单步、回退、播放和重置，可直接离线打开。</p>
+<p>交叉熵实验和有限最优点实验各使用 24 个不同的教学构造坐标。先观察全部样本的概率散点及阈值，再选择记录查看单样本计算；前者只更新截距，后者固定截距为 0 并更新斜率。它们解释计算机制，不是新增鸢尾花测量。</p>
+<p><strong>必做与选做：</strong> 必读重点是曲线形状、分数、概率、阈值及验证证据。Notebook 第 2 部分先给必做的曲线观察，再给选读梯度说明与选做计算；可跳过该计算单元，直接运行第 3 部分。第三个互动用于有限最优点的进一步观察，跳过不影响主实验。</p>
+</article></main></body></html>

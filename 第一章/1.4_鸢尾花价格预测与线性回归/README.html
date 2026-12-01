@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>1.4 鸢尾花价格预测与线性回归</title><style>
+:root{color-scheme:light;--ink:#183044;--muted:#536879;--line:#dce5eb;--blue:#1667aa}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;color:var(--ink);background:#f5f8fb;font:16px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+nav{padding:14px max(24px,calc((100vw - 1080px)/2));border-bottom:1px solid var(--line);background:#fff;display:flex;gap:24px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--blue);font-size:14px}
+main{max-width:1080px;margin:32px auto;padding:36px 48px 56px;background:#fff;border:1px solid var(--line);border-radius:12px}
+h1,h2,h3,h4{line-height:1.45;color:#123c5b;scroll-margin-top:28px}h1{font-size:30px;margin-top:0;padding-bottom:18px;border-bottom:2px solid #deebf5}h2{font-size:23px;margin-top:38px}h3{font-size:19px;margin-top:28px}
+a{color:var(--blue);overflow-wrap:anywhere}a:hover{text-decoration:underline}p{margin:16px 0}
+img,svg,video{max-width:100%;height:auto}figure{margin:24px 0}figcaption{color:var(--muted);font-size:14px}
+.table-wrap{overflow:auto;margin:22px 0}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65}th,td{padding:10px 13px;border:1px solid var(--line);vertical-align:top;text-align:left}th{background:#edf4fa}tr:nth-child(even){background:#f8fafc}
+pre{overflow:auto;padding:18px 20px;background:#f2f5f8;border:1px solid var(--line);border-radius:8px;line-height:1.65;font-size:13px}code{font-family:Consolas,"SFMono-Regular",monospace;font-size:.9em}p code,li code,td code{background:#edf2f7;padding:2px 5px;border-radius:4px}
+blockquote{margin:24px 0;padding:10px 22px;border-left:4px solid #4a8dc2;background:#f3f8fc}blockquote p{margin:8px 0}hr{border:0;border-top:1px solid var(--line);margin:32px 0}.math{overflow:auto;padding:8px 0}
+@media(max-width:700px){body{font-size:15px}main{margin:0;padding:25px 20px;border:0;border-radius:0}nav{padding:12px 20px;gap:16px}h1{font-size:25px}h2{font-size:21px}th,td{min-width:110px;padding:8px 10px}}
+</style></head><body><nav aria-label="阅读导航"><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/">全书导航</a><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html">本章正文</a></nav><main><article><h1 id="14-鸢尾花价格预测与线性回归">1.4 鸢尾花价格预测与线性回归</h1>
+<p>先读<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section4">正文</a>，再操作互动，最后顺序运行 Notebook。本节只使用花瓣长度训练一元线性回归，输出单株盆栽价格，并通过验证记录计算平均绝对误差。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>配套</th>
+<th>操作目的</th>
+<th>应观察到的现象</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/1.4_%E9%B8%A2%E5%B0%BE%E8%8A%B1%E4%BB%B7%E6%A0%BC%E9%A2%84%E6%B5%8B%E4%B8%8E%E7%BA%BF%E6%80%A7%E5%9B%9E%E5%BD%92/%E4%BA%92%E5%8A%A8/01_%E6%A2%AF%E5%BA%A6%E4%B8%8B%E9%99%8D%E9%80%90%E6%AD%A5%E6%BC%94%E7%A4%BA.html">梯度下降逐步演示</a></td>
+<td>单步或连续更新参数，回看任一步的斜率、截距、MSE 与直线</td>
+<td>两个参数根据同一组旧误差同步更新，学习率会影响下降速度与稳定性</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/1.4_%E9%B8%A2%E5%B0%BE%E8%8A%B1%E4%BB%B7%E6%A0%BC%E9%A2%84%E6%B5%8B%E4%B8%8E%E7%BA%BF%E6%80%A7%E5%9B%9E%E5%BD%92/%E4%BA%92%E5%8A%A8/02_MSE%E4%B8%8E%E8%AF%AF%E5%B7%AE%E6%AD%A3%E6%96%B9%E5%BD%A2.html">MSE 与误差正方形</a></td>
+<td>调整直线、切换预设并高亮单条样本</td>
+<td>正方形面积表示平方误差；24 个正方形的总面积除以 24 得到 MSE，整体下降不要求每条误差都变小</td>
+</tr>
+<tr>
+<td><a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E7%AC%AC%E4%B8%80%E7%AB%A0/1.4_%E9%B8%A2%E5%B0%BE%E8%8A%B1%E4%BB%B7%E6%A0%BC%E9%A2%84%E6%B5%8B%E4%B8%8E%E7%BA%BF%E6%80%A7%E5%9B%9E%E5%BD%92/%E5%AE%9E%E9%AA%8C/01_%E4%BB%B7%E6%A0%BC%E7%BA%BF%E6%80%A7%E5%9B%9E%E5%BD%92.ipynb">价格线性回归 Notebook</a></td>
+<td>从读取固定划分到保存预测与模型摘要</td>
+<td>学习参数，计算验证 MAE，绘制误差图，保存三份结果</td>
+</tr>
+</tbody>
+</table></div>
+<p>在互动 01 中先逐步更新，记录斜率、截距和 MSE，再连续更新并回看早期直线；改变学习率，比较最近一步的损失变化。在互动 02 中依次选择均值基线和线性拟合预设，核对 24 条记录的 MSE 约为 1.821337 与 0.352430，再逐条观察平方误差怎样变化。</p>
+<h2 id="运行方法">运行方法</h2>
+<p>HTML 用现代浏览器直接打开即可，无网络依赖，公式与图表均在本地呈现。Notebook 使用 Python 3、Jupyter、<code>numpy</code>、<code>pandas</code>、<code>matplotlib</code>、<code>scikit-learn</code>；已保存此前执行的输出。中文字体优先微软雅黑，其次黑体，可换成本机可用的中文字体。</p>
+<p>从 Notebook 第一格开始运行。工作目录可设为本节 <code>实验/</code> 或本章目录，代码会向上寻找 <code>共享数据/价格任务划分.csv</code>。保留整章目录结构，不需要修改绝对路径。</p>
+<h2 id="输入划分与结果">输入、划分与结果</h2>
+<p>输入文件为<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/iris_with_price.csv">完整数据</a>、<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E4%BB%B7%E6%A0%BC%E4%BB%BB%E5%8A%A1%E5%88%92%E5%88%86.csv">固定划分</a>与<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E8%AF%BE%E5%A0%82%E4%BB%B7%E6%A0%BC%E6%8F%90%E4%BA%A4/test_features.csv">测试输入</a>。模型只读取 <code>petal_length_cm</code>，目标为 <code>price_yuan</code>；编号用于对应记录，品类在预测后用于解释误差。</p>
+<p>训练 90 条、验证 30 条、测试 30 条，按品类分层，固定种子 <code>20261004</code>。当前模型不另作缩放，只在训练记录上拟合。测试阶段只生成预测，本节不计算测试成绩。</p>
+<p>互动 01 嵌入同一批 90 条训练记录，直接对原坐标模型 ŷ = ax + b 计算梯度下降；训练 MSE 的最小值约为 2.703943，充分迭代后参数接近下面的直接拟合结果。它展示一种求解过程，不表示 Notebook 中的 <code>LinearRegression</code> 内部采用同样的迭代。互动 02 使用 24 个不同的教学构造点，在一条直线附近加入固定扰动，用于看清平方误差面积；它们不是花卉测量与价格。默认只显示选中正方形，全部 24 条始终参与计算。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>输出文件</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/1.4_%E9%B8%A2%E5%B0%BE%E8%8A%B1%E4%BB%B7%E6%A0%BC%E9%A2%84%E6%B5%8B%E4%B8%8E%E7%BA%BF%E6%80%A7%E5%9B%9E%E5%BD%92/%E7%BB%93%E6%9E%9C/validation_predictions.csv">validation_predictions.csv</a></td>
+<td>30 条验证记录、线性回归预测及绝对误差</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/1.4_%E9%B8%A2%E5%B0%BE%E8%8A%B1%E4%BB%B7%E6%A0%BC%E9%A2%84%E6%B5%8B%E4%B8%8E%E7%BA%BF%E6%80%A7%E5%9B%9E%E5%BD%92/%E7%BB%93%E6%9E%9C/test_predictions.csv">test_predictions.csv</a></td>
+<td>30 行 <code>sample_id,price_yuan</code>，顺序同给定测试输入</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/1.4_%E9%B8%A2%E5%B0%BE%E8%8A%B1%E4%BB%B7%E6%A0%BC%E9%A2%84%E6%B5%8B%E4%B8%8E%E7%BA%BF%E6%80%A7%E5%9B%9E%E5%BD%92/%E7%BB%93%E6%9E%9C/model_summary.json">model_summary.json</a></td>
+<td>模型参数、固定划分、验证 MAE 与分品类诊断</td>
+</tr>
+</tbody>
+</table></div>
+<p>重跑 Notebook 只更新 <code>结果/</code> 文件，不覆盖正文图片。截距应约为 <strong>6.907797</strong>，斜率约为 <strong>2.903843</strong>；4.0 cm 输入的价格预测约为 <strong>18.5232 元/株</strong>。完整验证 MAE 应约为 <strong>1.5283 元/株</strong>，IR001 单条绝对误差约为 <strong>0.5999 元/株</strong>。</p>
+<h2 id="学习产出">学习产出</h2>
+<p>提交模型参数、验证 MAE、误差图与一项改进设想。说明训练、验证和测试各用了哪些记录；解释平均误差为什么不是单条误差的上限。正文包含5幅SVG及同名高清PNG，Notebook保留3幅实验图。</p>
+<p><strong>必读与选读：</strong> 必做任务是观察直线和 MSE 如何变化，比较学习率并解释训练、验证的不同作用。互动中的完整梯度与参数更新算式默认折叠，手算核对属于选做。Notebook 以拟合、预测和验证误差为主，不要求先掌握求导。</p>
+</article></main></body></html>

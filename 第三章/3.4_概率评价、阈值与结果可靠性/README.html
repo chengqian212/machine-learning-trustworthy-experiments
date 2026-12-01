@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>3.4 概率评价、阈值与结果可靠性</title><style>
+:root{color-scheme:light;--ink:#183044;--muted:#536879;--line:#dce5eb;--blue:#1667aa}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;color:var(--ink);background:#f5f8fb;font:16px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+nav{padding:14px max(24px,calc((100vw - 1080px)/2));border-bottom:1px solid var(--line);background:#fff;display:flex;gap:24px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--blue);font-size:14px}
+main{max-width:1080px;margin:32px auto;padding:36px 48px 56px;background:#fff;border:1px solid var(--line);border-radius:12px}
+h1,h2,h3,h4{line-height:1.45;color:#123c5b;scroll-margin-top:28px}h1{font-size:30px;margin-top:0;padding-bottom:18px;border-bottom:2px solid #deebf5}h2{font-size:23px;margin-top:38px}h3{font-size:19px;margin-top:28px}
+a{color:var(--blue);overflow-wrap:anywhere}a:hover{text-decoration:underline}p{margin:16px 0}
+img,svg,video{max-width:100%;height:auto}figure{margin:24px 0}figcaption{color:var(--muted);font-size:14px}
+.table-wrap{overflow:auto;margin:22px 0}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65}th,td{padding:10px 13px;border:1px solid var(--line);vertical-align:top;text-align:left}th{background:#edf4fa}tr:nth-child(even){background:#f8fafc}
+pre{overflow:auto;padding:18px 20px;background:#f2f5f8;border:1px solid var(--line);border-radius:8px;line-height:1.65;font-size:13px}code{font-family:Consolas,"SFMono-Regular",monospace;font-size:.9em}p code,li code,td code{background:#edf2f7;padding:2px 5px;border-radius:4px}
+blockquote{margin:24px 0;padding:10px 22px;border-left:4px solid #4a8dc2;background:#f3f8fc}blockquote p{margin:8px 0}hr{border:0;border-top:1px solid var(--line);margin:32px 0}.math{overflow:auto;padding:8px 0}
+@media(max-width:700px){body{font-size:15px}main{margin:0;padding:25px 20px;border:0;border-radius:0}nav{padding:12px 20px;gap:16px}h1{font-size:25px}h2{font-size:21px}th,td{min-width:110px;padding:8px 10px}}
+</style></head><body><nav aria-label="阅读导航"><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/">全书导航</a><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html">本章正文</a></nav><main><article><h1 id="34-概率评价阈值与结果可靠性">3.4 概率评价、阈值与结果可靠性</h1>
+<p><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section4">返回第三章阅读预览</a></p>
+<ol>
+<li><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/3.4_%E6%A6%82%E7%8E%87%E8%AF%84%E4%BB%B7%E3%80%81%E9%98%88%E5%80%BC%E4%B8%8E%E7%BB%93%E6%9E%9C%E5%8F%AF%E9%9D%A0%E6%80%A7/%E4%BA%92%E5%8A%A8/%E6%A6%82%E7%8E%87%E6%8E%92%E5%BA%8F%E4%B8%8E%E7%A1%AE%E4%BF%A1%E7%A8%8B%E5%BA%A6.html">互动一：概率排序与确信程度</a>：在 24 条构造记录上调节确信程度或单条概率，联动查看概率分布、144 格正负配对矩阵和损失柱图；解释 AUC、Accuracy 与 Log loss 保留的信息有何不同。</li>
+<li><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/3.4_%E6%A6%82%E7%8E%87%E8%AF%84%E4%BB%B7%E3%80%81%E9%98%88%E5%80%BC%E4%B8%8E%E7%BB%93%E6%9E%9C%E5%8F%AF%E9%9D%A0%E6%80%A7/%E4%BA%92%E5%8A%A8/%E9%AA%8C%E8%AF%81%E9%98%88%E5%80%BC%E4%B8%8E%E5%86%BB%E7%BB%93%E6%B5%8B%E8%AF%95.html">互动二：验证阈值与冻结测试</a>：比较评价目标及结果的变化。</li>
+<li><a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E7%AC%AC%E4%B8%89%E7%AB%A0/3.4_%E6%A6%82%E7%8E%87%E8%AF%84%E4%BB%B7%E3%80%81%E9%98%88%E5%80%BC%E4%B8%8E%E7%BB%93%E6%9E%9C%E5%8F%AF%E9%9D%A0%E6%80%A7/%E5%AE%9E%E9%AA%8C/%E6%A6%82%E7%8E%87%E8%AF%84%E4%BB%B7%E5%AE%9E%E9%AA%8C.ipynb">Notebook：概率评价实验</a>：从本地数据运行完整分析，图表与输出已保存。</li>
+</ol>
+<p>Notebook需要Python、numpy、pandas、matplotlib和scikit-learn，请在<code>实验</code>目录中从上到下运行。数据通过<code>../../共享数据</code>读取，结果保存到本节<code>结果</code>目录。编号只用于记录对应，正类为命中，分类采用概率大于或等于阈值；零分母按正文约定处理。</p>
+<p>当前模型和划分用于课堂评价，不能把小样本满分、单次分数或给定错误代价解释为真实应用中的保证。图片包含正文新绘图的PNG及可编辑SVG。</p>
+</article></main></body></html>

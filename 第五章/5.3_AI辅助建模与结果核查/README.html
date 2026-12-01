@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>5.3 AI辅助建模与结果核查</title><style>
+:root{color-scheme:light;--ink:#183044;--muted:#536879;--line:#dce5eb;--blue:#1667aa}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;color:var(--ink);background:#f5f8fb;font:16px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+nav{padding:14px max(24px,calc((100vw - 1080px)/2));border-bottom:1px solid var(--line);background:#fff;display:flex;gap:24px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--blue);font-size:14px}
+main{max-width:1080px;margin:32px auto;padding:36px 48px 56px;background:#fff;border:1px solid var(--line);border-radius:12px}
+h1,h2,h3,h4{line-height:1.45;color:#123c5b;scroll-margin-top:28px}h1{font-size:30px;margin-top:0;padding-bottom:18px;border-bottom:2px solid #deebf5}h2{font-size:23px;margin-top:38px}h3{font-size:19px;margin-top:28px}
+a{color:var(--blue);overflow-wrap:anywhere}a:hover{text-decoration:underline}p{margin:16px 0}
+img,svg,video{max-width:100%;height:auto}figure{margin:24px 0}figcaption{color:var(--muted);font-size:14px}
+.table-wrap{overflow:auto;margin:22px 0}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65}th,td{padding:10px 13px;border:1px solid var(--line);vertical-align:top;text-align:left}th{background:#edf4fa}tr:nth-child(even){background:#f8fafc}
+pre{overflow:auto;padding:18px 20px;background:#f2f5f8;border:1px solid var(--line);border-radius:8px;line-height:1.65;font-size:13px}code{font-family:Consolas,"SFMono-Regular",monospace;font-size:.9em}p code,li code,td code{background:#edf2f7;padding:2px 5px;border-radius:4px}
+blockquote{margin:24px 0;padding:10px 22px;border-left:4px solid #4a8dc2;background:#f3f8fc}blockquote p{margin:8px 0}hr{border:0;border-top:1px solid var(--line);margin:32px 0}.math{overflow:auto;padding:8px 0}
+@media(max-width:700px){body{font-size:15px}main{margin:0;padding:25px 20px;border:0;border-radius:0}nav{padding:12px 20px;gap:16px}h1{font-size:25px}h2{font-size:21px}th,td{min-width:110px;padding:8px 10px}}
+</style></head><body><nav aria-label="阅读导航"><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/">全书导航</a><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html">本章正文</a></nav><main><article><h1 id="53-ai辅助建模与结果核查">5.3 AI辅助建模与结果核查</h1>
+<p>先读整章<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html">阅读预览</a>，再用以下材料练习把建议转化为可核查的实验。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>材料</th>
+<th>学习动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/5.3_AI%E8%BE%85%E5%8A%A9%E5%BB%BA%E6%A8%A1%E4%B8%8E%E7%BB%93%E6%9E%9C%E6%A0%B8%E6%9F%A5/%E4%BA%92%E5%8A%A8/01_%E6%A6%82%E7%8E%87%E6%8E%92%E5%BA%8F%E4%B8%8EAUC%E6%A0%B8%E6%9F%A5.html">概率排序与 AUC 核查</a></td>
+<td>编辑 24 条真实记录的预测概率，制造并列或反序，点击 144 格配对图追到编号，观察概率位置、ROC 与阈值结果。</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/5.3_AI%E8%BE%85%E5%8A%A9%E5%BB%BA%E6%A8%A1%E4%B8%8E%E7%BB%93%E6%9E%9C%E6%A0%B8%E6%9F%A5/%E4%BA%92%E5%8A%A8/02_%E5%BB%BA%E8%AE%AE%E4%BF%AE%E5%A4%8D%E4%B8%8E%E8%AF%81%E6%8D%AE%E5%A4%8D%E6%A0%B8.html">建议修复与证据复核</a></td>
+<td>实际改变标签、概率列、编号关联和汇总规则，重算完整验证集，逐步修复错误建议。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E7%AC%AC%E4%BA%94%E7%AB%A0/5.3_AI%E8%BE%85%E5%8A%A9%E5%BB%BA%E6%A8%A1%E4%B8%8E%E7%BB%93%E6%9E%9C%E6%A0%B8%E6%9F%A5/%E5%AE%9E%E9%AA%8C/%E5%BB%BA%E8%AE%AE%E5%AE%A1%E6%9F%A5%E4%B8%8E%E6%8C%87%E6%A0%87%E5%A4%8D%E6%A0%B8.ipynb">建议审查与指标复核</a></td>
+<td>用可核算例子检查指标，并重算真实验证预测</td>
+</tr>
+</tbody>
+</table></div>
+<p>两页互动可独立打开。AUC 页编辑 24 条真实记录的预测练习值；修复页读取正文保存的 2587 条 sklearn 验证预测，真实重算所选评价过程，并区分诊断数值与有效成绩。Notebook 使用同章任务配置和 5.1 节保存的验证预测，不调用在线 AI，也不重新训练模型。</p>
+<p>运行环境见章根目录的<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%94%E7%AB%A0/requirements.txt">依赖清单</a>。从本节“实验”目录打开Notebook，从头顺序执行；主要输出是指标表、概率排序图、年龄组图和“结果”目录中的审查表。</p>
+<p>完成标志：能指出建议改变了哪个条件，区分程序运行成功与结论有效，并说明证据支持到哪里。</p>
+</article></main></body></html>

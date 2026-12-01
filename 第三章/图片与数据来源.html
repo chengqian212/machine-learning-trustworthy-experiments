@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>第三章图片与数据来源</title><style>
+:root{color-scheme:light;--ink:#183044;--muted:#536879;--line:#dce5eb;--blue:#1667aa}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;color:var(--ink);background:#f5f8fb;font:16px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+nav{padding:14px max(24px,calc((100vw - 1080px)/2));border-bottom:1px solid var(--line);background:#fff;display:flex;gap:24px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--blue);font-size:14px}
+main{max-width:1080px;margin:32px auto;padding:36px 48px 56px;background:#fff;border:1px solid var(--line);border-radius:12px}
+h1,h2,h3,h4{line-height:1.45;color:#123c5b;scroll-margin-top:28px}h1{font-size:30px;margin-top:0;padding-bottom:18px;border-bottom:2px solid #deebf5}h2{font-size:23px;margin-top:38px}h3{font-size:19px;margin-top:28px}
+a{color:var(--blue);overflow-wrap:anywhere}a:hover{text-decoration:underline}p{margin:16px 0}
+img,svg,video{max-width:100%;height:auto}figure{margin:24px 0}figcaption{color:var(--muted);font-size:14px}
+.table-wrap{overflow:auto;margin:22px 0}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65}th,td{padding:10px 13px;border:1px solid var(--line);vertical-align:top;text-align:left}th{background:#edf4fa}tr:nth-child(even){background:#f8fafc}
+pre{overflow:auto;padding:18px 20px;background:#f2f5f8;border:1px solid var(--line);border-radius:8px;line-height:1.65;font-size:13px}code{font-family:Consolas,"SFMono-Regular",monospace;font-size:.9em}p code,li code,td code{background:#edf2f7;padding:2px 5px;border-radius:4px}
+blockquote{margin:24px 0;padding:10px 22px;border-left:4px solid #4a8dc2;background:#f3f8fc}blockquote p{margin:8px 0}hr{border:0;border-top:1px solid var(--line);margin:32px 0}.math{overflow:auto;padding:8px 0}
+@media(max-width:700px){body{font-size:15px}main{margin:0;padding:25px 20px;border:0;border-radius:0}nav{padding:12px 20px;gap:16px}h1{font-size:25px}h2{font-size:21px}th,td{min-width:110px;padding:8px 10px}}
+</style></head><body><nav aria-label="阅读导航"><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/">全书导航</a><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html">本章正文</a></nav><main><article><h1 id="第三章图片与数据来源">第三章图片与数据来源</h1>
+<p>教学正文只叙述任务、算法与评价；本文件集中记录图片、数据和定义的依据。正文数据图使用本章案例记录或正文明确给出的计算练习；实际指标以随附 Notebook 及各节结果文件为准。</p>
+<h2 id="数据与指标校核">数据与指标校核</h2>
+<p>鸢尾花测量与类别来自<a href="https://archive.ics.uci.edu/dataset/53/iris">Iris 数据页</a>所述数据及<a href="https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html">scikit-learn 内置版本</a>。价格是前章已建立的教学扩展字段，投篮记录沿用本地教学任务材料；具体性质、划分、许可状态见<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/%E9%99%84%E5%BD%95_%E6%95%B0%E6%8D%AE%E9%9B%86%E8%AF%B4%E6%98%8E.html">数据附录</a>。</p>
+<p>指标定义和边界分别核对<a href="https://scikit-learn.org/stable/modules/model_evaluation.html">sklearn 评价指标</a>、<a href="https://scikit-learn.org/stable/common_pitfalls.html">常见错误与防泄漏</a>和<a href="https://scikit-learn.org/stable/modules/cross_validation.html">验证方法</a>，核对日期 2026-10-14。本章预测 MSE 按评价样本数取平均；R² 允许为负；F1 只有精确率与召回率都为 1 时才为 1；二分类 AUC 可能低于 0.5，并列概率按相同分数处理。</p>
+<p>本章重点参考以下本地材料，并以本书的符号、数据职责及独立复算结果组织内容：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>资料</th>
+<th>阅读范围</th>
+<th>本章采用的内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>姚期智《人工智能》第 3 章《机器学习》</td>
+<td>§§3.2—3.4，原书 53—57 页</td>
+<td>单条与平均损失、从训练记忆到泛化、同一总体联合分布的假设</td>
+</tr>
+<tr>
+<td>姚期智《人工智能》第 4 章《线性回归》</td>
+<td>§4.1、§§4.3—4.4，原书 71、78—82 页</td>
+<td>平方损失、概率输出与交叉熵；统一使用本书 MSE 平均定义</td>
+</tr>
+<tr>
+<td>博宇 AI《06_逻辑斯谛回归.pdf》</td>
+<td>物理页 3—9</td>
+<td>混淆矩阵、F1、ROC 与概率损失；独立校核阈值方向及边界</td>
+</tr>
+<tr>
+<td>交大《2-线性模型.pptx》</td>
+<td>第 7—9、48—54、61—65 张</td>
+<td>平方误差、分类评价、交叉熵；第 54 张只作 ROC 计算方法参考</td>
+</tr>
+<tr>
+<td>《中学机器学习十五讲》课件汇总</td>
+<td>物理页 125—127、139—153、231—234、315—318</td>
+<td>独立同分布抽样、留出数据模拟未来、训练与评价的区别</td>
+</tr>
+</tbody>
+</table></div>
+<p>其他方法与图解参考包括交大《机器学习的基本思想》物理页 10—12、AI 基础课《机器学习基础》物理页 46—54、59—64 等。参考资料中的不同损失缩放、类别顺序和实验分数不直接移植到本章。</p>
+<h2 id="真实照片">真实照片</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>正文位置与图片</th>
+<th>摄影者或来源署名</th>
+<th>原页面与许可</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>图 3-0-1；<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/%E7%85%A7%E7%89%87%E7%B4%A0%E6%9D%90/%E9%B8%A2%E5%B0%BE%E8%8A%B1%E5%AE%9E%E6%99%AF.jpg">鸢尾花实景.jpg</a></td>
+<td>U.S. Fish and Wildlife Service；原页面未标明个人作者</td>
+<td><a href="https://commons.wikimedia.org/wiki/File:Iris_versicolor_FWS.jpg">原页面</a>；<a href="https://commons.wikimedia.org/wiki/Template:PD-USGov-FWS">Public domain (US federal government work)</a></td>
+</tr>
+<tr>
+<td>图 3-0-1；<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/%E7%85%A7%E7%89%87%E7%B4%A0%E6%9D%90/%E6%8A%95%E7%AF%AE%E5%AE%9E%E6%99%AF.jpg">投篮实景.jpg</a></td>
+<td>Shootyourshot1525</td>
+<td><a href="https://commons.wikimedia.org/wiki/File:Free_throw,_basketball_game,_Romania.jpg">原页面</a>；<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>照片保留原像素，仅在阅读器中等比显示；它们是对象与场景示意，不是数据表某条记录的采集照片。原始下载地址、文件摘要和像素尺寸见<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/%E7%85%A7%E7%89%87%E7%B4%A0%E6%9D%90/%E7%85%A7%E7%89%87%E6%9D%A5%E6%BA%90.json">照片来源记录</a>。</p>
+<h2 id="正文直接采用与参考重绘">正文直接采用与参考重绘</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>正文图号</th>
+<th>正文文件或参考素材</th>
+<th>原资料与位置</th>
+<th>采用方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>图 3-4-2</td>
+<td>投篮八条记录的 ROC 计算</td>
+<td>本章投篮验证预测表</td>
+<td>按保存顺序取前 8 条，保留原概率、标签和编号，重新计算并绘制；AUC=9/16=0.5625</td>
+</tr>
+<tr>
+<td>图 3-1-4</td>
+<td>C3REF002</td>
+<td>《05_机器学习的基本思想.pdf》物理页 11</td>
+<td>参考信息流关系，新绘训练内标准化与验证选择图</td>
+</tr>
+<tr>
+<td>图 3-2-4</td>
+<td>C3REF082</td>
+<td>《机器学习基础.pdf》物理页 54</td>
+<td>参考竖向偏差与误差汇总的教学意图；用本章 30 条验证预测重新绘制</td>
+</tr>
+<tr>
+<td>图 3-3-1</td>
+<td>C3REF004</td>
+<td>《06_逻辑斯谛回归.pdf》物理页 6</td>
+<td>新绘并统一真实行、预测列，类别顺序为 0、1；正文 F1 定义经独立校核</td>
+</tr>
+<tr>
+<td>图 3-4-4</td>
+<td>C3REF012</td>
+<td>《人工智能课程讲义汇总.pdf》物理页 43</td>
+<td>将真实类别概率的选取关系改编为三条二分类记录；符号统一为 y、p、ℓ、L</td>
+</tr>
+<tr>
+<td>图 3-4-8</td>
+<td>C3REF011</td>
+<td>《机器学习基础.pdf》物理页 61</td>
+<td>新绘开发数据五折轮换，单独画出保留测试边界</td>
+</tr>
+</tbody>
+</table></div>
+<p>原素材库 100 张图片继续保留，补充 PPT 原图后共 101 张；未直接采用的图片作为备用或重绘参考。具体来源、裁切、用途和文件摘要见<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/%E5%9B%BE%E7%89%87/%E5%8F%82%E8%80%83%E6%8F%92%E5%9B%BE%E7%B4%A2%E5%BC%95.html">参考插图索引</a>与<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/%E5%9B%BE%E7%89%87/%E5%8F%82%E8%80%83%E6%8F%92%E5%9B%BE%E6%B8%85%E5%8D%95.json">结构化清单</a>。PPT 第 54 张原图留在素材库，当前正文不再嵌入其独立示例数据。</p>
+<p>原参考图的版权归相应作者或权利人。现有本地课件未统一提供开放再分发许可，《鸢尾花书》PDF 标注清华大学出版社版权及“请勿商用，引用请注明出处”；素材整理与出处登记不构成新的出版授权。</p>
+<h2 id="本章原创图与计算依据">本章原创图与计算依据</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>范围</th>
+<th>绘制与数据依据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>图 3-0-2、图 3-0-3</td>
+<td>按本章学习路线与核心知识绘制的结构图</td>
+</tr>
+<tr>
+<td>3.1 各图</td>
+<td>已保存的鸢尾花与投篮划分，实际前五条记录，训练内预处理与越界对照</td>
+</tr>
+<tr>
+<td>3.2 各图</td>
+<td>单花瓣长线性回归，90 条训练、30 条验证，未舍入预测；指标排序与 R² 图中的给定练习数值明确标示</td>
+</tr>
+<tr>
+<td>3.3 各图</td>
+<td>图 3-3-1～图 3-3-7 使用固定投篮树的 5000 条验证预测、Iris 三分类的 30 条验证预测或明确的课堂计数；图 3-3-8 使用投篮逻辑回归逐轮结果；图 3-3-9 固定同一逻辑回归第 200 轮的验证概率，展示四项指标随阈值变化</td>
+</tr>
+<tr>
+<td>3.4 其余图</td>
+<td>同一投篮树的概率分布、ROC、验证阈值比较和冻结后测试；概率变换与对数损失图为明确的函数或给定记录示例</td>
+</tr>
+</tbody>
+</table></div>
+<p>原创坐标图由对应数据和计算绘制，流程图与思维导图为本章新绘；源图和 PNG 保存在小节图片目录。坐标与颜色的含义以每幅图的轴标题、图例和图注为准，不能把照片或其他资料中的曲线视作本章测量结果。</p>
+<p>新绘图 3-1-1 以同分布假设和现有划分数量连接学习、选择与评价；图 3-3-7 按固定混淆矩阵计算四指标；图 3-4-7 使用保存的验证阈值表和测试计数。图 3-4-4 三条给定正类记录的概率为 0.7、0.5、0.1，平均交叉熵约 1.117；五折图的分数符号仅表示流程，并非新增实测结果。</p>
+<h2 id="阈值权衡与概率损失练习的依据">阈值权衡与概率损失练习的依据</h2>
+<ul>
+<li>3.3 节前半部分的决策树阈值比较表使用<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/3.3_%E5%88%86%E7%B1%BB%E8%AF%84%E4%BB%B7%E6%8C%87%E6%A0%87%E4%B8%8E%E9%94%99%E8%AF%AF%E4%BB%A3%E4%BB%B7/%E7%BB%93%E6%9E%9C/%E6%8A%95%E7%AF%AE%E9%AA%8C%E8%AF%81%E9%A2%84%E6%B5%8B.csv">已保存的 5000 条树模型投篮验证预测</a>；图 3-3-9 和混淆矩阵互动页使用同一逻辑回归第 200 轮的验证预测，见下文。两种模型分别依据 <code>probability &gt;= threshold</code> 重新统计，不混接预测与指标。</li>
+<li>A、B、C 三组概率是教材构造的四条记录计算练习。真实标签为 1、1、0、0，三组正类概率分别为（0.51、0.51、0.49、0.49）、（0.90、0.90、0.10、0.10）、（0.99、0.99、0.01、0.51）；逐条负自然对数取平均得到 0.6733、0.1054、0.1859。它们不表示模型训练中的实测曲线。</li>
+<li>阈值与 Precision/Recall 的关系参照 <a href="https://scikit-learn.org/stable/auto_examples/model_selection/plot_precision_recall.html">scikit-learn：Precision–Recall</a> 和<a href="https://scikit-learn.org/stable/modules/classification_threshold.html">分类阈值</a>；交叉熵定义参照<a href="https://scikit-learn.org/stable/modules/model_evaluation.html#log-loss">评价指标中的 Log loss</a>。正文按本书约定使用大于或等于阈值判为正类。</li>
+</ul>
+<h2 id="图-3-3-8逻辑回归的逐轮实测曲线">图 3-3-8：逻辑回归的逐轮实测曲线</h2>
+<p><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/3.3_%E5%88%86%E7%B1%BB%E8%AF%84%E4%BB%B7%E6%8C%87%E6%A0%87%E4%B8%8E%E9%94%99%E8%AF%AF%E4%BB%A3%E4%BB%B7/%E5%9B%BE%E7%89%87/%E5%9B%BE3-3-8_%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92%E9%80%90%E8%BD%AE%E8%AF%84%E4%BB%B7.png">图 3-3-8</a> 为本书原创坐标图，同时保存 <a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/3.3_%E5%88%86%E7%B1%BB%E8%AF%84%E4%BB%B7%E6%8C%87%E6%A0%87%E4%B8%8E%E9%94%99%E8%AF%AF%E4%BB%A3%E4%BB%B7/%E5%9B%BE%E7%89%87/%E5%9B%BE3-3-8_%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92%E9%80%90%E8%BD%AE%E8%AF%84%E4%BB%B7.svg">SVG</a>。图形使用实际训练记录，没有平滑、插值补造或挑换划分。</p>
+<ul>
+<li>输入沿用四项投篮特征及本章既定划分。标准化均值和总体标准差仅由 15,000 条训练记录计算，5,000 条验证记录沿用同一变换；测试记录不参与本次训练与评价。</li>
+<li>算法与第二章算法 2-2 一致：权重和截距全零初始化，无正则项，全批量梯度下降，学习率 0.1，共 200 轮。每轮用全部训练记录求平均梯度，同时更新各参数，再计算训练与验证的平均二分类交叉熵、Accuracy 和 F 1。所有轮次固定 <code>probability &gt;= 0.5</code> 判为命中。</li>
+<li>第 0 轮表示尚未更新，此时所有概率均为 0.5，因此全部判为命中。主曲线从第 1 轮画到第 200 轮，第 0 轮在图内表格独立列出；各面板使用单独标示的纵轴范围。</li>
+<li>验证集第 1 轮的 loss、Accuracy、F 1 分别约为 0.6913483、0.5834、0.5118350；第 200 轮分别约为 0.6677293、0.5956、0.4712343。图中呈现本次训练轨迹，不把 F 1 下降解释为普遍规律。</li>
+<li>逐轮数据见<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/3.3_%E5%88%86%E7%B1%BB%E8%AF%84%E4%BB%B7%E6%8C%87%E6%A0%87%E4%B8%8E%E9%94%99%E8%AF%AF%E4%BB%A3%E4%BB%B7/%E7%BB%93%E6%9E%9C/%E6%8A%95%E7%AF%AE%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92%E9%80%90%E8%BD%AE%E6%8C%87%E6%A0%87.csv">指标 CSV</a>、<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/3.3_%E5%88%86%E7%B1%BB%E8%AF%84%E4%BB%B7%E6%8C%87%E6%A0%87%E4%B8%8E%E9%94%99%E8%AF%AF%E4%BB%A3%E4%BB%B7/%E7%BB%93%E6%9E%9C/%E6%8A%95%E7%AF%AE%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92%E9%80%90%E8%BD%AE%E5%8F%82%E6%95%B0.csv">参数 CSV</a>及<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/3.3_%E5%88%86%E7%B1%BB%E8%AF%84%E4%BB%B7%E6%8C%87%E6%A0%87%E4%B8%8E%E9%94%99%E8%AF%AF%E4%BB%A3%E4%BB%B7/%E7%BB%93%E6%9E%9C/%E6%8A%95%E7%AF%AE%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92%E8%AE%AD%E7%BB%83%E9%85%8D%E7%BD%AE.json">训练配置</a>；在<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E7%AC%AC%E4%B8%89%E7%AB%A0/3.3_%E5%88%86%E7%B1%BB%E8%AF%84%E4%BB%B7%E6%8C%87%E6%A0%87%E4%B8%8E%E9%94%99%E8%AF%AF%E4%BB%A3%E4%BB%B7/%E5%AE%9E%E9%AA%8C/%E5%88%86%E7%B1%BB%E8%AF%84%E4%BB%B7%E5%AE%9E%E9%AA%8C.ipynb">分类评价实验</a>第 5 部分可以从头复现。曲线均为实线，训练集用蓝色圆点、验证集用绿色方点区分。原决策树验证结果单独保留，图 3-3-9 与阈值互动使用下面的逻辑回归预测文件。</li>
+</ul>
+<h2 id="图-3-3-9固定概率的四指标阈值曲线">图 3-3-9：固定概率的四指标阈值曲线</h2>
+<p><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/3.3_%E5%88%86%E7%B1%BB%E8%AF%84%E4%BB%B7%E6%8C%87%E6%A0%87%E4%B8%8E%E9%94%99%E8%AF%AF%E4%BB%A3%E4%BB%B7/%E5%9B%BE%E7%89%87/%E5%9B%BE3-3-9_%E5%9B%9B%E6%8C%87%E6%A0%87%E9%9A%8F%E9%98%88%E5%80%BC%E5%8F%98%E5%8C%96.png">PNG</a> 与 <a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/3.3_%E5%88%86%E7%B1%BB%E8%AF%84%E4%BB%B7%E6%8C%87%E6%A0%87%E4%B8%8E%E9%94%99%E8%AF%AF%E4%BB%A3%E4%BB%B7/%E5%9B%BE%E7%89%87/%E5%9B%BE3-3-9_%E5%9B%9B%E6%8C%87%E6%A0%87%E9%9A%8F%E9%98%88%E5%80%BC%E5%8F%98%E5%8C%96.svg">SVG</a> 均由<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/3.3_%E5%88%86%E7%B1%BB%E8%AF%84%E4%BB%B7%E6%8C%87%E6%A0%87%E4%B8%8E%E9%94%99%E8%AF%AF%E4%BB%A3%E4%BB%B7/%E7%BB%93%E6%9E%9C/%E6%8A%95%E7%AF%AE%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92200%E8%BD%AE%E9%AA%8C%E8%AF%81%E9%A2%84%E6%B5%8B.csv">逻辑回归第 200 轮的验证预测</a>计算绘制。沿用图 3-3-8 的同一组四个权重、截距及训练标准化统计量，对相同顺序的 5000 条验证记录输出概率，没有另行拟合模型。阈值为 0.5 时 TN = 2077、FP = 686、FN = 1336、TP = 901，Accuracy = 0.5956、F 1 ≈ 0.4712343、平均交叉熵 ≈ 0.6677293，与逐轮指标文件的最后一轮一致。</p>
+<ul>
+<li>原概率保持不变；阈值覆盖 0～1，按 <code>probability &gt;= threshold</code> 逐条重计 TN、FP、FN、TP，再依正文公式计算四指标。同分数记录成组越过边界，使用左连续阶梯：阈值恰好等于某概率时，该组仍预测为正类；超过后才移除。曲线未平滑。</li>
+<li>本次共有 4183 个不同概率，范围约为 0.0621274～0.5992558。阈值大于最大概率时，没有正类预测，Precision 未定义，图上留空；Recall 与 F 1 为 0，Accuracy 为 0.5526。曲线按实际跳变绘制，密集的阶梯未作平滑。</li>
+<li><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/3.3_%E5%88%86%E7%B1%BB%E8%AF%84%E4%BB%B7%E6%8C%87%E6%A0%87%E4%B8%8E%E9%94%99%E8%AF%AF%E4%BB%A3%E4%BB%B7/%E7%BB%93%E6%9E%9C/%E6%8A%95%E7%AF%AE%E5%9B%9B%E6%8C%87%E6%A0%87%E9%9A%8F%E9%98%88%E5%80%BC.csv">阈值评价 CSV</a> 保存 9367 行：0～1、间隔 0.001 的网格，另纳入全部实际概率及其向上的相邻浮点数，以核对等于、刚超过概率时的边界。Precision 空单元格表示未定义，不表示零；四格计数同时保留。</li>
+<li>图及<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/3.3_%E5%88%86%E7%B1%BB%E8%AF%84%E4%BB%B7%E6%8C%87%E6%A0%87%E4%B8%8E%E9%94%99%E8%AF%AF%E4%BB%A3%E4%BB%B7/%E4%BA%92%E5%8A%A8/%E6%B7%B7%E6%B7%86%E7%9F%A9%E9%98%B5%E8%AE%A1%E6%95%B0.html">混淆矩阵互动</a>统一采用实线，以橙色圆点表示 Precision、绿色三角表示 Recall、紫色方点表示 F 1、蓝色菱形表示 Accuracy。互动页的实际数据模式与正文同源；八条教学记录模式另有明确标示。</li>
+</ul>
+<h2 id="图-3-4-2-的可复核记录">图 3-4-2 的可复核记录</h2>
+<p>数据文件为 <code>3.3_分类评价指标与错误代价/结果/投篮验证预测.csv</code>，按保存顺序取前 8 条，编号依次为 12、23、24、25、27、29、32、41。先确定这 8 条再按概率排序，不以分数挑选样本；四条正类分别胜出 4、3、1、1 个负类配对，AUC 为 0.5625，阈值 0.5 时准确率为 5/8。图中使用未舍入概率计算 ROC，全量 5000 条验证记录仍为原有 AUC 0.6063。</p>
+<h2 id="拓展阅读史料与配图">拓展阅读：史料与配图</h2>
+<p>以下资料按正文板块对应列出，网络核验日期为 2026 年 10 月 23 日。历史介绍为原创概述；人物图片按各文件页所列许可使用。</p>
+<h3 id="31-交叉验证让有限样本轮流接受检验">3.1 交叉验证：让有限样本轮流接受检验</h3>
+<!-- history-image-3-1 -->
+<ul>
+<li><p>配图：<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/%E5%9B%BE%E7%89%87/%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E4%BA%A4%E5%8F%89%E9%AA%8C%E8%AF%81_%E6%97%A9%E6%9C%9F%E7%A0%94%E7%A9%B6%E8%84%89%E7%BB%9C.svg">拓展图 3-1</a>；交叉验证的早期研究脉络示意：斯通关注预测方法的选择与评价，盖瑟从预测角度研究样本复用。图中列出代表文献，并非断言这两篇论文首次提出所有留出检验。</p>
+</li>
+<li><p>图像作者／收藏机构：本书原创绘制。年代：2026-10-23。</p>
+</li>
+<li><p>许可：原创示意图；未使用外部图像。来源：<a href="https://doi.org/10.1111/j.2517-6161.1974.tb00994.x">原始资料页</a>。</p>
+</li>
+<li><p>说明：依据 Stone 1974, Cross-validatory choice and assessment of statistical predictions；Geisser 1975, The Predictive Sample Reuse Method With Applications, https://doi.org/10.1080/01621459.1975.10479865 。采用并列文献卡而非简单继承箭头，不重复正文已有的五折划分图。</p>
+</li>
+<li><p><a href="https://sites.stat.washington.edu/courses/stat527/s14/readings/Stone1974.pdf">Stone（1974），Cross-Validatory Choice and Assessment of Statistical Predictions</a>：原论文：选择、评价、double-cross；开头说明留出思想早已有之。</p>
+</li>
+<li><p><a href="https://doi.org/10.1080/01621459.1975.10479865">Geisser（1975），The Predictive Sample Reuse Method with Applications</a>：原论文：从预测角度研究样本复用。</p>
+</li>
+<li><p><a href="https://scikit-learn.org/stable/auto_examples/model_selection/plot_nested_cross_validation_iris.html">scikit-learn：Nested versus non-nested cross-validation</a>：嵌套轮换对选择偏差的控制与现代实例。</p>
+</li>
+</ul>
+<h3 id="33-从信号检测到分类评价误报与漏报的历史">3.3 从信号检测到分类评价：误报与漏报的历史</h3>
+<!-- history-image-3-2 -->
+<ul>
+<li><p>配图：<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/%E5%9B%BE%E7%89%87/%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E9%9B%B7%E8%BE%BE%E6%93%8D%E4%BD%9C%E5%91%98_1945.jpg">拓展图 3-2</a>；1945 年 5 月，Denise Miley 在英国 Bawdsey 雷达站读取阴极射线管上的回波。在噪声中识别目标，是信号检测研究的实际背景。</p>
+</li>
+<li><p>图像作者／收藏机构：Goodchild（Flt Lt），英国皇家空军官方摄影师；Imperial War Museums，CH 15332。年代：1945-05。</p>
+</li>
+<li><p>许可：Public domain（PD-UKGov；英国政府照片保护期已届满；PD-scan）。来源：<a href="https://commons.wikimedia.org/wiki/File:WAAF_radar_operator_Denise_Miley_plotting_aircraft_on_a_cathode_ray_tube_in_the_Receiver_Room_at_Bawdsey_%27Chain_Home%27_station,_May_1945._CH15332.jpg">原始资料页</a>。</p>
+</li>
+<li><p>原始文件：<a href="https://upload.wikimedia.org/wikipedia/commons/c/c9/WAAF_radar_operator_Denise_Miley_plotting_aircraft_on_a_cathode_ray_tube_in_the_Receiver_Room_at_Bawdsey_%27Chain_Home%27_station%2C_May_1945._CH15332.jpg">下载来源</a>。</p>
+</li>
+<li><p>说明：原始照片，未裁切、重绘或改色。人物、地点、日期与 IWM CH15332 档案说明核对；不是 1954 年论文作者或实验现场。Commons 页注明 PD-UKGov，1945 年英国政府照片已进入公有领域。</p>
+</li>
+<li><p><a href="https://doi.org/10.1109/TIT.1954.1057460">Peterson、Birdsall 与 Fox（1954），The Theory of Signal Detectability</a>：原论文书目；密歇根大学报告原文 https://www.eecs.umich.edu/techreports/systems/cspl/cspl-13.pdf 。</p>
+</li>
+<li><p><a href="https://doi.org/10.1148/radiology.143.1.7063747">Hanley 与 McNeil（1982），The Meaning and Use of the Area under a ROC Curve</a>：原论文摘要：AUC的随机正负配对排序概率解释。</p>
+</li>
+<li><p><a href="https://doi.org/10.1016/j.patrec.2005.10.010">Fawcett（2006），An Introduction to ROC Analysis</a>：研究论文：ROC的信号检测背景、诊断与机器学习应用。</p>
+</li>
+</ul>
+<h3 id="34-布里尔评分天气预报推动的概率评价">3.4 布里尔评分：天气预报推动的概率评价</h3>
+<!-- history-image-3-3 -->
+<ul>
+<li><p>配图：<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/%E5%9B%BE%E7%89%87/%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E6%B0%94%E6%97%8B%E8%BD%A8%E8%BF%B9%E5%9B%BE_1895.jpg">拓展图 3-3</a>；1895 年美国气象局报告中的 9 月气旋轨迹图。细线汇集 1878～1892 年的路径，粗线概括平均路径，展示早期气象研究怎样从历史记录中寻找规律。</p>
+</li>
+<li><p>图像作者／收藏机构：United States Weather Bureau（美国气象局）；原书由 Cornell University Library 提供，Internet Archive Book Images 数字化发布。年代：1895（报告出版年；图中轨迹覆盖 1878～1892 年）。</p>
+</li>
+<li><p>许可：Public domain（1895 年美国气象局报告插图；Commons／Flickr Commons 明确标注 No known copyright restrictions）。来源：<a href="https://commons.wikimedia.org/wiki/File:Studies_of_weather_types_and_storms_by_professors_and_forecast_officials_of_the_Weather_bureau_(1895)_(14780924192).jpg">原始资料页</a>。</p>
+</li>
+<li><p>原始文件：<a href="https://upload.wikimedia.org/wikipedia/commons/0/0a/Studies_of_weather_types_and_storms_by_professors_and_forecast_officials_of_the_Weather_bureau_%281895%29_%2814780924192%29.jpg">下载来源</a>。</p>
+</li>
+<li><p>说明：2430×3210 像素，2012825 字节。原书 Studies of weather types and storms by professors and forecast officials of the Weather bureau，Chart VII: Tracks of Cyclones in September，扫描书叶 n74；原书 https://archive.org/stream/cu31924032182564/cu31924032182564#page/n74/mode/1up 。view_image 已确认右下英文图例明确细线为 1878—1892 年九月气旋轨迹、粗线为平均轨迹、数字为日期与中心位置。图像用于气象研究的历史背景，不是 Brier 本人作品，不是 Brier 1950 年论文配图，也不能据此声称这些路线就是概率预报或已经应用 Brier 评分。保留原始图色和内容，未裁切、未重绘。</p>
+</li>
+<li><p><a href="https://doi.org/10.1175/1520-0493(1950)078%3C0001:VOFEIT%3E2.0.CO;2">Brier（1950），Verification of Forecasts Expressed in Terms of Probability</a>：原论文：气象概率评分；本块明确采用现代二分类单项写法，非原文多类别求和尺度。</p>
+</li>
+<li><p><a href="https://journals.ametsoc.org/view/journals/apme/12/4/1520-0450_1973_012_0595_anvpot_2_0_co_2.xml">Murphy（1973），A New Vector Partition of the Probability Score</a>：原论文摘要：不确定性、可靠性、分辨率三项分解。</p>
+</li>
+</ul>
+</article></main></body></html>

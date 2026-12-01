@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>1.3 KMeans聚类的基本原理：学习说明</title><style>
+:root{color-scheme:light;--ink:#183044;--muted:#536879;--line:#dce5eb;--blue:#1667aa}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;color:var(--ink);background:#f5f8fb;font:16px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+nav{padding:14px max(24px,calc((100vw - 1080px)/2));border-bottom:1px solid var(--line);background:#fff;display:flex;gap:24px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--blue);font-size:14px}
+main{max-width:1080px;margin:32px auto;padding:36px 48px 56px;background:#fff;border:1px solid var(--line);border-radius:12px}
+h1,h2,h3,h4{line-height:1.45;color:#123c5b;scroll-margin-top:28px}h1{font-size:30px;margin-top:0;padding-bottom:18px;border-bottom:2px solid #deebf5}h2{font-size:23px;margin-top:38px}h3{font-size:19px;margin-top:28px}
+a{color:var(--blue);overflow-wrap:anywhere}a:hover{text-decoration:underline}p{margin:16px 0}
+img,svg,video{max-width:100%;height:auto}figure{margin:24px 0}figcaption{color:var(--muted);font-size:14px}
+.table-wrap{overflow:auto;margin:22px 0}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65}th,td{padding:10px 13px;border:1px solid var(--line);vertical-align:top;text-align:left}th{background:#edf4fa}tr:nth-child(even){background:#f8fafc}
+pre{overflow:auto;padding:18px 20px;background:#f2f5f8;border:1px solid var(--line);border-radius:8px;line-height:1.65;font-size:13px}code{font-family:Consolas,"SFMono-Regular",monospace;font-size:.9em}p code,li code,td code{background:#edf2f7;padding:2px 5px;border-radius:4px}
+blockquote{margin:24px 0;padding:10px 22px;border-left:4px solid #4a8dc2;background:#f3f8fc}blockquote p{margin:8px 0}hr{border:0;border-top:1px solid var(--line);margin:32px 0}.math{overflow:auto;padding:8px 0}
+@media(max-width:700px){body{font-size:15px}main{margin:0;padding:25px 20px;border:0;border-radius:0}nav{padding:12px 20px;gap:16px}h1{font-size:25px}h2{font-size:21px}th,td{min-width:110px;padding:8px 10px}}
+</style></head><body><nav aria-label="阅读导航"><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/">全书导航</a><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html">本章正文</a></nav><main><article><h1 id="13-kmeans聚类的基本原理学习说明">1.3 KMeans聚类的基本原理：学习说明</h1>
+<p>本节先用21个教学点理解分配与均值更新，再在真实Iris四项测量上聚类。重点是解释中心、成员与实验证据；不把簇号等同于花名。</p>
+<h2 id="材料与顺序">材料与顺序</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>材料</th>
+<th>操作</th>
+<th>预期产出</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section3">正文</a></td>
+<td>先手算，再阅读真实实验与局限</td>
+<td>分配、更新和冻结顺序的解释</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/1.3_KMeans%E8%81%9A%E7%B1%BB%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%8E%9F%E7%90%86/%E4%BA%92%E5%8A%A8/01_%E5%88%86%E9%85%8D%E4%B8%8E%E6%9B%B4%E6%96%B0.html">分配与更新</a></td>
+<td>单步、运行到停止、更换初始中心、重置</td>
+<td>21点距离表与中心变化</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/1.3_KMeans%E8%81%9A%E7%B1%BB%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%8E%9F%E7%90%86/%E4%BA%92%E5%8A%A8/02_%E5%88%9D%E5%A7%8B%E5%8C%96%E4%B8%8E%E7%BB%93%E6%9E%9C%E8%A7%A3%E9%87%8A.html">初始化与结果解释</a></td>
+<td>比较三个预定方案，切换投影，冻结后揭示</td>
+<td>初始化差异与组内花名组成</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/1.3_KMeans%E8%81%9A%E7%B1%BB%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%8E%9F%E7%90%86/%E4%BA%92%E5%8A%A8/03_%E7%A8%B3%E5%AE%9A%E5%88%86%E9%85%8D%E4%B8%8E%E5%85%A8%E5%B1%80%E6%9C%80%E4%BC%98.html">稳定分配与全局最优</a></td>
+<td>改变中心与横轴尺度，逐步分配和更新；对照 24 点直线分组的最小目标，区分稳定状态与全局最优。</td>
+<td>一张目标轨迹与稳定／全局最优的对照解释</td>
+</tr>
+<tr>
+<td><a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E7%AC%AC%E4%B8%80%E7%AB%A0/1.3_KMeans%E8%81%9A%E7%B1%BB%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%8E%9F%E7%90%86/%E5%AE%9E%E9%AA%8C/01_KMeans%E5%8E%9F%E7%90%86%E4%B8%8E%E9%B8%A2%E5%B0%BE%E8%8A%B1%E5%AE%9E%E9%AA%8C.ipynb">KMeans原理与鸢尾花实验</a></td>
+<td>从干净内核顺序运行全部单元</td>
+<td>手推结果、三方案图、中心表、花名交叉计数</td>
+</tr>
+</tbody>
+</table></div>
+<p>建议在第一个页面逐步操作到第一次中心更新，亲自核对 E 点距离和均值，再运行到停止；第二个页面先比较簇内距离平方和，冻结方案后才揭示花名。灰圆表示尚未分配，颜色与形状共同表示分配后的簇。</p>
+<h2 id="运行方式">运行方式</h2>
+<p>三张 HTML 均可离线直接打开，不使用外部脚本。互动一采用21个人工点，互动二展示scikit-learn预先计算的真实结果，数据与参数同Notebook。切换投影只改变展示，不重新训练。冻结后不能改当前初始化方案；揭示后重置仍提醒已经看过花名。页面中的标签遮蔽只是流程教学，不是保密措施。</p>
+<p>Notebook使用Python 3及<code>numpy pandas matplotlib scikit-learn</code>，运行内核还需<code>ipykernel</code>。从“实验”目录启动，数据位于相对路径<code>../../共享数据/</code>，需要保留整个章节的数据目录。已经保存一次成功运行的输出；复现实验时重新启动内核并运行全部单元。</p>
+<h2 id="实验约定与检查点">实验约定与检查点</h2>
+<ul>
+<li>21个人工教学点与真实花卉无关。默认起点为 A(1,1)、B(1,2)、H(7,1)，第一次分配的簇大小为3／7／11；第2、3次分配分别有5、3个样本换簇，最终每簇7点，目标由317降为约22.286。完整坐标见正文和Notebook。</li>
+<li>真实实验只读<code>iris_features.csv</code>的四项测量；ID不参与距离，品类和价格不参与聚类。本例初始使用StandardScaler处理四项测量。</li>
+<li>主实验为<code>K=3、n_init=20、random_state=20261004</code>，其余采用scikit-learn的k-means++初始方法与Lloyd迭代。按中心花瓣长排序后的簇大小为50／53／47，标准化空间目标约139.820，运行6轮。</li>
+<li>单次初始化对照使用同一输入，<code>init="random"、n_init=1</code>，预设种子0与4；目标约140.033与191.025。不依据花名选择这些参数。</li>
+<li>图中中心均逆变换回厘米后再投影，不把标准化坐标直接画在厘米轴上。二维投影不能证明全部四维结构。</li>
+<li>所有无标签实验完成并冻结后，才从<code>iris_labels.csv</code>按ID合并花名。主实验三簇的setosa／versicolor／virginica计数依次为50／0／0、0／39／14、0／11／36。</li>
+<li>本节是已知Iris背景下的流程练习；不能声称完全未知标签的盲发现，不把簇号与花名编码直接比较为准确率。</li>
+</ul>
+<h2 id="图形阅读">图形阅读</h2>
+<p>自绘SVG配有同名PNG，包含流程、21点分配与更新、距离分区、迭代目标、均值中心、真实聚类、初始化对照、类别解释和投影重叠。图1-3-5用固定A、C、F解释均值中心为何使距离平方和最小。教学点使用示意单位；Iris图使用真实测量的厘米坐标。图1-3-9中的IR049、IR080花瓣坐标重叠，但萼片测量不同，不能用二维重叠替代四维距离判断。</p>
+<p>第三个互动把正文四角位置扩展为每角 6 个不同点，共 24 点。把四角扩展为 24 个不同的教学点，切换上下、左右或自定初始中心，单步执行分配与均值更新，再对照枚举直线分组得到的最小目标。改变横轴尺度后，先判断最优分组是否也会改变。页面在浏览器中实际计算，支持单步、回退、播放和重置，可直接离线打开。</p>
+<p><strong>必读与选读：</strong> 必做任务是比较不同起点与横轴尺度，说明“停止变化”为什么不保证全局最优。互动中的完整直线分组枚举、局部最优的严格条件均默认折叠，作为选读；可跳过这些推理，完成分组和目标轨迹的观察。Notebook 按顺序运行，优先解释输出；均值最小化的数学推导按需阅读。</p>
+</article></main></body></html>

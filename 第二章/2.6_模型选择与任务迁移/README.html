@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2.6 模型选择与任务迁移</title><style>
+:root{color-scheme:light;--ink:#183044;--muted:#536879;--line:#dce5eb;--blue:#1667aa}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;color:var(--ink);background:#f5f8fb;font:16px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+nav{padding:14px max(24px,calc((100vw - 1080px)/2));border-bottom:1px solid var(--line);background:#fff;display:flex;gap:24px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--blue);font-size:14px}
+main{max-width:1080px;margin:32px auto;padding:36px 48px 56px;background:#fff;border:1px solid var(--line);border-radius:12px}
+h1,h2,h3,h4{line-height:1.45;color:#123c5b;scroll-margin-top:28px}h1{font-size:30px;margin-top:0;padding-bottom:18px;border-bottom:2px solid #deebf5}h2{font-size:23px;margin-top:38px}h3{font-size:19px;margin-top:28px}
+a{color:var(--blue);overflow-wrap:anywhere}a:hover{text-decoration:underline}p{margin:16px 0}
+img,svg,video{max-width:100%;height:auto}figure{margin:24px 0}figcaption{color:var(--muted);font-size:14px}
+.table-wrap{overflow:auto;margin:22px 0}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65}th,td{padding:10px 13px;border:1px solid var(--line);vertical-align:top;text-align:left}th{background:#edf4fa}tr:nth-child(even){background:#f8fafc}
+pre{overflow:auto;padding:18px 20px;background:#f2f5f8;border:1px solid var(--line);border-radius:8px;line-height:1.65;font-size:13px}code{font-family:Consolas,"SFMono-Regular",monospace;font-size:.9em}p code,li code,td code{background:#edf2f7;padding:2px 5px;border-radius:4px}
+blockquote{margin:24px 0;padding:10px 22px;border-left:4px solid #4a8dc2;background:#f3f8fc}blockquote p{margin:8px 0}hr{border:0;border-top:1px solid var(--line);margin:32px 0}.math{overflow:auto;padding:8px 0}
+@media(max-width:700px){body{font-size:15px}main{margin:0;padding:25px 20px;border:0;border-radius:0}nav{padding:12px 20px;gap:16px}h1{font-size:25px}h2{font-size:21px}th,td{min-width:110px;padding:8px 10px}}
+</style></head><body><nav aria-label="阅读导航"><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/">全书导航</a><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html">本章正文</a></nav><main><article><h1 id="26-模型选择与任务迁移">2.6 模型选择与任务迁移</h1>
+<p><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section6">阅读本节正文</a></p>
+<p>先阅读整章正文中本节的机制和例子，再依次完成两个离线互动与Notebook。</p>
+<ul>
+<li><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%8C%E7%AB%A0/2.6_%E6%A8%A1%E5%9E%8B%E9%80%89%E6%8B%A9%E4%B8%8E%E4%BB%BB%E5%8A%A1%E8%BF%81%E7%A7%BB/%E4%BA%92%E5%8A%A8/01_%E5%80%99%E9%80%89%E6%A8%A1%E5%9E%8B%E8%AF%81%E6%8D%AE%E6%AF%94%E8%BE%83.html">候选模型证据比较</a>：选择两个候选，对照准确率、两类错误与训练和预测时间。</li>
+<li><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%BA%8C%E7%AB%A0/2.6_%E6%A8%A1%E5%9E%8B%E9%80%89%E6%8B%A9%E4%B8%8E%E4%BB%BB%E5%8A%A1%E8%BF%81%E7%A7%BB/%E4%BA%92%E5%8A%A8/02_%E7%BA%A6%E6%9D%9F%E4%B8%8B%E7%9A%84%E6%A8%A1%E5%9E%8B%E9%80%89%E6%8B%A9.html">约束下的模型选择</a>：设置预测时间预算及两类错误代价，在预算区域图和成本分解条图中观察哪些候选可用、哪类错误影响了选择。</li>
+<li><a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E7%AC%AC%E4%BA%8C%E7%AB%A0/2.6_%E6%A8%A1%E5%9E%8B%E9%80%89%E6%8B%A9%E4%B8%8E%E4%BB%BB%E5%8A%A1%E8%BF%81%E7%A7%BB/%E5%AE%9E%E9%AA%8C/2.6_%E6%A8%A1%E5%9E%8B%E9%80%89%E6%8B%A9%E4%B8%8E%E8%AF%BE%E5%A0%82%E6%8F%90%E4%BA%A4.ipynb">Notebook实验</a>：开头给出任务输入、算法过程和输出，按顺序运行。</li>
+</ul>
+<p>Notebook在实验目录运行，数据通过相对路径读取第二章共享数据。依赖Python、numpy、pandas、matplotlib、scikit-learn和Jupyter；绘图中文字体可按本机字体调整。配套已保存一轮执行结果，重新运行后时间值会随设备变化。</p>
+<p>图片目录保存正文PNG与SVG；结果目录保存正文实验证据及Notebook输出。固定训练/验证划分不随模型改变，保留记录不用于本节选模。实验预期是解释机制、比较证据，不要求某个模型在所有任务中胜出。</p>
+</article></main></body></html>

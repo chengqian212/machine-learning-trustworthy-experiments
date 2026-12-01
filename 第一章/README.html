@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>第一章：机器学习任务与建模基础</title><style>
+:root{color-scheme:light;--ink:#183044;--muted:#536879;--line:#dce5eb;--blue:#1667aa}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;color:var(--ink);background:#f5f8fb;font:16px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+nav{padding:14px max(24px,calc((100vw - 1080px)/2));border-bottom:1px solid var(--line);background:#fff;display:flex;gap:24px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--blue);font-size:14px}
+main{max-width:1080px;margin:32px auto;padding:36px 48px 56px;background:#fff;border:1px solid var(--line);border-radius:12px}
+h1,h2,h3,h4{line-height:1.45;color:#123c5b;scroll-margin-top:28px}h1{font-size:30px;margin-top:0;padding-bottom:18px;border-bottom:2px solid #deebf5}h2{font-size:23px;margin-top:38px}h3{font-size:19px;margin-top:28px}
+a{color:var(--blue);overflow-wrap:anywhere}a:hover{text-decoration:underline}p{margin:16px 0}
+img,svg,video{max-width:100%;height:auto}figure{margin:24px 0}figcaption{color:var(--muted);font-size:14px}
+.table-wrap{overflow:auto;margin:22px 0}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65}th,td{padding:10px 13px;border:1px solid var(--line);vertical-align:top;text-align:left}th{background:#edf4fa}tr:nth-child(even){background:#f8fafc}
+pre{overflow:auto;padding:18px 20px;background:#f2f5f8;border:1px solid var(--line);border-radius:8px;line-height:1.65;font-size:13px}code{font-family:Consolas,"SFMono-Regular",monospace;font-size:.9em}p code,li code,td code{background:#edf2f7;padding:2px 5px;border-radius:4px}
+blockquote{margin:24px 0;padding:10px 22px;border-left:4px solid #4a8dc2;background:#f3f8fc}blockquote p{margin:8px 0}hr{border:0;border-top:1px solid var(--line);margin:32px 0}.math{overflow:auto;padding:8px 0}
+@media(max-width:700px){body{font-size:15px}main{margin:0;padding:25px 20px;border:0;border-radius:0}nav{padding:12px 20px;gap:16px}h1{font-size:25px}h2{font-size:21px}th,td{min-width:110px;padding:8px 10px}}
+</style></head><body><nav aria-label="阅读导航"><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/">全书导航</a><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html">本章正文</a></nav><main><article><h1 id="第一章机器学习任务与建模基础">第一章：机器学习任务与建模基础</h1>
+<p>本章包括 1.1—1.5 五节。以同一批 150 条鸢尾花测量展开任务定义、数据表示、KMeans 分组、价格回归，再迁移到投篮分类的完整流程。每节配有离线互动 HTML 和 1 个可运行 Notebook；1.3 节提供 3 个互动，其余各节提供 2 个。</p>
+<p><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E7%AC%AC%E4%B8%80%E7%AB%A0.html">完整正文</a> · <a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E7%AC%AC%E4%B8%80%E7%AB%A0.ipynb">完整正文 Notebook</a> · <a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html">图文阅读预览</a> · <a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E6%8F%92%E5%9B%BE%E6%80%BB%E8%A7%88.html">插图总览</a></p>
+<p>完整正文 Notebook 按知识点、思考题和拓展阅读分为 Markdown 单元，保留正文图片、公式及学习入口，便于逐段阅读和批注。运行实验时，打开各节“学习入口”中的配套实验 Notebook。</p>
+<p><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%9B%BE%E7%89%87/%E5%8F%82%E8%80%83%E6%8F%92%E5%9B%BE%E6%B5%8F%E8%A7%88.html">图片素材库</a>收录 100 张参考插图，当前正文采用 5 项素材，其余保留备查；本章案例图、教学点集和课件示意分别按图注说明用途。<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%9B%BE%E7%89%87/%E5%8F%82%E8%80%83%E6%8F%92%E5%9B%BE%E7%B4%A2%E5%BC%95.html">来源索引</a>与<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%9B%BE%E7%89%87%E4%B8%8E%E6%95%B0%E6%8D%AE%E6%9D%A5%E6%BA%90.html">图片及数据来源</a>集中说明出处。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>小节</th>
+<th>学习重点</th>
+<th>配套入口</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section1">1.1 机器学习任务的定义</a></td>
+<td>规则与学习、任务卡、训练与推理</td>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/1.1_%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E4%BB%BB%E5%8A%A1%E7%9A%84%E5%AE%9A%E4%B9%89/README.html">2 互动＋1Notebook</a></td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section2">1.2 鸢尾花数据与学习任务类型</a></td>
+<td>真实数据前五行、字段角色、分类／回归／聚类</td>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/1.2_%E9%B8%A2%E5%B0%BE%E8%8A%B1%E6%95%B0%E6%8D%AE%E4%B8%8E%E5%AD%A6%E4%B9%A0%E4%BB%BB%E5%8A%A1%E7%B1%BB%E5%9E%8B/README.html">2 互动＋1Notebook</a></td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section3">1.3 KMeans 聚类的基本原理</a></td>
+<td>手推中心更新、四维聚类、事后对照花名</td>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/1.3_KMeans%E8%81%9A%E7%B1%BB%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%8E%9F%E7%90%86/README.html">3 互动＋1Notebook</a></td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section4">1.4 鸢尾花价格预测与线性回归</a></td>
+<td>数值预测、训练与推理、预测结果核对</td>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/1.4_%E9%B8%A2%E5%B0%BE%E8%8A%B1%E4%BB%B7%E6%A0%BC%E9%A2%84%E6%B5%8B%E4%B8%8E%E7%BA%BF%E6%80%A7%E5%9B%9E%E5%BD%92/README.html">2 互动＋1Notebook</a></td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section5">1.5 投篮命中预测的完整流程</a></td>
+<td>输入与标签、完整学习流程、预测结果核对</td>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/1.5_%E6%8A%95%E7%AF%AE%E5%91%BD%E4%B8%AD%E9%A2%84%E6%B5%8B%E7%9A%84%E5%AE%8C%E6%95%B4%E6%B5%81%E7%A8%8B/README.html">2 互动＋1Notebook</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="使用方法">使用方法</h2>
+<p>先读正文并预测实验现象，再操作互动或运行 Notebook，最后用图表说明发现与局限。HTML 的样式、脚本和必要数据已嵌入，可直接离线打开。Notebook 已经保留完整执行输出；修改实验时请重启内核，从第一格运行。保留整个第一章目录，数据与各节的相对位置不要改变。</p>
+<p>150 条测量、标签、价格、监督划分映射和课堂提交材料见<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/README.html">共享数据说明</a>。前面已观察过这些样本，本章的测试部分是流程演示，不称为独立的最终盲测。照片不是模型输入。</p>
+<h2 id="环境">环境</h2>
+<p>验证使用 Python 3.12 及 requirements.txt 中的依赖。推荐独立环境，第一次安装需联网，之后教学运行无需下载数据。</p>
+<pre><code class="language-powershell">python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m jupyterlab
+</code></pre>
+<p>把当前目录设在本章目录，选择 Python 3 内核。Notebook 图需要可用中文字体，如微软雅黑、黑体或 Noto Sans CJK SC。1.4、1.5 运行后会更新各自“结果”目录中的教学输出，原始共享数据不会被覆盖。</p>
+<h2 id="学习产出">学习产出</h2>
+<p>交付任务说明表、字段角色表、聚类记录、线性回归评价和投篮分类实验记录。完整要求见<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E7%AC%AC%E4%B8%80%E7%AB%A0.html#%E6%9C%AC%E7%AB%A0%E5%B0%8F%E7%BB%93">本章小结</a>。模型原理、评价方法和问题诊断将在后续章节逐步展开。本章每节设置 3 处“停一下，想一想”，帮助读者将概念与具体任务联系起来。</p>
+<p><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E7%AC%AC%E4%B8%80%E7%AB%A0.html#%E6%9C%AC%E7%AB%A0%E6%80%9D%E7%BB%B4%E5%AF%BC%E5%9B%BE">本章思维导图</a> · <a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E7%AC%AC%E4%B8%80%E7%AB%A0.html#%E7%9F%A5%E8%AF%86%E6%80%BB%E7%BB%93">知识总结卡片</a> · <a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%99%84%E5%BD%95_%E6%95%B0%E6%8D%AE%E9%9B%86%E8%AF%B4%E6%98%8E.html">数据集附录</a></p>
+<p>每份 Notebook 开头均列出输入、算法过程与输出。代码按步骤分成不超过 40 行的单元，函数列出参数类型与功能说明；读完说明、预测现象，再运行对应代码并解释图表。</p>
+</article></main></body></html>

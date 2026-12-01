@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>附录：第四章数据集说明</title><style>
+:root{color-scheme:light;--ink:#183044;--muted:#536879;--line:#dce5eb;--blue:#1667aa}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;color:var(--ink);background:#f5f8fb;font:16px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+nav{padding:14px max(24px,calc((100vw - 1080px)/2));border-bottom:1px solid var(--line);background:#fff;display:flex;gap:24px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--blue);font-size:14px}
+main{max-width:1080px;margin:32px auto;padding:36px 48px 56px;background:#fff;border:1px solid var(--line);border-radius:12px}
+h1,h2,h3,h4{line-height:1.45;color:#123c5b;scroll-margin-top:28px}h1{font-size:30px;margin-top:0;padding-bottom:18px;border-bottom:2px solid #deebf5}h2{font-size:23px;margin-top:38px}h3{font-size:19px;margin-top:28px}
+a{color:var(--blue);overflow-wrap:anywhere}a:hover{text-decoration:underline}p{margin:16px 0}
+img,svg,video{max-width:100%;height:auto}figure{margin:24px 0}figcaption{color:var(--muted);font-size:14px}
+.table-wrap{overflow:auto;margin:22px 0}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65}th,td{padding:10px 13px;border:1px solid var(--line);vertical-align:top;text-align:left}th{background:#edf4fa}tr:nth-child(even){background:#f8fafc}
+pre{overflow:auto;padding:18px 20px;background:#f2f5f8;border:1px solid var(--line);border-radius:8px;line-height:1.65;font-size:13px}code{font-family:Consolas,"SFMono-Regular",monospace;font-size:.9em}p code,li code,td code{background:#edf2f7;padding:2px 5px;border-radius:4px}
+blockquote{margin:24px 0;padding:10px 22px;border-left:4px solid #4a8dc2;background:#f3f8fc}blockquote p{margin:8px 0}hr{border:0;border-top:1px solid var(--line);margin:32px 0}.math{overflow:auto;padding:8px 0}
+@media(max-width:700px){body{font-size:15px}main{margin:0;padding:25px 20px;border:0;border-radius:0}nav{padding:12px 20px;gap:16px}h1{font-size:25px}h2{font-size:21px}th,td{min-width:110px;padding:8px 10px}}
+</style></head><body><nav aria-label="阅读导航"><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/">全书导航</a><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html">本章正文</a></nav><main><article><h1 id="附录第四章数据集说明">附录：第四章数据集说明</h1>
+<p>本章主体使用手写数字和低阳性比例筛查两个固定任务，比较对象、输入与标签保持明确。Notebook 只读取本章随附的开发数据 CSV；最终测试文件另存，未用于本章的模型选择、曲线、阈值比较或最终结果展示。</p>
+<h2 id="文件与数据职责">文件与数据职责</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>文件</th>
+<th style="text-align:right">数量</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E6%89%8B%E5%86%99%E6%95%B0%E5%AD%97_%E5%BC%80%E5%8F%91.csv">手写数字_开发.csv</a></td>
+<td style="text-align:right">1437</td>
+<td>训练 1077、验证 360，包含 64 个像素字段</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E7%AD%9B%E6%9F%A5%E8%AE%B0%E5%BD%95_%E5%BC%80%E5%8F%91.csv">筛查记录_开发.csv</a></td>
+<td style="text-align:right">2800</td>
+<td>训练 2240、验证 560，包含 28 个候选输入字段</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E4%BB%BB%E5%8A%A1%E9%85%8D%E7%BD%AE.json">任务配置.json</a></td>
+<td style="text-align:right">—</td>
+<td>输入字段、基础处理步骤和基线设置</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E6%95%B0%E6%8D%AE%E7%89%88%E6%9C%AC.json">数据版本.json</a></td>
+<td style="text-align:right">—</td>
+<td>数据文件摘要与准备环境</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E5%8E%9F%E5%A7%8B%E6%95%B0%E6%8D%AE/allhypo.names">原始字段说明</a></td>
+<td style="text-align:right">29 个原始输入字段</td>
+<td>核对筛查字段、原类别与缺失标记</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E5%8E%9F%E5%A7%8B%E6%95%B0%E6%8D%AE/allhypo.data">原始开发数据</a></td>
+<td style="text-align:right">2800</td>
+<td>原样保存，开发 CSV 由此整理</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E4%BF%9D%E7%95%99%E6%B5%8B%E8%AF%95/%E6%89%8B%E5%86%99%E6%95%B0%E5%AD%97_%E4%BF%9D%E7%95%99%E6%B5%8B%E8%AF%95.csv">数字保留测试</a></td>
+<td style="text-align:right">360</td>
+<td>本章不读取预测结果</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E4%BF%9D%E7%95%99%E6%B5%8B%E8%AF%95/allhypo.test">筛查原测试</a></td>
+<td style="text-align:right">972</td>
+<td>原文件封存，本章不参与选择</td>
+</tr>
+</tbody>
+</table></div>
+<p>两个开发 CSV 中的<code>role</code>为<code>train</code>或<code>validation</code>，<code>sample_id</code>为原记录顺序从 1 开始的稳定编号，<code>label</code>为预测目标。这些辅助列不作输入；读取后保持原 CSV 顺序，不能把一个任务的划分套到另一个任务。</p>
+<h2 id="手写数字">手写数字</h2>
+<p>采用 scikit-learn 内置的<a href="https://scikit-learn.org/stable/datasets/toy_dataset.html#optical-recognition-of-handwritten-digits-dataset">digits数据</a>，对应<a href="https://archive.ics.uci.edu/dataset/80/optical+recognition+of+handwritten+digits">UCI Optical Recognition of Handwritten Digits</a>的 8×8 表示。数据共 1797 条、10 类，输入是 64 个取值为 0～16 的数值，标签为数字 0～9；它不是 28×28 的 MNIST。</p>
+<p>数据原始贡献者为 E. Alpaydin 与 C. Kaynak；UCI 公开条目的许可为<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。本章不改变像素与标签，只转换为带编号、职责列的 CSV。<code>pixel_00</code>到<code>pixel_63</code>按先行后列顺序排入 8×8 网格，左上角为<code>pixel_00</code>，右下角为<code>pixel_63</code>。</p>
+<p>使用随机种子 20261011，按类别分层先保留 20% 的测试记录，再从剩余记录中划出 25% 作为验证，得到 1077／360／360。4.1 的基础模型为训练内标准化加逻辑回归，<code>C=1</code>、<code>max_iter=3000</code>、<code>random_state=20261011</code>，其他设置采用所列运行版本的默认值。</p>
+<p>模型训练与对照仅使用开发 CSV；图像错例按验证记录编号追溯。4.3 把图像转换为 8 个行均值和 8 个列均值，是同一幅图的另一种表示；4.5 的平移是明确的人工扰动，边界移出部分裁去、空位补 0，保留原图用于成对比较。这些扰动图不作为自然采集的新样本，也不用于证明真实部署性能。</p>
+<h2 id="低阳性比例筛查">低阳性比例筛查</h2>
+<p>原数据来自<a href="https://archive.ics.uci.edu/dataset/102/thyroid+disease">UCI Thyroid Disease</a>，固定使用<code>allhypo</code>子版本。仓库建议引用为 Quinlan, R. (1986), <em>Thyroid Disease</em>, DOI <a href="https://doi.org/10.24432/C5D010">10.24432/C5D010</a>，采用<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>；原<code>allhypo.names</code>记载提供者为 Garavan Institute 和 J. Ross Quinlan，并标注 1987 年。两个年份来自不同层次的原始说明，未擅自统一。</p>
+<p>本章教学名称为“低阳性比例筛查”，是罕见病筛查类问题的分类类比。实际材料涉及甲状腺功能减退记录，不能称为罕见病真实患者库；样本阳性比例也不能作为人群患病率。模型只是根据已给定的记录字段复现分类标签，不构成临床筛查方案或诊断建议。</p>
+<p>原<code>allhypo.data</code>前 29 项为字段，第 30 项含类别和尾部附记。本章取末项首个句点前的文字作为<code>original_label</code>，将<code>negative</code>映射为 0，将实际出现的<code>compensated hypothyroid</code>、<code>primary hypothyroid</code>和<code>secondary hypothyroid</code>合并为 1。类别附记不作为输入；原始文件不改写。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>原类别</th>
+<th style="text-align:right">开发记录数</th>
+<th style="text-align:right">本章标签</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>negative</td>
+<td style="text-align:right">2580</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>compensated hypothyroid</td>
+<td style="text-align:right">154</td>
+<td style="text-align:right">1</td>
+</tr>
+<tr>
+<td>primary hypothyroid</td>
+<td style="text-align:right">64</td>
+<td style="text-align:right">1</td>
+</tr>
+<tr>
+<td>secondary hypothyroid</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">1</td>
+</tr>
+</tbody>
+</table></div>
+<p>仅在这 2800 条记录内按标签分层，以 20261011 为种子划分 80% 训练、20% 验证，得到训练阴性 2064、阳性 176，验证阴性 516、阳性 44。验证集保持原比例，训练中的权重调整不改变验证记录与真实标签。</p>
+<h2 id="筛查字段与基础处理">筛查字段与基础处理</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>角色</th>
+<th>字段或处理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数值输入</td>
+<td><code>age</code>、<code>TSH</code>、<code>T3</code>、<code>TT4</code>、<code>T4U</code>、<code>FTI</code></td>
+</tr>
+<tr>
+<td>类别输入</td>
+<td><code>sex</code>、用药/询问/病史标志、各项是否测量标志、<code>referral_source</code>等，共 22 列，完整名称见任务配置</td>
+</tr>
+<tr>
+<td>排除字段</td>
+<td>全缺失的<code>TBG</code>、原类别文字、样本编号、职责与目标列</td>
+</tr>
+<tr>
+<td>缺失标记</td>
+<td>原<code>?</code>转为 CSV 空值，保持缺失性质</td>
+</tr>
+<tr>
+<td>数值处理</td>
+<td>训练部分中位数填补，并增加缺失指示，然后标准化</td>
+</tr>
+<tr>
+<td>类别处理</td>
+<td>用固定文字<code>missing</code>填补，再进行独热编码；未见类别按既定规则处理</td>
+</tr>
+<tr>
+<td>基础分类器</td>
+<td>逻辑回归，<code>C=1</code>、<code>max_iter=3000</code>、种子 20261011、无类别加权，阈值 0.5</td>
+</tr>
+</tbody>
+</table></div>
+<p>特征名中的空格统一改成下划线，未改动原字段取值。<code>TBG</code>按已确认的输入规范排除，原始文件仍保留该列；本章不靠查看测试指标决定是否删除字段。填补、词表、缩放与模型组合在同一 Pipeline 内，只在当前训练部分拟合；学习曲线每个子集重新拟合。</p>
+<p>训练记录存在<code>age=455</code>的可疑值，材料不足以确定正确年龄，因此不擅自把它改成 45 或 55。开发记录中去掉辅助编号与职责后有 47 条额外完全重复记录，不能据此确认患者身份或把相同记录直接解释成独立患者；相关核查是数据质量实验的一部分。</p>
+<p>本数据没有能够可靠用于患者、日期或机构分组的身份元数据。本章固定分层留出用于课堂诊断，不声称验证了跨患者、跨时间或跨机构的应用泛化。类别权重、阈值和假设比例的比较只解释分类错误之间的取舍，不提供医学阈值。</p>
+<h2 id="复现与结果解释">复现与结果解释</h2>
+<p>基线数字验证准确率为 96.94%，360 条中 11 条错误；筛查验证混淆矩阵按真实类别为行、预测类别为列且顺序为 0、1，计数为<code>[[513, 3], [19, 25]]</code>。同一结果可以同时表现为 96.07% 的准确率与 56.82% 的阳性召回率，正文据此展开少数类诊断。</p>
+<p>后续小节比较的设置、实际预测和统计分别保存在各节“结果”目录；显示时四舍五入，计算使用原预测与未舍入概率。学习曲线的多次子集范围描述本次抽样变化，不是未来表现的置信区间；同一验证集反复参与选择后，最好分数也不能充当完全独立的最终性能估计。</p>
+<p>运行依赖见<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E5%9B%9B%E7%AB%A0/requirements.txt">requirements.txt</a>，固定数据和设置见任务配置与数据版本。课堂必做流程在随附 Notebook 中从头顺序运行；4.2 另提供二维合成数据上的 MLP 架构互动和可选复算源码，采用 NumPy 与 SciPy，不要求新增深度学习框架。</p>
+<h2 id="权重衰减实验">权重衰减实验</h2>
+<p>4.4 节保持数字的 1077/360 划分和 64 像素，训练内 StandardScaler，零初始化的线性多类分类器，平均交叉熵，普通 SGD（学习率 0.1、无动量、全批量 2000 步）。只对分类系数设置 weight_decay，截距设置为 0。候选强度为 0、0.0001、0.001、0.01、0.1、1；验证错误分别为 16、16、16、13、27、42。</p>
+<p>该实验与 4.1 节 scikit-learn 基线的求解过程不同；不能把它们的分数差全部解释成权重衰减的影响。0.01 在当前候选中验证准确率最高，但无衰减的验证交叉熵更低。选择指标、有限训练预算与候选范围均须保留。筛查的类别权重与阈值实验继续使用原基线分类流程。</p>
+<h2 id="消息分诊计算案例">消息分诊计算案例</h2>
+<p>给定训练计数矩阵为 [[200,30,20],[30,270,50],[10,30,360]]，行是真实 U/S/N，列是预测 U/S/N；部署比例为 0.05/0.15/0.80，假设各真实类别被分到各列的比例不变。正文按 14000 条消息计算期望计数，真实 U 预测 U 为 560，S/N 误报为 U 为 180/280，因此紧急类精确率为 560/1020≈54.90%。这是给定题设的算术演示，不是新采集样本或部署实测。</p>
+<h2 id="归一化对照与二维合成数据">归一化对照与二维合成数据</h2>
+<p>4.3 的归一化对照固定数字训练/验证划分、64 像素、逻辑回归 C=1 与最大 3000 次迭代，仅改变缩放：不缩放、Min-Max、标准化的验证错误数分别为 20、12、11，实际优化迭代为 156、71、33。两种缩放均只拟合 1077 条训练记录；结果是固定模型配置的对照，不代表跨任务的方法排名。</p>
+<p>4.3 互动的长度/质量样本为人工构造，用于查看尺度对距离和近邻的影响，不属于数字或筛查任务。用户可编辑训练记录、查询点和极端值；拟合参数的来源始终可见。</p>
+<p>4.2 MLP 互动采用独立的双月形合成二分类数据，共 420 条二维样本，固定随机种子 20261018 与噪声 0.23，分层划分 240 条训练、180 条验证，训练内标准化。40 种架构与 0、0.0001、0.0005、0.005、0.05 五档 weight_decay 组成 200 个配置，页面内嵌全部点、各配置预测所需参数和 600 次初始化的训练摘要。</p>
+<p>每个配置的三个初始化只按该架构、该强度内的训练目标选择；验证集用于展示比较，不参与选择初始化，也没有另行报告独立测试表现。默认 A、B 保持同一架构，只改变正则化强度，固定数据、缩放、初始化候选及选择规则；获选的初始化可以不同。误差率、纯交叉熵与包含惩罚的总目标分别显示，不能跨强度直接用总目标排名。数据和优化可由随附复算源码重建，详细条件见图片与数据来源说明。</p>
+</article></main></body></html>

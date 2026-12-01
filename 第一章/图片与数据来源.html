@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>图片与数据来源</title><style>
+:root{color-scheme:light;--ink:#183044;--muted:#536879;--line:#dce5eb;--blue:#1667aa}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;color:var(--ink);background:#f5f8fb;font:16px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+nav{padding:14px max(24px,calc((100vw - 1080px)/2));border-bottom:1px solid var(--line);background:#fff;display:flex;gap:24px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--blue);font-size:14px}
+main{max-width:1080px;margin:32px auto;padding:36px 48px 56px;background:#fff;border:1px solid var(--line);border-radius:12px}
+h1,h2,h3,h4{line-height:1.45;color:#123c5b;scroll-margin-top:28px}h1{font-size:30px;margin-top:0;padding-bottom:18px;border-bottom:2px solid #deebf5}h2{font-size:23px;margin-top:38px}h3{font-size:19px;margin-top:28px}
+a{color:var(--blue);overflow-wrap:anywhere}a:hover{text-decoration:underline}p{margin:16px 0}
+img,svg,video{max-width:100%;height:auto}figure{margin:24px 0}figcaption{color:var(--muted);font-size:14px}
+.table-wrap{overflow:auto;margin:22px 0}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65}th,td{padding:10px 13px;border:1px solid var(--line);vertical-align:top;text-align:left}th{background:#edf4fa}tr:nth-child(even){background:#f8fafc}
+pre{overflow:auto;padding:18px 20px;background:#f2f5f8;border:1px solid var(--line);border-radius:8px;line-height:1.65;font-size:13px}code{font-family:Consolas,"SFMono-Regular",monospace;font-size:.9em}p code,li code,td code{background:#edf2f7;padding:2px 5px;border-radius:4px}
+blockquote{margin:24px 0;padding:10px 22px;border-left:4px solid #4a8dc2;background:#f3f8fc}blockquote p{margin:8px 0}hr{border:0;border-top:1px solid var(--line);margin:32px 0}.math{overflow:auto;padding:8px 0}
+@media(max-width:700px){body{font-size:15px}main{margin:0;padding:25px 20px;border:0;border-radius:0}nav{padding:12px 20px;gap:16px}h1{font-size:25px}h2{font-size:21px}th,td{min-width:110px;padding:8px 10px}}
+</style><script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']],processEscapes:true},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"></script></head><body><nav aria-label="阅读导航"><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/">全书导航</a><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html">本章正文</a></nav><main><article><h1 id="图片与数据来源">图片与数据来源</h1>
+<p><strong>备用学习任务示意图</strong></p>
+<p>备用文件 <code>1.1_机器学习任务的定义/图片/06_学习任务类型.png</code> 出自 James Jiang《鸢尾花书：从加减乘除到机器学习》Book 7《机器学习》，第 1 章《机器学习》，图 4，PDF 第 4 页。图像按 600 dpi 提取，保留四个面板及其内部标注。<a href="https://github.com/Visualize-ML">作者资料页面</a>。图版权归清华大学出版社；来源 PDF 标注“请勿商用，引用请注明出处”。</p>
+<p><strong>真实照片</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>使用位置</th>
+<th>摄影作者与原始页面</th>
+<th>许可与图像处理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>图 1-1-1，鸢尾花园</td>
+<td>Daderot；<a href="https://commons.wikimedia.org/wiki/File:Iris_bed_-_Meiji_Shrine_-_Tokyo,_Japan_-_DSC05501.jpg">Iris bed — Meiji Shrine — Tokyo, Japan</a></td>
+<td><a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>；等比显示</td>
+</tr>
+<tr>
+<td>图 1-2-1 及备用单图，Iris versicolor</td>
+<td>Danielle Langlois；<a href="https://commons.wikimedia.org/wiki/File:Iris_versicolor_3.jpg">Iris versicolor 3</a></td>
+<td><a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>；单图等比显示，拼图作面板裁切与排布</td>
+</tr>
+<tr>
+<td>图 1-1-7，苗圃盆栽</td>
+<td>liz west；<a href="https://commons.wikimedia.org/wiki/File:Plant_nursery,_pot_rows.jpg">Plant nursery, pot rows</a></td>
+<td><a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>；等比显示</td>
+</tr>
+<tr>
+<td>图 1-2-1，Iris setosa</td>
+<td>U.S. Fish and Wildlife Service；<a href="https://commons.wikimedia.org/wiki/File:Wild_iris_flower_iris_setosa.jpg">Wild iris flower iris setosa</a></td>
+<td>美国联邦职务作品，公有领域；拼图作面板裁切与排布</td>
+</tr>
+<tr>
+<td>图 1-2-1，Iris virginica</td>
+<td>Robert H. Mohlenbrock / USDA-NRCS PLANTS Database；<a href="https://commons.wikimedia.org/wiki/File:Iris_virginica_-_NRCS.jpg">Iris virginica — NRCS</a></td>
+<td>美国联邦职务作品，公有领域；拼图作面板裁切与排布</td>
+</tr>
+</tbody>
+</table></div>
+<p>照片保留自然色彩，不与测量表中的某条记录作一一对应。图 1-2-1 为三张照片的组合排版，按<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>提供；该许可不自动覆盖其他图片或章节文字。</p>
+<p><strong>鸢尾花测量与模拟价格</strong></p>
+<p>Iris 数据集：Fisher, R. (1936). <em>Iris</em> [Dataset]. UCI Machine Learning Repository，<a href="https://doi.org/10.24432/C56C76">DOI: 10.24432/C56C76</a>；<a href="https://archive.ics.uci.edu/dataset/53/iris">UCI 数据页</a>标注<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。本章实际使用 scikit-learn 1.9.1 提供的四项测量和类别，150 条记录、每类 50 条。<a href="https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html">数据加载说明</a></p>
+<p><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E5%8E%9F%E5%A7%8B%E6%95%B0%E6%8D%AE/iris_sklearn_original.csv">原始 CSV</a>保存下载内容；<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/iris_with_price.csv">完整教学表</a>包含样本编号、四项测量、品类和模拟价格；整理顺序及文件摘要见<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/data_version.json">数据版本记录</a>。价格由固定教学规则生成，不是原始 Iris 字段，也不是实际成交记录；生成参数与种子见<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E4%BB%B7%E6%A0%BC%E7%94%9F%E6%88%90%E8%AF%B4%E6%98%8E.json">价格生成说明</a>。</p>
+<p><strong>课件图像及改编说明</strong></p>
+<p>课件：《第三讲 机器学习概述》，文件名 <code>3.人工智能导论-机器学习概述-20250214 - 副本.pptx</code>，版本标记 2025 年 2 月 14 日；文件属性作者为 Hongyu Yang。以下序号均为幻灯片物理页序号，课件属性作者不等于内部每张照片的摄影作者。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>本章位置</th>
+<th>幻灯片</th>
+<th>使用与改编方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>图 1-1-4，猫狗识别的学习过程</td>
+<td>P5</td>
+<td>保留原猫狗照片和卡通图，重画训练、模型与新输入的布局；原分类示例含义不变，不声称是本章实测预测</td>
+</tr>
+<tr>
+<td>图 1-1-5，训练过程与测试过程</td>
+<td>P12</td>
+<td>按原“两阶段”思想重新绘制矢量图；标明训练参数传递、固定模型推理及标签只用于测试后评价，不复用原图右侧性能散点</td>
+</tr>
+<tr>
+<td>备用图，监督分类与无标签分组</td>
+<td>P21</td>
+<td>保留原动物照片，重排两栏；把无标签输出明确标为簇编号，猫狗分组为教学示意，并未实际训练图片聚类模型</td>
+</tr>
+<tr>
+<td>图 1-3-12，遥感图像分组</td>
+<td>P54</td>
+<td>保留原图及 K=3、4、6 四个图像区域，重排为四列；移除将簇颜色直接命名为地物类别的图例，以像素分组解释，不声称本次重新运行了聚类</td>
+</tr>
+</tbody>
+</table></div>
+<p>课件未完整标注上述照片、卡通和遥感底图的作者及开放许可，相关权利归原权利人。改编说明不构成对原素材的重新授权。</p>
+<p><strong>数据图与算法示意图</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>图示范围</th>
+<th>数据或计算依据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>图 1-1-2、图 1-1-9，图 1-2-2、图 1-2-7</td>
+<td>随书 150 条鸢尾花测量与价格扩展表；表格为 CSV 前五行，价格的生成方式见数据集附录</td>
+</tr>
+<tr>
+<td>图 1-2-6，图 1-3-7、图 1-3-8、图 1-3-9、图 1-3-10</td>
+<td>同 150 条记录的四项标准化测量，固定 KMeans 参数；中心逆变换后投影到原始厘米坐标</td>
+</tr>
+<tr>
+<td>图 1-3-2、图 1-3-3、图 1-3-4</td>
+<td>21 个固定教学点、三个簇；逐轮坐标、成员和距离平方和见 1.3 Notebook</td>
+</tr>
+<tr>
+<td>图 1-3-5</td>
+<td>本书新绘可编辑坐标图。固定教学点 A(1,1)、C(2,1)、F(3,1)，候选中心纵坐标固定 1；横坐标 1、2、3 时距离平方和分别为 5、2、5，均值位置为最小点</td>
+</tr>
+<tr>
+<td>算法 1-1 及图 1-3-1</td>
+<td>KMeans 基本迭代的本书形式化表述，配中文逐行注释与符号释义；明确等距、空簇与停止约定；可编辑 LaTeX 片段随节保存</td>
+</tr>
+<tr>
+<td>图 1-4-1、图 1-4-2、图 1-4-3、图 1-4-4、图 1-4-5</td>
+<td>固定 90／30／30 划分；仅训练一元线性回归，验证 MAE 约 1.528314；测试输入用于生成预测</td>
+</tr>
+<tr>
+<td>图 1-5-2、图 1-5-3、图 1-5-4、图 1-5-5、图 1-5-6、图 1-5-7、图 1-5-8</td>
+<td>25,000 条投篮记录重新划分为 15,000／5,000／5,000；固定四特征决策树；测试混淆矩阵为[[2331,432],[1577,660]]</td>
+</tr>
+<tr>
+<td>本章思维导图</td>
+<td>依据五节正文结构绘制，简要展示任务、数据、KMeans 分组、数值预测及完整学习流程</td>
+</tr>
+<tr>
+<td>其余任务卡与流程图</td>
+<td>依据本章任务定义绘制，示意图中的约定不代替实际数据证据</td>
+</tr>
+</tbody>
+</table></div>
+<p>投篮数据文件来自《球星投篮命中率预测任务》本地参考材料。课堂划分、模型、输出文件与原题限制的区别，以及记录数和坐标说明，集中记录于<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%99%84%E5%BD%95_%E6%95%B0%E6%8D%AE%E9%9B%86%E8%AF%B4%E6%98%8E.html">数据集附录</a>；59.82% 为本章固定课堂测试的准确率。</p>
+<p>算法接口使用 scikit-learn 的<a href="https://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html">KMeans</a>、<a href="https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html">StandardScaler</a>、<a href="https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html">LinearRegression</a>和<a href="https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeClassifier.html">DecisionTreeClassifier</a>。全部实验输入、参数和执行输出见各节 Notebook；完整运行方法见<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/README.html">学习导航</a>。</p>
+<p>数学公式在阅读预览中采用 KaTeX 离线排版（MIT 许可），算法矢量公式采用 MathJax 生成。KaTeX 样式、字体与许可保存在随章资源目录，不需要联网渲染。</p>
+<h2 id="参考插图素材库">参考插图素材库</h2>
+<p>100 张候选图摘取自细化目录列出的资料；当前正文采用 5 项素材，其中 4 项按全书样式重绘、1 项直接采用；参考原图保留在素材库。PDF 按物理页序号，PPT 按原幻灯片序号登记，均从 1 开始。跨页合图保留各部分所在页。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>图源</th>
+<th>原始文件</th>
+<th style="text-align:right">素材数量</th>
+<th style="text-align:right">正文采用数量（含重绘）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C1S01</td>
+<td><code>D:\AI资料\其他资料\鸢尾花书\Book7_Visualizations-for-Machine-Learning-main\Book7_Ch01_机器学习__机器学习__鸢尾花书__从加减乘除到机器学习.pdf</code></td>
+<td style="text-align:right">7</td>
+<td style="text-align:right">1</td>
+</tr>
+<tr>
+<td>C1S02</td>
+<td><code>D:\AI资料\其他资料\北航人工智能导论-课件2025年2月\3.人工智能导论-机器学习概述-20250214 - 副本.pptx</code></td>
+<td style="text-align:right">15</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>C1S03</td>
+<td><code>D:\AI资料\机器学习原理与可信实验图书文稿\参考资料\AI基础课\机器学习基础.pdf</code></td>
+<td style="text-align:right">13</td>
+<td style="text-align:right">1</td>
+</tr>
+<tr>
+<td>C1S04</td>
+<td><code>D:\AI资料\其他资料\鸢尾花书\Book7_Visualizations-for-Machine-Learning-main\Book7_Ch20_k均值聚类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf</code></td>
+<td style="text-align:right">13</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>C1S05</td>
+<td><code>D:\AI资料\机器学习原理与可信实验图书文稿\参考资料\AI基础课\无监督学习.pdf</code></td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>C1S06</td>
+<td><code>D:\AI资料\机器学习原理与可信实验图书文稿\参考资料\姚期智《人工智能》第3-6章Markdown\人工智能（姚期智）（清华大学出版社 2022）.pdf</code></td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">1</td>
+</tr>
+<tr>
+<td>C1S07</td>
+<td><code>D:\AI资料\机器学习原理与可信实验图书文稿\参考资料\动手学机器学习（上海交大）\博宇AI机器学习讲义（第1-8章）\01_初探机器学习.pdf</code></td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>C1S08</td>
+<td><code>D:\AI资料\202408清华AI营资料\07_30_class\监督学习，贝叶斯分类器与感知机.pdf</code></td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>C1S09</td>
+<td><code>D:\AI资料\NOAI2026备考课程\人工智能课程讲义汇总.pdf</code></td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">1</td>
+</tr>
+<tr>
+<td>C1S10</td>
+<td><code>D:\AI资料\机器学习原理与可信实验图书文稿\参考资料\中学机器学习十五讲\（链接不动）中学机器学习十五讲\[2]课件汇总.pdf</code></td>
+<td style="text-align:right">18</td>
+<td style="text-align:right">1</td>
+</tr>
+</tbody>
+</table></div>
+<p>各图的页码、裁切位置与权利状态逐条见<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%9B%BE%E7%89%87/%E5%8F%82%E8%80%83%E6%8F%92%E5%9B%BE%E7%B4%A2%E5%BC%95.html">参考插图索引</a>和<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%9B%BE%E7%89%87/%E5%8F%82%E8%80%83%E6%8F%92%E5%9B%BE%E6%B8%85%E5%8D%95.json">结构化清单</a>。参考图的版权归原作者或权利人，摘图清单不构成重新授权；《鸢尾花书》原 PDF 注明清华大学出版社版权及“请勿商用，引用请注明出处”，其余课件的再分发许可按各原资料记录。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>正文图号</th>
+<th>素材</th>
+<th>图源与页/张</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>图 1-2-5</td>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/1.2_%E9%B8%A2%E5%B0%BE%E8%8A%B1%E6%95%B0%E6%8D%AE%E4%B8%8E%E5%AD%A6%E4%B9%A0%E4%BB%BB%E5%8A%A1%E7%B1%BB%E5%9E%8B/%E5%9B%BE%E7%89%87/%E5%9B%BE1-2-5_%E6%9C%89%E6%A0%87%E7%AD%BE%E8%8A%B1%E5%8D%89%E4%B8%8E%E5%BE%85%E5%88%A4%E6%96%AD%E7%9A%84%E6%96%B0%E4%BD%8D%E7%BD%AE.svg">正文重绘图</a> · <a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%9B%BE%E7%89%87/C1REF004_%E6%9C%89%E6%A0%87%E7%AD%BE%E8%8A%B1%E5%8D%89%E4%B8%8E%E5%BE%85%E5%88%A4%E6%96%AD%E7%9A%84%E6%96%B0%E4%BD%8D%E7%BD%AE.png">C1REF004 参考原图</a></td>
+<td>C1S01；10；重绘采用</td>
+</tr>
+<tr>
+<td>图 1-1-10</td>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/1.1_%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E4%BB%BB%E5%8A%A1%E7%9A%84%E5%AE%9A%E4%B9%89/%E5%9B%BE%E7%89%87/%E5%9B%BE1-1-10_%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%96%B0%E6%A0%B7%E6%9C%AC%E7%9A%84%E5%88%86%E5%B8%83%E5%B7%AE%E5%BC%82.svg">正文重绘图</a> · <a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%9B%BE%E7%89%87/C1REF035_%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%96%B0%E6%A0%B7%E6%9C%AC%E7%9A%84%E5%88%86%E5%B8%83%E5%B7%AE%E5%BC%82.png">C1REF035 参考原图</a></td>
+<td>C1S03；57；重绘采用</td>
+</tr>
+<tr>
+<td>图 1-2-4</td>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%9B%BE%E7%89%87/C1REF097_%E5%9B%BE%E5%83%8F%E7%89%B9%E5%BE%81%E4%B8%8E%E7%8C%AB%E7%8B%97%E7%B1%BB%E5%88%AB%E8%BE%93%E5%87%BA.png">C1REF097 图像特征与猫狗类别输出</a></td>
+<td>C1S10；321</td>
+</tr>
+<tr>
+<td>图 1-3-11</td>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/1.3_KMeans%E8%81%9A%E7%B1%BB%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%8E%9F%E7%90%86/%E5%9B%BE%E7%89%87/%E5%9B%BE1-3-10_%E5%86%85%E5%A4%96%E5%9C%86%E7%8E%AF%E7%9A%84%E5%BD%A2%E7%8A%B6%E5%88%86%E7%BB%84.svg">正文重绘图</a> · <a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%9B%BE%E7%89%87/C1REF070_%E5%86%85%E5%A4%96%E5%9C%86%E7%8E%AF%E5%BD%A2%E6%88%90%E7%9A%84%E4%B8%A4%E4%B8%AA%E7%B0%87.png">C1REF070 参考原图</a></td>
+<td>C1S06；76；重绘采用</td>
+</tr>
+<tr>
+<td>图 1-5-1</td>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/1.5_%E6%8A%95%E7%AF%AE%E5%91%BD%E4%B8%AD%E9%A2%84%E6%B5%8B%E7%9A%84%E5%AE%8C%E6%95%B4%E6%B5%81%E7%A8%8B/%E5%9B%BE%E7%89%87/%E5%9B%BE1-5-1_%E4%BA%8C%E5%88%86%E7%B1%BB%E4%B8%8E%E5%A4%9A%E5%88%86%E7%B1%BB%E7%9A%84%E8%BE%93%E5%87%BA%E5%8C%BA%E5%88%AB.svg">正文重绘图</a> · <a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%9B%BE%E7%89%87/C1REF090_%E4%BA%8C%E5%88%86%E7%B1%BB%E4%B8%8E%E5%A4%9A%E5%88%86%E7%B1%BB%E7%9A%84%E8%BE%93%E5%87%BA%E5%8C%BA%E5%88%AB.png">C1REF090 参考原图</a></td>
+<td>C1S09；65；重绘采用</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>参考构图的数据与改编依据</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>正文图号</th>
+<th>数据与改编方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>图 1-2-5</td>
+<td>保留原图的已知类别、单个待判断输入和规则网格三种视图；已有记录使用随书 iris_with_price.csv 的 150 条真实萼片测量，每类 50 条。中间紫叉为人为设定的(6.3,4.05)厘米，右侧 49 个规则网格位置为待判断输入，均不声称是真实采样或已训练模型的输出。</td>
+</tr>
+<tr>
+<td>图 1-1-10</td>
+<td>依据原图的训练／新样本对照含义重新构造两组各 40 个教学点；固定边界为两特征之和等于 8。训练组误判 0 点，新样本组误判 5 点。示意点不表示花卉或投篮观测，不用于估计总体误差。</td>
+</tr>
+<tr>
+<td>图 1-3-11</td>
+<td>依据原图的非凸圆环分组含义，以种子 42 构造内环 120 点、外环 220 点。两幅图点位完全相同；新增均值中心由这些点计算，内环约(-0.05248,-0.03275)，外环约(0.19859,-0.08089)，中心间距约 0.25564 示意单位。未运行或声称展示 KMeans 输出。</td>
+</tr>
+<tr>
+<td>图 1-5-1</td>
+<td>保留二分类与多分类的并列结构，重新构造教学点，每个面板每类 18 点，共 90 点；种子 151014。二分类边界为两特征之和等于 10；多分类分区使用第一特征等于 5 与左半平面第二特征等于 5。边界为示意规则，未拟合投篮模型。</td>
+</tr>
+</tbody>
+</table></div>
+<p>重绘图提供可编辑 SVG 及同名 PNG。参考原图的来源和权利记录继续保留；重绘说明不改变原资料的权利状态。</p>
+<h2 id="14-互动页的数据与计算">1.4 互动页的数据与计算</h2>
+<ul>
+<li><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/1.4_%E9%B8%A2%E5%B0%BE%E8%8A%B1%E4%BB%B7%E6%A0%BC%E9%A2%84%E6%B5%8B%E4%B8%8E%E7%BA%BF%E6%80%A7%E5%9B%9E%E5%BD%92/%E4%BA%92%E5%8A%A8/01_%E6%A2%AF%E5%BA%A6%E4%B8%8B%E9%99%8D%E9%80%90%E6%AD%A5%E6%BC%94%E7%A4%BA.html">梯度下降逐步演示</a>：嵌入随书价格任务固定划分中的 90 条训练记录，只取花瓣长度和教学构造价格。页面实时计算原始坐标模型 ŷ = ax + b 的 MSE 及两个梯度，再使用同一组旧参数同步更新；验证和测试记录不参与更新。充分迭代可接近既有最小二乘参数，演示不代表 scikit-learn 的内部求解步骤。</li>
+<li><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/1.4_%E9%B8%A2%E5%B0%BE%E8%8A%B1%E4%BB%B7%E6%A0%BC%E9%A2%84%E6%B5%8B%E4%B8%8E%E7%BA%BF%E6%80%A7%E5%9B%9E%E5%BD%92/%E4%BA%92%E5%8A%A8/02_MSE%E4%B8%8E%E8%AF%AF%E5%B7%AE%E6%AD%A3%E6%96%B9%E5%BD%A2.html">MSE 与误差正方形</a>：采用第二章图 2-1-5、图 2-1-6 的四个教学点 (1,2)、(5,5)、(9,4)、(13,7)，重新绘制可操作的 SVG。均值基线 a = 0、b = 4.5 时平方误差之和为 13、MSE 为 3.25；线性拟合 a = 0.35、b = 2.05 时分别为 3.20、0.80。正方形横向延展仅用于编码平方误差面积，不表示输入值或样本发生变化。</li>
+</ul>
+<h2 id="15-互动-02-的新样本预测">1.5 互动 02 的新样本预测</h2>
+<p><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/1.5_%E6%8A%95%E7%AF%AE%E5%91%BD%E4%B8%AD%E9%A2%84%E6%B5%8B%E7%9A%84%E5%AE%8C%E6%95%B4%E6%B5%81%E7%A8%8B/%E4%BA%92%E5%8A%A8/02_%E9%A2%84%E6%B5%8B%E4%B8%8E%E8%AF%84%E4%BB%B7%E8%A7%82%E5%AF%9F.html">预测与评价观察</a>的新样本模块使用随书导出的 51 节点决策树，参数、特征顺序、分支阈值和 0.5 分类阈值均沿用既有模型。各节点的命中数、未命中数来自对固定 15,000 条训练记录的路径统计，已与导出的节点样本数和概率核对；叶节点命中概率等于命中训练记录数除以该叶节点总训练记录数。</p>
+<p>浏览器按既有模型约定将四项输入转换为 float32，再逐节点作“≤ 阈值”的判断；当转换影响显示时，页面同时说明输入值与实际用于比较的值。新输入只参与一次推理，不加入模型训练，也不加入下方 5,000 条测试记录的混淆矩阵或准确率统计。</p>
+<p>互动 02 的篮球场为本书新绘的内嵌 SVG 示意。横、纵位置以原表取值范围等比例映射，未推定物理单位或标准球场尺寸；示意篮筐置于坐标原点，连接虚线不用于反推投篮距离。计时牌只展示 <code>minutes_remaining</code> 输入，不补造秒数。球场、计时牌和计算反馈均使用同一次输入状态；保持原有树结构、阈值、叶节点训练计数与测试评价数据。</p>
+<h2 id="补充示意图的使用范围">补充示意图的使用范围</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>正文图号</th>
+<th>依据与使用范围</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>图 1-1-4</td>
+<td>猫狗学习过程改绘自课件 P5，图片类别用于说明训练与推理，不是本章训练结果</td>
+</tr>
+<tr>
+<td>图 1-1-10</td>
+<td>两组各 40 个教学点，使用同一条边界；右侧 5 个误判，不能仅据此判断分布改变</td>
+</tr>
+<tr>
+<td>图 1-2-4</td>
+<td>C1REF097 原图，用像素数值和猫狗标签说明输入、输出关系</td>
+</tr>
+<tr>
+<td>图 1-3-11</td>
+<td>内外圆环的形状分组，点与均值中心是教学构造；不表示 KMeans 的运行结果</td>
+</tr>
+<tr>
+<td>图 1-3-12</td>
+<td>课件 P54 的遥感像素分组图，保留原图内容；不声称本次重新运行聚类</td>
+</tr>
+<tr>
+<td>图 1-5-1</td>
+<td>二分类与多分类的人工点集及示意边界，说明候选类别数量；不作为本章模型成绩</td>
+</tr>
+</tbody>
+</table></div>
+<p>正文手算的 21 点是本章明确列出的计算练习，不是另一个实测数据集；其图表使用正文坐标。</p>
+<h2 id="收敛最优性与教学构造">收敛、最优性与教学构造</h2>
+<p>KMeans 的最近中心分配、均值更新、初始化与停止条件参考 <a href="https://scikit-learn.org/stable/modules/clustering.html#k-means">scikit-learn 的 K-means 说明</a>。目标值单调不增且有下界，说明目标值收敛；正文另行给出精确运算、非空簇与固定等距规则等条件，区分目标值收敛、分配稳定和全局最优。按特征标准化与逐样本单位范数化的区别参考 <a href="https://scikit-learn.org/stable/modules/preprocessing.html#normalization">scikit-learn 预处理说明</a>。</p>
+<p>KMeans++ 的初始化依据为 Arthur 与 Vassilvitskii 的 <a href="https://theory.stanford.edu/~sergei/papers/kMeansPP-soda.pdf">K-means++: The Advantages of Careful Seeding</a>（SODA，2007）。较分散的初始中心有助于改善结果，不构成每次获得全局最优的保证。</p>
+<p>图 1-3-6 是本书自行构造的四点坐标图，样本为 (0,0)、(4,0)、(0,2)、(4,2)，指定 K=2。上下分组的距离平方和为 16，左右分组为 4；两种结果都无等距样本，成员分配与均值中心均稳定。精确枚举全部 7 种无标号、非空的二分组，目标值分别为 4、40/3（四种）、16、20，确认 4 为全局最小值。图提供 SVG 与 PNG，不属于鸢尾花实测记录，也没有替换原有实验成绩。</p>
+<h2 id="拓展阅读史料与配图">拓展阅读：史料与配图</h2>
+<p>以下资料按正文板块对应列出，网络核验日期为 2026 年 10 月 23 日。历史介绍为原创概述；人物图片按各文件页所列许可使用。</p>
+<h3 id="11-塞缪尔的棋盘程序怎样从经验中进步">1.1 塞缪尔的棋盘：程序怎样从经验中进步</h3>
+<!-- history-image-1-1 -->
+<ul>
+<li><p>配图：<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%9B%BE%E7%89%87/%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/IBM704_NACA_1957.jpg">拓展图 1-1</a>；1957 年，NACA 兰利研究机构的工作人员操作 IBM 704 计算机。这是塞缪尔开展棋类学习研究时期的计算设备实景。</p>
+</li>
+<li><p>图像作者／收藏机构：NACA Langley／NASA 图片档案；具体摄影者未署名。年代：1957-03-21。</p>
+</li>
+<li><p>许可：Public domain（PD-USGov-NASA；美国联邦政府作品）。来源：<a href="https://commons.wikimedia.org/wiki/File:IBM_Electronic_Data_Processing_Machine_-_GPN-2000-001881.jpg">原始资料页</a>。</p>
+</li>
+<li><p>原始文件：<a href="https://upload.wikimedia.org/wikipedia/commons/2/20/IBM_Electronic_Data_Processing_Machine_-_GPN-2000-001881.jpg">下载来源</a>。</p>
+</li>
+<li><p>说明：3000×2377 像素。NASA 档案编号 GPN-2000-001881、L-1957-00989。此图确为 1957 年照片，内容是 NACA 航空研究计算现场，并非塞缪尔本人、并非 IBM 对弈实验现场；图注按同时代计算设备表述。真正 Samuel 对弈照片已查到 IBM 官网与 Google Arts &amp; Culture／IBM Watson Media 档案，但未发现开放重用许可，因此未采用。图像已 view_image 确认。未在当前全书图片登记中发现同一题材或文件。</p>
+</li>
+<li><p><a href="https://gwern.net/doc/reinforcement-learning/model-free/1959-samuel.pdf">Samuel（1959），Some Studies in Machine Learning Using the Game of Checkers</a>：原论文：有限搜索、记忆学习、泛化学习与评价函数。</p>
+</li>
+<li><p><a href="https://www.ibm.com/history/early-games">IBM，The games that helped AI evolve</a>：机构史料：塞缪尔的棋类研究背景及后续发展。</p>
+</li>
+<li><p><a href="https://doi.org/10.1007/BF00115009">Sutton（1988），Learning to Predict by the Methods of Temporal Differences</a>：时间差分学习与早期棋类学习工作的联系。</p>
+</li>
+</ul>
+<h3 id="12-一张花卉表如何成为机器学习的经典案例">1.2 一张花卉表如何成为机器学习的经典案例</h3>
+<!-- history-image-1-2 -->
+<ul>
+<li><p>配图：<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%9B%BE%E7%89%87/%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E8%B4%B9%E5%B8%8C%E5%B0%94_1953%E5%B9%B4.jpg">拓展图 1-2</a>；罗纳德·费希尔，1953 年。此前，他在 1936 年以鸢尾花测量资料研究如何综合多个特征区分类别。</p>
+</li>
+<li><p>图像作者／收藏机构：摄影者不详；原件藏于阿德莱德大学 Barr Smith Library, Rare Books &amp; Special Collections。年代：1953。</p>
+</li>
+<li><p>许可：Public domain（Commons 文件页标注 PD-Australia、PD-1996）。来源：<a href="https://commons.wikimedia.org/wiki/File:Fisher_1953.jpg">原始资料页</a>。</p>
+</li>
+<li><p>原始文件：<a href="https://upload.wikimedia.org/wikipedia/commons/3/3d/Fisher_1953.jpg">下载来源</a>。</p>
+</li>
+<li><p>说明：714×984 像素。原藏品页面 https://digital.library.adelaide.edu.au/handle/2440/81672 ，Commons 说明为馆藏原件扫描。不是 1936 年研究现场照；保留原相片色调和边缘。图像已 view_image 确认，暂无同图复用。父任务已预留 Fisher 肖像仅给第 1 章，第 5 章不重复使用。</p>
+</li>
+<li><p><a href="https://digital.library.adelaide.edu.au/items/d26c5e1c-2751-472f-9738-9db69dc216f7">Fisher（1936），The Use of Multiple Measurements in Taxonomic Problems</a>：费希尔论文档案：作者、年份、植物分类与线性判别。</p>
+</li>
+<li><p><a href="https://search.r-project.org/R/refmans/datasets/html/iris.html">R datasets：Edgar Anderson’s Iris Data</a>：数据集维护者说明：四项测量、三类各50条与Anderson来源。</p>
+</li>
+<li><p><a href="https://scikit-learn.org/stable/modules/lda_qda.html">scikit-learn：Linear and Quadratic Discriminant Analysis</a>：多类别与收缩估计等后续方法；正文仅作概念介绍。</p>
+</li>
+</ul>
+<h3 id="13-kmeans从通信中的量化到更好的初始中心">1.3 KMeans：从通信中的量化到更好的初始中心</h3>
+<!-- history-image-1-3 -->
+<ul>
+<li><p>配图：<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%9B%BE%E7%89%87/%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E6%97%A9%E6%9C%9FPCM%E9%87%8F%E5%8C%96%E6%89%8B%E7%BB%98%E5%9B%BE_1948.png">拓展图 1-3</a>；1948 年脉冲编码调制研究中的量化图。右侧用阶梯状取值近似连续波形，展示了用有限代表值表达信号的工程问题。</p>
+</li>
+<li><p>图像作者／收藏机构：Frank Moderno Sanger Jr.，美国海军少校；MIT 硕士论文 Study of pulse-code modulation，1948 年；Internet Archive 数字化。年代：1948。</p>
+</li>
+<li><p>许可：Public domain（PD-USGov；美国联邦政府人员履行职务所作，Commons 文件页标示 Public Domain Mark）。来源：<a href="https://commons.wikimedia.org/wiki/File:Study_of_pulse-code_modulation._(IA_studyofpulsecode00sang).pdf">原始资料页</a>。</p>
+</li>
+<li><p>原始文件：<a href="https://upload.wikimedia.org/wikipedia/commons/0/01/Study_of_pulse-code_modulation._%28IA_studyofpulsecode00sang%29.pdf">下载来源</a>。</p>
+</li>
+<li><p>说明：该图是原报告 Figure I-2: Quantization of a sinusoidal signal，PDF 第 23 页（零基索引 22），从完整扫描页直接渲染，未重绘或拼接。历史报告标题页明确作者是美国海军 Lieutenant Commander，在 MIT 完成研究；图本身为当年手绘工程图。它用于交代 Lloyd 1957 年量化研究之前已有的工程背景，既不是 Lloyd 本人的插图，也不是 KMeans 算法图，不应将图注改写成 Lloyd 原图。原 PDF 已下载为本目录 Study_of_pulse_code_modulation_1948.pdf。最终 PNG 1426×2018 像素；初始渲染页与最终 PNG 均已 view_image 核对。</p>
+</li>
+<li><p><a href="https://web.stanford.edu/class/ee398a/handouts/papers/Lloyd%20-%20Least%20Squares%20Q%20in%20PCM.pdf">Lloyd（1982），Least Squares Quantization in PCM</a>：原文作者附记明确稿件日期1957-07-31，期刊发表1982；原问题为信号量化。</p>
+</li>
+<li><p><a href="https://projecteuclid.org/euclid.bsmsp/1200512992">MacQueen（1967），Some Methods for Classification and Analysis of Multivariate Observations</a>：原会议论文：k-means命名及多元观测分组。</p>
+</li>
+<li><p><a href="https://theory.stanford.edu/~sergei/papers/kMeansPP-soda.pdf">Arthur 与 Vassilvitskii（2007），k-means++: The Advantages of Careful Seeding</a>：原论文：按平方距离选择初始中心、期望近似保证及实验结果。</p>
+</li>
+</ul>
+<h3 id="14-最小二乘法从观测星空到拟合直线">1.4 最小二乘法：从观测星空到拟合直线</h3>
+<ul>
+<li><a href="https://www.bibnum.education.fr/sites/default/files/legendre-texte.pdf">Legendre（1805），Nouvelles méthodes pour la détermination des orbites des comètes</a>：原著附录：最小二乘准则及天文背景；BnF书目可复核出版年。</li>
+<li><a href="https://www.e-rara.ch/zut/content/titleinfo/142787?lang=en">Gauss（1809），Theoria motus corporum coelestium</a>：ETH馆藏原著与出版信息。</li>
+<li><a href="https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nbsspecialpublication300v1.pdf">NBS，Precision Measurement and Calibration，统计卷</a>：高斯1809发表及较早发现主张的史料辨析。</li>
+<li><a href="https://scikit-learn.org/stable/modules/linear_model.html">scikit-learn：Linear Models</a>：现代最小二乘求解与稳健回归方法。</li>
+</ul>
+<p><strong>拓展图 1-4</strong>：<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%9B%BE%E7%89%87/%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E9%AB%98%E6%96%AF_1840%E5%B9%B4%E8%82%96%E5%83%8F.jpg">高斯，1840 年肖像。天体轨道研究推动了从带误差的观测中估计参数的方法。</a></p>
+<ul>
+<li>作者／制作者：Christian Albrecht Jensen（1792—1870），1840 年。</li>
+<li>使用条件：Public domain；PD-old-100-expired / PD-Art。</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Gauss_1840_by_Jensen.jpg">图源与许可页面</a> · <a href="https://upload.wikimedia.org/wikipedia/commons/e/ec/Carl_Friedrich_Gauss_1840_by_Jensen.jpg">原始图像</a>。</li>
+<li>图像保持原文件内容，版面中等比缩小显示。</li>
+</ul>
+<h2 id="小样本最优性互动">小样本最优性互动</h2>
+<p>1.3 的互动 03 使用与图 1-3-6 相同的四点矩形。页面实际执行最近中心分配、均值更新和固定规则下的停止判断；横轴缩放改变参与距离计算的坐标。全局对照枚举这四点的全部 7 种无标号非空二分组，使用各组均值计算目标，不将局部迭代的结果预设为全局最优。</p>
+</article></main></body></html>

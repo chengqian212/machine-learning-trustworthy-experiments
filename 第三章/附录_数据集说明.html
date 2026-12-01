@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>附录：第三章数据集说明</title><style>
+:root{color-scheme:light;--ink:#183044;--muted:#536879;--line:#dce5eb;--blue:#1667aa}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;color:var(--ink);background:#f5f8fb;font:16px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+nav{padding:14px max(24px,calc((100vw - 1080px)/2));border-bottom:1px solid var(--line);background:#fff;display:flex;gap:24px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--blue);font-size:14px}
+main{max-width:1080px;margin:32px auto;padding:36px 48px 56px;background:#fff;border:1px solid var(--line);border-radius:12px}
+h1,h2,h3,h4{line-height:1.45;color:#123c5b;scroll-margin-top:28px}h1{font-size:30px;margin-top:0;padding-bottom:18px;border-bottom:2px solid #deebf5}h2{font-size:23px;margin-top:38px}h3{font-size:19px;margin-top:28px}
+a{color:var(--blue);overflow-wrap:anywhere}a:hover{text-decoration:underline}p{margin:16px 0}
+img,svg,video{max-width:100%;height:auto}figure{margin:24px 0}figcaption{color:var(--muted);font-size:14px}
+.table-wrap{overflow:auto;margin:22px 0}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65}th,td{padding:10px 13px;border:1px solid var(--line);vertical-align:top;text-align:left}th{background:#edf4fa}tr:nth-child(even){background:#f8fafc}
+pre{overflow:auto;padding:18px 20px;background:#f2f5f8;border:1px solid var(--line);border-radius:8px;line-height:1.65;font-size:13px}code{font-family:Consolas,"SFMono-Regular",monospace;font-size:.9em}p code,li code,td code{background:#edf2f7;padding:2px 5px;border-radius:4px}
+blockquote{margin:24px 0;padding:10px 22px;border-left:4px solid #4a8dc2;background:#f3f8fc}blockquote p{margin:8px 0}hr{border:0;border-top:1px solid var(--line);margin:32px 0}.math{overflow:auto;padding:8px 0}
+@media(max-width:700px){body{font-size:15px}main{margin:0;padding:25px 20px;border:0;border-radius:0}nav{padding:12px 20px;gap:16px}h1{font-size:25px}h2{font-size:21px}th,td{min-width:110px;padding:8px 10px}}
+</style></head><body><nav aria-label="阅读导航"><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/">全书导航</a><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html">本章正文</a></nav><main><article><h1 id="附录第三章数据集说明">附录：第三章数据集说明</h1>
+<p>本章沿用鸢尾花与投篮两个任务，以评价过程为学习对象。所有必做实验使用随附 CSV，保持文件夹相对位置即可离线运行；编号只用于连接记录与结果，不进入预测特征。</p>
+<h2 id="文件规模与职责">文件、规模与职责</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>文件</th>
+<th style="text-align:right">记录数</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/iris_with_price.csv">iris_with_price.csv</a></td>
+<td style="text-align:right">150</td>
+<td>四项测量、品类和价格</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E4%BB%B7%E6%A0%BC%E4%BB%BB%E5%8A%A1%E5%88%92%E5%88%86.csv">价格任务划分.csv</a></td>
+<td style="text-align:right">150</td>
+<td>价格任务：训练 90、验证 30、课堂保留测试 30</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E5%88%86%E7%B1%BB%E4%BB%BB%E5%8A%A1%E5%88%92%E5%88%86.csv">分类任务划分.csv</a></td>
+<td style="text-align:right">150</td>
+<td>分类任务：训练 90、验证 30、课堂保留测试 30</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E6%8A%95%E7%AF%AE%E8%AE%B0%E5%BD%95.csv">投篮记录.csv</a></td>
+<td style="text-align:right">25,000</td>
+<td>四项出手前可用特征与命中标签</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E6%8A%95%E7%AF%AE%E4%BB%BB%E5%8A%A1%E5%88%92%E5%88%86.csv">投篮任务划分.csv</a></td>
+<td style="text-align:right">25,000</td>
+<td>训练 15,000、验证 5,000、课堂保留测试 5,000</td>
+</tr>
+<tr>
+<td><a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E6%95%B0%E6%8D%AE%E7%89%88%E6%9C%AC.json">数据版本.json</a></td>
+<td style="text-align:right">—</td>
+<td>各文件字段、行数及 SHA-256</td>
+</tr>
+</tbody>
+</table></div>
+<p>三个划分文件按样本编号保存 <code>train</code>、<code>validation</code>、<code>test</code> 职责。读取时按 <code>sample_id</code> 或 <code>shot_id</code> 一对一连接，不把价格任务划分与分类任务划分混用。数据和划分逐字节沿用第二章的相应文件。</p>
+<h2 id="鸢尾花测量品类与价格">鸢尾花测量、品类与价格</h2>
+<p>测量与类别使用 scikit-learn 内置 Iris 版本；150 个样本包含 setosa、versicolor、virginica 三类，各 50 条。原始出处及版本可查<a href="https://archive.ics.uci.edu/dataset/53/iris">Fisher Iris / UCI</a>与<a href="https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html">scikit-learn 说明</a>，UCI 条目采用<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>字段</th>
+<th>含义</th>
+<th>本章用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>sample_id</code></td>
+<td>稳定样本编号</td>
+<td>对齐与划分</td>
+</tr>
+<tr>
+<td><code>sepal_length_cm</code>、<code>sepal_width_cm</code></td>
+<td>萼片长、萼片宽</td>
+<td>分类输入</td>
+</tr>
+<tr>
+<td><code>petal_length_cm</code>、<code>petal_width_cm</code></td>
+<td>花瓣长、花瓣宽</td>
+<td>分类输入；价格回归仅使用花瓣长</td>
+</tr>
+<tr>
+<td><code>species</code></td>
+<td>鸢尾花品类</td>
+<td>分类标签与结果分组</td>
+</tr>
+<tr>
+<td><code>price_yuan</code></td>
+<td>价格</td>
+<td>回归标签</td>
+</tr>
+</tbody>
+</table></div>
+<p><code>price_yuan</code> 是前章已建立的教学扩展列，不是原始 Iris 字段或真实市场成交记录。生成方法以三类 12、18、24 元为基准，叠加花瓣长、宽相对本类中位数的变化及随机扰动；两个系数为 2.8、1.5，扰动标准差 1.2 元，种子 20261003，保留两位小数并设 3 元下限。本章沿用同一数值，不重造数据，所得关系不用于推断市场价格机制。</p>
+<p>价格划分使用种子 20261004，分类划分使用 20261008；均按品类分层，先保留 20%，再从剩余部分保留 25%。每类在训练、验证、保留测试中分别为 30、10、10 条。</p>
+<p>3.1 与 3.3 的分类器为训练部分拟合的标准化处理加逻辑回归，四项测量均作输入。3.2 使用花瓣长的一元线性回归，90 条训练记录拟合，30 条验证记录评价；价格、品类与编号不进入该回归器的输入。R² 计算使用评价集合真实值的均值作为数学参照，该均值没有交给预测模型。</p>
+<h2 id="投篮记录">投篮记录</h2>
+<p>数据来自本地 NOAI2025 教学测试第 1 题材料，其题目关联 NOAI2024 第二轮任务；<a href="https://www.qidianstudio.com/competitions/5135119121">原平台入口</a>用于核对背景。本章仅用原 <code>data_train.csv</code> 的 25,000 条有标签记录，其中命中 11,186 条、未中 13,814 条。未引入本地另存的 5,697 条原题测试副本或其答案。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>字段</th>
+<th>含义与角色</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>loc_x</code>、<code>loc_y</code></td>
+<td>两个位置数值，作为特征</td>
+</tr>
+<tr>
+<td><code>minutes_remaining</code></td>
+<td>剩余时间数值，作为特征</td>
+</tr>
+<tr>
+<td><code>shot_distance</code></td>
+<td>投篮距离数值，作为特征</td>
+</tr>
+<tr>
+<td><code>shot_made_flag</code></td>
+<td>命中为 1、未中为 0，作为标签</td>
+</tr>
+<tr>
+<td><code>shot_id</code></td>
+<td>记录编号，只作对齐</td>
+</tr>
+</tbody>
+</table></div>
+<p>字段保留原数值；位置和距离的物理单位未充分说明，不另行推定米或英尺。数据没有可核实的比赛编号与日期，本章不宣称完成按比赛或时间的独立分组验证。</p>
+<p>划分按命中标签分层，种子 20261004，保持 60%／20%／20%。3.3 前半部分的混淆矩阵示例与 3.4 共用一棵固定决策树：最大深度 5、叶节点最少 50 条、随机种子 20261004，按 CSV 读取并连接后的训练顺序拟合，只使用四项输入特征。3.3 的决策树计数示例使用 0.5 阈值，阈值对照表使用该树的固定验证概率；3.4 在验证集上比较预先约定的 0.10 至 0.90、间隔 0.05 的阈值，以课堂给定的“误报次数＋2×漏报次数”选择阈值，并在方案冻结后检查保留测试记录。</p>
+<p>第二章与本章使用同一份按编号保存的投篮划分：先留出 20% 作为测试，再从余下 80% 中留出 25% 作为验证，最终仍为 60%／20%／20%。第一章则先留出 40%，再将这部分等分为验证和测试；两种流程虽然比例和随机种子相同，产生的样本身份并不相同。第一章验证准确率 60.78%，本章阈值 0.5 时为 60.46%，分别对应各自划分上重新拟合的模型，不能把差值解释为同一批记录上的模型改进。复现时以随章划分文件和 Notebook 的读取顺序为准。</p>
+<p>这项代价仅用于解释评价目标如何影响决策，不代表真实比赛战术价值。实际投篮选择还涉及数据中没有记录的条件，不能仅凭本章代价把分类器作为出手策略。</p>
+<p>图 3-3-8 另用相同训练与验证记录训练逻辑回归，观察训练过程中的评价变化。四项输入使用训练集均值和总体标准差进行标准化；权重、截距从零开始，以学习率 0.1 做 200 轮无正则全批量梯度下降。每轮更新后，分别在训练集和验证集上记录平均交叉熵、Accuracy、F 1，分类阈值始终为 0.5。第 0 轮未更新且全部判为命中，因此单独列出。图 3-3-9 与 3.3 节阈值互动进一步固定该模型第 200 轮的 5000 条验证概率，观察阈值从 0 到 1 的变化；其阈值为 0.5 的结果与图 3-3-8 的末轮一致。逐轮参数、指标、配置及第 200 轮验证预测保存在 3.3 节结果目录，可由对应 Notebook 复现；不计算测试指标，原决策树结果另行保留。</p>
+<h2 id="复现与解释边界">复现与解释边界</h2>
+<p>互动页中的可编辑状态与正式结果分开保存。3.1 的划分练习使用 150 条实际鸢尾花测量；信息使用边界页另用 12 条构造记录演示处理、选择与测试的职责。3.2 的逐点预测练习从 30 条实际验证预测开始，拖动或手动调整后只代表计算练习；误差排名页使用给定数值探索少数大误差。3.3 的阈值页默认使用逻辑回归第 200 轮的 5000 条验证概率，另有八条给定记录与手动计数模式；概率编辑页的 A、B、C 等方案是教学构造，不是训练中保存的模型。浏览器中的改动不覆盖 CSV，也不产生新的泛化证据。</p>
+<p>本章环境与参数见<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/requirements.txt">运行依赖</a>及 Notebook。各节结果目录保存预测和统计表；显示数值经四舍五入，计算使用未四舍五入的概率与预测。分类统一以真实类别为混淆矩阵的行、预测类别为列，投篮正类为命中，概率大于或等于阈值时预测为正类。</p>
+<p>训练与验证数据在前章已用于教学，保留测试记录也曾展示过部分结果。因此这里复现的是数据职责、冻结方案和评价的课堂流程，不能把随附结果称为完全独立的新盲测证据。模型排序、价格误差与命中指标只对本章任务和划分成立，不由一个小样本分数推断普遍优劣。</p>
+<p>投篮原赛的模型结构、输入和提交约束与本章 sklearn 任务不同；本章产物不作为原赛合规提交包。投篮材料的再分发许可未在现有文件中明确，参考图片的具体权利状态另见<a href="https://chengqian212.github.io/machine-learning-trustworthy-experiments/%E7%AC%AC%E4%B8%89%E7%AB%A0/%E5%9B%BE%E7%89%87%E4%B8%8E%E6%95%B0%E6%8D%AE%E6%9D%A5%E6%BA%90.html">图片与数据来源</a>。</p>
+</article></main></body></html>
