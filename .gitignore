@@ -1,5 +1,8 @@
 .venv/
-output/
+/output/*
+!/output/pdf/
+/output/pdf/*
+!/output/pdf/*.pdf
 .ipynb_checkpoints/
 __pycache__/
 .pytest_cache/
