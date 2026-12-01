@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="698.854766pt" height="311.113786pt" viewBox="0 0 698.854766 311.113786" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-09T20:49:38.291163</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 311.113786 
+L 698.854766 311.113786 
+L 698.854766 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 77.854766 266.88738 
+L 307.484395 266.88738 
+L 307.484395 37.25775 
+L 77.854766 37.25775 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p74a9db58ad)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAT8AAAE/CAYAAAAwpsSrAAAETElEQVR4nO3WQRHCAAwAwcJURE3wrJIqqBg+WAEPiEBQkZHH7RpIJo+b3Pbn91pgyOt4uD0j7jNjAWaJH5AkfkCS+AFJ4gckiR+QJH5AkvgBSeIHJIkfkCR+QJL4AUniBySJH5AkfkCS+AFJ4gckiR+QJH5AkvgBSeIHJIkfkCR+QJL4AUniBySJH5AkfkCS+AFJ4gckiR+QJH5AkvgBSeIHJIkfkCR+QJL4AUniBySJH5AkfkCS+AFJ4gckiR+QJH5AkvgBSeIHJIkfkCR+QJL4AUniBySJH5AkfkCS+AFJ4gckiR+QJH5AkvgBSeIHJIkfkCR+QJL4AUniBySJH5AkfkCS+AFJ4gckiR+QJH5AkvgBSeIHJIkfkCR+QJL4AUniBySJH5AkfkCS+AFJ4gckiR+QJH5AkvgBSeIHJIkfkCR+QJL4AUniBySJH5AkfkCS+AFJ4gckiR+QJH5AkvgBSeIHJIkfkCR+QJL4AUniBySJH5AkfkCS+AFJ4gckiR+QJH5AkvgBSeIHJIkfkCR+QJL4AUniBySJH5AkfkCS+AFJ4gckiR+QJH5AkvgBSeIHJIkfkCR+QJL4AUniBySJH5AkfkCS+AFJ4gckiR+QJH5AkvgBSeIHJIkfkCR+QJL4AUniBySJH5AkfkCS+AFJ4gckiR+QJH5AkvgBSeIHJIkfkCR+QJL4AUniBySJH5AkfkCS+AFJ4gckiR+QJH5AkvgBSeIHJIkfkCR+QJL4AUniBySJH5AkfkDS+nt/pncgbDv36RWI8vkBSeIHJIkfkCR+QJL4AUniBySJH5AkfkCS+AFJ4gckiR+QJH5AkvgBSeIHJIkfkCR+QJL4AUniBySJH5AkfkCS+AFJ4gckiR+QJH5AkvgBSeIHJIkfkCR+QJL4AUniBySJH5AkfkCS+AFJ4gckiR+QJH5AkvgBSeIHJIkfkCR+QJL4AUniBySJH5AkfkCS+AFJ4gckiR+QJH5AkvgBSeIHJIkfkCR+QJL4AUniBySJH5AkfkCS+AFJ4gckiR+QJH5AkvgBSeIHJIkfkCR+QJL4AUniBySJH5AkfkCS+AFJ4gckiR+QJH5AkvgBSeIHJIkfkCR+QJL4AUniBySJH5AkfkCS+AFJ4gckiR+QJH5AkvgBSeIHJIkfkCR+QJL4AUniBySJH5AkfkCS+AFJ4gckiR+QJH5AkvgBSeIHJIkfkCR+QJL4AUniBySJH5AkfkCS+AFJ4gckiR+QJH5AkvgBSeIHJIkfkCR+QJL4AUniBySJH5AkfkCS+AFJ4gckiR+QJH5AkvgBSeIHJIkfkCR+QJL4AUniBySJH5AkfkCS+AFJ4gckiR+QJH5AkvgBSeIHJIkfkCR+QJL4AUniBySJH5AkfkCS+AFJ4gckiR+QJH5AkvgBSeIHJIkfkCR+QJL4AUniBySJH5AkfkCS+AFJ4gckiR+QJH5AkvgBSeIHLEV/f7kI2nuweEoAAAAASUVORK5CYII=" id="imaged55938cdc2" transform="scale(1 -1) translate(0 -229.68)" x="77.76" y="-37.513786" width="229.68" height="229.68"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m267e3f3fac" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m267e3f3fac" x="135.262173" y="266.88738" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: middle" x="135.262173" y="283.88863" transform="rotate(-0 135.262173 283.88863)">未命中 0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m267e3f3fac" x="250.076988" y="266.88738" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: middle" x="250.076988" y="283.88863" transform="rotate(-0 250.076988 283.88863)">命中 1</text>
+     </g>
+    </g>
+    <g id="text_3">
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: middle" x="192.66958" y="300.87277" transform="rotate(-0 192.66958 300.87277)">预测类别（列）</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_3">
+      <defs>
+       <path id="ma6952b628b" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#ma6952b628b" x="77.854766" y="94.665157" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: end" x="70.854766" y="99.665782" transform="rotate(-0 70.854766 99.665782)">未命中 0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#ma6952b628b" x="77.854766" y="209.479972" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: end" x="70.854766" y="214.480597" transform="rotate(-0 70.854766 214.480597)">命中 1</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: middle" x="17.225625" y="152.072565" transform="rotate(-90 17.225625 152.072565)">真实类别（行）</text>
+    </g>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 17px; font-family: 'Microsoft YaHei'; fill: #ffffff" transform="translate(95.463579 90.501818)">TN 真负例</text>
+    <text style="font-size: 17px; font-family: 'Microsoft YaHei'; fill: #ffffff" transform="translate(115.324361 108.688829)">2377</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 17px; font-family: 'Microsoft YaHei'; fill: #17364c" transform="translate(220.844957 90.402208)">FP 误报</text>
+    <text style="font-size: 17px; font-family: 'Microsoft YaHei'; fill: #17364c" transform="translate(235.123628 108.58922)">386</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 17px; font-family: 'Microsoft YaHei'; fill: #ffffff" transform="translate(104.320845 205.217023)">FN 漏报</text>
+    <text style="font-size: 17px; font-family: 'Microsoft YaHei'; fill: #ffffff" transform="translate(115.324361 223.404035)">1591</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 17px; font-family: 'Microsoft YaHei'; fill: #17364c" transform="translate(211.987691 205.308664)">TP 真正例</text>
+    <text style="font-size: 17px; font-family: 'Microsoft YaHei'; fill: #17364c" transform="translate(235.123628 223.495675)">646</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 14.4px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #184a78" x="192.66958" y="19.25775" transform="rotate(-0 192.66958 19.25775)">投篮验证集：5000 条</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #2476bd" x="416.09921" y="56.715765" transform="rotate(-0 416.09921 56.715765)">先定正类</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #17364c" x="487.743655" y="56.715765" transform="rotate(-0 487.743655 56.715765)">本节把“命中”定为正类</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #2476bd" x="416.09921" y="102.010245" transform="rotate(-0 416.09921 102.010245)">再读矩阵</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #17364c" x="487.743655" y="102.010245" transform="rotate(-0 487.743655 102.010245)">一条样本只进入一个格子</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #2476bd" x="416.09921" y="147.304725" transform="rotate(-0 416.09921 147.304725)">核对行和</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #17364c" x="487.743655" y="147.304725" transform="rotate(-0 487.743655 147.304725)">未命中：2377 + 386 = 2763</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #2476bd" x="416.09921" y="192.599205" transform="rotate(-0 416.09921 192.599205)">核对行和</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #17364c" x="487.743655" y="192.599205" transform="rotate(-0 487.743655 192.599205)">命中：1591 + 646 = 2237</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #2476bd" x="416.09921" y="237.893685" transform="rotate(-0 416.09921 237.893685)">错误方向</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #17364c" x="487.743655" y="237.893685" transform="rotate(-0 487.743655 237.893685)">误报 386 条；漏报 1591 条</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p74a9db58ad">
+   <rect x="77.854766" y="37.25775" width="229.62963" height="229.62963"/>
+  </clipPath>
+ </defs>
+</svg>

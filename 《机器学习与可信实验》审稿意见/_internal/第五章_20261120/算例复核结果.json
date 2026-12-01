@@ -1,0 +1,296 @@
+[
+  {
+    "item": "有标签划分总数",
+    "actual": 12934,
+    "expected": 12934,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "第一目标验证人数",
+    "actual": 2587,
+    "expected": 2587,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "TPR",
+    "actual": 0.5072463768115942,
+    "expected": 0.5072,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "FPR",
+    "actual": 0.05749385749385749,
+    "expected": 0.0575,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "第一目标训练比例",
+    "actual": 21.329854063979898,
+    "expected": 21.3,
+    "tolerance": 0.05,
+    "passed": true
+  },
+  {
+    "item": "第二目标训练比例",
+    "actual": 46.83483135208273,
+    "expected": 46.8,
+    "tolerance": 0.05,
+    "passed": true
+  },
+  {
+    "item": "训练完整与缺失记录",
+    "actual": 10347,
+    "expected": 10347,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "原始字段总数",
+    "actual": 35,
+    "expected": 35,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "去态度字段数",
+    "actual": 29,
+    "expected": 29,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "去推荐字段数",
+    "actual": 33,
+    "expected": 33,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "两组都去字段数",
+    "actual": 27,
+    "expected": 27,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "森林模型总数",
+    "actual": 12,
+    "expected": 12,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "删除态度MAE代价",
+    "actual": 0.7682,
+    "expected": 0.7682,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "有推荐时态度AUC代价",
+    "actual": 0.0464,
+    "expected": 0.0464,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "无推荐时态度AUC代价",
+    "actual": 0.07909999999999995,
+    "expected": 0.0791,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "去推荐第一目标AUC代价",
+    "actual": 0.029000000000000026,
+    "expected": 0.029,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "去推荐第二目标AUC代价",
+    "actual": 0.016000000000000014,
+    "expected": 0.016,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "推荐组第一接种比例",
+    "actual": 52.135147817925855,
+    "expected": 52.1,
+    "tolerance": 0.05,
+    "passed": true
+  },
+  {
+    "item": "未推荐组第一接种比例",
+    "actual": 14.021199516973033,
+    "expected": 14.0,
+    "tolerance": 0.05,
+    "passed": true
+  },
+  {
+    "item": "第一推荐组人数",
+    "actual": 10347,
+    "expected": 10347,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "第一推荐组接种数",
+    "actual": 2207,
+    "expected": 2207,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "第二推荐组人数",
+    "actual": 10347,
+    "expected": 10347,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "第二推荐组接种数",
+    "actual": 4846,
+    "expected": 4846,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "年龄组0正负合计",
+    "actual": 531,
+    "expected": 531,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "年龄组1正负合计",
+    "actual": 371,
+    "expected": 371,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "年龄组2正负合计",
+    "actual": 504,
+    "expected": 504,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "年龄组3正负合计",
+    "actual": 667,
+    "expected": 667,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "年龄组4正负合计",
+    "actual": 514,
+    "expected": 514,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "年龄组记录合计",
+    "actual": 2587,
+    "expected": 2587,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "年龄组正类合计",
+    "actual": 552,
+    "expected": 552,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "年龄组负类合计",
+    "actual": 2035,
+    "expected": 2035,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "四条连续概率AUC",
+    "actual": 0.75,
+    "expected": 0.75,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "四条阈值AUC",
+    "actual": 0.5,
+    "expected": 0.5,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "四条阈值准确率",
+    "actual": 0.5,
+    "expected": 0.5,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "互动正负配对数",
+    "actual": 144,
+    "expected": 144,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "两种接种换算分平均",
+    "actual": 94.52600000000001,
+    "expected": 94.526,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "三任务汇总",
+    "actual": 98.17533333333334,
+    "expected": 98.175,
+    "tolerance": 0.0005,
+    "passed": true
+  },
+  {
+    "item": "示例残差舍入相容",
+    "actual": -0.5740000000000007,
+    "expected": -0.5739,
+    "tolerance": 0.00011,
+    "passed": true
+  },
+  {
+    "item": "零均值误差例一",
+    "actual": 0.0,
+    "expected": 0,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "零均值误差例二",
+    "actual": 0.0,
+    "expected": 0,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "例一MAE",
+    "actual": 1.0,
+    "expected": 1,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  {
+    "item": "例二MAE",
+    "actual": 5.0,
+    "expected": 5,
+    "tolerance": 0.0001,
+    "passed": true
+  }
+]

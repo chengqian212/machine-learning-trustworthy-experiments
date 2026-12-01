@@ -1,0 +1,25 @@
+﻿id,title,chapter_file,source_file,original_figure,selected,figure_number,adopted_chapter_file,same_figure_as
+C4REF101,模型复杂度与误差的典型关系,图片/新增参考图/C4REF101_d2l-underfit_cell00.svg,underfit-overfit.ipynb,cell 0 markdown reference,True,图 4-2-9,图片/新增参考图/正文采用/R101.png,"[""C4REF097"", ""C4REF113""]"
+C4REF102,三次多项式的训练与留出损失,图片/新增参考图/C4REF102_d2l-underfit_cell12.svg,underfit-overfit.ipynb,cell 12 output 1 (image/svg+xml),False,,图片/新增参考图/正文采用/R102_104_多项式三联图.png,[]
+C4REF103,一次多项式的训练与留出损失,图片/新增参考图/C4REF103_d2l-underfit_cell14.svg,underfit-overfit.ipynb,cell 14 output 1 (image/svg+xml),False,,图片/新增参考图/正文采用/R102_104_多项式三联图.png,[]
+C4REF104,十九次多项式的训练与留出损失,图片/新增参考图/C4REF104_d2l-underfit_cell16.svg,underfit-overfit.ipynb,cell 16 output 1 (image/svg+xml),False,,图片/新增参考图/正文采用/R102_104_多项式三联图.png,[]
+C4REF105,手写 L2 惩罚：未正则化的高维回归,图片/新增参考图/C4REF105_d2l-decay_cell11.svg,weight-decay.ipynb,cell 11 output 1 (image/svg+xml),False,,,[]
+C4REF106,手写 L2 惩罚：正则系数为 3,图片/新增参考图/C4REF106_d2l-decay_cell13.svg,weight-decay.ipynb,cell 13 output 1 (image/svg+xml),False,,,[]
+C4REF107,SGD 未启用 weight_decay 的高维回归,图片/新增参考图/C4REF107_d2l-decay_cell18.svg,weight-decay.ipynb,cell 18 output 1 (image/svg+xml),False,,图片/新增参考图/正文采用/R107_108_权重衰减双联图.png,[]
+C4REF108,SGD 启用 weight_decay=3 的高维回归,图片/新增参考图/C4REF108_d2l-decay_cell19.svg,weight-decay.ipynb,cell 19 output 1 (image/svg+xml),False,,图片/新增参考图/正文采用/R107_108_权重衰减双联图.png,[]
+C4REF109,训练数据与保留数据的流向,图片/新增参考图/C4REF109_course09_cell07.png,第九次课讲义.ipynb,cell 7 attachment process.png,False,,,"[""C4REF094""]"
+C4REF110,训练、验证与测试三类数据的职责,图片/新增参考图/C4REF110_course09_cell08.png,第九次课讲义.ipynb,cell 8 attachment prcoess2.png,True,图 4-1-7,图片/新增参考图/正文采用/R110.png,"[""C4REF095""]"
+C4REF111,K 折验证的轮换流程,图片/新增参考图/C4REF111_course09_cell11.png,第九次课讲义.ipynb,cell 11 attachment Kcross.png,False,,,"[""C4REF025""]"
+C4REF112,XOR 课程实验的两条损失曲线,图片/新增参考图/C4REF112_course09_cell16.png,第九次课讲义.ipynb,cell 16 output 24 (image/png),False,,,"[""C4REF096""]"
+C4REF113,模型复杂度与误差的典型关系（位图变体）,图片/新增参考图/C4REF113_course09_cell17.png,第九次课讲义.ipynb,cell 17 attachment 欠拟合与过拟合.png,False,,,"[""C4REF097"", ""C4REF101""]"
+C4REF114,欠拟合、适当拟合与过拟合的分类边界,图片/新增参考图/C4REF114_course09_cell18.png,第九次课讲义.ipynb,cell 18 attachment 图片1.png,True,图 4-2-1,4.2_欠拟合、过拟合与两类曲线/图片/图4-2-1_分类边界机制.png,"[""C4REF033""]"
+C4REF115,数据复杂度和模型容量的配合,图片/新增参考图/C4REF115_course09_cell19.png,第九次课讲义.ipynb,cell 19 attachment 欠拟合与过拟合3.png,False,,,"[""C4REF010""]"
+C4REF116,数据损失、L2 与 L1 约束的等高线,图片/新增参考图/C4REF116_course09_cell21.png,第九次课讲义.ipynb,cell 21 attachment l1_l2_reg.9fc98062.png,True,图 4-4-3,图片/新增参考图/正文采用/R116.png,"[""C4REF022""]"
+C4REF117,MNIST 手写数字样本,图片/新增参考图/C4REF117_course09-checkpoint_cell04.png,第九次课讲义-checkpoint.ipynb,cell 4 output 1 (image/png),False,,,[]
+C4REF118,checkpoint 的 XOR 训练与留出损失,图片/新增参考图/C4REF118_course09-checkpoint_cell16.png,第九次课讲义-checkpoint.ipynb,cell 16 output 12 (image/png),False,,,[]
+C4REF119,checkpoint 的 XOR 点分类结果,图片/新增参考图/C4REF119_course09-checkpoint_cell16.png,第九次课讲义-checkpoint.ipynb,cell 16 output 13 (image/png),False,,,[]
+C4REF120,时序回归示例的训练损失,图片/新增参考图/C4REF120_course09-checkpoint_cell29.png,第九次课讲义-checkpoint.ipynb,cell 29 output 1 (image/png),False,,,[]
+C4REF121,时序回归示例的训练集预测,图片/新增参考图/C4REF121_course09-checkpoint_cell29.png,第九次课讲义-checkpoint.ipynb,cell 29 output 2 (image/png),False,,,[]
+C4REF122,小样本时序回归的训练与留出损失,图片/新增参考图/C4REF122_course09-checkpoint_cell30.png,第九次课讲义-checkpoint.ipynb,cell 30 output 3 (image/png),False,,,[]
+C4REF123,小样本时序回归的留出集预测,图片/新增参考图/C4REF123_course09-checkpoint_cell30.png,第九次课讲义-checkpoint.ipynb,cell 30 output 4 (image/png),False,,,[]
+C4REF124,另一时序回归示例的两条损失曲线,图片/新增参考图/C4REF124_course09-checkpoint_cell34.png,第九次课讲义-checkpoint.ipynb,cell 34 output 3 (image/png),False,,,[]

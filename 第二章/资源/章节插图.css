@@ -1,0 +1,25 @@
+.reference-plate{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 20px;margin:28px 0 36px;align-items:start}
+.reference-figure{margin:0;padding:14px 14px 16px;border:1px solid #d6e3ee;border-radius:8px;background:#fff;break-inside:avoid}
+.reference-figure.wide{grid-column:1/-1}
+.reference-plate>.reference-figure:only-child:not(.wide){grid-column:1/-1;width:100%;max-width:680px;justify-self:center;box-sizing:border-box}
+.reference-figure img{width:auto;max-width:100%;max-height:760px;object-fit:contain;margin:0 auto 12px}
+.reference-figure a{display:block}
+.reference-figure figcaption{font-size:15px;line-height:1.8;color:#3e566c}
+.reference-figure figcaption strong{display:block;color:#174d82;margin:4px 0 7px}
+@media(max-width:700px){.reference-plate{grid-template-columns:1fr;gap:20px}.reference-figure{padding:10px}.reference-figure figcaption{font-size:14px}}
+@media print{.reference-plate{gap:15px}.reference-figure{border:0;padding:0}.reference-figure img{max-height:55vh}}
+
+.algorithm-card{margin:30px 0;padding:0 0 14px;border-top:2px solid #18334c;border-bottom:2px solid #18334c;color:#1a3047;break-inside:avoid}
+.algorithm-card .algorithm-title{font-size:22px;font-weight:700;line-height:1.6;margin:13px 0 17px}
+.algorithm-card>p:not(.algorithm-title):not(.algorithm-notation){margin:9px 0;overflow-x:auto;overflow-y:hidden;padding:3px 0}
+.algorithm-card .katex-display{margin:18px 0 14px;text-align:left;border-top:1px solid #d6e2ec;padding:18px 0 8px}
+.algorithm-card .katex-display>.katex{text-align:left;font-size:1.05em}
+.algorithm-card .katex-display .vlist-r{line-height:normal}
+.algorithm-card .katex .cjk_fallback{font-family:"Microsoft YaHei",sans-serif}
+.algorithm-card .mtable:not(.mtable .mtable)>.col-align-r:nth-child(2){display:inline-block;min-width:19px}
+.algorithm-card .mtable:not(.mtable .mtable)>.col-align-l:nth-child(5){display:inline-block;min-width:550px}
+.algorithm-card .mtable:not(.mtable .mtable)>.col-align-l:nth-child(9) .text{font-size:.84em}
+.algorithm-card .mtable:not(.mtable .mtable)>.vertical-separator{color:#d6e2ec}
+.algorithm-card .katex .hline{border-bottom-color:#b8cbdc}
+.algorithm-card .algorithm-notation{border-top:1px solid #d6e2ec;padding-top:12px;margin:12px 0 0;font-size:15px;line-height:1.9;color:#526875}
+@media(max-width:700px){.algorithm-card .algorithm-title{font-size:19px}.algorithm-card .katex-display>.katex{font-size:18px}.algorithm-card .algorithm-notation{font-size:14px}.algorithm-card .mtable:not(.mtable .mtable)>.col-align-l:nth-child(5){min-width:0}}

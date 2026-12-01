@@ -1,0 +1,4 @@
+﻿depth,train_n,validation_n,train_errors,validation_errors
+1.0,213,72,34,7
+3.0,213,72,16,8
+,213,72,8,5

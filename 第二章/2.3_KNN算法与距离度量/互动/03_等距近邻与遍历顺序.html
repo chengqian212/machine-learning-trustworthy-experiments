@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>等距近邻与遍历顺序</title><style>
+*{box-sizing:border-box}body{margin:0;background:#edf3f8;color:#203e58;font:16px/1.65 "Microsoft YaHei","PingFang SC",sans-serif}main{max-width:1200px;margin:auto;padding:24px}h1{font-size:28px;line-height:1.35;margin:10px 0}h2{font-size:20px;margin:0 0 12px}h3{font-size:17px;margin:10px 0}p{margin:9px 0}a{color:#236da5}.lead{background:#153e64;color:#fff;padding:24px;border-radius:16px;margin-bottom:18px}.lead a{color:#cee5fb}.lead p{color:#e2eef8}.panel{padding:20px;background:#fff;border:1px solid #d3e1ec;border-radius:14px;min-width:0;margin-bottom:18px}.controls{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.control{display:block;font-weight:600}select,input[type=number]{display:block;width:100%;padding:9px;font:inherit;color:inherit;border:1px solid #9bb7cb;border-radius:6px;background:#fff;margin-top:5px}input[type=range]{display:block;width:100%;accent-color:#2474b5;margin:9px 0}button{border:1px solid #a7bdcf;background:#fff;color:#214b6b;padding:9px 16px;border-radius:7px;font:inherit;cursor:pointer;line-height:1.5}button.primary{background:#2474b5;border-color:#2474b5;color:#fff}button:hover:not(:disabled){filter:brightness(.95)}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #e38a34;outline-offset:3px}.buttons{display:flex;flex-wrap:wrap;gap:9px;margin:16px 0 9px}.small{font-size:14px;color:#536f84}.error{color:#a83232;font-size:14px;min-height:0}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}.stat{border:1px solid #d1dfeb;background:#fff;padding:12px 16px;border-radius:10px;font-size:14px}.stat strong{display:block;color:#174b76;font-size:23px;line-height:1.5}.stat.current{background:#e6f1fb}.note{background:#eef5fc;border-left:4px solid #2474b5;padding:12px 15px;border-radius:0 7px 7px 0;margin:12px 0}.warm{background:#fff5e8;border-color:#e38a34}.success{background:#edf8f3;border-color:#2e9a76}.formula{font-variant-numeric:tabular-nums;overflow-wrap:anywhere;line-height:1.8}.formula-line{padding:8px 10px;border-radius:6px;background:#f3f7fb;margin:7px 0}.count-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}.count{padding:10px 7px;background:#f4f7fa;border-top:4px solid var(--c);border-radius:5px;text-align:center;font-size:12px}.count strong{font-size:21px;display:block}.count span{display:block;overflow-wrap:anywhere}.split-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.subnode{padding:12px;border:1px solid #d5e3ee;border-radius:9px;font-size:14px;min-width:0}.subnode .count-grid{gap:4px}.subnode .count{padding:6px 2px;font-size:10px}.subnode .count strong{font-size:18px}.tablewrap{max-height:410px;overflow:auto;max-width:100%;overflow-x:auto;margin-top:12px}table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;vertical-align:top;padding:8px 7px;border-bottom:1px solid #dbe5ee;font-variant-numeric:tabular-nums}th{background:#edf4fa;white-space:nowrap}tr.selected{background:#e9f3fc}td button{padding:3px 7px;font-size:13px}td:nth-child(n+2){white-space:nowrap}.tag{display:inline-block;background:#e1eef9;color:#235d8d;padding:2px 8px;border-radius:4px;font-size:12px}.stagebar{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}.stagebar span{font-size:13px;background:#f1f5f8;border-radius:5px;padding:5px 9px;color:#637c8e}.stagebar .active{background:#2474b5;color:#fff}.timeline{max-height:210px;overflow-y:auto;display:grid;gap:6px}.timeline button{text-align:left;padding:7px 10px;font-size:13px}.timeline button[aria-current=true]{background:#e5f1fb;border-color:#2474b5}.prediction-grid{display:grid;grid-template-columns:300px minmax(0,1fr);gap:20px}.inputs{display:grid;gap:10px}.inputs label{font-size:14px;font-weight:600}.inputs output{color:#8662aa;float:right}.path{display:grid;gap:8px;margin:12px 0}.path-step{border-left:4px solid #2474b5;background:#eef5fb;border-radius:5px;padding:10px 13px}.path-step:last-child{border-color:#2e9a76;background:#edf8f3}.bars{display:grid;gap:7px}.barrow{display:grid;grid-template-columns:100px 1fr 25px;gap:7px;align-items:center;font-size:13px}.bartrack{height:15px;background:#e9eff4;border-radius:4px;overflow:hidden}.bar{height:100%}.result{font-size:22px;font-weight:700;color:#174b76}.muted{color:#657f92}fieldset{border:0;padding:0;margin:0;min-width:0}fieldset:disabled{opacity:.52}footer{color:#567185;font-size:14px;margin:20px 0}[hidden]{display:none!important}@media(max-width:850px){.prediction-grid{grid-template-columns:1fr}.inputs{grid-template-columns:1fr 1fr}}@media(max-width:520px){main{padding:12px}.lead{padding:18px}h1{font-size:23px}.panel{padding:15px}.controls{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr;gap:8px}.stat{padding:10px;font-size:12px}.stat strong{font-size:20px}.split-grid{grid-template-columns:1fr}.inputs{grid-template-columns:1fr}button{padding:8px 12px}.count span{font-size:11px}.tablewrap table{font-size:12px}th,td{padding:7px 5px}}
+/* Shared tree presentation, matching the section 2.5 forest workbench. */
+.tree-tools{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:10px 0}
+.tree-tools button{font-size:13px}
+.tree-legend{display:flex;flex-wrap:wrap;gap:9px 20px;font-size:13px;margin:10px 0}
+.tree-legend span{display:flex;gap:6px;align-items:center}
+.tree-legend i{display:inline-block;width:17px;height:13px;border:2px solid #4c85b2;border-radius:3px}
+.tree-legend .legend-current{border-color:#e38a34;background:#fff4e3}
+.tree-legend .legend-leaf{border-color:#2e9a76;background:#edf8f2}
+.tree-legend .legend-pending{border-color:#a8bfce;border-style:dashed;background:#f5f8fb}
+.tree-legend .legend-path{border-color:#8056a6;background:#f0eafa}
+.tree-viewport{max-height:760px;min-height:160px;overflow:auto;padding:8px;border:1px solid #d6e3ed;border-radius:10px;background:linear-gradient(#ffffffd9,#ffffffd9),repeating-linear-gradient(0deg,#dce6ef 0 1px,transparent 1px 24px);overscroll-behavior:contain}
+.tree-chart{display:block;max-width:none;margin:0 auto}
+.tree-chart text{font-family:inherit;fill:#173654;pointer-events:none}
+.tree-viewport .empty{margin:8px}
+#zoomLabel{font-size:13px;color:#356b9b;white-space:nowrap}
+@media(max-width:780px){.tree-viewport{max-height:620px}.tree-tools{gap:6px}.tree-tools button{padding:6px 8px}}
+
+
+.workgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px}.workgrid>section{min-width:0}.chart{display:block;width:100%;height:auto}.tasksteps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.tasksteps strong{display:block;color:#174b76}.explain{min-height:90px}.legend{display:flex;flex-wrap:wrap;gap:10px;font-size:14px;color:#536f84}.pill{background:#edf4fa;border-radius:5px;padding:4px 8px}.vote{display:grid;grid-template-columns:60px 1fr 40px;align-items:center;gap:10px;margin:10px 0}.vote-track{background:#eaf0f5;height:22px;border-radius:4px;overflow:hidden}.vote-fill{height:100%;transition:width .15s}.compare{display:grid;grid-template-columns:1fr 1fr;gap:12px}.compare>div{border:1px solid #d1dfeb;border-radius:8px;padding:12px}.big{font-size:25px;font-weight:700;color:#174b76}#queryValue{float:right;color:#8662aa}.stagebar{margin-bottom:15px}.stagebar span{border:1px solid transparent}.stagebar .done{border-color:#b2d6c7;color:#23684e;background:#edf8f3}td.active-cell{font-weight:700;color:#b66b17}#distanceTable td{white-space:normal}.stepnote{margin:0 0 12px}.panel .stats{margin:0}.controls{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:800px){.workgrid{grid-template-columns:1fr}.tasksteps{grid-template-columns:1fr}.controls{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.controls,.compare{grid-template-columns:1fr}.tasksteps{gap:8px}.explain{min-height:0}.lead p{font-size:15px}.chart{min-height:230px}}
+</style></head><body><main>
+<header class="lead"><a href="../../阅读预览.html#section3">返回第二章 · 2.3</a><h1>等距近邻与遍历顺序</h1><p>查询点在 20 条记录之间时，谁是最近邻？逐条计算距离，再改变遍历顺序，检查结果是否取决于并列规则。</p></header>
+<section class="panel"><div class="tasksteps"><div><strong>① 操作</strong>保留查询 x = 0 和 K = 1，切换遍历顺序与等距规则。</div><div><strong>② 观察</strong>距离、排序、入选邻居和票数随步骤更新；完成后比较两种顺序。</div><div><strong>③ 理解</strong>最近邻集合与投票有明确规则；这不是通过训练损失下降寻找参数。</div></div></section>
+<section class="panel"><h2>1. 设置查询与并列规则</h2><div class="controls">
+<label class="control" for="query">查询坐标 x <output id="queryValue">0.0</output><input id="query" type="range" min="-2" max="2" step="0.1" value="0"></label>
+<label class="control" for="k">近邻数量 K<select id="k"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="5">5</option><option value="10">10</option><option value="20">20</option></select></label>
+<label class="control" for="order">遍历顺序<select id="order"><option value="forward">01 → … → 20</option><option value="reverse">20 → … → 01</option></select></label>
+<label class="control" for="tie">距离相等时<select id="tie"><option value="first">先遇到者优先</option><option value="id">固定样本编号较小者优先</option></select></label>
+<label class="control" for="voteTie">最高票并列时<select id="voteTie"><option value="A">固定类别顺序 A → B</option><option value="B">固定类别顺序 B → A</option></select></label>
+<label class="control" for="speed">播放速度<select id="speed"><option value="1600">慢速 · 每步 1.6 秒</option><option value="900" selected>适中 · 每步 0.9 秒</option><option value="300">快速 · 每步 0.3 秒</option></select></label>
+</div><div class="buttons"><button id="back">上一步</button><button class="primary" id="step">下一步</button><button id="play">自动播放</button><button id="finish">演示到完成</button><button id="reset">从头演示</button><button id="defaults">恢复默认设置</button></div>
+<p class="small">20 条构造记录以 0 为中心成对分布，x = ±0.2、±0.4、…、±2.0。负侧为 A，正侧为 B；01、02 是离中心最近的一对。编号跟随记录保留；改变遍历顺序不会重新编号。查询点没有已知标签。改变参数会清空旧步骤，播放速度除外。</p>
+<p id="inputError" class="error" role="alert"></p><label for="historyRange">回看已展示步骤：<output id="historyLabel"></output><input id="historyRange" type="range" min="0" max="0" step="1" value="0"></label></section>
+<div class="stats"><div class="stat"><span>当前步骤</span><strong id="stepStat"></strong></div><div class="stat"><span>已计算距离</span><strong id="distanceStat"></strong></div><div class="stat"><span>已选邻居</span><strong id="neighborStat"></strong></div><div class="stat current"><span>最终预测</span><strong id="predictionStat">尚未投票完成</strong></div></div>
+<section class="panel"><div class="stagebar" id="stages"></div><h2 id="stepTitle"></h2><p id="stepExplanation" class="note explain" aria-live="polite"></p></section>
+<div class="workgrid"><section class="panel"><h2>2. 查询点与训练记录</h2><div id="pointPlot"></div><div class="legend"><span>● 负侧：类别 A</span><span>▲ 正侧：类别 B</span><span>◆ 查询点</span><span>外圈：已入选近邻</span></div><p id="queryHint" class="small"></p></section>
+<section class="panel"><h2>3. 距离、排序与选取</h2><p class="small">一维欧氏距离 d = |xᵢ − x|。排序只使用已算出的距离和事先规定的并列规则。</p><div class="tablewrap" id="distanceTable"></div><p id="ranking" class="note"></p></section></div>
+<div class="workgrid"><section class="panel"><h2>4. 逐票累计</h2><div id="voteBars"></div><div id="voteExplanation" class="note"></div></section><section class="panel"><h2>5. 同一查询，两种遍历顺序</h2><div id="comparison"></div></section></div>
+<section class="panel"><h2>最近邻与最优预测的边界</h2><div id="optimality"></div><p>本页执行有限次距离计算、排序和投票，没有参数的梯度下降过程。步骤走完是计算完成；精确找出最近邻、使邻居标签的不一致数量最少，都不保证未知查询点的真实类别一定判对。</p><p class="small">建议依次试：① x = 0、K = 1、先遇到者优先；② 改为固定编号；③ x = 0.1；④ K = 2，再改变最高票并列的类别顺序。解释每次改变影响了哪一步。</p></section>
+<footer><a href="../../阅读预览.html#section3">返回正文 · KNN 算法与距离度量</a> · <a href="01_移动样本观察近邻投票.html">继续用鸢尾花观察近邻</a></footer>
+</main><script>
+'use strict';
+const el=id=>document.getElementById(id);
+const DATA=Array.from({length:10},(_,i)=>+(0.2*(i+1)).toFixed(1)).flatMap((x,i)=>[{id:String(2*i+1).padStart(2,'0'),x:-x,y:'A'},{id:String(2*i+2).padStart(2,'0'),x,y:'B'}]);window.teachingSamples=DATA;
+const stages=['开始','计算距离','排序','选取近邻','投票','输出'];
+let config,events=[],cursor=0,revealed=0,timer=null;
+const fmt=v=>Math.abs(v)<1e-12?'0.0':Number(v).toFixed(1);
+function readConfig(){
+  const choices={k:['1','2','3','5','10','20'],order:['forward','reverse'],tie:['first','id'],voteTie:['A','B'],speed:['1600','900','300']};
+  let corrected=false;
+  for(const [id,valid] of Object.entries(choices))if(!valid.includes(el(id).value)){el(id).value=valid[id==='speed'?1:0];corrected=true;}
+  let q=Number(el('query').value);if(!Number.isFinite(q)){q=0;corrected=true;}q=Math.max(-2,Math.min(2,q));el('query').value=q;
+  el('inputError').textContent=corrected?'无效选项已恢复为可用设置。':'';
+  return {q,k:+el('k').value,order:el('order').value,tie:el('tie').value,voteTie:el('voteTie').value};
+}
+function ranked(c,order=c.order){
+  const ids=DATA.map((_,i)=>i);if(order==='reverse')ids.reverse();
+  return ids.map((i,pos)=>({...DATA[i],pos,d:Math.abs(DATA[i].x-c.q)})).sort((a,b)=>a.d-b.d||(c.tie==='id'?a.id.localeCompare(b.id):a.pos-b.pos));
+}
+function predict(c,order){const neighbors=ranked(c,order).slice(0,c.k),votes={A:0,B:0};neighbors.forEach(n=>votes[n.y]++);return {neighbors,votes,prediction:votes.A===votes.B?c.voteTie:votes.A>votes.B?'A':'B'};}
+function pause(){if(timer){clearInterval(timer);timer=null;}el('play').textContent='自动播放';}
+function build(){
+ pause();config=readConfig();cursor=0;revealed=0;events=[];
+ let state={stage:0,title:'准备查询',explanation:'先确认20 条训练记录及固定编号。下一步按所选顺序逐条计算距离。',computed:[],sorted:[],selected:[],counted:[],votes:{A:0,B:0},result:null};
+ const push=(patch)=>{state={...state,...patch};events.push(JSON.parse(JSON.stringify(state)));};push({});
+ const sequence=config.order==='forward'?DATA:[...DATA].reverse();
+ for(const row of sequence){const d=Math.abs(row.x-config.q);push({stage:1,title:`计算记录 ${row.id} 的距离`,explanation:`记录 ${row.id}：d = |${fmt(row.x)} − (${fmt(config.q)})| = ${fmt(d)}。标签 ${row.y} 不参与距离计算。`,computed:[...state.computed,row.id]});}
+ const sorted=ranked(config);const tied=sorted[0].d===sorted[1].d;
+ push({stage:2,title:'按距离排序，并处理等距',sorted:sorted.map(r=>r.id),explanation:tied?`最近两条记录都距查询点 ${fmt(sorted[0].d)}。按${config.tie==='id'?'固定编号较小者优先':'先遇到者优先'}，顺序为 ${sorted.map(r=>r.id).join(' → ')}。`:`距离不同，${sorted[0].id} 更近。距离顺序为 ${sorted.map(r=>r.id).join(' → ')}；距离优先于遍历顺序；其余同距离记录仍按已选并列规则排序。`});
+ for(let i=0;i<config.k;i++){const row=sorted[i];push({stage:3,title:`选取第 ${i+1} 个近邻`,selected:[...state.selected,row.id],explanation:`选入排序第 ${i+1} 的记录 ${row.id}，类别 ${row.y}，距离 ${fmt(row.d)}。${i+1===config.k?'已选满 K 条，后续记录不参与投票。':'继续选择下一条，直到选满 K 条。'}`});}
+ for(const id of state.selected){const row=DATA.find(r=>r.id===id),votes={...state.votes};votes[row.y]++;push({stage:4,title:`记录 ${id} 投一票给 ${row.y}`,votes,counted:[...state.counted,id],explanation:`每个已选邻居投一票。累计 A：${votes.A} 票，B：${votes.B} 票。${state.counted.length+1===config.k?'全部票数已累计，下一步确定预测。':'还有邻居尚未投票。'}`});}
+ const result=predict(config,config.order);push({stage:5,title:`完成预测：类别 ${result.prediction}`,result:result.prediction,explanation:result.votes.A===result.votes.B?`A、B 都是 ${result.votes.A} 票。按事先固定的 ${config.voteTie==='A'?'A → B':'B → A'} 类别顺序，输出 ${result.prediction}。同票规则使结果确定，但没有增加类别证据。`:`${result.prediction} 获得较多票，输出该类别。这是依据所选邻居作出的预测，查询点真实类别仍未知。`});render();
+}
+function advance(){if(cursor<events.length-1){cursor++;revealed=Math.max(revealed,cursor);render();}if(cursor===events.length-1)pause();}
+function chart(s){
+ const host=el('pointPlot'),w=Math.max(280,Math.round(host.clientWidth)),h=320,pad=30,X=x=>pad+(x+2.2)/4.4*(w-2*pad),axisY=154;
+ let svg=`<svg class="chart" viewBox="0 0 ${w} ${h}" role="img" aria-label="20 个不同坐标的样本与查询点"><rect width="${w}" height="${h}" fill="white"/><path d="M${pad} ${axisY}H${w-pad}" stroke="#597487"/>`;
+ for(let x=-2;x<=2;x++)svg+=`<path d="M${X(x)} ${axisY-4}v8" stroke="#597487"/><text x="${X(x)}" y="${axisY+21}" text-anchor="middle" font-size="12">${x}</text>`;
+ DATA.forEach((r,i)=>{const x=X(r.x),y=r.y==='A'?93:224,color=r.y==='A'?'#2474b5':'#e38a34';svg+=`<path d="M${x} ${y}V${axisY}" stroke="#b9cbd8" stroke-dasharray="3 3"/>`;if(s.selected.includes(r.id))svg+=`<circle cx="${x}" cy="${y}" r="10" fill="none" stroke="#2e9a76" stroke-width="2"/>`;svg+=r.y==='A'?`<circle cx="${x}" cy="${y}" r="5" fill="${color}"/>`:`<path d="M${x} ${y-6}l-6 11h12Z" fill="${color}"/>`;svg+=`<text x="${x}" y="${r.y==='A'?65-(Math.floor(i/2)%2)*16:249+(Math.floor(i/2)%2)*16}" text-anchor="middle" font-size="10">${r.id}</text>`;});
+ const q=X(config.q);svg+=`<path d="M${q} ${axisY-9}l9 9-9 9-9-9Z" fill="#8662aa"/><text x="${Math.max(70,Math.min(w-70,q))}" y="300" text-anchor="middle" font-size="13">◆ 查询 x = ${fmt(config.q)}</text>`;
+ if(s.computed.length){const r=DATA.find(r=>r.id===s.computed.at(-1));svg+=`<path d="M${X(r.x)} 32H${q}" stroke="#8662aa" stroke-width="2"/><text x="${w/2}" y="18" text-anchor="middle" font-size="12">最近计算：${r.id}，距离 ${fmt(Math.abs(r.x-config.q))}</text>`;}
+ host.innerHTML=svg+'</svg>';
+}
+
+function render(){
+ const s=events[cursor];el('queryValue').textContent=fmt(config.q);el('historyRange').max=revealed;el('historyRange').value=cursor;el('historyLabel').textContent=`${cursor} / 已展示 ${revealed} 步`;
+ el('back').disabled=cursor===0;el('step').disabled=el('finish').disabled=el('play').disabled=cursor===events.length-1;
+ el('stepStat').textContent=`${cursor} / ${events.length-1}`;el('distanceStat').textContent=`${s.computed.length} / ${DATA.length}`;el('neighborStat').textContent=`${s.selected.length} / ${config.k}`;el('predictionStat').textContent=s.result||'尚未完成';
+ el('stages').innerHTML=stages.map((name,i)=>`<span class="${i===s.stage?'active':i<s.stage?'done':''}">${i+1}. ${name}</span>`).join('');el('stepTitle').textContent=s.title;el('stepExplanation').textContent=s.explanation;
+ chart(s);el('queryHint').textContent=ranked(config)[0].d===ranked(config)[1].d?'当前最近距离并列；检查 K 是否正好截在并列组中。':'当前最近一条记录距离唯一；其余位置仍可能出现并列。';
+ const rows=s.sorted.length?s.sorted:(config.order==='forward'?DATA:[...DATA].reverse()).map(r=>r.id);
+ el('distanceTable').innerHTML='<table><thead><tr><th>编号／类别</th><th>差 xᵢ − x</th><th>距离 d</th><th>近邻</th></tr></thead><tbody>'+rows.map(id=>{let r=DATA.find(row=>row.id===id),known=s.computed.includes(id);return `<tr class="${s.selected.includes(id)?'selected':''}"><td>${r.id} / ${r.y}</td><td>${known?fmt(r.x-config.q):'待计算'}</td><td>${known?fmt(Math.abs(r.x-config.q)):'待计算'}</td><td>${s.selected.includes(id)?'已选入':'—'}</td></tr>`;}).join('')+'</tbody></table>';
+ el('ranking').textContent=s.sorted.length?`排序：${s.sorted.join(' → ')}${s.stage>=3?'；已选：'+(s.selected.join('、')||'暂无'):''}`:`当前按遍历顺序展示，距离全部算完后再排序。`;
+ el('voteBars').innerHTML=['A','B'].map((label,i)=>`<div class="vote"><span>类别 ${label}</span><div class="vote-track"><div class="vote-fill" style="width:${100*s.votes[label]/config.k}%;background:${i?'#e38a34':'#2474b5'}"></div></div><strong>${s.votes[label]} 票</strong></div>`).join('');
+ el('voteExplanation').textContent=s.counted.length?`已投票记录：${s.counted.join('、')}。${s.result?'最终输出 '+s.result+'。':'票数仅反映已执行步骤。'}`:'选满 K 条后开始逐票累计。';
+ if(s.result){const a=predict(config,'forward'),b=predict(config,'reverse');el('comparison').innerHTML=`<div class="compare"><div>遍历 01 → … → 20<p>近邻：${a.neighbors.map(r=>r.id).join('、')}</p><div class="big">预测 ${a.prediction}</div></div><div>遍历 20 → … → 01<p>近邻：${b.neighbors.map(r=>r.id).join('、')}</p><div class="big">预测 ${b.prediction}</div></div></div><p class="note ${a.prediction===b.prediction?'success':'warm'}">${a.prediction===b.prediction?'这两种顺序得到相同结果。检查是否由距离唯一、固定编号，或并列邻居都入选所决定。':'相同距离与 K，却因先遇到者优先而预测不同。换成固定编号规则后再比较。'}</p>`;
+ const votes=s.votes;el('optimality').innerHTML=`<p>对当前固定的 ${config.k} 个邻居，若输出 A，会与其中 ${votes.B} 个邻居标签不一致；若输出 B，会与其中 ${votes.A} 个不一致。${votes.A===votes.B?'两种类别同样达到这一最小值。':'多数票输出 '+s.result+'，使该数量最少。'}</p><div class="note warm">这个最优仅指与已选邻居标签的不一致数量；页面没有查询点的真实标签，无法据此证明真实预测最优。</div>`;
+ }else{el('comparison').innerHTML='<p class="muted">完成当前过程后，使用完全相同的参数重新计算两种遍历顺序，比较入选邻居与预测。</p>';el('optimality').innerHTML='<p class="muted">完成投票后，比较输出 A 或 B 分别会与几个邻居标签不一致。</p>';}
+}
+el('step').onclick=()=>{pause();advance();};el('back').onclick=()=>{pause();cursor=Math.max(0,cursor-1);render();};el('finish').onclick=()=>{pause();cursor=events.length-1;revealed=cursor;render();};el('reset').onclick=build;
+el('defaults').onclick=()=>{el('query').value=0;el('k').value='1';el('order').value='forward';el('tie').value='first';el('voteTie').value='A';el('speed').value='900';build();};
+el('play').onclick=()=>{if(timer){pause();return;}if(cursor===events.length-1)return;el('play').textContent='暂停播放';timer=setInterval(advance,+el('speed').value);};
+el('speed').onchange=()=>{let active=!!timer;pause();readConfig();if(active)el('play').click();};
+['k','order','tie','voteTie'].forEach(id=>el(id).onchange=build);el('query').oninput=build;el('historyRange').oninput=()=>{pause();cursor=Math.max(0,Math.min(revealed,+el('historyRange').value));render();};
+window.addEventListener('resize',()=>chart(events[cursor]));document.addEventListener('visibilitychange',()=>{if(document.hidden)pause();});build();
+</script></body></html>

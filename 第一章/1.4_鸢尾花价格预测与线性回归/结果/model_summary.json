@@ -1,0 +1,49 @@
+{
+  "model": "LinearRegression",
+  "input_features": [
+    "petal_length_cm"
+  ],
+  "target": "price_yuan",
+  "price_unit": "元/株",
+  "training": {
+    "records": 90,
+    "coefficient": 2.903843392766571,
+    "intercept": 6.9077968475674005,
+    "petal_length_range_cm": [
+      1.0,
+      6.9
+    ]
+  },
+  "split": {
+    "file": "../../共享数据/价格任务划分.csv",
+    "seed": 20261004,
+    "stratified_by": "species",
+    "counts": {
+      "train": 90,
+      "validation": 30,
+      "test": 30
+    }
+  },
+  "preprocessing": "none; the numerical input is petal_length_cm; fitted on train only",
+  "validation": {
+    "records": 30,
+    "mae_yuan": 1.5283144317428115,
+    "absolute_error_sum_yuan": 45.849432952284346,
+    "mae_by_species_yuan": {
+      "setosa": 1.499978139752643,
+      "versicolor": 1.959900663259333,
+      "virginica": 1.125064492216459
+    },
+    "count_by_species": {
+      "setosa": 10,
+      "versicolor": 10,
+      "virginica": 10
+    }
+  },
+  "test": {
+    "records": 30,
+    "order_source": "../../共享数据/课堂价格提交/test_features.csv",
+    "scores_computed": false
+  },
+  "fit_scope": "90 training records only; validation and test do not update coefficients"
+}

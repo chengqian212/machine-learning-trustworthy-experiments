@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" width="692.64pt" height="306.091387pt" viewBox="0 0 692.64 306.091387" version="1.1">
+ <metadata>
+  <rdf:RDF>
+   <ns2:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+    <dc:date>2026-10-14T10:25:22.144458</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <ns2:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </ns2:Agent>
+    </dc:creator>
+   </ns2:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 306.091387  L 692.64 306.091387  L 692.64 0  L 0 0  z " style="fill: #ffffff" />
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 21.821538 197.039747  L 124.836923 197.039747  Q 126.897231 197.039747 126.897231 195.055579  L 126.897231 120.649263  Q 126.897231 118.665095 124.836923 118.665095  L 21.821538 118.665095  Q 19.761231 118.665095 19.761231 120.649263  L 19.761231 195.055579  Q 19.761231 197.039747 21.821538 197.039747  z " clip-path="url(#pa8abc1789e)" style="fill: #deebf7; stroke: #2474B5; stroke-width: 1.4; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_3">
+    <path d="M 166.043077 82.950063  L 289.661538 82.950063  Q 291.721846 82.950063 291.721846 80.965895  L 291.721846 35.330021  Q 291.721846 33.345853 289.661538 33.345853  L 166.043077 33.345853  Q 163.982769 33.345853 163.982769 35.330021  L 163.982769 80.965895  Q 163.982769 82.950063 166.043077 82.950063  z " clip-path="url(#pa8abc1789e)" style="fill: #faecd8; stroke: #E38A34; stroke-width: 1.4; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_4">
+    <path d="M 341.169231 82.950063  L 472.513846 82.950063  Q 474.574154 82.950063 474.574154 80.965895  L 474.574154 35.330021  Q 474.574154 33.345853 472.513846 33.345853  L 341.169231 33.345853  Q 339.108923 33.345853 339.108923 35.330021  L 339.108923 80.965895  Q 339.108923 82.950063 341.169231 82.950063  z " clip-path="url(#pa8abc1789e)" style="fill: #deeee9; stroke: #2E9A76; stroke-width: 1.4; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_5">
+    <path d="M 128.076085 155.96288  Q 144.924921 108.000195 161.217924 61.619771  " clip-path="url(#pa8abc1789e)" style="fill: none; stroke: #2474B5; stroke-width: 1.5; stroke-linecap: round" />
+    <path d="M 157.041419 65.664126  L 161.217924 61.619771  L 161.947505 67.387588  z " clip-path="url(#pa8abc1789e)" style="fill: #2474B5; stroke: #2474B5; stroke-width: 1.5; stroke-linecap: round" />
+   </g>
+   <g id="patch_6">
+    <path d="M 294.236273 58.147958  Q 314.642949 58.147958 333.372575 58.147958  " clip-path="url(#pa8abc1789e)" style="fill: none; stroke: #2474B5; stroke-width: 1.5; stroke-linecap: round" />
+    <path d="M 328.172575 55.547958  L 333.372575 58.147958  L 328.172575 60.747958  z " clip-path="url(#pa8abc1789e)" style="fill: #2474B5; stroke: #2474B5; stroke-width: 1.5; stroke-linecap: round" />
+   </g>
+   <g id="patch_7">
+    <path d="M 476.024505 59.913352  Q 500.842308 106.758633 524.875011 152.121984  " clip-path="url(#pa8abc1789e)" style="fill: none; stroke: #2474B5; stroke-width: 1.5; stroke-linecap: round" />
+    <path d="M 524.738161 146.309818  L 524.875011 152.121984  L 520.143168 148.744164  z " clip-path="url(#pa8abc1789e)" style="fill: #2474B5; stroke: #2474B5; stroke-width: 1.5; stroke-linecap: round" />
+   </g>
+   <g id="patch_8">
+    <path d="M 166.043077 164.797011  L 289.661538 164.797011  Q 291.721846 164.797011 291.721846 162.812842  L 291.721846 117.176968  Q 291.721846 115.1928 289.661538 115.1928  L 166.043077 115.1928  Q 163.982769 115.1928 163.982769 117.176968  L 163.982769 162.812842  Q 163.982769 164.797011 166.043077 164.797011  z " clip-path="url(#pa8abc1789e)" style="fill: #faecd8; stroke: #E38A34; stroke-width: 1.4; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_9">
+    <path d="M 341.169231 164.797011  L 472.513846 164.797011  Q 474.574154 164.797011 474.574154 162.812842  L 474.574154 117.176968  Q 474.574154 115.1928 472.513846 115.1928  L 341.169231 115.1928  Q 339.108923 115.1928 339.108923 117.176968  L 339.108923 162.812842  Q 339.108923 164.797011 341.169231 164.797011  z " clip-path="url(#pa8abc1789e)" style="fill: #deeee9; stroke: #2E9A76; stroke-width: 1.4; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_10">
+    <path d="M 129.195208 156.943414  Q 144.925664 148.923285 159.162051 141.664903  " clip-path="url(#pa8abc1789e)" style="fill: none; stroke: #2474B5; stroke-width: 1.5; stroke-linecap: round" />
+    <path d="M 153.348453 141.710522  L 159.162051 141.664903  L 155.710387 146.343153  z " clip-path="url(#pa8abc1789e)" style="fill: #2474B5; stroke: #2474B5; stroke-width: 1.5; stroke-linecap: round" />
+   </g>
+   <g id="patch_11">
+    <path d="M 294.236273 139.994905  Q 314.642949 139.994905 333.372575 139.994905  " clip-path="url(#pa8abc1789e)" style="fill: none; stroke: #2474B5; stroke-width: 1.5; stroke-linecap: round" />
+    <path d="M 328.172575 137.394905  L 333.372575 139.994905  L 328.172575 142.594905  z " clip-path="url(#pa8abc1789e)" style="fill: #2474B5; stroke: #2474B5; stroke-width: 1.5; stroke-linecap: round" />
+   </g>
+   <g id="patch_12">
+    <path d="M 477.003793 140.566486  Q 500.842336 147.683337 523.073914 154.320438  " clip-path="url(#pa8abc1789e)" style="fill: none; stroke: #2474B5; stroke-width: 1.5; stroke-linecap: round" />
+    <path d="M 518.835 150.341542  L 523.073914 154.320438  L 517.347449 155.324231  z " clip-path="url(#pa8abc1789e)" style="fill: #2474B5; stroke: #2474B5; stroke-width: 1.5; stroke-linecap: round" />
+   </g>
+   <g id="patch_13">
+    <path d="M 166.043077 246.643958  L 289.661538 246.643958  Q 291.721846 246.643958 291.721846 244.659789  L 291.721846 199.023916  Q 291.721846 197.039747 289.661538 197.039747  L 166.043077 197.039747  Q 163.982769 197.039747 163.982769 199.023916  L 163.982769 244.659789  Q 163.982769 246.643958 166.043077 246.643958  z " clip-path="url(#pa8abc1789e)" style="fill: #faecd8; stroke: #E38A34; stroke-width: 1.4; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_14">
+    <path d="M 341.169231 246.643958  L 472.513846 246.643958  Q 474.574154 246.643958 474.574154 244.659789  L 474.574154 199.023916  Q 474.574154 197.039747 472.513846 197.039747  L 341.169231 197.039747  Q 339.108923 197.039747 339.108923 199.023916  L 339.108923 244.659789  Q 339.108923 246.643958 341.169231 246.643958  z " clip-path="url(#pa8abc1789e)" style="fill: #deeee9; stroke: #2E9A76; stroke-width: 1.4; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_15">
+    <path d="M 128.372167 159.606038  Q 144.9256 189.848374 160.673816 218.619615  " clip-path="url(#pa8abc1789e)" style="fill: none; stroke: #2474B5; stroke-width: 1.5; stroke-linecap: round" />
+    <path d="M 160.457789 212.809853  L 160.673816 218.619615  L 155.89639 215.306578  z " clip-path="url(#pa8abc1789e)" style="fill: #2474B5; stroke: #2474B5; stroke-width: 1.5; stroke-linecap: round" />
+   </g>
+   <g id="patch_16">
+    <path d="M 294.236273 221.841853  Q 314.642949 221.841853 333.372575 221.841853  " clip-path="url(#pa8abc1789e)" style="fill: none; stroke: #2474B5; stroke-width: 1.5; stroke-linecap: round" />
+    <path d="M 328.172575 219.241853  L 333.372575 221.841853  L 328.172575 224.441853  z " clip-path="url(#pa8abc1789e)" style="fill: #2474B5; stroke: #2474B5; stroke-width: 1.5; stroke-linecap: round" />
+   </g>
+   <g id="patch_17">
+    <path d="M 476.313733 220.261657  Q 500.842287 188.608051 524.343605 158.280072  " clip-path="url(#pa8abc1789e)" style="fill: none; stroke: #2474B5; stroke-width: 1.5; stroke-linecap: round" />
+    <path d="M 519.103302 160.797854  L 524.343605 158.280072  L 523.213648 163.982984  z " clip-path="url(#pa8abc1789e)" style="fill: #2474B5; stroke: #2474B5; stroke-width: 1.5; stroke-linecap: round" />
+   </g>
+   <g id="patch_18">
+    <path d="M 529.172308 192.079326  L 655.366154 192.079326  Q 657.426462 192.079326 657.426462 190.095158  L 657.426462 120.649263  Q 657.426462 118.665095 655.366154 118.665095  L 529.172308 118.665095  Q 527.112 118.665095 527.112 120.649263  L 527.112 190.095158  Q 527.112 192.079326 529.172308 192.079326  z " clip-path="url(#pa8abc1789e)" style="fill: #eee6f5; stroke: #8662AA; stroke-width: 1.4; stroke-linejoin: miter" />
+   </g>
+   <g id="text_1"><text x="73.33" y="141" text-anchor="middle" style="font-size: 10.5px; font-family: 'Microsoft YaHei'; fill: #243e58">鸢尾花训练集 D</text><text x="73.33" y="160" text-anchor="middle" style="font-size: 10.5px; font-family: 'Microsoft YaHei'; fill: #243e58">四项测量 · 3 类</text><text x="73.33" y="179" text-anchor="middle" style="font-size: 10.5px; font-family: 'Microsoft YaHei'; fill: #243e58">共 90 条记录</text></g><g id="text_2"><text x="227.85" y="53.15" text-anchor="middle" style="font-size: 10.5px; font-family: 'Microsoft YaHei'; fill: #243e58">D₁：IR001, IR002</text><text x="227.85" y="71.15" text-anchor="middle" style="font-size: 10.5px; font-family: 'Microsoft YaHei'; fill: #243e58">IR002, IR005, …</text></g><g id="text_3"><text x="406.84" y="53.15" text-anchor="middle" style="font-size: 10px; font-family: 'Microsoft YaHei'; fill: #243e58">树 T₁</text><text x="406.84" y="72.15" text-anchor="middle" style="font-size: 10px; font-family: 'Microsoft YaHei'; fill: #243e58">每个节点从 4 项中抽 2 项</text></g><g id="text_4"><text x="227.85" y="135" text-anchor="middle" style="font-size: 10.5px; font-family: 'Microsoft YaHei'; fill: #243e58">D₂：IR004, IR001</text><text x="227.85" y="153" text-anchor="middle" style="font-size: 10.5px; font-family: 'Microsoft YaHei'; fill: #243e58">IR005, IR005, …</text></g><g id="text_5"><text x="406.84" y="135" text-anchor="middle" style="font-size: 10px; font-family: 'Microsoft YaHei'; fill: #243e58">树 T₂</text><text x="406.84" y="154" text-anchor="middle" style="font-size: 10px; font-family: 'Microsoft YaHei'; fill: #243e58">每个节点从 4 项中抽 2 项</text></g><g id="text_6"><text x="227.85" y="216.84" text-anchor="middle" style="font-size: 10.5px; font-family: 'Microsoft YaHei'; fill: #243e58">D₃：IR005, IR005</text><text x="227.85" y="234.84" text-anchor="middle" style="font-size: 10.5px; font-family: 'Microsoft YaHei'; fill: #243e58">IR002, IR001, …</text></g><g id="text_7"><text x="406.84" y="216.84" text-anchor="middle" style="font-size: 10px; font-family: 'Microsoft YaHei'; fill: #243e58">树 T₃</text><text x="406.84" y="235.84" text-anchor="middle" style="font-size: 10px; font-family: 'Microsoft YaHei'; fill: #243e58">每个节点从 4 项中抽 2 项</text></g><g id="text_8"><text x="592.27" y="139" text-anchor="middle" style="font-size: 10.5px; font-family: 'Microsoft YaHei'; fill: #243e58">同一新输入 x</text><text x="592.27" y="159" text-anchor="middle" style="font-size: 10.5px; font-family: 'Microsoft YaHei'; fill: #243e58">分别平均 3 类概率</text><text x="592.27" y="179" text-anchor="middle" style="font-size: 10.5px; font-family: 'Microsoft YaHei'; fill: #243e58">取最大概率的类别</text></g><g id="text_9"><text x="227.85" y="22.43" text-anchor="middle" style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #E38A34">每棵树有放回抽 90 次（示意）</text></g><g id="text_10"><text x="346.32" y="291.78" text-anchor="middle" style="font-size: 10.5px; font-family: 'Microsoft YaHei'; fill: #243e58">四项测量：萼片长、萼片宽、花瓣长、花瓣宽；每个节点重抽候选特征</text></g></g>
+ </g>
+ <defs>
+  <clipPath id="pa8abc1789e">
+   <rect x="11.52" y="11.52" width="669.6" height="282.744" />
+  </clipPath>
+ </defs>
+</svg>

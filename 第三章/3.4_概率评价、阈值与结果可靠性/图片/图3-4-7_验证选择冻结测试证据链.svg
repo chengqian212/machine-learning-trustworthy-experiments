@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="489.6pt" viewBox="0 0 864 489.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-14T11:54:46.865549</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 489.6 
+L 864 489.6 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 29.808 386.88192 
+L 267.84 386.88192 
+Q 276.048 386.88192 276.048 382.3776 
+L 276.048 94.10112 
+Q 276.048 89.5968 267.84 89.5968 
+L 29.808 89.5968 
+Q 21.6 89.5968 21.6 94.10112 
+L 21.6 382.3776 
+Q 21.6 386.88192 29.808 386.88192 
+z
+" clip-path="url(#pf93a518149)" style="fill: #2e9a76; fill-opacity: 0.05098; stroke: #2e9a76; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 317.088 386.88192 
+L 538.704 386.88192 
+Q 546.912 386.88192 546.912 382.3776 
+L 546.912 94.10112 
+Q 546.912 89.5968 538.704 89.5968 
+L 317.088 89.5968 
+Q 308.88 89.5968 308.88 94.10112 
+L 308.88 382.3776 
+Q 308.88 386.88192 317.088 386.88192 
+z
+" clip-path="url(#pf93a518149)" style="fill: #2474b5; fill-opacity: 0.05098; stroke: #2474b5; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 587.952 386.88192 
+L 834.192 386.88192 
+Q 842.4 386.88192 842.4 382.3776 
+L 842.4 94.10112 
+Q 842.4 89.5968 834.192 89.5968 
+L 587.952 89.5968 
+Q 579.744 89.5968 579.744 94.10112 
+L 579.744 382.3776 
+Q 579.744 386.88192 587.952 386.88192 
+z
+" clip-path="url(#pf93a518149)" style="fill: #8662aa; fill-opacity: 0.05098; stroke: #8662aa; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 42.12 280.129536 
+L 255.528 280.129536 
+Q 263.736 280.129536 263.736 275.625216 
+L 263.736 254.905344 
+Q 263.736 250.401024 255.528 250.401024 
+L 42.12 250.401024 
+Q 33.912 250.401024 33.912 254.905344 
+L 33.912 275.625216 
+Q 33.912 280.129536 42.12 280.129536 
+z
+" clip-path="url(#pf93a518149)" style="fill: #2e9a76; fill-opacity: 0.05098; stroke: #2e9a76; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 278.047898 238.23936 
+Q 292.464691 238.23936 304.869022 238.23936 
+" clip-path="url(#pf93a518149)" style="fill: none; stroke: #52657a; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 299.669022 235.63936 
+L 304.869022 238.23936 
+L 299.669022 240.83936 
+z
+" clip-path="url(#pf93a518149)" style="fill: #52657a; stroke: #52657a; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 548.911898 238.23936 
+Q 563.328691 238.23936 575.733022 238.23936 
+" clip-path="url(#pf93a518149)" style="fill: none; stroke: #52657a; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 570.533022 235.63936 
+L 575.733022 238.23936 
+L 570.533022 240.83936 
+z
+" clip-path="url(#pf93a518149)" style="fill: #52657a; stroke: #52657a; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="21.6" y="41.628195" transform="rotate(-0 21.6 41.628195)">在验证阶段作选择，把冻结后的完整方案交给测试</text>
+   </g>
+   <g id="text_2">
+    <!-- 给定评价目标：总代价 $=FP+2\,FN$；同一棵树输出的概率保持不变。 -->
+    <g style="fill: #52657a" transform="translate(21.6 69.077856)">
+     <text>
+      <tspan x="0" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">给</tspan>
+      <tspan x="11.5" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">定</tspan>
+      <tspan x="23" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">评</tspan>
+      <tspan x="34.5" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">价</tspan>
+      <tspan x="46" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">目</tspan>
+      <tspan x="57.5" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">标</tspan>
+      <tspan x="69" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">：</tspan>
+      <tspan x="80.5" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">总</tspan>
+      <tspan x="92" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">代</tspan>
+      <tspan x="103.5" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">价</tspan>
+      <tspan x="115" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a"> </tspan>
+      <tspan x="184.586829" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">；</tspan>
+      <tspan x="196.086829" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">同</tspan>
+      <tspan x="207.586829" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">一</tspan>
+      <tspan x="219.086829" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">棵</tspan>
+      <tspan x="230.586829" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">树</tspan>
+      <tspan x="242.086829" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">输</tspan>
+      <tspan x="253.586829" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">出</tspan>
+      <tspan x="265.086829" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">的</tspan>
+      <tspan x="276.586829" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">概</tspan>
+      <tspan x="288.086829" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">率</tspan>
+      <tspan x="299.586829" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">保</tspan>
+      <tspan x="311.086829" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">持</tspan>
+      <tspan x="322.586829" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">不</tspan>
+      <tspan x="334.086829" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">变</tspan>
+      <tspan x="345.586829" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">。</tspan>
+      <tspan x="120.643311" y="-0.34375" style="font-size: 11.5px; font-family: 'DejaVu Sans'; fill: #52657a">=</tspan>
+      <tspan x="148.30957" y="-0.34375" style="font-size: 11.5px; font-family: 'DejaVu Sans'; fill: #52657a">+</tspan>
+      <tspan x="160.185791" y="-0.34375" style="font-size: 11.5px; font-family: 'DejaVu Sans'; fill: #52657a">2</tspan>
+      <tspan x="132.519531" y="-0.34375" style="font-style: oblique; font-size: 11.5px; font-family: 'DejaVu Sans'; fill: #52657a">F</tspan>
+      <tspan x="139.134277" y="-0.34375" style="font-style: oblique; font-size: 11.5px; font-family: 'DejaVu Sans'; fill: #52657a">P</tspan>
+      <tspan x="169.369544" y="-0.34375" style="font-style: oblique; font-size: 11.5px; font-family: 'DejaVu Sans'; fill: #52657a">F</tspan>
+      <tspan x="175.98429" y="-0.34375" style="font-style: oblique; font-size: 11.5px; font-family: 'DejaVu Sans'; fill: #52657a">N</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #2e9a76" x="148.824" y="125.201395" transform="rotate(-0 148.824 125.201395)">① 验证：选择阈值</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="148.824" y="160.491322" transform="rotate(-0 148.824 160.491322)">5,000 条验证记录</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2474b5" x="38.016" y="200.901759" transform="rotate(-0 38.016 200.901759)">候选阈值</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #2474b5" x="259.632" y="200.901759" transform="rotate(-0 259.632 200.901759)">验证代价</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="70.848" y="236.946954" transform="rotate(-0 70.848 236.946954)">0.30</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="235.008" y="236.946954" transform="rotate(-0 235.008 236.946954)">2707</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="70.848" y="268.477194" transform="rotate(-0 70.848 268.477194)">0.35</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="235.008" y="268.477194" transform="rotate(-0 235.008 268.477194)">2699</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="70.848" y="300.007434" transform="rotate(-0 70.848 300.007434)">0.40</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="235.008" y="300.007434" transform="rotate(-0 235.008 300.007434)">2981</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="70.848" y="331.537674" transform="rotate(-0 70.848 331.537674)">0.50</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="235.008" y="331.537674" transform="rotate(-0 235.008 331.537674)">3568</text>
+   </g>
+   <g id="text_15">
+    <!-- 选定 $t=0.35$，代价最低 -->
+    <g style="fill: #2e9a76" transform="translate(85.8265 369.926668)">
+     <text>
+      <tspan x="0" y="-0.546875" style="font-weight: 700; font-size: 11.3px; font-family: 'Microsoft YaHei'; fill: #2e9a76">选</tspan>
+      <tspan x="11.296875" y="-0.546875" style="font-weight: 700; font-size: 11.3px; font-family: 'Microsoft YaHei'; fill: #2e9a76">定</tspan>
+      <tspan x="22.59375" y="-0.546875" style="font-weight: 700; font-size: 11.3px; font-family: 'Microsoft YaHei'; fill: #2e9a76"> </tspan>
+      <tspan x="69.408527" y="-0.546875" style="font-weight: 700; font-size: 11.3px; font-family: 'Microsoft YaHei'; fill: #2e9a76">，</tspan>
+      <tspan x="80.705402" y="-0.546875" style="font-weight: 700; font-size: 11.3px; font-family: 'Microsoft YaHei'; fill: #2e9a76">代</tspan>
+      <tspan x="92.002277" y="-0.546875" style="font-weight: 700; font-size: 11.3px; font-family: 'Microsoft YaHei'; fill: #2e9a76">价</tspan>
+      <tspan x="103.299152" y="-0.546875" style="font-weight: 700; font-size: 11.3px; font-family: 'Microsoft YaHei'; fill: #2e9a76">最</tspan>
+      <tspan x="114.596027" y="-0.546875" style="font-weight: 700; font-size: 11.3px; font-family: 'Microsoft YaHei'; fill: #2e9a76">低</tspan>
+      <tspan x="25.958542" y="-0.546875" style="font-style: oblique; font-size: 11.3px; font-family: 'DejaVu Sans'; fill: #2e9a76">t</tspan>
+      <tspan x="32.588846" y="-0.546875" style="font-size: 11.3px; font-family: 'DejaVu Sans'; fill: #2e9a76">=</tspan>
+      <tspan x="44.255298" y="-0.546875" style="font-size: 11.3px; font-family: 'DejaVu Sans'; fill: #2e9a76">0</tspan>
+      <tspan x="51.442722" y="-0.546875" style="font-size: 11.3px; font-family: 'DejaVu Sans'; fill: #2e9a76">.</tspan>
+      <tspan x="55.033679" y="-0.546875" style="font-size: 11.3px; font-family: 'DejaVu Sans'; fill: #2e9a76">3</tspan>
+      <tspan x="62.221103" y="-0.546875" style="font-size: 11.3px; font-family: 'DejaVu Sans'; fill: #2e9a76">5</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #2474b5" x="427.896" y="125.222177" transform="rotate(-0 427.896 125.222177)">② 冻结完整方案</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 11.6px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="333.504" y="183.09897" transform="rotate(-0 333.504 183.09897)">允许使用的四项输入</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 11.6px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="333.504" y="219.110873" transform="rotate(-0 333.504 219.110873)">训练确定的处理规则</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 11.6px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="333.504" y="255.145433" transform="rotate(-0 333.504 255.145433)">已训练的决策树</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 11.6px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="333.504" y="291.168212" transform="rotate(-0 333.504 291.168212)">分类阈值 t = 0.35</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 11.6px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="333.504" y="327.174678" transform="rotate(-0 333.504 327.174678)">代价规则 FP + 2 FN</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 11.3px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #2474b5" x="427.896" y="369.906364" transform="rotate(-0 427.896 369.906364)">不因测试答案再作调整</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #8662aa" x="711.072" y="125.194833" transform="rotate(-0 711.072 125.194833)">③ 测试：报告证据</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="711.072" y="160.496712" transform="rotate(-0 711.072 160.496712)">5,000 条保留测试记录</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="604.368" y="209.976849" transform="rotate(-0 604.368 209.976849)">误报 FP</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #8662aa" x="817.776" y="210.060682" transform="rotate(-0 817.776 210.060682)">2469</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="604.368" y="246.011409" transform="rotate(-0 604.368 246.011409)">漏报 FN</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #8662aa" x="817.776" y="246.095242" transform="rotate(-0 817.776 246.095242)">121</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="604.368" y="282.130423" transform="rotate(-0 604.368 282.130423)">总代价</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #8662aa" x="817.776" y="282.129802" transform="rotate(-0 817.776 282.129802)">2711</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="604.368" y="318.024714" transform="rotate(-0 604.368 318.024714)">ROC-AUC</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #8662aa" x="817.776" y="318.164362" transform="rotate(-0 817.776 318.164362)">0.6052</text>
+   </g>
+   <g id="text_33">
+    <!-- $2469+2\times121=2711$ -->
+    <g style="fill: #8662aa" transform="translate(643.152 369.964043)">
+     <text>
+      <tspan x="0" y="-0.09375" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #8662aa">2</tspan>
+      <tspan x="7.634766" y="-0.09375" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #8662aa">4</tspan>
+      <tspan x="15.269531" y="-0.09375" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #8662aa">6</tspan>
+      <tspan x="22.904297" y="-0.09375" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #8662aa">9</tspan>
+      <tspan x="32.876953" y="-0.09375" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #8662aa">+</tspan>
+      <tspan x="45.269531" y="-0.09375" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #8662aa">2</tspan>
+      <tspan x="55.242188" y="-0.09375" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #8662aa">×</tspan>
+      <tspan x="67.634766" y="-0.09375" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #8662aa">1</tspan>
+      <tspan x="75.269531" y="-0.09375" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #8662aa">2</tspan>
+      <tspan x="82.904297" y="-0.09375" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #8662aa">1</tspan>
+      <tspan x="92.876953" y="-0.09375" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #8662aa">=</tspan>
+      <tspan x="105.269531" y="-0.09375" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #8662aa">2</tspan>
+      <tspan x="112.904297" y="-0.09375" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #8662aa">7</tspan>
+      <tspan x="120.539062" y="-0.09375" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #8662aa">1</tspan>
+      <tspan x="128.173828" y="-0.09375" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #8662aa">1</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="21.6" y="426.313584" transform="rotate(-0 21.6 426.313584)">验证代价 2699 与测试代价 2711 对应同一冻结方案，差异来自被评价的样本。</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 11.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #e38a34" x="21.6" y="457.720461" transform="rotate(-0 21.6 457.720461)">测试结果若反过来影响阈值选择，这批记录就已参与开发，不能继续充当独立最终证据。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf93a518149">
+   <rect x="21.6" y="22.032" width="820.8" height="450.432"/>
+  </clipPath>
+ </defs>
+</svg>

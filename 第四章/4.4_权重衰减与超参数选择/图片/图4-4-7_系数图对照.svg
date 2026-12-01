@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="689.855125pt" height="284.244191pt" viewBox="0 0 689.855125 284.244191" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-15T14:10:44.334961</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 284.244191 
+L 689.855125 284.244191 
+L 689.855125 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 37.8125 240.892941 
+L 202.798382 240.892941 
+L 202.798382 75.907059 
+L 37.8125 75.907059 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#pbe912b8771)">
+    <image xlink:href="data:image/png;base64,
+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" id="image89d92e55dd" transform="scale(1 -1) translate(0 -165.2)" x="37.8125" y="-75.692941" width="165.2" height="165.2"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m98a4352a01" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m98a4352a01" x="48.124118" y="240.892941" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: middle" x="48.124118" y="257.485441" transform="rotate(-0 48.124118 257.485441)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m98a4352a01" x="109.993824" y="240.892941" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: middle" x="109.993824" y="257.485441" transform="rotate(-0 109.993824 257.485441)">3</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m98a4352a01" x="192.486765" y="240.892941" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: middle" x="192.486765" y="257.485441" transform="rotate(-0 192.486765 257.485441)">7</text>
+     </g>
+    </g>
+    <g id="text_4">
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: middle" x="120.305441" y="274.061066" transform="rotate(-0 120.305441 274.061066)">像素列</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_4">
+      <defs>
+       <path id="mb6ff11bdc3" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mb6ff11bdc3" x="37.8125" y="86.218676" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: end" x="30.8125" y="91.014926" transform="rotate(-0 30.8125 91.014926)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#mb6ff11bdc3" x="37.8125" y="148.088382" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: end" x="30.8125" y="152.884632" transform="rotate(-0 30.8125 152.884632)">3</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#mb6ff11bdc3" x="37.8125" y="230.581324" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: end" x="30.8125" y="235.377574" transform="rotate(-0 30.8125 235.377574)">7</text>
+     </g>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: middle" x="16.7925" y="158.4" transform="rotate(-90 16.7925 158.4)">像素行</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 37.8125 240.892941 
+L 37.8125 75.907059 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 37.8125 240.892941 
+L 202.798382 240.892941 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 16px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: middle" x="120.305441" y="69.907059" transform="rotate(-0 120.305441 69.907059)">λ = 0</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 235.795559 240.892941 
+L 400.781441 240.892941 
+L 400.781441 75.907059 
+L 235.795559 75.907059 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p6a1d833642)">
+    <image xlink:href="data:image/png;base64,
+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" id="image7b08e82974" transform="scale(1 -1) translate(0 -165.2)" x="235.795559" y="-75.692941" width="165.2" height="165.2"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m98a4352a01" x="246.107176" y="240.892941" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: middle" x="246.107176" y="257.485441" transform="rotate(-0 246.107176 257.485441)">0</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m98a4352a01" x="307.976882" y="240.892941" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: middle" x="307.976882" y="257.485441" transform="rotate(-0 307.976882 257.485441)">3</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m98a4352a01" x="390.469824" y="240.892941" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: middle" x="390.469824" y="257.485441" transform="rotate(-0 390.469824 257.485441)">7</text>
+     </g>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: middle" x="318.2885" y="274.061066" transform="rotate(-0 318.2885 274.061066)">像素列</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_4">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#mb6ff11bdc3" x="235.795559" y="86.218676" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: end" x="228.795559" y="91.014926" transform="rotate(-0 228.795559 91.014926)">0</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#mb6ff11bdc3" x="235.795559" y="148.088382" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: end" x="228.795559" y="152.884632" transform="rotate(-0 228.795559 152.884632)">3</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mb6ff11bdc3" x="235.795559" y="230.581324" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: end" x="228.795559" y="235.377574" transform="rotate(-0 228.795559 235.377574)">7</text>
+     </g>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: middle" x="214.775559" y="158.4" transform="rotate(-90 214.775559 158.4)">像素行</text>
+    </g>
+   </g>
+   <g id="patch_6">
+    <path d="M 235.795559 240.892941 
+L 235.795559 75.907059 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 235.795559 240.892941 
+L 400.781441 240.892941 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 16px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: middle" x="318.2885" y="69.907059" transform="rotate(-0 318.2885 69.907059)">λ = 0.01</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_8">
+    <path d="M 433.778618 240.892941 
+L 598.7645 240.892941 
+L 598.7645 75.907059 
+L 433.778618 75.907059 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p772ea19089)">
+    <image xlink:href="data:image/png;base64,
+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" id="image59fc06a2d6" transform="scale(1 -1) translate(0 -165.2)" x="433.778618" y="-75.692941" width="165.2" height="165.2"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m98a4352a01" x="444.090235" y="240.892941" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: middle" x="444.090235" y="257.485441" transform="rotate(-0 444.090235 257.485441)">0</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m98a4352a01" x="505.959941" y="240.892941" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: middle" x="505.959941" y="257.485441" transform="rotate(-0 505.959941 257.485441)">3</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#m98a4352a01" x="588.452882" y="240.892941" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: middle" x="588.452882" y="257.485441" transform="rotate(-0 588.452882 257.485441)">7</text>
+     </g>
+    </g>
+    <g id="text_22">
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: middle" x="516.271559" y="274.061066" transform="rotate(-0 516.271559 274.061066)">像素列</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_7">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#mb6ff11bdc3" x="433.778618" y="86.218676" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: end" x="426.778618" y="91.014926" transform="rotate(-0 426.778618 91.014926)">0</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#mb6ff11bdc3" x="433.778618" y="148.088382" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: end" x="426.778618" y="152.884632" transform="rotate(-0 426.778618 152.884632)">3</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#mb6ff11bdc3" x="433.778618" y="230.581324" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: end" x="426.778618" y="235.377574" transform="rotate(-0 426.778618 235.377574)">7</text>
+     </g>
+    </g>
+    <g id="text_26">
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: middle" x="412.758618" y="158.4" transform="rotate(-90 412.758618 158.4)">像素行</text>
+    </g>
+   </g>
+   <g id="patch_9">
+    <path d="M 433.778618 240.892941 
+L 433.778618 75.907059 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 433.778618 240.892941 
+L 598.7645 240.892941 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 16px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: middle" x="516.271559" y="69.907059" transform="rotate(-0 516.271559 69.907059)">λ = 1</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_11">
+    <path d="M 621.6605 237.6 
+L 636.9245 237.6 
+L 636.9245 70.56 
+L 621.6605 70.56 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAACYAAAGhCAYAAAAN/8Z6AAADgElEQVR4nO2d0XHcUAwD8aBNP2kp/ddwUmp4fzscbgUcAISos88+f/7++yKE0ydGGimsYlMUwzpYI4XzOBWja+UdG/4xinHqbIxGClYrGylYFcM6WCMF7UP8rJV3rGJjDkU2/JesYmMUwzpYIwWrYlivi0YKVisbKVgVwzpYI4X2xEgjhSNVjHOcgzVS2PDPCX+dgzVSqLQuWCsvWcXGND9HWhiNFPbsGRT+EyONFKyKYb0uGilYrWykYFUMa8E2UtiH+JRDkQ3/lB5rpGCtCzb8U8LPIx2skcIqNkUxrIM1UljFLgFpxlgrpyjGs1/NGGJlIwWrYlgHa6TwSN8rGylYM4Z1sEYK1nuskYI1Y1gHa6RgVQzrYI0UVrEpimEdrJHCKjZFMayDNVKwvr6xvw11CY/TyXjDX2ldYN3KRgpbF1PqAutWNlLY8M8J/3FO1kjBevOzVk7ZykYK1oxh3cpGClLB4lXssYa/0sEaKTzS0Vgrp2xlIwVrxrBuZSMFq5WNFKSChcY5WSMFq5WNFKw3P2vllLpgrZyylY0UpIJl77Fbti5uwbqWWL/y30jB2vxInYzYyjhppGCtC6xb2UhBKli8ilUqGdatbKRgtbKRglSw7OvbmEOR8yn/nXi8W5nvjZFGCkeqGGvlJWTrYkjGsG5lIwWtlZEO1khhFbuEvM6MsT12yYZ/zNnD9tglWxdjMoZ1sEYKVsXYh/iUe6yRwj7Ex1h5pD3WSEHb/JEO1kgh7y9G+PaRNMTKRgpWxfh+zsEaKewFOyf8r3OwRgob/ikZw7qVjRSs4Wcf4pds+Mcoxr6+TbGykYJVMTb8Y6yMdLBGCnv2jLlgs+Ef8l7ZSMH6rOT7OQdrpGBVDGvGGilYrWykYFWMd3+WdMfWxZzwf9LBGinss/ISXmnG2PBPUYzdyilWNlKwKsa7r29DrGykYP3Umm3+KeHHOlgjBetp3UjBWhds+C/h+zm/J95IwVoXfO9aeQXvhn9IwbI9NiX8WDPWSOHd5h9SF1ivi0YKVisbKVgVY8M/5ebHel00UtizZ1CPfTHSSMH6iWIjBWvGsG5lI4Vt/ks2/HPC/1r/UO1POlgjBWnxx6zYFyOslVOsbKRgzRhr5SAro6SRwoZ/SsZYK6dY2UjBmjHWyilWNlJwfmadtXJOXbBbOcXKRgrWjLFWTrGykYI1Y/8BjShO1Lv650EAAAAASUVORK5CYII=" id="imageada57f6c2f" transform="scale(1 -1) translate(0 -166.8)" x="621.6" y="-70.4" width="15.2" height="166.8"/>
+   <g id="matplotlib.axis_7"/>
+   <g id="matplotlib.axis_8">
+    <g id="ytick_10">
+     <g id="line2d_19">
+      <defs>
+       <path id="m80976bd0ca" d="M 0 0 
+L 3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m80976bd0ca" x="636.9245" y="198.55059" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_28">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: start" x="643.9245" y="203.34684" transform="rotate(-0 643.9245 203.34684)">-0.5</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m80976bd0ca" x="636.9245" y="154.08" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_29">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: start" x="643.9245" y="158.87625" transform="rotate(-0 643.9245 158.87625)">0.0</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#m80976bd0ca" x="636.9245" y="109.60941" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_30">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: start" x="643.9245" y="114.40566" transform="rotate(-0 643.9245 114.40566)">0.5</text>
+     </g>
+    </g>
+    <g id="text_31">
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: middle" x="679.672" y="154.08" transform="rotate(-90 679.672 154.08)">数字 0 的分类系数</text>
+    </g>
+   </g>
+   <g id="LineCollection_1"/>
+   <g id="patch_12">
+    <path d="M 621.6605 237.6 
+L 629.2925 237.6 
+L 636.9245 237.6 
+L 636.9245 70.56 
+L 629.2925 70.56 
+L 621.6605 70.56 
+L 621.6605 237.6 
+z
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g id="text_32">
+   <text style="font-size: 18px; font-family: 'Microsoft YaHei', 'SimHei', sans-serif; text-anchor: middle; fill: #19324d" x="324.0125" y="21.58875" transform="rotate(-0 324.0125 21.58875)">同一色标比较：权重图不是图像灰度</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pbe912b8771">
+   <rect x="37.8125" y="75.907059" width="164.985882" height="164.985882"/>
+  </clipPath>
+  <clipPath id="p6a1d833642">
+   <rect x="235.795559" y="75.907059" width="164.985882" height="164.985882"/>
+  </clipPath>
+  <clipPath id="p772ea19089">
+   <rect x="433.778618" y="75.907059" width="164.985882" height="164.985882"/>
+  </clipPath>
+ </defs>
+</svg>

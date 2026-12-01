@@ -1,0 +1,222 @@
+{
+  "seed": 20261013,
+  "features": [
+    "concern_level",
+    "knowledge_level",
+    "prev_medication",
+    "prev_avoidance",
+    "prev_mask",
+    "prev_sanitizing",
+    "prev_distancing_gatherings",
+    "prev_distancing_external",
+    "prev_avoid_touch",
+    "prof_rec_v1",
+    "prof_rec_v2",
+    "vulnerability_idx",
+    "household_infant",
+    "industry_worker",
+    "insurance_status",
+    "opinion_v1_eff",
+    "opinion_v1_risk",
+    "opinion_v1_sick",
+    "opinion_v2_eff",
+    "opinion_v2_risk",
+    "opinion_v2_sick",
+    "age_tier",
+    "edu_level",
+    "demographic_group",
+    "gender_id",
+    "economic_status",
+    "social_status",
+    "housing_type",
+    "employment_type",
+    "region_id",
+    "residence_type",
+    "adults_in_res",
+    "children_in_res",
+    "ind_code",
+    "occ_code"
+  ],
+  "numeric_features": [
+    "concern_level",
+    "knowledge_level",
+    "prev_medication",
+    "prev_avoidance",
+    "prev_mask",
+    "prev_sanitizing",
+    "prev_distancing_gatherings",
+    "prev_distancing_external",
+    "prev_avoid_touch",
+    "prof_rec_v1",
+    "prof_rec_v2",
+    "vulnerability_idx",
+    "household_infant",
+    "industry_worker",
+    "insurance_status",
+    "adults_in_res",
+    "children_in_res"
+  ],
+  "categorical_features": [
+    "opinion_v1_eff",
+    "opinion_v1_risk",
+    "opinion_v1_sick",
+    "opinion_v2_eff",
+    "opinion_v2_risk",
+    "opinion_v2_sick",
+    "age_tier",
+    "edu_level",
+    "demographic_group",
+    "gender_id",
+    "economic_status",
+    "social_status",
+    "housing_type",
+    "employment_type",
+    "region_id",
+    "residence_type",
+    "ind_code",
+    "occ_code"
+  ],
+  "targets": [
+    "willingness_score",
+    "outcome_v1",
+    "outcome_v2"
+  ],
+  "stratify": [
+    "age_tier",
+    "outcome_v1",
+    "outcome_v2"
+  ],
+  "train_count": 10347,
+  "validation_count": 2587,
+  "test_count": 12954,
+  "groups": [
+    {
+      "role": "train",
+      "age_tier": "CAT_00",
+      "n": 2127,
+      "v1_positive": 546,
+      "v2_positive": 1098
+    },
+    {
+      "role": "train",
+      "age_tier": "CAT_01",
+      "n": 1480,
+      "v1_positive": 298,
+      "v2_positive": 552
+    },
+    {
+      "role": "train",
+      "age_tier": "CAT_02",
+      "n": 2018,
+      "v1_positive": 377,
+      "v2_positive": 575
+    },
+    {
+      "role": "train",
+      "age_tier": "CAT_03",
+      "n": 2663,
+      "v1_positive": 586,
+      "v2_positive": 1798
+    },
+    {
+      "role": "train",
+      "age_tier": "CAT_04",
+      "n": 2059,
+      "v1_positive": 400,
+      "v2_positive": 823
+    },
+    {
+      "role": "validation",
+      "age_tier": "CAT_00",
+      "n": 531,
+      "v1_positive": 136,
+      "v2_positive": 274
+    },
+    {
+      "role": "validation",
+      "age_tier": "CAT_01",
+      "n": 371,
+      "v1_positive": 75,
+      "v2_positive": 138
+    },
+    {
+      "role": "validation",
+      "age_tier": "CAT_02",
+      "n": 504,
+      "v1_positive": 94,
+      "v2_positive": 143
+    },
+    {
+      "role": "validation",
+      "age_tier": "CAT_03",
+      "n": 667,
+      "v1_positive": 147,
+      "v2_positive": 450
+    },
+    {
+      "role": "validation",
+      "age_tier": "CAT_04",
+      "n": 514,
+      "v1_positive": 100,
+      "v2_positive": 205
+    }
+  ],
+  "age_mapping": {
+    "CAT_00": 0,
+    "CAT_01": 1,
+    "CAT_02": 2,
+    "CAT_03": 3,
+    "CAT_04": 4
+  },
+  "submission_columns": [
+    "ID",
+    "age_tier",
+    "willingness_score",
+    "outcome_v1",
+    "outcome_v2",
+    "outcome_v1fairness"
+  ],
+  "feature_blocks": {
+    "attitudes": [
+      "opinion_v1_eff",
+      "opinion_v1_risk",
+      "opinion_v1_sick",
+      "opinion_v2_eff",
+      "opinion_v2_risk",
+      "opinion_v2_sick"
+    ],
+    "recommendations": [
+      "prof_rec_v1",
+      "prof_rec_v2"
+    ]
+  },
+  "baseline": {
+    "regression": "LinearRegression",
+    "classification": "LogisticRegression",
+    "C": 1.0,
+    "max_iter": 3000
+  },
+  "forest": {
+    "n_estimators": 100,
+    "max_depth": 10,
+    "min_samples_leaf": 10,
+    "max_features": 1.0,
+    "n_jobs": 2,
+    "random_state": 20261013
+  },
+  "prediction_rules": {
+    "regression_clip": [
+      0,
+      10
+    ],
+    "classification": "predict_proba中classes_==1对应列，保留原精度",
+    "fairness": "复用outcome_v1概率，单独输出",
+    "group_single_class_auc": 0.5
+  },
+  "preprocessing": {
+    "numeric": "中位数填补，add_indicator=True，StandardScaler",
+    "categorical": "读取后把每列非缺失值统一为字符串；缺失仍np.nan；constant missing填补后OneHotEncoder(handle_unknown=ignore,sparse_output=False)",
+    "opinion_note": "3表示unknown，为避免把unknown当作数值中点，将6项态度编码作为类别输入",
+    "fit_scope": "验证实验仅当前训练部分拟合；最终定型后才在全部Train重拟合"
+  }
+}

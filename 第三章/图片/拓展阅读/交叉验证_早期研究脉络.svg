@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="510" viewBox="0 0 1080 510" role="img" aria-label="交叉验证的两条早期研究线索">
+<style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#263e53}.title{font-size:32px;font-weight:700;fill:#174d82}.head{font-size:28px;font-weight:700}.body{font-size:24px}.small{font-size:22px}.blue{fill:#2474b5}.orange{fill:#b65b10}</style>
+<rect width="1080" height="510" rx="12" fill="#fff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10" fill="#6e8da6"/></marker></defs>
+<text x="40" y="55" class="title" text-anchor="start">交叉验证的两条早期研究线索</text>
+<text x="40" y="94" class="body" text-anchor="start">共同的问题：样本有限时，怎样检验对新观测的预测？</text>
+<rect x="40" y="128" width="480" height="240" rx="10" fill="#f2f7fc" stroke="#d3e2ef" stroke-width="2"/>
+<rect x="560" y="128" width="480" height="240" rx="10" fill="#fff6eb" stroke="#efd7bc" stroke-width="2"/>
+<text x="68" y="172" class="head blue" text-anchor="start">1974 · Mervyn Stone</text>
+<text x="68" y="211" class="small" text-anchor="start">Cross-validatory choice and</text>
+<text x="68" y="243" class="small" text-anchor="start">assessment of statistical predictions</text>
+<text x="68" y="299" class="body" text-anchor="start">用交叉验证选择预测方法，</text>
+<text x="68" y="335" class="body" text-anchor="start">同时追问选择后的评价。</text>
+<text x="588" y="172" class="head orange" text-anchor="start">1975 · Seymour Geisser</text>
+<text x="588" y="211" class="small" text-anchor="start">The Predictive Sample Reuse Method</text>
+<text x="588" y="299" class="body" text-anchor="start">从预测角度研究样本复用，</text>
+<text x="588" y="335" class="body" text-anchor="start">让有限记录承担轮换检验。</text>
+<path d="M280 370 V395 H800 V370 M540 395 V416" fill="none" stroke="#6e8da6" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="155" y="428" width="770" height="57" rx="10" fill="#eef5ef" stroke="#ccdece" stroke-width="2"/>
+<text x="540" y="465" class="body" text-anchor="middle">贯穿本节的原则：复用样本，也要保留评价边界</text>
+</svg>

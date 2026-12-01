@@ -1,0 +1,444 @@
+{
+  "model": "DecisionTreeClassifier",
+  "parameters": {
+    "max_depth": 5,
+    "min_samples_leaf": 50,
+    "random_state": 20261004
+  },
+  "threshold": 0.5,
+  "feature_order": [
+    "loc_x",
+    "loc_y",
+    "minutes_remaining",
+    "shot_distance"
+  ],
+  "nodes": [
+    {
+      "feature": 3,
+      "threshold": 1.5,
+      "left": 1,
+      "right": 20,
+      "probability": 0.4474666666666667,
+      "n": 15000
+    },
+    {
+      "feature": 0,
+      "threshold": 0.5,
+      "left": 2,
+      "right": 13,
+      "probability": 0.6419547872340425,
+      "n": 3008
+    },
+    {
+      "feature": 1,
+      "threshold": 0.5,
+      "left": 3,
+      "right": 10,
+      "probability": 0.6303797468354431,
+      "n": 2765
+    },
+    {
+      "feature": 2,
+      "threshold": 1.5,
+      "left": 4,
+      "right": 7,
+      "probability": 0.6237929702587872,
+      "n": 2589
+    },
+    {
+      "feature": 2,
+      "threshold": 0.5,
+      "left": 5,
+      "right": 6,
+      "probability": 0.5798479087452472,
+      "n": 526
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "probability": 0.5746031746031746,
+      "n": 315
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "probability": 0.5876777251184834,
+      "n": 211
+    },
+    {
+      "feature": 2,
+      "threshold": 3.5,
+      "left": 8,
+      "right": 9,
+      "probability": 0.6349975763451284,
+      "n": 2063
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "probability": 0.6549019607843137,
+      "n": 510
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "probability": 0.6284610431423052,
+      "n": 1553
+    },
+    {
+      "feature": 0,
+      "threshold": -6.5,
+      "left": 11,
+      "right": 12,
+      "probability": 0.7272727272727273,
+      "n": 176
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "probability": 0.6585365853658537,
+      "n": 82
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "probability": 0.7872340425531915,
+      "n": 94
+    },
+    {
+      "feature": 1,
+      "threshold": 10.5,
+      "left": 14,
+      "right": 19,
+      "probability": 0.7736625514403292,
+      "n": 243
+    },
+    {
+      "feature": 2,
+      "threshold": 2.5,
+      "left": 15,
+      "right": 16,
+      "probability": 0.8066298342541437,
+      "n": 181
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "probability": 0.74,
+      "n": 50
+    },
+    {
+      "feature": 0,
+      "threshold": 10.5,
+      "left": 17,
+      "right": 18,
+      "probability": 0.8320610687022901,
+      "n": 131
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "probability": 0.8513513513513513,
+      "n": 74
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "probability": 0.8070175438596491,
+      "n": 57
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "probability": 0.6774193548387096,
+      "n": 62
+    },
+    {
+      "feature": 3,
+      "threshold": 24.5,
+      "left": 21,
+      "right": 36,
+      "probability": 0.39868245496998,
+      "n": 11992
+    },
+    {
+      "feature": 3,
+      "threshold": 15.5,
+      "left": 22,
+      "right": 29,
+      "probability": 0.41868442292171104,
+      "n": 9912
+    },
+    {
+      "feature": 1,
+      "threshold": 119.5,
+      "left": 23,
+      "right": 26,
+      "probability": 0.44112769485903813,
+      "n": 4824
+    },
+    {
+      "feature": 0,
+      "threshold": -105.5,
+      "left": 24,
+      "right": 25,
+      "probability": 0.43245735361917936,
+      "n": 4338
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "probability": 0.3921232876712329,
+      "n": 584
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "probability": 0.4387320191795418,
+      "n": 3754
+    },
+    {
+      "feature": 0,
+      "threshold": 25.5,
+      "left": 27,
+      "right": 28,
+      "probability": 0.5185185185185185,
+      "n": 486
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "probability": 0.54375,
+      "n": 320
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "probability": 0.46987951807228917,
+      "n": 166
+    },
+    {
+      "feature": 1,
+      "threshold": 106.5,
+      "left": 30,
+      "right": 33,
+      "probability": 0.39740566037735847,
+      "n": 5088
+    },
+    {
+      "feature": 3,
+      "threshold": 16.5,
+      "left": 31,
+      "right": 32,
+      "probability": 0.36674816625916873,
+      "n": 1636
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "probability": 0.30277777777777776,
+      "n": 360
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "probability": 0.3847962382445141,
+      "n": 1276
+    },
+    {
+      "feature": 1,
+      "threshold": 218.5,
+      "left": 34,
+      "right": 35,
+      "probability": 0.4119351100811124,
+      "n": 3452
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "probability": 0.4195167869469721,
+      "n": 3187
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "probability": 0.32075471698113206,
+      "n": 265
+    },
+    {
+      "feature": 3,
+      "threshold": 27.5,
+      "left": 37,
+      "right": 44,
+      "probability": 0.3033653846153846,
+      "n": 2080
+    },
+    {
+      "feature": 2,
+      "threshold": 0.5,
+      "left": 38,
+      "right": 41,
+      "probability": 0.32749178532311063,
+      "n": 1826
+    },
+    {
+      "feature": 3,
+      "threshold": 25.5,
+      "left": 39,
+      "right": 40,
+      "probability": 0.25336927223719674,
+      "n": 371
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "probability": 0.31901840490797545,
+      "n": 163
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "probability": 0.20192307692307693,
+      "n": 208
+    },
+    {
+      "feature": 3,
+      "threshold": 26.5,
+      "left": 42,
+      "right": 43,
+      "probability": 0.3463917525773196,
+      "n": 1455
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "probability": 0.35545023696682465,
+      "n": 1266
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "probability": 0.2857142857142857,
+      "n": 189
+    },
+    {
+      "feature": 3,
+      "threshold": 30.5,
+      "left": 45,
+      "right": 48,
+      "probability": 0.12992125984251968,
+      "n": 254
+    },
+    {
+      "feature": 0,
+      "threshold": -144.0,
+      "left": 46,
+      "right": 47,
+      "probability": 0.19607843137254902,
+      "n": 153
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "probability": 0.1111111111111111,
+      "n": 54
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "probability": 0.24242424242424243,
+      "n": 99
+    },
+    {
+      "feature": 1,
+      "threshold": 390.5,
+      "left": 49,
+      "right": 50,
+      "probability": 0.0297029702970297,
+      "n": 101
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "probability": 0.04,
+      "n": 50
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "probability": 0.0196078431372549,
+      "n": 51
+    }
+  ],
+  "position_ranges": {
+    "loc_x": [
+      -250,
+      248
+    ],
+    "loc_y": [
+      -44,
+      791
+    ],
+    "minutes_remaining": [
+      0,
+      11
+    ],
+    "shot_distance": [
+      0,
+      79
+    ]
+  },
+  "usage": "输入按feature_order排列并转换float32。值<=threshold走left，否则走right。feature<0为叶节点，其probability为命中概率；概率>=0.5预测1。"
+}

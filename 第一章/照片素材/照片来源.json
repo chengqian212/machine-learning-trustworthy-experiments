@@ -1,0 +1,59 @@
+[
+  {
+    "file": "真实_鸢尾花园.jpg",
+    "title": "Iris bed - Meiji Shrine - Tokyo, Japan - DSC05501.jpg",
+    "author": "Daderot",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "purpose": "真实花园场景；不是Iris数据集采样地点，不推定照片中的植物属于随书三类。",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Iris_bed_-_Meiji_Shrine_-_Tokyo,_Japan_-_DSC05501.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Iris_bed_-_Meiji_Shrine_-_Tokyo%2C_Japan_-_DSC05501.jpg",
+    "pixels": [
+      5472,
+      3120
+    ],
+    "sha256": "a5cb6a0e4c524103abbe9b5431ad19c71f674913fc5e82c33374afb369126f5f",
+    "bytes": 11813787,
+    "download_date": "2026-10-03",
+    "modification": "保留原文件像素与自然色彩；仅由阅读器等比缩放显示。",
+    "path": "照片素材/真实_鸢尾花园.jpg"
+  },
+  {
+    "file": "真实_苗圃盆栽.jpg",
+    "title": "Plant nursery, pot rows.jpg",
+    "author": "liz west",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "purpose": "盆栽商品形式的真实场景；照片中的植物不标为鸢尾花，也不提供价格数据。",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Plant_nursery,_pot_rows.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Plant_nursery%2C_pot_rows.jpg",
+    "pixels": [
+      3455,
+      2264
+    ],
+    "sha256": "4102625c1dcf1166907babf4bd9aa68e2474875f619ed15e6460b272d3c4c3ab",
+    "bytes": 3981114,
+    "download_date": "2026-10-03",
+    "modification": "保留原文件像素与自然色彩；仅由阅读器等比缩放显示。",
+    "path": "照片素材/真实_苗圃盆栽.jpg"
+  },
+  {
+    "file": "真实_Iris_virginica.jpg",
+    "title": "Iris virginica - NRCS.jpg",
+    "author": "Robert H. Mohlenbrock / USDA-NRCS PLANTS Database; USDA NRCS (1995)",
+    "license": "Public domain（美国联邦职务作品）",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "purpose": "Iris virginica真实花朵；不对应CSV中某个样本，不作为物种鉴定依据。",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Iris_virginica_-_NRCS.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Iris_virginica_-_NRCS.jpg",
+    "pixels": [
+      1650,
+      1152
+    ],
+    "sha256": "07e5a89ad92da1354da0f682d7f14442ada4bf0ea65970381a3d5a17de96db45",
+    "bytes": 316061,
+    "download_date": "2026-10-03",
+    "modification": "保留原文件像素与自然色彩；仅由阅读器等比缩放显示。",
+    "path": "照片素材/真实_Iris_virginica.jpg"
+  }
+]

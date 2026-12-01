@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="838.08pt" height="333.072pt" viewBox="0 0 838.08 333.072" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-12T00:23:46.994853</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 333.072 
+L 838.08 333.072 
+L 838.08 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g clip-path="url(#p09abee25be)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAALAAAACvCAYAAABdN1QQAAAC+0lEQVR4nO3dsWqWdxiH4VfRwSGIkzGTk8Slgx0cnKrQLSJduggFIVOHDgVRKiKkhyCODtnSQhGDU8lW6OAiDlXiUOigo0MIGTLEo3gKN1zXAfz4+Lj5bw/vqaPjk5OFZf/Twci/8MPz1yO771/8MbK78dO9kd3tu9dGdk+PrML/RMCkCZg0AZMmYNIETJqASRMwaQImTcCkCZg0AZMmYNIETJqASRMwaQImTcCkCZg0AZMmYNLO1K58bz5+NbJ7+OavpWT9zncju3e/XltKvMCkCZg0AZMmYNIETJqASRMwaQImTcCkCZg0AZMmYNIETJqASRMwaQImTcCkCZg0AZMmYNLGjjp/3fswsls7vtzZfjSy++3V1ZHdGi8waQImTcCkCZg0AZMmYNIETJqASRMwaQImTcCkCZg0AZMmYNIETJqASRMwaQImTcCkCZg0AZN26uj45GRi+ODoeGJ2efLnzLXzzu7bkd3Df2d+73+7D0Z2V86dXUq8wKQJmDQBkyZg0gRMmoBJEzBpAiZNwKQJmDQBkyZg0gRMmoBJEzBpAiZNwKQJmDQBkyZg0gRM2thV8pSpa+fddx9Hdn+8vz2yu/7NjZHdv3+5uZR4gUkTMGkCJk3ApAmYNAGTJmDSBEyagEkTMGkCJk3ApAmYNAGTJmDSBEyagEkTMGkCJk3ApAmYtNxV8s8v/0l9K/n7ja9Gdp9vPRvZ/fz66VLiBSZNwKQJmDQBkyZg0gRMmoBJEzBpAiZNwKQJmDQBkyZg0gRMmoBJEzBpAiZNwKQJmDQBkyZg0nJXyfufDkZ2r99+OLK7nL84s3thdWT28++bS4kXmDQBkyZg0gRMmoBJEzBpAiZNwKQJmDQBkyZg0gRMmoBJEzBpAiZNwKQJmDQBkyZg0gRMmoBJO7PEXLm0MrK799vWyO6tzZlvD69eXhvZrfECkyZg0gRMmoBJEzBpAiZNwKQJmDQBkyZg0gRMmoBJEzBpAiZNwKQJmDQBkyZg0gRMmoBJEzBL2RfRg1Tsw5hd5wAAAABJRU5ErkJggg==" id="imagead867cf744" transform="scale(1 -1) translate(0 -126)" x="7.2" y="-62.352" width="126.72" height="126"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243c52" transform="translate(54.587109 44.172708)">编号 3</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243c52" transform="translate(54.587109 56.176458)">真实 2</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g clip-path="url(#p27fb22d0ec)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAK8AAACvCAYAAACLko51AAACxUlEQVR4nO3dMWpUUQCG0RexSLqkG6ZRt2BjK6ZyAzYuwMbW0kq00cIqjTtwAwFBmcrOWIkgQixCHGwiiKRIMTZuQPA68+E5C/i5DB+XaS5v6/xitZqYTs/Oh/wK+0/e/PXN5fujaYTXL+4P2b1+bW/I7qUhq/APiJcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES9bldR9gUyyOvw3ZXS4Op4rZ7vZU4uYlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZLlAeZv705+ThWzm7eH7M73dqYSNy9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkpV7Pfzp648hux9Pvk8Vyy+n6z7CRnDzkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Zw14PP1t8HrL7+MHz6X83uzpf9xE2gpuXLPGSJV6yxEuWeMkSL1niJUu8ZImXLPGSJV6yxEuWeMkSL1niJUu8ZImXLPGSJV6yxEuWeMka9nr43o0rQ3ZvvXw0ZPfuwdshu8vF4ZBd3LyE+dtAlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVr6/xitVr3ITbB0fHZkN39Ow+nig+vng7Zne/tDNl185IlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWcO+PVwz291e9xH4Q25essRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4mWq+gUFnjNfFJhOxgAAAABJRU5ErkJggg==" id="image569db4871c" transform="scale(1 -1) translate(0 -126)" x="146.88" y="-62.352" width="126" height="126"/>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243c52" transform="translate(190.801875 44.172708)">编号 22</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243c52" transform="translate(194.027109 56.176458)">真实 1</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g clip-path="url(#p273c3b40fd)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAALAAAACvCAYAAABdN1QQAAAC9klEQVR4nO3dL6vWdxyH8duhMMMBT1MZA0EEDQajSRjYXNVkE0HFpGAwqkUtwoKsjMHxTzANbIqgBstREEzCQYPKikHkhBPOgnsKn80LXq8H8Obmx8Wnfbm3rG9sbi5YfFnfGPkK+88/GNn9+urZyO79Py+P7B7dv3Nk94eRVfiPCJg0AZMmYNIETJqASRMwaQImTcCkCZg0AZMmYNIETJqASRMwaQImTcCkCZg0AZMmYNIETNqW2qvkD5/XR3Z/ufZ4UbJy5vDI7s4dP47s7l7ePrLrApMmYNIETJqASRMwaQImTcCkCZg0AZMmYNIETJqASRMwaQImTcCkCZg0AZMmYNIETJqASds6NXxn9d3I7tnT1xclv92+OLJ7aM/yyG6NC0yagEkTMGkCJk3ApAmYNAGTJmDSBEyagEkTMGkCJk3ApAmYNAGTJmDSBEyagEkTMGkCJk3ApI391ezq2ueJ2cXK648juw+fro3sfnq5OrL76PdzI7u1184uMGkCJk3ApAmYNAGTJmDSBEyagEkTMGkCJk3ApAmYNAGTJmDSBEyagEkTMGkCJk3ApAmYNAGTNvYqmW9uPHk78imuXrk7svv+r0sju0vbt43susCkCZg0AZMmYNIETJqASRMwaQImTcCkCZg0AZMmYNIETJqASRMwaQImTcCkCZg0AZMmYNIETJpXycOvhy8c2Tuy+9OpeyO7x48dHNm9+euBkV0XmDQBkyZg0gRMmoBJEzBpAiZNwKQJmDQBkyZg0gRMmoBJEzBpAiZNwKQJmDQBkyZg0gRMmoBJ2/p//4DvxeM3f4/sPnj+fmSXb1xg0gRMmoBJEzBpAiZNwKQJmDQBkyZg0gRMmoBJEzBpAiZNwKQJmDQBkyZg0gRMmoBJEzBpAibNfyX/68v6xsgH/vnkH4uSF7dOjOzu27U0susCkyZg0gRMmoBJEzBpAiZNwKQJmDQBkyZg0gRMmoBJEzBpAiZNwKQJmDQBkyZg0gRMmoBJEzCLsn8AJo5QiHcbveAAAAAASUVORK5CYII=" id="image4ff9fcbf0a" transform="scale(1 -1) translate(0 -126)" x="285.84" y="-62.352" width="126.72" height="126"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243c52" transform="translate(330.241875 44.172708)">编号 55</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243c52" transform="translate(333.467109 56.176458)">真实 2</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g clip-path="url(#pcfce11a578)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAALAAAACvCAYAAABdN1QQAAAC30lEQVR4nO3dIWvVcRiG4TPRMARhTRaUBcOiazMYbAaxitGmRQxLRrGoQTBaTPMDiA4MsmabRZuGgehMCgsTDDPoV3jDDddVTns44eZtf35LR3+Ojxch23v7I7vPdr6M7L6/f2Vkl39O/P+FJAGTJmDSBEyagEkTMGkCJk3ApAmYNAGTJmDSBEyagEkTMGkCJk3ApAmYNAGTJmDSBEyagElbqn2VfHj0Z2T33OV7I7uf3j4e2V1dWR7ZrXGBSRMwaQImTcCkCZg0AZMmYNIETJqASRMwaQImTcCkCZg0AZMmYNIETJqASRMwaQImTcCknVzEfP/1e1FyMPR/fdT5jwtMmoBJEzBpAiZNwKQJmDQBkyZg0gRMmoBJEzBpAiZNwKQJmDQBkyZg0gRMmoBJEzBpAiZNwKTlnpqdsr71emR3bW1lZPfNnUsjuzUuMGkCJk3ApAmYNAGTJmDSBEyagEkTMGkCJk3ApAmYNAGTJmDSBEyagEkTMGkCJk3ApAmYNAGTlnsrefPhu5Hdgw97M7u7P0Z2966uj+xuDH1FPcUFJk3ApAmYNAGTJmDSBEyagEkTMGkCJk3ApAmYNAGTJmDSBEyagEkTMGkCJk3ApAmYNAGTJmDSxt5KfrL7eWJ28XDr6cjutbu3RnZfvZh5g/n02oWR3a/PbyxKXGDSBEyagEkTMGkCJk3ApAmYNAGTJmDSBEyagEkTMGkCJk3ApAmYNAGTJmDSBEyagEkTMGkCJm3sreTVM6emplPOXtwY2T3Y3RnZ/fbz+sju6sryyK4LTJqASRMwaQImTcCkCZg0AZMmYNIETJqASRMwaQImTcCkCZg0AZMmYNIETJqASRMwaQImTcCkjb2VPGV7b39k98HLjyO7h78OR3Yf3d4c2b25cX5R4gKTJmDSBEyagEkTMGkCJk3ApAmYNAGTJmDSBEyagEkTMGkCJk3ApAmYNAGTJmDSBEyagEkTMIuyvxtcSXiUCTDHAAAAAElFTkSuQmCC" id="image8c65628af9" transform="scale(1 -1) translate(0 -126)" x="425.52" y="-62.352" width="126.72" height="126"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243c52" transform="translate(469.681875 44.172708)">编号 70</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243c52" transform="translate(472.907109 56.176458)">真实 9</text>
+   </g>
+  </g>
+  <g id="axes_5">
+   <g clip-path="url(#p82bb7916a7)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAK8AAACvCAYAAACLko51AAADD0lEQVR4nO3dMWtXVwCH4RuxoKhDp+pQdJDSRSsBh0qHTAWRgugi4uQiuLj4DeJWEDs4hEIKlcapIeDkIBlKCEUQAhWDLq0tuLlkyJAhXTJ1/p/CC8/zAX7D4eVwl8Od293b35+Ydnb3hpzCtw9/m/nm9trqNMLJhctDdt98f2XI7qEhq/A/EC9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJl6zDo4bfftgZsrv08u8hu8tPNobsTn9uzXzyu3u3pxF+vjU/lbh5yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkDXuA+eDFuyG7z35YnlLOfDXzycfXz818s8jNS5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkze3u7e+PGN7Z3RsxOy39/teQ3V833g/Z3V5bnfnmsQvfTCP88+ONqcTNS5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkDfv38ImjnwzZvb9wdsju+c+OD9l99OmRmW9u/rQyjbDy6ushuzfnTw/ZdfOSJV6yxEuWeMkSL1niJUu8ZImXLPGSJV6yxEuWeMkSL1niJUu8ZImXLPGSJV6yxEuWeMkSL1nDXg/XPH/3ccju5vrrqWLx6R9Ddr0ehv/w2UCWeMkSL1niJUu8ZImXLPGSJV6yxEuWeMkSL1niJUu8ZImXLPGSJV6yxEuWeMkSL1niJcvr4QN3Ln4+5ICXF7eG7OLmJcxnA1niJUu8ZImXLPGSJV6yxEuWeMkSL1niJUu8ZImXLPGSJV6yxEuWeMkSL1niJUu8ZImXLK+HD3xx6sSQA/7y6rWZb26vb0wj/HL30lTi5iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVepqp/AU7fQ+jea+bXAAAAAElFTkSuQmCC" id="image18bd8f4b1b" transform="scale(1 -1) translate(0 -126)" x="565.2" y="-62.352" width="126" height="126"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243c52" transform="translate(609.121875 44.172708)">编号 78</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243c52" transform="translate(612.347109 56.176458)">真实 2</text>
+   </g>
+  </g>
+  <g id="axes_6">
+   <g clip-path="url(#p2e2ade97c3)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAALAAAACvCAYAAABdN1QQAAAC0klEQVR4nO3dsarPYRzH8R8ZSCeHRUeSSUwWWZSSa3EB6rCZTTYG12BiVgYkiyxChrNIKXVIOnSGv+XcwpfzrtfrAj79+vXu2Z6eAzu7q9XC8mV7Z+QvXL79eGT319ankd13jzZHdk8dPzKye3BkFf4RAZMmYNIETJqASRMwaQImTcCkCZg0AZMmYNIETJqASRMwaQImTcCkCZg0AZMmYNIETJqASTv0vz9gv7j3fGtk99fbFyO7Dx7eSt0enuIEJk3ApAmYNAGTJmDSBEyagEkTMGkCJk3ApAmYNAGTJmDSBEyagEkTMGkCJk3ApAmYNAGT5lLnnvefvy8llzZO/O9P2BecwKQJmDQBkyZg0gRMmoBJEzBpAiZNwKQJmDQBkyZg0gRMmoBJEzBpAiZNwKQJmDQBkyZg0gRMmlvJey6cXh/5wa9GVpflycevI7ubG2tLiROYNAGTJmDSBEyagEkTMGkCJk3ApAmYNAGTJmDSBEyagEkTMGkCJk3ApAmYNAGTJmDSBEyagEk7sLO7Wk0Mv9nanphdrt+4P7K7/Ji55Tvm2MmR2e2nd5YSJzBpAiZNwKQJmDQBkyZg0gRMmoBJEzBpAiZNwKQJmDQBkyZg0gRMmoBJEzBpAiZNwKQJmDQBkzb2VvK3339Gds9fuzKy++HZy9Zt59ot6iFOYNIETJqASRMwaQImTcCkCZg0AZMmYNIETJqASRMwaQImTcCkCZg0AZMmYNIETJqASRMwaQImbeyt5JqfO7sju2eu3lxKXj+5O7J7bmNtZNcJTJqASRMwaQImTcCkCZg0AZMmYNIETJqASRMwaQImTcCkCZg0AZMmYNIETJqASRMwaQImTcCkjb2VzJ6zF0d+xdH1mVu+G+uHlxInMGkCJk3ApAmYNAGTJmDSBEyagEkTMGkCJk3ApAmYNAGTJmDSBEyagEkTMGkCJk3ApAmYNAGzlP0FA8w8ModYL/wAAAAASUVORK5CYII=" id="image39caeaa5c7" transform="scale(1 -1) translate(0 -126)" x="704.16" y="-62.352" width="126.72" height="126"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243c52" transform="translate(748.561875 44.172708)">编号 81</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243c52" transform="translate(751.787109 56.176458)">真实 1</text>
+   </g>
+  </g>
+  <g id="axes_7">
+   <g id="text_7">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #249d79" transform="translate(56.861367 207.785188)">深度6</text>
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #249d79" transform="translate(55.307695 219.161282)">预测 2</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #e58a36" transform="translate(53.782734 248.072615)">深度10</text>
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #e58a36" transform="translate(55.307695 259.448709)">预测 8</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #e58a36" transform="translate(44.19 288.360043)">深度不限制</text>
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #e58a36" transform="translate(55.307695 299.736137)">预测 8</text>
+   </g>
+  </g>
+  <g id="axes_8">
+   <g id="text_10">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #e58a36" transform="translate(196.301367 207.785188)">深度6</text>
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #e58a36" transform="translate(194.747695 219.161282)">预测 8</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #249d79" transform="translate(193.222734 248.072615)">深度10</text>
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #249d79" transform="translate(194.747695 259.448709)">预测 1</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #249d79" transform="translate(183.63 288.360043)">深度不限制</text>
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #249d79" transform="translate(194.747695 299.736137)">预测 1</text>
+   </g>
+  </g>
+  <g id="axes_9">
+   <g id="text_13">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #e58a36" transform="translate(335.741367 207.785188)">深度6</text>
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #e58a36" transform="translate(334.187695 219.161282)">预测 4</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #e58a36" transform="translate(332.662734 248.072615)">深度10</text>
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #e58a36" transform="translate(334.187695 259.448709)">预测 4</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #e58a36" transform="translate(323.07 288.360043)">深度不限制</text>
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #e58a36" transform="translate(334.187695 299.736137)">预测 8</text>
+   </g>
+  </g>
+  <g id="axes_10">
+   <g id="text_16">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #e58a36" transform="translate(475.181367 207.785188)">深度6</text>
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #e58a36" transform="translate(473.627695 219.161282)">预测 8</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #e58a36" transform="translate(472.102734 248.072615)">深度10</text>
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #e58a36" transform="translate(473.627695 259.448709)">预测 3</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #e58a36" transform="translate(462.51 288.360043)">深度不限制</text>
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #e58a36" transform="translate(473.627695 299.736137)">预测 3</text>
+   </g>
+  </g>
+  <g id="axes_11">
+   <g id="text_19">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #249d79" transform="translate(614.621367 207.785188)">深度6</text>
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #249d79" transform="translate(613.067695 219.161282)">预测 2</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #e58a36" transform="translate(611.542734 248.072615)">深度10</text>
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #e58a36" transform="translate(613.067695 259.448709)">预测 4</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #e58a36" transform="translate(601.95 288.360043)">深度不限制</text>
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #e58a36" transform="translate(613.067695 299.736137)">预测 8</text>
+   </g>
+  </g>
+  <g id="axes_12">
+   <g id="text_22">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #e58a36" transform="translate(754.061367 207.785188)">深度6</text>
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #e58a36" transform="translate(752.507695 219.161282)">预测 8</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #249d79" transform="translate(750.982734 248.072615)">深度10</text>
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #249d79" transform="translate(752.507695 259.448709)">预测 1</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #249d79" transform="translate(741.39 288.360043)">深度不限制</text>
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #249d79" transform="translate(752.507695 299.736137)">预测 1</text>
+   </g>
+  </g>
+  <g id="text_25">
+   <text style="font-size: 17px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #2474b5" x="419.04" y="21.50125" transform="rotate(-0 419.04 21.50125)">同一图像对照：绿色为正确，橙色为错误</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p09abee25be">
+   <rect x="7.2" y="62.176458" width="126.48" height="126.48"/>
+  </clipPath>
+  <clipPath id="p27fb22d0ec">
+   <rect x="146.64" y="62.176458" width="126.48" height="126.48"/>
+  </clipPath>
+  <clipPath id="p273c3b40fd">
+   <rect x="286.08" y="62.176458" width="126.48" height="126.48"/>
+  </clipPath>
+  <clipPath id="pcfce11a578">
+   <rect x="425.52" y="62.176458" width="126.48" height="126.48"/>
+  </clipPath>
+  <clipPath id="p82bb7916a7">
+   <rect x="564.96" y="62.176458" width="126.48" height="126.48"/>
+  </clipPath>
+  <clipPath id="p2e2ade97c3">
+   <rect x="704.4" y="62.176458" width="126.48" height="126.48"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,33 @@
+[
+  {
+    "file": "疫苗接种用品.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Smallpox_vaccine.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Smallpox_vaccine.jpg",
+    "author": "James Gathany / CDC",
+    "license": "Public domain (PD-USGov-HHS-CDC)",
+    "note": "天花疫苗接种用品，2002；仅用于任务场景，不代表数据中的v1或v2。",
+    "pixels": [
+      3032,
+      2008
+    ],
+    "sha256": "07fc9fd0a7071d8dfbdbcb1697672fbb95830a71b76c5c5d723384c1fe9f226a",
+    "accessed": "2026-10-13",
+    "modified": false
+  },
+  {
+    "file": "填写问卷实景.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Questionnaire_0001.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Questionnaire_0001.jpg",
+    "author": "roger_mommaerts",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "note": "登记问卷填写场景，2011；不是本章数据采集现场。",
+    "pixels": [
+      3648,
+      2736
+    ],
+    "sha256": "3289485d09df750d5a87508a0413c694af38c4388ee4fe7d506d9569a6a7bf80",
+    "accessed": "2026-10-13",
+    "modified": false
+  }
+]

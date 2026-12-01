@@ -1,0 +1,33 @@
+% 可嵌入中文书稿的 LaTeX 片段。
+% 导言区需要 amsmath、amssymb、algorithm、algpseudocode、xcolor；中文由主文档提供。
+% 行号与正文图一致，使用缩进表示循环/条件，不另编号 end。
+\begingroup
+\renewcommand{\thealgorithm}{1-\arabic{algorithm}}
+\begin{algorithm}[htbp]
+\caption{KMeans：最近中心分配与均值更新（带注释）}
+\label{alg:kmeans}
+\begin{algorithmic}[1]
+\Require 样本表 $X=(x_1,\ldots,x_n)$，各样本包含同维数值特征；簇数 $K$ 与最大迭代轮数 $T$ 均为正整数，且 $K\le n$
+\Ensure 各簇中心 $\mu=(\mu_1,\ldots,\mu_K)$ 与每条记录的簇号 $z=(z_1,\ldots,z_n)$
+\State 选 $K$ 条不同记录的位置作为初始中心 \Comment{先给各组一个起点}
+\State $z^{\mathrm{old}}\gets(0,\ldots,0)$ \Comment{0 表示尚未分组}
+\Statex \makebox[\linewidth][l]{\hspace*{-\algorithmicindent}{\color[HTML]{B8CBDC}\rule{\dimexpr\linewidth+\algorithmicindent\relax}{0.35pt}}} % module-separator：贯穿步骤与注释，不占行号
+\State \textbf{for} $t=1,\ldots,T$ \textbf{do} \Comment{最多重复 $T$ 轮}
+\State \hspace{1.5em}\textbf{for} $i=1,\ldots,n$ \textbf{do} \Comment{逐条处理样本}
+\State \hspace{3em}$z_i\gets\arg\min_{1\le j\le K}\Vert x_i-\mu_j\Vert_2^2$ \Comment{最近组号；等距取小号}
+\Statex \makebox[\linewidth][l]{\hspace*{-\algorithmicindent}{\color[HTML]{B8CBDC}\rule{\dimexpr\linewidth+\algorithmicindent\relax}{0.35pt}}} % module-separator：贯穿步骤与注释，不占行号
+\State \hspace{1.5em}\textbf{for} $j=1,\ldots,K$ \textbf{do} \Comment{逐组更新中心}
+\State \hspace{3em}$S_j\gets\{i:z_i=j\}$ \Comment{收集本组的成员编号}
+\State \hspace{3em}\textbf{if} $S_j\ne\varnothing$ \textbf{then} $\mu_j\gets\frac{1}{|S_j|}\sum_{i\in S_j}x_i$ \Comment{各项特征求平均}
+\State \hspace{3em}\textbf{else} 保留当前中心 $\mu_j$ \Comment{空组不计算平均}
+\Statex \makebox[\linewidth][l]{\hspace*{-\algorithmicindent}{\color[HTML]{B8CBDC}\rule{\dimexpr\linewidth+\algorithmicindent\relax}{0.35pt}}} % module-separator：贯穿步骤与注释，不占行号
+\State \hspace{1.5em}\textbf{if} $z=z^{\mathrm{old}}$ \textbf{then return} $(\mu,z)$ \Comment{组号都未变化就停止}
+\State \hspace{1.5em}$z^{\mathrm{old}}\gets z$ \Comment{保存本轮分组供下轮比较}
+\Statex \makebox[\linewidth][l]{\hspace*{-\algorithmicindent}{\color[HTML]{B8CBDC}\rule{\dimexpr\linewidth+\algorithmicindent\relax}{0.35pt}}} % module-separator：贯穿步骤与注释，不占行号
+\State \Return $(\mu,z)$ \Comment{达到上限后返回当前结果}
+\end{algorithmic}
+\end{algorithm}
+\endgroup
+% 符号释义：x_i 是第 i 条记录的特征；mu_j 是第 j 组的中心；z_i 是该记录的组号。
+% S_j 是第 j 组的成员编号集合，|S_j| 是成员数；空集表示该组尚无成员。
+% argmin 取使距离平方最小的组号；求和是先逐项相加，除以成员数得到各项均值。

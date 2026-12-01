@@ -1,0 +1,31 @@
+{
+  "source": "scikit-learn load_iris",
+  "sklearn_version": "1.9.1",
+  "shuffle_seed": 2026,
+  "shape": [
+    150,
+    4
+  ],
+  "units": "cm",
+  "id": "opaque teaching identifier assigned after shuffling; not a feature",
+  "files": {
+    "iris_features.csv": "674eeacf08f6393bf43a49e44809c1723a15a09f3ac5289c2436cbee3093323d",
+    "iris_labels.csv": "d2a092a7c9a873f6e756e5923319308accd91339d8fa19f19c8eaf688dc995eb",
+    "iris_with_price.csv": "d9a26ab41db2bf39454fc8cd083f56ad87f9d2dc2d8ea280e78003075f585fab",
+    "price_plot_points.csv": "5e212ad4b12ee517de856fe49802ee6ca56f7817aeea146da40dbc3c0a14cc88",
+    "原始数据/iris_sklearn_original.csv": "f13ffa8fdd56fd8e6c8d16d4081a3fbd3114bcd0aae4256c43205169cd9d1449"
+  },
+  "price_example": {
+    "source": "Real Iris measurements plus an added simulated price column. No real transactions.",
+    "rows": 150,
+    "unit": "CNY per virtual potted plant",
+    "features": [
+      "species",
+      "petal_length_cm",
+      "petal_width_cm"
+    ],
+    "target": "price_yuan",
+    "download": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/main/sklearn/datasets/data/iris.csv",
+    "price_seed": 20261003
+  }
+}

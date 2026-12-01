@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1.3 稳定分配与全局最优</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf3f8;color:#203e58;font:16px/1.65 "Microsoft YaHei","PingFang SC",sans-serif}main{max-width:1200px;margin:auto;padding:24px}h1{font-size:28px;line-height:1.35;margin:10px 0}h2{font-size:20px;margin:0 0 12px}h3{font-size:17px;margin:10px 0}p{margin:9px 0}a{color:#236da5}.lead{background:#153e64;color:#fff;padding:24px;border-radius:16px;margin-bottom:18px}.lead a{color:#cee5fb}.lead p{color:#e2eef8}.panel{padding:20px;background:#fff;border:1px solid #d3e1ec;border-radius:14px;min-width:0;margin-bottom:18px}.controls{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.control{display:block;font-weight:600}select,input[type=number]{display:block;width:100%;padding:9px;font:inherit;color:inherit;border:1px solid #9bb7cb;border-radius:6px;background:#fff;margin-top:5px}input[type=range]{display:block;width:100%;accent-color:#2474b5;margin:9px 0}button{border:1px solid #a7bdcf;background:#fff;color:#214b6b;padding:9px 16px;border-radius:7px;font:inherit;cursor:pointer;line-height:1.5}button.primary{background:#2474b5;border-color:#2474b5;color:#fff}button:hover:not(:disabled){filter:brightness(.95)}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #e38a34;outline-offset:3px}.buttons{display:flex;flex-wrap:wrap;gap:9px;margin:16px 0 9px}.small{font-size:14px;color:#536f84}.error{color:#a83232;font-size:14px;min-height:0}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}.stat{border:1px solid #d1dfeb;background:#fff;padding:12px 16px;border-radius:10px;font-size:14px}.stat strong{display:block;color:#174b76;font-size:23px;line-height:1.5}.stat.current{background:#e6f1fb}.note{background:#eef5fc;border-left:4px solid #2474b5;padding:12px 15px;border-radius:0 7px 7px 0;margin:12px 0}.warm{background:#fff5e8;border-color:#e38a34}.success{background:#edf8f3;border-color:#2e9a76}.formula{font-variant-numeric:tabular-nums;overflow-wrap:anywhere;line-height:1.8}.formula-line{padding:8px 10px;border-radius:6px;background:#f3f7fb;margin:7px 0}.count-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}.count{padding:10px 7px;background:#f4f7fa;border-top:4px solid var(--c);border-radius:5px;text-align:center;font-size:12px}.count strong{font-size:21px;display:block}.count span{display:block;overflow-wrap:anywhere}.split-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.subnode{padding:12px;border:1px solid #d5e3ee;border-radius:9px;font-size:14px;min-width:0}.subnode .count-grid{gap:4px}.subnode .count{padding:6px 2px;font-size:10px}.subnode .count strong{font-size:18px}.tablewrap{max-width:100%;overflow-x:auto;margin-top:12px}table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;vertical-align:top;padding:8px 7px;border-bottom:1px solid #dbe5ee;font-variant-numeric:tabular-nums}th{background:#edf4fa;white-space:nowrap}tr.selected{background:#e9f3fc}td button{padding:3px 7px;font-size:13px}td:nth-child(n+2){white-space:nowrap}.tag{display:inline-block;background:#e1eef9;color:#235d8d;padding:2px 8px;border-radius:4px;font-size:12px}.stagebar{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}.stagebar span{font-size:13px;background:#f1f5f8;border-radius:5px;padding:5px 9px;color:#637c8e}.stagebar .active{background:#2474b5;color:#fff}.timeline{max-height:210px;overflow-y:auto;display:grid;gap:6px}.timeline button{text-align:left;padding:7px 10px;font-size:13px}.timeline button[aria-current=true]{background:#e5f1fb;border-color:#2474b5}.prediction-grid{display:grid;grid-template-columns:300px minmax(0,1fr);gap:20px}.inputs{display:grid;gap:10px}.inputs label{font-size:14px;font-weight:600}.inputs output{color:#8662aa;float:right}.path{display:grid;gap:8px;margin:12px 0}.path-step{border-left:4px solid #2474b5;background:#eef5fb;border-radius:5px;padding:10px 13px}.path-step:last-child{border-color:#2e9a76;background:#edf8f3}.bars{display:grid;gap:7px}.barrow{display:grid;grid-template-columns:100px 1fr 25px;gap:7px;align-items:center;font-size:13px}.bartrack{height:15px;background:#e9eff4;border-radius:4px;overflow:hidden}.bar{height:100%}.result{font-size:22px;font-weight:700;color:#174b76}.muted{color:#657f92}fieldset{border:0;padding:0;margin:0;min-width:0}fieldset:disabled{opacity:.52}footer{color:#567185;font-size:14px;margin:20px 0}[hidden]{display:none!important}@media(max-width:850px){.prediction-grid{grid-template-columns:1fr}.inputs{grid-template-columns:1fr 1fr}}@media(max-width:520px){main{padding:12px}.lead{padding:18px}h1{font-size:23px}.panel{padding:15px}.controls{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr;gap:8px}.stat{padding:10px;font-size:12px}.stat strong{font-size:20px}.split-grid{grid-template-columns:1fr}.inputs{grid-template-columns:1fr}button{padding:8px 12px}.count span{font-size:11px}.tablewrap table{font-size:12px}th,td{padding:7px 5px}}
+/* Shared tree presentation, matching the section 2.5 forest workbench. */
+.tree-tools{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:10px 0}
+.tree-tools button{font-size:13px}
+.tree-legend{display:flex;flex-wrap:wrap;gap:9px 20px;font-size:13px;margin:10px 0}
+.tree-legend span{display:flex;gap:6px;align-items:center}
+.tree-legend i{display:inline-block;width:17px;height:13px;border:2px solid #4c85b2;border-radius:3px}
+.tree-legend .legend-current{border-color:#e38a34;background:#fff4e3}
+.tree-legend .legend-leaf{border-color:#2e9a76;background:#edf8f2}
+.tree-legend .legend-pending{border-color:#a8bfce;border-style:dashed;background:#f5f8fb}
+.tree-legend .legend-path{border-color:#8056a6;background:#f0eafa}
+.tree-viewport{max-height:760px;min-height:160px;overflow:auto;padding:8px;border:1px solid #d6e3ed;border-radius:10px;background:linear-gradient(#ffffffd9,#ffffffd9),repeating-linear-gradient(0deg,#dce6ef 0 1px,transparent 1px 24px);overscroll-behavior:contain}
+.tree-chart{display:block;max-width:none;margin:0 auto}
+.tree-chart text{font-family:inherit;fill:#173654;pointer-events:none}
+.tree-viewport .empty{margin:8px}
+#zoomLabel{font-size:13px;color:#356b9b;white-space:nowrap}
+@media(max-width:780px){.tree-viewport{max-height:620px}.tree-tools{gap:6px}.tree-tools button{padding:6px 8px}}
+
+
+.center-inputs{display:grid;grid-template-columns:1fr 1fr;gap:12px}.center-inputs label{font-size:14px}.center-inputs fieldset{padding:12px;border:1px solid #d6e4ef;border-radius:9px}.center-inputs legend{font-weight:700;padding:0 5px}.coordinate-pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}.intro-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:20px}.demo-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:18px}.demo-grid>.panel{margin:0}.chart{display:block;width:100%;height:auto;overflow:visible}.chart text{fill:#23435f;font-family:inherit}.chart-legend{display:flex;gap:15px;flex-wrap:wrap;font-size:14px}.blue{color:#2474b5}.orange{color:#e38a34}.purple{color:#8662aa}.step-title{color:#174b76;font-size:20px}.members{display:grid;grid-template-columns:1fr 1fr;gap:10px}.member{padding:10px;border-radius:8px;background:#f4f8fb;border-top:4px solid var(--c);font-size:14px}.member strong{font-size:17px;display:block;margin-bottom:4px}.member p{margin:4px 0}.partition-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}.partition{padding:12px;border:1px solid #d5e3ee;border-radius:9px;min-width:0}.partition.best{border:2px solid #2e9a76;background:#f0faf5}.partition p{margin:3px 0;font-size:14px}.partition button{font-size:13px;padding:6px 9px;margin-top:7px}.partition strong{font-size:16px}.explain-list{padding-left:22px;margin:8px 0}.explain-list li{padding:3px 0}.data-table{font-size:13px}.data-table td:nth-child(n+2){white-space:normal}.controls-run{position:relative}.stats .stat strong{font-size:21px}.trace-wrap{margin-top:18px}.history-control{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;font-size:14px}summary{cursor:pointer;font-weight:700;color:#174b76;padding:4px 0}.table-numeric td{text-align:right}.table-numeric th:first-child,.table-numeric td:first-child{text-align:left}.nowrap{white-space:nowrap}.state-label{font-weight:700;color:#8662aa}.reader-links{margin-top:15px}.exact{font-variant-numeric:tabular-nums}.warning{color:#9a5d14}.scale-label{display:flex;justify-content:space-between;align-items:center;gap:10px}.guide{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;font-size:14px}.guide strong{display:block;color:#174b76}.note p:first-child{margin-top:0}.note p:last-child{margin-bottom:0}.hidden-pending{opacity:.4}
+@media(max-width:850px){.intro-grid,.demo-grid{grid-template-columns:1fr}.demo-grid>.panel{margin-bottom:0}}
+@media(max-width:520px){.center-inputs,.members,.partition-grid{grid-template-columns:1fr}.guide{grid-template-columns:1fr;gap:9px}.history-control{grid-template-columns:1fr}.history-control span:last-child{text-align:right}.data-table{font-size:12px}.table-numeric{font-size:12px}.table-numeric th,.table-numeric td{padding:7px 4px}.step-title{font-size:18px}.stats .stat strong{font-size:18px}.controls-run .buttons{gap:7px}.controls-run button{padding:8px 10px;font-size:14px}.coordinate-pair{gap:8px}.chart-legend{gap:8px 12px;font-size:13px}}
+</style></head><body><main>
+<header class="lead"><a href="../../阅读预览.html#section3">← 返回第一章 · KMeans</a><p>1.3 · 互动三 · 24 点矩形点群</p><h1>停止变化，就已经最好了吗？</h1><p>用同一组 24 个不同点、同一个 K = 2，逐步执行分配与均值更新。把当前目标与全部分组的最小值对照，分清稳定、局部最优和全局最优。</p></header>
+<section class="panel"><h2>必做｜比较起点与最终分组</h2><p class="small">先完成下面的操作、观察和解释。完整枚举方法与最优性条件放在默认收起的选读区。</p><div class="guide"><div><strong>① 操作</strong>先运行默认的上下分组，再改用左右分组；也可移动初始中心或缩放横轴。</div><div><strong>② 观察</strong>逐步核对距离、成员、中心和 J，观察目标轨迹是否停止在全局最小值。</div><div><strong>③ 解释</strong>停止只表示当前两步不再改变结果。缩放改变了距离，比较最优值必须使用同一尺度。</div></div></section>
+<section class="panel" aria-label="实验配置"><h2>1 · 设置起点与特征尺度</h2><div class="intro-grid"><div><label class="control" for="preset">初始中心预设</label><select id="preset"><option value="horizontal">上下分组：μ₁=(2,0)，μ₂=(2,2)</option><option value="vertical">左右分组：μ₁=(0,1)，μ₂=(4,1)</option><option value="offset">偏移起点：μ₁=(-0.5,-0.5)，μ₂=(1,0)</option><option value="coincident">重合中心：μ₁=μ₂=(0,0)</option><option value="custom">自定义初始中心</option></select><p class="small">下面输入的是原始坐标。页面按横轴缩放系数换算成实际优化坐标，修改后重新开始。</p><label class="control scale-label" for="scale"><span>横轴缩放系数 s</span><output id="scaleValue">1.00</output></label><input id="scale" type="range" min="0.25" max="3" step="0.05" value="1" aria-describedby="scaleHelp"><p id="scaleHelp" class="small">实际坐标 = (s × 原始横坐标，原始纵坐标)。仅改变横轴；纵轴保持原值。</p></div><div><div class="center-inputs"><fieldset><legend class="blue">中心 μ₁ · 原始坐标</legend><div class="coordinate-pair"><label for="c1x">横坐标<input id="c1x" type="number" min="-6" max="12" step="any" value="2"></label><label for="c1y">纵坐标<input id="c1y" type="number" min="-6" max="12" step="any" value="0"></label></div></fieldset><fieldset><legend class="orange">中心 μ₂ · 原始坐标</legend><div class="coordinate-pair"><label for="c2x">横坐标<input id="c2x" type="number" min="-6" max="12" step="any" value="2"></label><label for="c2y">纵坐标<input id="c2y" type="number" min="-6" max="12" step="any" value="2"></label></div></fieldset></div><p class="small">中心输入范围为 −6 至 12。输入有效数值后立即应用；初始中心可位于样本之外。</p><div id="inputError" class="error" role="alert"></div><div class="buttons"><button id="defaults">恢复默认配置</button></div></div></div></section>
+<div id="runBody">
+<section class="panel controls-run"><h2>2 · 一步一步执行 KMeans</h2><div class="stagebar" id="stagebar"><span>初始化</span><span>分配</span><span>更新</span><span>检查</span></div><div class="buttons"><button id="back">← 上一步</button><button id="next" class="primary">下一步 →</button><button id="play">自动播放</button><button id="finish">运行到停止</button><button id="reset">重置当前配置</button></div><div class="history-control"><span id="stepCounter"></span><input id="history" type="range" min="0" max="0" value="0" step="1" aria-label="查看算法步骤"><span id="roundCounter"></span></div><p class="small">回退或拖动可重新查看步骤。自动播放间隔为 0.9 秒；运行到停止会执行当前配置的完整迭代。</p></section>
+<div class="stats"><div class="stat current">当前距离平方和 J<strong id="currentJ"></strong></div><div class="stat">同尺度全局最小值<strong id="globalJ"></strong></div><div class="stat">与全局最小值的差<strong id="gapJ"></strong></div><div class="stat">当前状态<strong id="runStatus"></strong></div></div>
+<div class="demo-grid"><section class="panel"><h2>样本、中心与当前分组</h2><p id="coordinateNote" class="small"></p><div id="scatter"></div><div class="chart-legend"><span class="blue">● 簇 1</span><span class="orange">▲ 簇 2</span><span>灰点：尚未写入分组</span><span>×：中心</span></div><div id="members" class="members" style="margin-top:14px"></div><details style="margin-top:14px"><summary>核对原始坐标与实际优化坐标</summary><table class="data-table"><thead><tr><th>样本</th><th>原始坐标</th><th>实际优化坐标</th></tr></thead><tbody id="dataRows"></tbody></table><p class="small">24 个点是在四角附近各放置 6 个点的教学构造数据，没有植物标签。中心表中的反变换坐标只用于读图，距离始终在实际优化坐标中计算。</p></details></section>
+<section class="panel"><h2 id="stepTitle" class="step-title"></h2><div id="stepExplanation" aria-live="polite"></div><details id="pointCalculations"><summary>选读｜核对距离与均值的完整计算</summary><div id="calculation"></div></details><div id="interpretation" class="note"></div></section></div>
+<section class="panel trace-wrap"><h2>目标值的变化轨迹</h2><div id="lossChart"></div><p class="small">横轴为已执行步骤，纵轴为簇内距离平方和 J。绿色虚线是当前尺度下的全局最小值，紫色圆点标出正在查看的状态；分配、更新、检查都保留记录。</p><p class="formula">J = ∑ᵢ ‖xᵢ − μ<sub>zᵢ</sub>‖²：将每个样本到所属中心的距离平方相加。初始化尚未写入分组，J 暂按最近中心计算。</p></section>
+<details class="panel" id="globalProof"><summary>选读｜全局最优是怎样核对的？</summary><p>24 个点的任意二分组太多，不逐一列出。本页利用两个均值中心的几何性质：按最近中心分组时，两组之间可画出一条直线。因此，先枚举所有可由直线分开的非空二分组，再逐组求均值并计算 J，取最小值。</p><div id="globalExplanation" class="note success"></div><details id="enumerationDetails"><summary>展开目标值最小的 8 种直线分组</summary><div id="partitions" class="partition-grid"></div></details><p class="small">计算使用完整浮点精度，显示值保留小数。下方仅列出最小的 8 项；最小值比较使用全部枚举结果。某种分法的均值未必保持原分组：点击以该均值为起点，仍要重新执行最近中心分配。允许空簇时也不会得到更低的值，因为这等于只用一个中心。</p></details>
+<section class="panel"><h2>把三个结论分开</h2><p><strong>稳定分配：</strong>重新分配仍是同一名单，均值也不再改变。它说明这轮迭代可以停止。</p><p><strong>局部最优：</strong>在某个小范围内移动中心，不能得到更低的目标。</p><p><strong>全局最优：</strong>所有可能的中心和分组都不能得到更低的目标。</p><div class="note warm"><strong>试一试：</strong>保持 s = 1，比较上下与左右两个起点；再把 s 改为 0.25，看看哪种分组的目标更小。停止之后继续重复同样的步骤，是否会自动找到另一种分组？</div><details id="optimalityConditions"><summary>选读｜局部与全局最优的成立条件</summary><p>若稳定时各簇非空、没有等距样本，那么足够小的中心移动不会换簇，只会使中心偏离组内均值；本例默认上下分组具有这种性质。含空簇或等距时，不能仅凭停止就断言严格局部最优。</p><p>本页能够核对，是因为只有 24 个二维点且 K = 2，可枚举直线分组。若两中心不同，最近中心边界是一条直线；即使有等距点，把边界点统一放到一侧后再求均值也不会增大目标。这种小规模核对不适合直接照搬到高维大数据。</p></details><details><summary>按需查阅｜等距、空簇与停止规则</summary><ul><li>最近距离相同，固定分给编号较小的中心 μ₁；实现中用很小的浮点容差识别等距。</li><li>某个簇为空时，保留其原中心，不对空集合求均值；下一轮继续重新分配。</li><li>每轮按“分配 → 更新 → 检查”执行。检查更新后的中心是否会改变分组；若不改变，则已稳定。</li><li>最多运行 20 轮。若先达到上限，只能报告当前结果，不能把程序停止当作已收敛。</li><li>缩放或改变初始中心会开启新一轮实验。J 只能在相同点集、相同尺度、相同 K 下直接比较。</li></ul></details></section>
+</div><footer><a href="../../阅读预览.html#section3">返回第一章 · 1.3 KMeans 聚类的基本原理</a> · 本页无需网络，所有分配、均值和直线分组枚举均在浏览器中计算。</footer>
+</main><script>
+'use strict';
+const el=id=>document.getElementById(id);
+const RAW=[[-0.35, -0.22], [0, -0.22], [0.35, -0.22], [-0.35, 0.22], [0, 0.22], [0.35, 0.22], [3.65, -0.22], [4, -0.22], [4.35, -0.22], [3.65, 0.22], [4, 0.22], [4.35, 0.22], [-0.35, 1.78], [0, 1.78], [0.35, 1.78], [-0.35, 2.22], [0, 2.22], [0.35, 2.22], [3.65, 1.78], [4, 1.78], [4.35, 1.78], [3.65, 2.22], [4, 2.22], [4.35, 2.22]], IDS=["A1", "A2", "A3", "A4", "A5", "A6", "B1", "B2", "B3", "B4", "B5", "B6", "C1", "C2", "C3", "C4", "C5", "C6", "D1", "D2", "D3", "D4", "D5", "D6"];
+const COLORS=['#2474b5','#e38a34'], MAX_ROUNDS=20;
+const PRESETS={horizontal:[[2,0],[2,2]],vertical:[[0,1],[4,1]],offset:[[-.5,-.5],[1,0]],coincident:[[0,0],[0,0]]};
+const fields=['c1x','c1y','c2x','c2y'];
+let run=null,pos=0,timer=null;
+const clone=x=>JSON.parse(JSON.stringify(x));
+const near=(a,b)=>Math.abs(a-b)<=1e-10*Math.max(1,Math.abs(a),Math.abs(b));
+const num=(v,d=3)=>Number(v.toFixed(d)).toLocaleString('en-US',{maximumFractionDigits:d,useGrouping:false});
+const pair=p=>`(${num(p[0])}, ${num(p[1])})`;
+const dist=(a,b)=>(a[0]-b[0])**2+(a[1]-b[1])**2;
+function assign(points,centers){
+  const distances=points.map(p=>centers.map(c=>dist(p,c)));
+  const labels=distances.map(d=>d[0]<d[1]||near(d[0],d[1])?0:1);
+  return {distances,labels,ties:distances.map(d=>near(d[0],d[1]))};
+}
+function objective(points,centers,labels){return points.reduce((s,p,i)=>s+dist(p,centers[labels[i]]),0);}
+function meanCenters(points,labels,previous){return [0,1].map(j=>{
+  const group=points.filter((_,i)=>labels[i]===j);
+  return group.length?[0,1].map(d=>group.reduce((s,p)=>s+p[d],0)/group.length):previous[j].slice();
+});}
+function gcd(a,b){a=Math.abs(a);while(b){const r=a%b;a=b;b=r;}return a||1;}
+function fraction(n,d=1){const g=gcd(n,d);return {n:n/g,d:d/g};}
+function addFrac(a,b){return fraction(a.n*b.d+b.n*a.d,a.d*b.d);}
+function exactText(f){return f.d===1?num(f.n):`${f.n}/${f.d} ≈ ${num(f.n/f.d)}`;}
+function enumerate(scaleInteger){
+  // 两点投影次序只会在投影相同的方向改变；遍历相邻临界角之间的方向。
+  const points=RAW.map(p=>[p[0]*scaleInteger/100,p[1]]),angles=[0,Math.PI];
+  for(let i=0;i<points.length;i++)for(let j=i+1;j<points.length;j++){
+    let a=Math.atan2(-(points[j][0]-points[i][0]),points[j][1]-points[i][1]);
+    a=((a%Math.PI)+Math.PI)%Math.PI;angles.push(a);
+  }
+  angles.sort((a,b)=>a-b);const cuts=angles.filter((a,i)=>!i||a-angles[i-1]>1e-10),unique=new Map();
+  for(let k=0;k<cuts.length-1;k++){
+    const a=(cuts[k]+cuts[k+1])/2,c=Math.cos(a),d=Math.sin(a);
+    const order=points.map((p,i)=>({i,v:p[0]*c+p[1]*d})).sort((a,b)=>a.v-b.v);
+    for(let split=1;split<order.length;split++){
+      const labels=points.map(()=>1);order.slice(0,split).forEach(x=>labels[x.i]=0);
+      if(labels[0]===1)for(let j=0;j<labels.length;j++)labels[j]=1-labels[j];
+      const key=labels.join('');if(unique.has(key))continue;
+      const centers=meanCenters(points,labels,[[0,0],[0,0]]),J=objective(points,centers,labels);
+      unique.set(key,{mask:unique.size+1,labels,centers,value:{n:J,d:1},J,stable:assign(points,centers).labels.every((v,i)=>v===labels[i])});
+    }
+  }
+  const parts=[...unique.values()].sort((a,b)=>a.J-b.J),best=parts[0].value;
+  return {parts,best,bestValue:best.n,winners:parts.filter(p=>near(p.J,best.n))};
+}
+function simulate(config){
+  const s=config.scaleInteger/100, points=RAW.map(p=>[p[0]*s,p[1]]);
+  let centers=config.rawCenters.map(p=>[p[0]*s,p[1]]), initial=assign(points,centers);
+  const states=[{phase:'initial',round:0,centers:clone(centers),labels:null,J:objective(points,centers,initial.labels),done:false,distances:initial.distances,ties:initial.ties}];
+  for(let round=1;round<=MAX_ROUNDS;round++){
+    const a=assign(points,centers),labels=a.labels;
+    states.push({phase:'assign',round,centers:clone(centers),labels:labels.slice(),J:objective(points,centers,labels),done:false,...a});
+    const previous=clone(centers);centers=meanCenters(points,labels,centers);
+    const empty=[0,1].filter(j=>!labels.includes(j));
+    states.push({phase:'update',round,centers:clone(centers),labels:labels.slice(),previous,empty,J:objective(points,centers,labels),done:false});
+    const next=assign(points,centers), stable=next.labels.every((v,i)=>v===labels[i]);
+    states.push({phase:'check',round,centers:clone(centers),labels:labels.slice(),nextLabels:next.labels,distances:next.distances,ties:next.ties,
+      empty,J:objective(points,centers,labels),stable,done:stable||round===MAX_ROUNDS,limit:!stable&&round===MAX_ROUNDS});
+    if(stable)break;
+  }
+  return {config:clone(config),points,states,enumeration:enumerate(config.scaleInteger)};
+}
+function stop(){if(timer)clearInterval(timer);timer=null;el('play').textContent='自动播放';}
+function readConfig(){
+  const values=fields.map(id=>el(id).value.trim());
+  if(values.some(v=>v===''))throw Error('请填写四个初始中心坐标，空白不能参加距离计算。');
+  const numbers=values.map(Number);
+  if(numbers.some(v=>!Number.isFinite(v)||v< -6||v>12))throw Error('中心坐标应为 −6 至 12 之间的有限数值。');
+  return {scaleInteger:Math.round(Number(el('scale').value)*100),rawCenters:[numbers.slice(0,2),numbers.slice(2)]};
+}
+function restart(){
+  stop();el('scaleValue').textContent=Number(el('scale').value).toFixed(2);
+  try{run=simulate(readConfig());pos=0;el('inputError').textContent='';el('runBody').hidden=false;render();}
+  catch(error){el('inputError').textContent=error.message;el('runBody').hidden=true;}
+}
+function setCenters(centers){centers.flat().forEach((v,i)=>el(fields[i]).value=String(v));}
+function setDefaults(){el('preset').value='horizontal';el('scale').value='1';setCenters(PRESETS.horizontal);restart();}
+function jump(index){stop();pos=Math.max(0,Math.min(index,run.states.length-1));render();}
+function plotScatter(state){
+  const W=Math.max(300,el('scatter').clientWidth),H=360,left=45,right=18,top=45,bottom=55;
+  const all=run.points.concat(state.centers),xs=all.map(p=>p[0]),ys=all.map(p=>p[1]);
+  const xlo=Math.min(0,...xs),xhi=Math.max(4*run.config.scaleInteger/100,...xs),ylo=Math.min(0,...ys),yhi=Math.max(2,...ys);
+  const dx=Math.max(1,xhi-xlo),dy=Math.max(1,yhi-ylo),unit=Math.min((W-left-right)/(dx*1.32),(H-top-bottom)/(dy*1.7));
+  const cx=(xlo+xhi)/2,cy=(ylo+yhi)/2,X=x=>W/2+(x-cx)*unit,Y=y=>top+(H-top-bottom)/2-(y-cy)*unit;
+  let out=`<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="实际优化坐标中的全部 24 个样本与两个中心"><rect width="${W}" height="${H}" fill="white"/>`;
+  const tickX=[xlo,(xlo+xhi)/2,xhi],tickY=[ylo,(ylo+yhi)/2,yhi];
+  tickX.forEach(v=>{out+=`<path d="M${X(v)} ${top}V${H-bottom}" stroke="#e4edf5"/><text x="${X(v)}" y="${H-bottom+22}" font-size="13" text-anchor="middle">${num(v,2)}</text>`;});
+  tickY.forEach(v=>{out+=`<path d="M${left} ${Y(v)}H${W-right}" stroke="#e4edf5"/><text x="${left-8}" y="${Y(v)+4}" font-size="13" text-anchor="end">${num(v,2)}</text>`;});
+  out+=`<path d="M${left} ${top}V${H-bottom}H${W-right}" fill="none" stroke="#8faabd"/><text x="${left}" y="22" font-size="15">特征二（原值）</text><text x="${W/2}" y="${H-10}" font-size="15" text-anchor="middle">特征一（原值 × ${num(run.config.scaleInteger/100,2)}）</text>`;
+  if(state.labels)run.points.forEach((p,i)=>{const c=state.centers[state.labels[i]];out+=`<path d="M${X(p[0])} ${Y(p[1])}L${X(c[0])} ${Y(c[1])}" stroke="${COLORS[state.labels[i]]}" stroke-width="2" opacity=".55"/>`;});
+  run.points.forEach((p,i)=>{const x=X(p[0]),y=Y(p[1]),j=state.labels?state.labels[i]:null,col=j===null?'#98aabb':COLORS[j];
+    out+=j===1?`<path d="M${x} ${y-5}L${x-5} ${y+5}H${x+5}Z" fill="${col}" stroke="white" stroke-width="1.5"/>`:`<circle cx="${x}" cy="${y}" r="5" fill="${col}" stroke="white" stroke-width="1.5"/>`;
+    const oy=p[1]<1?23:-42;if(i%6===0)out+=`<text x="${x}" y="${y+oy}" font-size="15" font-weight="600" text-anchor="middle">${IDS[i]}</text>`;
+  });
+  const overlap=near(dist(state.centers[0],state.centers[1]),0);
+  state.centers.forEach((p,j)=>{const x=X(p[0]),y=Y(p[1]);
+    out+=`<path d="M${x-9} ${y-9}L${x+9} ${y+9}M${x-9} ${y+9}L${x+9} ${y-9}" stroke="white" stroke-width="7"/><path d="M${x-9} ${y-9}L${x+9} ${y+9}M${x-9} ${y+9}L${x+9} ${y-9}" stroke="${COLORS[j]}" stroke-width="4"/>`;
+    let oy=overlap?(j===0?-25:33):(p[1]<=cy? -17:27);
+    out+=`<text x="${x}" y="${y+oy}" font-size="16" font-weight="700" text-anchor="middle" style="fill:${COLORS[j]}" paint-order="stroke" stroke="white" stroke-width="5">μ${j+1}</text>`;
+  });
+  el('scatter').innerHTML=out+'</svg>';
+}
+function distanceTable(state,check=false){
+  return '<div style="max-height:360px;overflow:auto"><table class="table-numeric"><thead><tr><th>样本</th><th>到 μ₁ 的距离²</th><th>到 μ₂ 的距离²</th><th>'+(check?'下一轮簇号':'分到簇')+'</th></tr></thead><tbody>'+state.distances.map((d,i)=>{
+    const j=check?state.nextLabels[i]:(state.labels?state.labels[i]:assign(run.points,state.centers).labels[i]);
+    return `<tr><th>${IDS[i]}</th><td>${num(d[0])}</td><td>${num(d[1])}</td><td>${j+1}${state.ties[i]?'（等距）':''}</td></tr>`;
+  }).join('')+'</tbody></table></div>';
+}
+function explain(state){
+  const titles={initial:'初始化 · 放置两个中心',assign:`第 ${state.round} 轮 · 分配样本`,update:`第 ${state.round} 轮 · 更新均值中心`,check:`第 ${state.round} 轮 · 检查是否稳定`};
+  el('stepTitle').textContent=titles[state.phase];let html='',calc='';
+  if(state.phase==='initial'){
+    html=`<p>实际优化坐标中的初始中心为 μ₁ = ${pair(state.centers[0])}、μ₂ = ${pair(state.centers[1])}。</p><p>下一步计算每个样本到两个中心的距离平方，并写入最近中心的簇号。灰点表示尚未执行分配。</p>`;
+    calc=`<div class="formula-line">初始化参考目标：按最近距离求和，J = ${num(state.J)}。</div><p class="small">此时尚无正式分组名单；J 仅先按当前中心的最近距离核算。</p>`;
+  }else if(state.phase==='assign'){
+    html='<p>保持中心不动，逐点比较两个距离平方。相同时固定取较小簇号 1；分配只改变成员，不移动样本。</p>';
+    calc=distanceTable(state)+`<div class="formula-line">J = ${state.labels.map((j,i)=>num(state.distances[i][j])).join(' + ')} = ${num(state.J)}</div>`;
+    const p=run.points[0],c=state.centers[0];calc+=`<p class="small formula">例如 A1 到 μ₁：(${num(p[0])} − ${num(c[0])})² + (${num(p[1])} − ${num(c[1])})² = ${num(state.distances[0][0])}。</p>`;
+  }else if(state.phase==='update'){
+    html='<p>保持刚才的分组，分别平均每个簇的横、纵坐标。均值使固定成员的距离平方和最小。</p>';
+    calc=[0,1].map(j=>{const indexes=state.labels.map((v,i)=>v===j?i:-1).filter(i=>i>=0);
+      if(!indexes.length)return `<div class="formula-line warning">簇 ${j+1} 为空：不能求均值，μ${j+1} 保留为 ${pair(state.previous[j])}。</div>`;
+      const terms=d=>indexes.map(i=>num(run.points[i][d])).join(' + ');
+      return `<div class="formula-line">簇 ${j+1} 成员：${indexes.map(i=>IDS[i]).join('、')}<br>横坐标 = (${terms(0)}) / ${indexes.length} = ${num(state.centers[j][0])}<br>纵坐标 = (${terms(1)}) / ${indexes.length} = ${num(state.centers[j][1])}<br>μ${j+1}：${pair(state.previous[j])} → ${pair(state.centers[j])}</div>`;
+    }).join('')+`<p>保留这份成员名单，更新后 J = <strong>${num(state.J)}</strong>。</p>`;
+  }else{
+    const changed=state.nextLabels.map((v,i)=>v!==state.labels[i]?IDS[i]:null).filter(Boolean);
+    html=state.stable?'<p>用更新后的中心再比较距离，全部 24 个样本仍属于原来的簇。中心已经是这些成员的均值，因此继续分配、更新都不会变化，可以停止。</p>':`<p>${changed.join('、')} 的最近中心发生变化，当前分组还没有稳定。${state.limit?'已达到 20 轮上限，仅返回当前结果。':'下一步重新分配，再计算均值。'}</p>`;
+    calc=distanceTable(state,true)+`<p class="small">本步只检查下一轮去向，当前 J 仍按表左侧图中的现有成员计算。</p>`;
+  }
+  el('stepExplanation').innerHTML=html;el('calculation').innerHTML=calc;
+  const best=run.enumeration.bestValue,gap=state.J-best;let note='';
+  if(state.done&&state.stable){
+    note=near(gap,0)?'分配已经稳定，且 J 与枚举得到的全局最小值相等。本次得到全局最优；证据是枚举对照，不能只由“停止”推出。':`分配已经稳定，但 J = ${num(state.J)} 大于全局最小值 ${num(best)}。当前算法停住了，仍存在更好的分组。`;
+    if(!state.empty.length&&!state.ties.some(Boolean))note+=' 此时各簇非空且无等距，足够小的中心扰动不会换簇；偏离均值只会增大目标，所以也是严格局部最优。';
+    else note+=' 存在空簇或等距，不能仅据稳定就断言严格局部最优。';
+  }else if(state.limit)note='已到迭代上限，分组尚未稳定；本次是程序停止，并不是已经收敛。';
+  else note=`当前 J 与同尺度全局最小值的差为 ${num(Math.max(0,gap))}。继续观察分配与更新如何改变它；值暂时不变不等于已经核对全部分法。`;
+  el('interpretation').className='note '+(state.done&&near(gap,0)?'success':state.done?'warm':'');el('interpretation').textContent=note;
+}
+function plotLoss(state){
+  const W=Math.max(300,el('lossChart').clientWidth),H=255,L=55,R=22,T=35,B=48,states=run.states.slice(0,pos+1),best=run.enumeration.bestValue;
+  const ymax=Math.max(1,...states.map(s=>s.J),best)*1.18,xmax=Math.max(3,pos);
+  const X=i=>L+i/xmax*(W-L-R),Y=v=>H-B-v/ymax*(H-T-B);
+  let out=`<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="当前步骤之前的目标值轨迹"><rect width="${W}" height="${H}" fill="white"/>`;
+  for(let i=0;i<=4;i++){const v=ymax*i/4;out+=`<path d="M${L} ${Y(v)}H${W-R}" stroke="#e4edf5"/><text x="${L-10}" y="${Y(v)+5}" text-anchor="end" font-size="15">${num(v,1)}</text>`;}
+  const ticks=Array.from(new Set([0,Math.floor(xmax/2),xmax]));ticks.forEach(i=>out+=`<text x="${X(i)}" y="${H-B+23}" text-anchor="middle" font-size="15">${i}</text>`);
+  out+=`<path d="M${L} ${T}V${H-B}H${W-R}" fill="none" stroke="#8faabd"/><path d="M${L} ${Y(best)}H${W-R}" stroke="#2e9a76" stroke-width="2" stroke-dasharray="7 5"/><text x="${W-R-5}" y="18" text-anchor="end" font-size="15" style="fill:#2e9a76" paint-order="stroke" stroke="white" stroke-width="4">全局最小值 ${num(best)}</text>`;
+  out+=`<polyline points="${states.map((s,i)=>`${X(i)},${Y(s.J)}`).join(' ')}" fill="none" stroke="#2474b5" stroke-width="3"/>`;
+  states.forEach((s,i)=>out+=`<circle cx="${X(i)}" cy="${Y(s.J)}" r="${i===pos?6:3.5}" fill="${i===pos?'#8662aa':'#2474b5'}" stroke="white" stroke-width="1.2"/>`);
+  const right=pos>xmax*.7;out+=`<text x="${X(pos)+(right?-13:13)}" y="${Y(state.J)-10}" text-anchor="${right?'end':'start'}" font-size="16" style="fill:#8662aa" paint-order="stroke" stroke="white" stroke-width="4">当前 J = ${num(state.J)}</text><text x="18" y="22" font-size="17">J</text><text x="${W/2}" y="${H-5}" font-size="16" text-anchor="middle">算法步骤</text></svg>`;
+  el('lossChart').innerHTML=out;
+}
+function renderEnumeration(){
+  const e=run.enumeration,group=(p,j)=>IDS.filter((_,i)=>p.labels[i]===j).join('、');
+  el('globalExplanation').textContent=`当前 s = ${num(run.config.scaleInteger/100,2)}，共核对 ${e.parts.length} 种直线分组，全局最小值为 ${exactText(e.best)}。达到最小值的分法：`+e.winners.map(p=>`{${group(p,0)}} / {${group(p,1)}}`).join('；')+'。';
+  el('partitions').innerHTML=e.parts.slice(0,8).map(p=>{const best=near(p.J,e.bestValue);return `<div class="partition ${best?'best':''}"><strong>{${group(p,0)}} / {${group(p,1)}}</strong><p>均值中心：${pair(p.centers[0])}、${pair(p.centers[1])}</p><p class="exact">J = ${exactText(p.value)} ${best?'<span class="tag">全局最小</span>':''}</p><p>${p.stable?'最近中心分配保持此名单':'重新分配会改变此名单'}</p><button data-partition="${p.mask}">以这组均值为初始中心</button></div>`;}).join('');
+  el('partitions').querySelectorAll('button').forEach(button=>button.addEventListener('click',()=>{
+    const p=e.parts.find(p=>p.mask===Number(button.dataset.partition)),s=run.config.scaleInteger/100;
+    setCenters(p.centers.map(c=>[c[0]/s,c[1]]));el('preset').value='custom';restart();el('stepTitle').scrollIntoView({behavior:'smooth',block:'center'});
+  }));
+}
+function render(){
+  const state=run.states[pos],e=run.enumeration;el('currentJ').textContent=num(state.J);el('globalJ').textContent=exactText(e.best);el('gapJ').textContent=num(Math.max(0,state.J-e.bestValue));
+  el('runStatus').textContent=state.stable?'分配已稳定':state.limit?'到达上限':state.phase==='initial'?'尚未分配':'正在迭代';
+  el('stepCounter').textContent=`步骤 ${pos} / ${run.states.length-1}`;el('roundCounter').textContent=state.round?`第 ${state.round} 轮`:'初始状态';
+  el('history').max=run.states.length-1;el('history').value=pos;
+  el('back').disabled=pos===0;el('next').disabled=pos===run.states.length-1;el('finish').disabled=pos===run.states.length-1;el('play').disabled=pos===run.states.length-1;
+  el('stagebar').querySelectorAll('span').forEach((span,i)=>span.className=['initial','assign','update','check'][i]===state.phase?'active':'');
+  el('coordinateNote').textContent=`本图使用实际优化坐标：横坐标乘 ${num(run.config.scaleInteger/100,2)}，纵坐标不变；两轴采用相同单位长度。`;
+  el('members').innerHTML=[0,1].map(j=>{const ids=state.labels?IDS.filter((_,i)=>state.labels[i]===j):null,c=state.centers[j],raw=[c[0]/(run.config.scaleInteger/100),c[1]];return `<div class="member" style="--c:${COLORS[j]}"><strong>簇 ${j+1}</strong><p>成员：${ids?(ids.length?ids.join('、'):'空簇'):'待分配'}</p><p>μ${j+1} = ${pair(c)}</p><p class="small">反变换坐标：${pair(raw)}</p></div>`;}).join('');
+  el('dataRows').innerHTML=RAW.map((p,i)=>`<tr><th>${IDS[i]}</th><td>${pair(p)}</td><td>${pair(run.points[i])}</td></tr>`).join('');
+  plotScatter(state);explain(state);plotLoss(state);renderEnumeration();
+}
+el('preset').addEventListener('change',()=>{if(PRESETS[el('preset').value])setCenters(PRESETS[el('preset').value]);restart();});
+fields.forEach(id=>el(id).addEventListener('input',()=>{el('preset').value='custom';restart();}));
+el('scale').addEventListener('input',restart);el('defaults').addEventListener('click',setDefaults);el('reset').addEventListener('click',restart);
+el('back').addEventListener('click',()=>jump(pos-1));el('next').addEventListener('click',()=>jump(pos+1));el('finish').addEventListener('click',()=>jump(run.states.length-1));
+el('history').addEventListener('input',()=>jump(Number(el('history').value)));
+el('play').addEventListener('click',()=>{if(timer){stop();return;}el('play').textContent='暂停播放';timer=setInterval(()=>{if(pos<run.states.length-1){pos++;render();}if(pos===run.states.length-1)stop();},900);});
+window.kmeansDemo={getState:()=>({run:clone(run),pos,playing:!!timer}),simulate,enumerate};
+window.addEventListener('resize',()=>{if(run&&!el('runBody').hidden){plotScatter(run.states[pos]);plotLoss(run.states[pos]);}});
+setDefaults();
+</script></body></html>

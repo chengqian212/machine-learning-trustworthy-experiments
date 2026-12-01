@@ -1,0 +1,1488 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>逐步建树，再沿路径预测</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf3f8;color:#203e58;font:16px/1.65 "Microsoft YaHei","PingFang SC",sans-serif}main{max-width:1200px;margin:auto;padding:24px}h1{font-size:28px;line-height:1.35;margin:10px 0}h2{font-size:20px;margin:0 0 12px}h3{font-size:17px;margin:10px 0}p{margin:9px 0}a{color:#236da5}.lead{background:#153e64;color:#fff;padding:24px;border-radius:16px;margin-bottom:18px}.lead a{color:#cee5fb}.lead p{color:#e2eef8}.panel{padding:20px;background:#fff;border:1px solid #d3e1ec;border-radius:14px;min-width:0;margin-bottom:18px}.controls{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.control{display:block;font-weight:600}select,input[type=number]{display:block;width:100%;padding:9px;font:inherit;color:inherit;border:1px solid #9bb7cb;border-radius:6px;background:#fff;margin-top:5px}input[type=range]{display:block;width:100%;accent-color:#2474b5;margin:9px 0}button{border:1px solid #a7bdcf;background:#fff;color:#214b6b;padding:9px 16px;border-radius:7px;font:inherit;cursor:pointer;line-height:1.5}button.primary{background:#2474b5;border-color:#2474b5;color:#fff}button:hover:not(:disabled){filter:brightness(.95)}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #e38a34;outline-offset:3px}.buttons{display:flex;flex-wrap:wrap;gap:9px;margin:16px 0 9px}.small{font-size:14px;color:#536f84}.error{color:#a83232;font-size:14px;min-height:0}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}.stat{border:1px solid #d1dfeb;background:#fff;padding:12px 16px;border-radius:10px;font-size:14px}.stat strong{display:block;color:#174b76;font-size:23px;line-height:1.5}.stat.current{background:#e6f1fb}.note{background:#eef5fc;border-left:4px solid #2474b5;padding:12px 15px;border-radius:0 7px 7px 0;margin:12px 0}.warm{background:#fff5e8;border-color:#e38a34}.success{background:#edf8f3;border-color:#2e9a76}.formula{font-variant-numeric:tabular-nums;overflow-wrap:anywhere;line-height:1.8}.formula-line{padding:8px 10px;border-radius:6px;background:#f3f7fb;margin:7px 0}.count-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}.count{padding:10px 7px;background:#f4f7fa;border-top:4px solid var(--c);border-radius:5px;text-align:center;font-size:12px}.count strong{font-size:21px;display:block}.count span{display:block;overflow-wrap:anywhere}.split-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.subnode{padding:12px;border:1px solid #d5e3ee;border-radius:9px;font-size:14px;min-width:0}.subnode .count-grid{gap:4px}.subnode .count{padding:6px 2px;font-size:10px}.subnode .count strong{font-size:18px}.tablewrap{max-width:100%;overflow-x:auto;margin-top:12px}table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;vertical-align:top;padding:8px 7px;border-bottom:1px solid #dbe5ee;font-variant-numeric:tabular-nums}th{background:#edf4fa;white-space:nowrap}tr.selected{background:#e9f3fc}td button{padding:3px 7px;font-size:13px}td:nth-child(n+2){white-space:nowrap}.tag{display:inline-block;background:#e1eef9;color:#235d8d;padding:2px 8px;border-radius:4px;font-size:12px}.stagebar{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}.stagebar span{font-size:13px;background:#f1f5f8;border-radius:5px;padding:5px 9px;color:#637c8e}.stagebar .active{background:#2474b5;color:#fff}.timeline{max-height:210px;overflow-y:auto;display:grid;gap:6px}.timeline button{text-align:left;padding:7px 10px;font-size:13px}.timeline button[aria-current=true]{background:#e5f1fb;border-color:#2474b5}.prediction-grid{display:grid;grid-template-columns:300px minmax(0,1fr);gap:20px}.inputs{display:grid;gap:10px}.inputs label{font-size:14px;font-weight:600}.inputs output{color:#8662aa;float:right}.path{display:grid;gap:8px;margin:12px 0}.path-step{border-left:4px solid #2474b5;background:#eef5fb;border-radius:5px;padding:10px 13px}.path-step:last-child{border-color:#2e9a76;background:#edf8f3}.bars{display:grid;gap:7px}.barrow{display:grid;grid-template-columns:100px 1fr 25px;gap:7px;align-items:center;font-size:13px}.bartrack{height:15px;background:#e9eff4;border-radius:4px;overflow:hidden}.bar{height:100%}.result{font-size:22px;font-weight:700;color:#174b76}.muted{color:#657f92}fieldset{border:0;padding:0;margin:0;min-width:0}fieldset:disabled{opacity:.52}footer{color:#567185;font-size:14px;margin:20px 0}[hidden]{display:none!important}@media(max-width:850px){.prediction-grid{grid-template-columns:1fr}.inputs{grid-template-columns:1fr 1fr}}@media(max-width:520px){main{padding:12px}.lead{padding:18px}h1{font-size:23px}.panel{padding:15px}.controls{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr;gap:8px}.stat{padding:10px;font-size:12px}.stat strong{font-size:20px}.split-grid{grid-template-columns:1fr}.inputs{grid-template-columns:1fr}button{padding:8px 12px}.count span{font-size:11px}.tablewrap table{font-size:12px}th,td{padding:7px 5px}}
+/* Shared tree presentation, matching the section 2.5 forest workbench. */
+.tree-tools{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:10px 0}
+.tree-tools button{font-size:13px}
+.tree-legend{display:flex;flex-wrap:wrap;gap:9px 20px;font-size:13px;margin:10px 0}
+.tree-legend span{display:flex;gap:6px;align-items:center}
+.tree-legend i{display:inline-block;width:17px;height:13px;border:2px solid #4c85b2;border-radius:3px}
+.tree-legend .legend-current{border-color:#e38a34;background:#fff4e3}
+.tree-legend .legend-leaf{border-color:#2e9a76;background:#edf8f2}
+.tree-legend .legend-pending{border-color:#a8bfce;border-style:dashed;background:#f5f8fb}
+.tree-legend .legend-path{border-color:#8056a6;background:#f0eafa}
+.tree-viewport{max-height:760px;min-height:160px;overflow:auto;padding:8px;border:1px solid #d6e3ed;border-radius:10px;background:linear-gradient(#ffffffd9,#ffffffd9),repeating-linear-gradient(0deg,#dce6ef 0 1px,transparent 1px 24px);overscroll-behavior:contain}
+.tree-chart{display:block;max-width:none;margin:0 auto}
+.tree-chart text{font-family:inherit;fill:#173654;pointer-events:none}
+.tree-viewport .empty{margin:8px}
+#zoomLabel{font-size:13px;color:#356b9b;white-space:nowrap}
+@media(max-width:780px){.tree-viewport{max-height:620px}.tree-tools{gap:6px}.tree-tools button{padding:6px 8px}}
+
+</style></head><body><main>
+<header class="lead"><a href="../../阅读预览.html#section4">返回第二章 · 2.4</a><h1>逐步建树，再沿路径预测</h1><p>从 90 条训练记录出发，计算当前节点的信息熵，比较候选条件，再确定一次划分。看一棵树怎样逐步长成，随后用它判断一条新记录。</p></header>
+<section class="panel"><h2>1. 设置约束，开始建树</h2><div class="controls">
+<label class="control" for="depth">最大深度 hₘₐₓ<select id="depth"><option value="0">0 · 根节点直接作叶子</option><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="null">不限</option></select></label>
+<label class="control" for="minLeaf">每个叶节点至少 nₘᵢₙ 条<input id="minLeaf" type="number" min="1" max="90" step="1" value="1"></label>
+<label class="control" for="speed">播放速度<select id="speed"><option value="1800">慢速 · 每步 1.8 秒</option><option value="1000" selected>适中 · 每步 1 秒</option><option value="400">快速 · 每步 0.4 秒</option></select></label></div>
+<div class="buttons"><button id="back">上一步</button><button id="step" class="primary">下一步</button><button id="play">自动播放</button><button id="finish">建到完成</button><button id="reset">从根节点重来</button><button id="defaults">恢复默认设置</button></div>
+<p class="small">根节点深度为 0。改动深度或叶大小会重新建树；先试最大深度 0、1、2，再比较 nₘᵢₙ = 1 与 30。四项特征均参与候选比较，验证记录不参与训练。</p><p id="inputError" class="error" role="alert"></p>
+<label for="historyRange">回看建树步骤：<output id="historyLabel"></output><input id="historyRange" type="range" min="0" max="0" value="0" step="1"></label>
+</section>
+<div class="stats"><div class="stat current"><span>当前步骤</span><strong id="statStep"></strong></div><div class="stat"><span>当前节点 / 深度</span><strong id="statNode"></strong></div><div class="stat"><span>当前节点样本数</span><strong id="statN"></strong></div><div class="stat"><span>当前节点熵 / bit</span><strong id="statH"></strong></div></div>
+<section class="panel" id="treePanel" aria-labelledby="treeTitle"><h2 id="treeTitle">2. 当前已经建立的树</h2><p class="small">根节点位于上方；确认划分后，左右子节点和连线才会出现。条件成立沿左分支，否则沿右分支。完成建树后，紫色节点外框与连线标记当前输入的预测路径。</p><div class="tree-tools"><button id="zoomOut" aria-label="缩小树形图">− 缩小</button><button id="zoomIn" aria-label="放大树形图">＋ 放大</button><button id="fitTree">适应宽度</button><button id="actualTree">100% 看细节</button><output id="zoomLabel" aria-live="polite"></output></div><div class="tree-legend"><span><i class="legend-current"></i>当前处理</span><span><i class="legend-split"></i>判断节点</span><span><i class="legend-leaf"></i>叶节点</span><span><i class="legend-pending"></i>等待处理</span><span><i class="legend-path"></i>预测路径</span></div><p class="small">大树可在图内左右、上下滚动。点“适应宽度”看结构全貌，点“100% 看细节”读节点中的数值。</p><div id="tree" class="tree-viewport" role="region" tabindex="0" aria-label="树形图，可在此区域横向和纵向滚动"></div><div id="treeSummary" class="note"></div><details><summary>展开步骤目录，点击回看</summary><div id="timeline" class="timeline"></div></details></section>
+<section class="panel"><h2>3. 这一节点怎样处理？</h2><div class="stagebar" id="stagebar"></div><div id="stageExplain" class="note" aria-live="polite"></div><div id="entropyDetail"></div><div id="candidateSection" hidden><h3>比较候选划分</h3><p id="candidateSummary" class="small"></p><label for="candidateSelect">选一个合法候选，核对左右两组的计算<select id="candidateSelect"></select></label><div id="splitDetail"></div><div class="tablewrap"><table><thead><tr><th>候选条件 / cm</th><th>左右条数</th><th>加权熵</th><th>信息增益</th></tr></thead><tbody id="candidateBody"></tbody></table></div></div><div id="stopDetail"></div></section>
+<section class="panel" id="predictionPanel"><h2>4. 树建好后，沿路径预测</h2><p id="predictionLock" class="note">完成当前树的建立后，可以载入验证记录或修改四项测量，观察经过的条件和叶内类别计数。</p><div class="prediction-grid"><div><fieldset id="predictionControls" disabled><label class="control" for="sample">载入验证记录<select id="sample"></select></label><div class="inputs">
+<label for="q0">萼片长 / cm <output id="val0"></output><input id="q0" type="range" min="4" max="8" value="5.5" step="0.05"></label><label for="q1">萼片宽 / cm <output id="val1"></output><input id="q1" type="range" min="1.8" max="4.5" value="2.4" step="0.05"></label><label for="q2">花瓣长 / cm <output id="val2"></output><input id="q2" type="range" min="1" max="7" value="3.8" step="0.05"></label><label for="q3">花瓣宽 / cm <output id="val3"></output><input id="q3" type="range" min="0.1" max="2.7" value="1.1" step="0.05"></label></div></fieldset></div>
+<div id="predictionResult"><div id="predictionText" class="result"></div><p id="trueLabel" class="small"></p><div id="path" class="path"></div><h3 id="votesTitle" hidden>到达叶节点的训练记录</h3><div id="votes" class="bars"></div><div id="metrics" class="note success" hidden></div></div></div></section>
+<section class="panel"><h2>怎样读这些计算？</h2><p class="formula">H(S) = −∑ p<sub>c</sub> log₂ p<sub>c</sub>，其中 p<sub>c</sub> = 当前类别条数 / 节点总条数。</p><p class="formula">ΔH = H(S) − [|Sₗ| / |S| × H(Sₗ) + |Sᵣ| / |S| × H(Sᵣ)]。</p><p>熵衡量节点中的类别混合程度。比较同一节点的切分时，父节点熵相同，因此选择信息增益最大的合法候选。左右子节点按各自的样本数加权，不能把两边的熵直接取平均。</p><p class="small">所有候选取相邻不同特征值的中点；同增益时取较小的特征编号，再取较小的阈值。类别并列按 setosa、versicolor、virginica 的顺序选择。没有出现的类别按 0 log₂ 0 = 0 处理。页面直接按正文伪代码计算，详细计算保留六位小数，表格、树图和叶内比例保留四位小数；实际计算使用未舍入值。</p></section>
+<footer>离线计算 · 90 条训练记录，30 条验证记录。按正文固定同分顺序建树，部分结果可能与 Notebook 中的工具模型略有不同。<a href="01_移动阈值观察节点纯度.html">回到切分与信息增益工作台</a> · <a href="../../阅读预览.html#section4">返回本节正文</a></footer>
+</main><script>
+'use strict';
+const DATA = {
+  "fields": [
+    "sepal_length_cm",
+    "sepal_width_cm",
+    "petal_length_cm",
+    "petal_width_cm"
+  ],
+  "featureNames": [
+    "萼片长",
+    "萼片宽",
+    "花瓣长",
+    "花瓣宽"
+  ],
+  "classNames": [
+    "setosa",
+    "versicolor",
+    "virginica"
+  ],
+  "train": [
+    {
+      "id": "IR001",
+      "x": [
+        6.7,
+        2.5,
+        5.8,
+        1.8
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR002",
+      "x": [
+        7.2,
+        3.6,
+        6.1,
+        2.5
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR004",
+      "x": [
+        6.4,
+        3.1,
+        5.5,
+        1.8
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR005",
+      "x": [
+        6.7,
+        3.3,
+        5.7,
+        2.1
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR007",
+      "x": [
+        5.7,
+        2.8,
+        4.5,
+        1.3
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR008",
+      "x": [
+        6.2,
+        3.4,
+        5.4,
+        2.3
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR009",
+      "x": [
+        5.7,
+        3.8,
+        1.7,
+        0.3
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR010",
+      "x": [
+        6.3,
+        2.3,
+        4.4,
+        1.3
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR013",
+      "x": [
+        6.5,
+        2.8,
+        4.6,
+        1.5
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR014",
+      "x": [
+        6.1,
+        2.8,
+        4.0,
+        1.3
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR015",
+      "x": [
+        5.1,
+        2.5,
+        3.0,
+        1.1
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR016",
+      "x": [
+        4.9,
+        3.1,
+        1.5,
+        0.1
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR020",
+      "x": [
+        5.4,
+        3.7,
+        1.5,
+        0.2
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR022",
+      "x": [
+        6.0,
+        2.2,
+        4.0,
+        1.0
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR023",
+      "x": [
+        5.4,
+        3.0,
+        4.5,
+        1.5
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR027",
+      "x": [
+        4.6,
+        3.2,
+        1.4,
+        0.2
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR028",
+      "x": [
+        4.8,
+        3.0,
+        1.4,
+        0.1
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR029",
+      "x": [
+        6.4,
+        3.2,
+        4.5,
+        1.5
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR031",
+      "x": [
+        5.1,
+        3.8,
+        1.5,
+        0.3
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR032",
+      "x": [
+        7.7,
+        2.8,
+        6.7,
+        2.0
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR033",
+      "x": [
+        4.9,
+        2.5,
+        4.5,
+        1.7
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR034",
+      "x": [
+        7.4,
+        2.8,
+        6.1,
+        1.9
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR036",
+      "x": [
+        6.7,
+        3.0,
+        5.0,
+        1.7
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR037",
+      "x": [
+        6.0,
+        3.0,
+        4.8,
+        1.8
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR040",
+      "x": [
+        5.1,
+        3.8,
+        1.9,
+        0.4
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR041",
+      "x": [
+        5.4,
+        3.9,
+        1.7,
+        0.4
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR042",
+      "x": [
+        4.4,
+        3.0,
+        1.3,
+        0.2
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR044",
+      "x": [
+        7.2,
+        3.0,
+        5.8,
+        1.6
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR045",
+      "x": [
+        5.9,
+        3.2,
+        4.8,
+        1.8
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR048",
+      "x": [
+        7.3,
+        2.9,
+        6.3,
+        1.8
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR049",
+      "x": [
+        7.0,
+        3.2,
+        4.7,
+        1.4
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR050",
+      "x": [
+        6.7,
+        3.1,
+        4.7,
+        1.5
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR052",
+      "x": [
+        6.2,
+        2.2,
+        4.5,
+        1.5
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR053",
+      "x": [
+        6.1,
+        2.6,
+        5.6,
+        1.4
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR054",
+      "x": [
+        6.7,
+        3.3,
+        5.7,
+        2.5
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR058",
+      "x": [
+        5.0,
+        3.2,
+        1.2,
+        0.2
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR060",
+      "x": [
+        5.5,
+        4.2,
+        1.4,
+        0.2
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR061",
+      "x": [
+        7.7,
+        3.0,
+        6.1,
+        2.3
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR062",
+      "x": [
+        6.5,
+        3.2,
+        5.1,
+        2.0
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR065",
+      "x": [
+        4.4,
+        2.9,
+        1.4,
+        0.2
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR067",
+      "x": [
+        6.0,
+        3.4,
+        4.5,
+        1.6
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR069",
+      "x": [
+        6.6,
+        2.9,
+        4.6,
+        1.3
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR072",
+      "x": [
+        6.4,
+        2.9,
+        4.3,
+        1.3
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR073",
+      "x": [
+        5.6,
+        2.7,
+        4.2,
+        1.3
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR076",
+      "x": [
+        7.7,
+        3.8,
+        6.7,
+        2.2
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR077",
+      "x": [
+        5.1,
+        3.8,
+        1.6,
+        0.2
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR079",
+      "x": [
+        4.7,
+        3.2,
+        1.3,
+        0.2
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR081",
+      "x": [
+        6.0,
+        2.7,
+        5.1,
+        1.6
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR083",
+      "x": [
+        6.1,
+        2.8,
+        4.7,
+        1.2
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR087",
+      "x": [
+        5.0,
+        3.5,
+        1.6,
+        0.6
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR089",
+      "x": [
+        5.6,
+        2.8,
+        4.9,
+        2.0
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR091",
+      "x": [
+        6.9,
+        3.2,
+        5.7,
+        2.3
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR092",
+      "x": [
+        5.6,
+        2.5,
+        3.9,
+        1.1
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR094",
+      "x": [
+        5.2,
+        4.1,
+        1.5,
+        0.1
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR096",
+      "x": [
+        4.9,
+        3.6,
+        1.4,
+        0.1
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR099",
+      "x": [
+        6.6,
+        3.0,
+        4.4,
+        1.4
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR100",
+      "x": [
+        5.0,
+        3.4,
+        1.5,
+        0.2
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR105",
+      "x": [
+        5.2,
+        3.4,
+        1.4,
+        0.2
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR108",
+      "x": [
+        6.8,
+        3.0,
+        5.5,
+        2.1
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR109",
+      "x": [
+        7.6,
+        3.0,
+        6.6,
+        2.1
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR110",
+      "x": [
+        6.3,
+        2.8,
+        5.1,
+        1.5
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR111",
+      "x": [
+        4.9,
+        3.1,
+        1.5,
+        0.2
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR113",
+      "x": [
+        5.6,
+        3.0,
+        4.1,
+        1.3
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR114",
+      "x": [
+        4.8,
+        3.0,
+        1.4,
+        0.3
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR115",
+      "x": [
+        5.2,
+        2.7,
+        3.9,
+        1.4
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR116",
+      "x": [
+        4.9,
+        3.0,
+        1.4,
+        0.2
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR117",
+      "x": [
+        6.3,
+        2.7,
+        4.9,
+        1.8
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR119",
+      "x": [
+        6.5,
+        3.0,
+        5.2,
+        2.0
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR120",
+      "x": [
+        5.9,
+        3.0,
+        5.1,
+        1.8
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR121",
+      "x": [
+        6.7,
+        3.0,
+        5.2,
+        2.3
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR122",
+      "x": [
+        6.3,
+        3.3,
+        4.7,
+        1.6
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR123",
+      "x": [
+        7.7,
+        2.6,
+        6.9,
+        2.3
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR124",
+      "x": [
+        6.7,
+        3.1,
+        4.4,
+        1.4
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR125",
+      "x": [
+        5.5,
+        2.6,
+        4.4,
+        1.2
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR127",
+      "x": [
+        6.9,
+        3.1,
+        5.1,
+        2.3
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR131",
+      "x": [
+        5.6,
+        3.0,
+        4.5,
+        1.5
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR132",
+      "x": [
+        5.4,
+        3.4,
+        1.7,
+        0.2
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR133",
+      "x": [
+        5.5,
+        3.5,
+        1.3,
+        0.2
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR134",
+      "x": [
+        5.5,
+        2.3,
+        4.0,
+        1.3
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR137",
+      "x": [
+        4.8,
+        3.4,
+        1.9,
+        0.2
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR138",
+      "x": [
+        5.7,
+        2.5,
+        5.0,
+        2.0
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR140",
+      "x": [
+        4.3,
+        3.0,
+        1.1,
+        0.1
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR142",
+      "x": [
+        5.1,
+        3.3,
+        1.7,
+        0.5
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR143",
+      "x": [
+        6.8,
+        3.2,
+        5.9,
+        2.3
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR144",
+      "x": [
+        5.8,
+        2.6,
+        4.0,
+        1.2
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR145",
+      "x": [
+        5.0,
+        3.5,
+        1.3,
+        0.3
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR146",
+      "x": [
+        5.0,
+        3.4,
+        1.6,
+        0.4
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR147",
+      "x": [
+        5.7,
+        3.0,
+        4.2,
+        1.2
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR148",
+      "x": [
+        6.4,
+        3.2,
+        5.3,
+        2.3
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR150",
+      "x": [
+        5.0,
+        3.6,
+        1.4,
+        0.2
+      ],
+      "y": 0
+    }
+  ],
+  "valid": [
+    {
+      "id": "IR011",
+      "x": [
+        5.5,
+        2.4,
+        3.8,
+        1.1
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR012",
+      "x": [
+        5.8,
+        2.7,
+        5.1,
+        1.9
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR017",
+      "x": [
+        5.5,
+        2.5,
+        4.0,
+        1.3
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR021",
+      "x": [
+        6.0,
+        2.9,
+        4.5,
+        1.5
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR026",
+      "x": [
+        5.5,
+        2.4,
+        3.7,
+        1.0
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR038",
+      "x": [
+        5.8,
+        2.7,
+        5.1,
+        1.9
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR043",
+      "x": [
+        5.3,
+        3.7,
+        1.5,
+        0.2
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR051",
+      "x": [
+        6.3,
+        2.5,
+        5.0,
+        1.9
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR063",
+      "x": [
+        4.7,
+        3.2,
+        1.6,
+        0.2
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR064",
+      "x": [
+        6.3,
+        3.4,
+        5.6,
+        2.4
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR070",
+      "x": [
+        7.9,
+        3.8,
+        6.4,
+        2.0
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR071",
+      "x": [
+        5.8,
+        2.7,
+        4.1,
+        1.0
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR074",
+      "x": [
+        5.0,
+        2.3,
+        3.3,
+        1.0
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR075",
+      "x": [
+        4.5,
+        2.3,
+        1.3,
+        0.3
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR078",
+      "x": [
+        5.7,
+        4.4,
+        1.5,
+        0.4
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR082",
+      "x": [
+        7.2,
+        3.2,
+        6.0,
+        1.8
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR084",
+      "x": [
+        4.6,
+        3.6,
+        1.0,
+        0.2
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR086",
+      "x": [
+        6.4,
+        2.8,
+        5.6,
+        2.2
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR090",
+      "x": [
+        5.8,
+        2.7,
+        3.9,
+        1.2
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR098",
+      "x": [
+        5.6,
+        2.9,
+        3.6,
+        1.3
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR102",
+      "x": [
+        6.3,
+        3.3,
+        6.0,
+        2.5
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR107",
+      "x": [
+        4.6,
+        3.4,
+        1.4,
+        0.3
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR128",
+      "x": [
+        4.4,
+        3.2,
+        1.3,
+        0.2
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR129",
+      "x": [
+        6.9,
+        3.1,
+        5.4,
+        2.1
+      ],
+      "y": 2
+    },
+    {
+      "id": "IR130",
+      "x": [
+        5.2,
+        3.5,
+        1.5,
+        0.2
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR135",
+      "x": [
+        6.2,
+        2.9,
+        4.3,
+        1.3
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR136",
+      "x": [
+        5.1,
+        3.5,
+        1.4,
+        0.2
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR139",
+      "x": [
+        5.0,
+        3.3,
+        1.4,
+        0.2
+      ],
+      "y": 0
+    },
+    {
+      "id": "IR141",
+      "x": [
+        5.7,
+        2.6,
+        3.5,
+        1.0
+      ],
+      "y": 1
+    },
+    {
+      "id": "IR149",
+      "x": [
+        6.3,
+        2.9,
+        5.6,
+        1.8
+      ],
+      "y": 2
+    }
+  ]
+};
+/* Entropy tree used by the two self-contained teaching pages. */
+(function(global){
+  'use strict';
+  const EPS=1e-12;
+  function counts(rows,ids){const result=[0,0,0];ids.forEach(i=>result[rows[i].y]++);return result;}
+  function entropy(values){const n=values.reduce((s,v)=>s+v,0);return n===0?0:values.reduce((s,v)=>v?s-(v/n)*Math.log2(v/n):s,0);}
+  function entropyTerms(values){const n=values.reduce((s,v)=>s+v,0);return values.map(count=>({count,p:n?count/n:0,term:count?-(count/n)*Math.log2(count/n):0}));}
+  function majority(values){return values.indexOf(Math.max(...values));}
+  function build(data,options={}){
+    const config={features:[...(options.features||[0,1,2,3])].sort((a,b)=>a-b),maxDepth:options.maxDepth??2,minLeaf:options.minLeaf??1};
+    if(!Number.isInteger(config.maxDepth)||config.maxDepth<0||!Number.isInteger(config.minLeaf)||config.minLeaf<1)throw new Error('Invalid tree limits');
+    const rows=data.train,nodes=[],events=[];
+    function make(ids,depth,path,parentId){
+      const c=counts(rows,ids),id=nodes.length;
+      nodes.push({id,path,parentId,depth,ids:[...ids],n:ids.length,counts:c,entropy:entropy(c),prediction:majority(c),candidates:[],best:null,left:null,right:null,stopReason:null});return id;
+    }
+    function enumerate(node){
+      const candidates=[];
+      for(const feature of config.features){
+        const values=[...new Set(node.ids.map(i=>rows[i].x[feature]))].sort((a,b)=>a-b);
+        for(let k=0;k+1<values.length;k++){
+          const threshold=(values[k]+values[k+1])/2;
+          const leftIds=node.ids.filter(i=>rows[i].x[feature]<=threshold),rightIds=node.ids.filter(i=>rows[i].x[feature]>threshold);
+          const leftCounts=counts(rows,leftIds),rightCounts=counts(rows,rightIds),leftEntropy=entropy(leftCounts),rightEntropy=entropy(rightCounts);
+          const weighted=(leftIds.length*leftEntropy+rightIds.length*rightEntropy)/node.n;
+          candidates.push({id:candidates.length,feature,threshold,leftIds,rightIds,leftCounts,rightCounts,leftEntropy,rightEntropy,weighted,gain:node.entropy-weighted,eligible:leftIds.length>=config.minLeaf&&rightIds.length>=config.minLeaf});
+        }
+      }
+      return candidates;
+    }
+    function visit(id){
+      const node=nodes[id];events.push({nodeId:id,phase:'count'});
+      if(node.entropy<=EPS)node.stopReason='pure';
+      else if(node.depth>=config.maxDepth)node.stopReason='max_depth';
+      else if(node.n<2*config.minLeaf)node.stopReason='min_samples';
+      if(!node.stopReason){
+        node.candidates=enumerate(node);
+        for(const candidate of node.candidates)if(candidate.eligible&&(!node.best||candidate.gain>node.best.gain+EPS))node.best=candidate;
+        events.push({nodeId:id,phase:'compare'});
+        if(!node.best)node.stopReason='no_legal_split';
+        else if(node.best.gain<=EPS)node.stopReason='no_positive_gain';
+      }
+      if(node.stopReason){events.push({nodeId:id,phase:'leaf'});return;}
+      node.left=make(node.best.leftIds,node.depth+1,node.path+'L',id);
+      node.right=make(node.best.rightIds,node.depth+1,node.path+'R',id);
+      events.push({nodeId:id,phase:'split'});
+      visit(node.left);visit(node.right);
+    }
+    const rootId=make(rows.map((_,i)=>i),0,'r',null);visit(rootId);
+    const model={config,rootId,nodes,events};
+    model.trainCorrect=data.train.reduce((s,r)=>s+Number(predict(model,r.x).prediction===r.y),0);
+    model.validCorrect=data.valid.reduce((s,r)=>s+Number(predict(model,r.x).prediction===r.y),0);
+    return model;
+  }
+  function predict(model,x){
+    let node=model.nodes[model.rootId];const path=[];
+    while(node.left!==null){const b=node.best,left=x[b.feature]<=b.threshold;path.push({nodeId:node.id,feature:b.feature,threshold:b.threshold,value:x[b.feature],left});node=model.nodes[left?node.left:node.right];}
+    return {prediction:node.prediction,leafId:node.id,counts:[...node.counts],probabilities:node.counts.map(v=>v/node.n),path};
+  }
+  function visibleNodes(model,eventIndex){
+    const states=new Map([[model.rootId,'pending']]);
+    for(const event of model.events.slice(0,eventIndex+1)){
+      states.set(event.nodeId,event.phase);
+      if(event.phase==='split'){const node=model.nodes[event.nodeId];states.set(node.left,'pending');states.set(node.right,'pending');}
+    }
+    const active=model.events[eventIndex]?.nodeId;
+    return model.nodes.filter(n=>states.has(n.id)).map(n=>({...n,status:states.get(n.id),active:n.id===active}));
+  }
+  global.TreeLab={EPS,counts,entropy,entropyTerms,build,predict,visibleNodes};
+})(typeof window==='undefined'?globalThis:window);
+
+/* Shared, offline SVG view for the two decision-tree teaching pages.
+   Only the nodes revealed by TreeLab.visibleNodes are passed to this view. */
+(function(global){
+  'use strict';
+  const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+  const fmt=x=>Number(x).toFixed(4),short=x=>String(Number(Number(x).toFixed(4)));
+  function create(options){
+    const get=value=>typeof value==='string'?document.getElementById(value):value;
+    const viewport=get(options.viewport),out=get(options.zoomOut),inside=get(options.zoomIn),fitButton=get(options.fit),actual=get(options.actual),label=get(options.label);
+    let graph=null,zoom=null,lastKey='',lastOptions={},lastNodes=[];
+    const nodeLabel=options.nodeLabel||(n=>n.path);
+    function layout(nodes,rootId){
+      const map=new Map(nodes.map(n=>[n.id,n])),boxes=[],edges=[];
+      const w=236,h=128,gap=28,level=190,pad=24;let leaves=0;
+      function place(id){
+        const n=map.get(id);if(!n)return null;let x;
+        if(n.status==='split'){
+          const left=place(n.left),right=place(n.right);
+          if(!left||!right)throw new Error('A displayed split must have both visible children.');
+          x=(left.x+right.x)/2;
+          edges.push({parent:n.id,child:left.id,left:true},{parent:n.id,child:right.id,left:false});
+        }else{x=pad+w/2+leaves*(w+gap);leaves++;}
+        const box={...n,x,y:pad+n.depth*level,w,h};boxes.push(box);return box;
+      }
+      if(nodes.length)place(rootId);
+      return {boxes:boxes.sort((a,b)=>a.id-b.id),edges,width:Math.max(300,pad*2+leaves*(w+gap)-gap),height:nodes.length?pad*2+Math.max(...nodes.map(n=>n.depth))*level+h:160};
+    }
+    function scale(){
+      if(!graph)return 1;
+      const available=Math.max(220,viewport.clientWidth-20),fitted=Math.min(1,available/graph.width);
+      return zoom==='fit'?fitted:zoom===null?Math.max(innerWidth<780?.75:.55,fitted):zoom;
+    }
+    function focusNode(){
+      if(!graph||zoom==='fit')return;
+      const selected=graph.boxes.find(n=>n.active&&!lastOptions.complete)||graph.boxes.find(n=>n.id===lastOptions.rootId);
+      if(!selected)return;
+      const s=scale();
+      viewport.scrollLeft=Math.max(0,selected.x*s-viewport.clientWidth/2);
+      viewport.scrollTop=Math.max(0,selected.y*s-40);
+    }
+    function resize(refocus=false){
+      const svg=viewport.querySelector('.tree-chart');if(!svg||!graph)return;
+      const s=scale();svg.style.width=graph.width*s+'px';svg.style.height=graph.height*s+'px';
+      viewport.dataset.scale=s;label.textContent=Math.round(s*100)+'%'+(zoom==='fit'?' · 结构全貌':'');
+      out.disabled=s<=.25;inside.disabled=s>=1.8;
+      if(zoom==='fit'){viewport.scrollLeft=0;viewport.scrollTop=0;}else if(refocus)focusNode();
+    }
+    function render(nodes,settings={}){
+      lastNodes=nodes;lastOptions={rootId:settings.rootId??0,complete:!!settings.complete,pathIds:settings.pathIds||[]};
+      graph=layout(nodes,lastOptions.rootId);
+      const path=lastOptions.complete?lastOptions.pathIds:[],pathSet=new Set(path),pathEdges=new Set(path.slice(1).map((id,i)=>path[i]+'>'+id));
+      const lookup=new Map(graph.boxes.map(n=>[n.id,n])),prefix=viewport.id+'-diagram';
+      let svg=`<svg class="tree-chart" viewBox="0 0 ${graph.width} ${graph.height}" role="img" aria-label="截至本步的决策树结构，共 ${graph.boxes.length} 个节点"><title>决策树从根节点向下展开；小于等于阈值走左侧，大于阈值走右侧。</title><defs><marker id="${prefix}-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#7795ab"/></marker><marker id="${prefix}-path-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#8056a6"/></marker></defs>`;
+      for(const e of graph.edges){
+        const p=lookup.get(e.parent),c=lookup.get(e.child),start=p.y+p.h,end=c.y,middle=(start+end)/2,onpath=pathEdges.has(p.id+'>'+c.id);
+        svg+=`<path class="tree-edge${onpath?' onpath':''}" data-parent-id="${p.id}" data-child-id="${c.id}" d="M ${p.x} ${start} V ${middle} H ${c.x} V ${end-3}" fill="none" stroke="${onpath?'#8056a6':'#7795ab'}" stroke-width="${onpath?3.5:2.1}" marker-end="url(#${prefix}-${onpath?'path-arrow':'arrow'})"/>`;
+        const x=(p.x+c.x)/2,y=middle-13,text=`${e.left?'≤':'>'} ${short(p.best.threshold)} · ${e.left?'左':'右'}`;
+        svg+=`<g class="edge-label"><rect x="${x-62}" y="${y-11}" width="124" height="22" rx="5" fill="${onpath?'#f0eafa':'#f2f7fb'}"/><text x="${x}" y="${y+4}" text-anchor="middle" font-size="12">${esc(text)}</text></g>`;
+      }
+      for(const n of graph.boxes){
+        const pending=n.status==='pending',leaf=n.status==='leaf',split=n.status==='split',active=n.active&&!lastOptions.complete,onpath=pathSet.has(n.id);
+        const stroke=active?'#e38a34':onpath?'#8056a6':leaf?'#2e9a76':pending?'#a8bfce':'#4c85b2',fill=active?'#fff4e3':leaf?'#edf8f2':pending?'#f5f8fb':'#eef6ff';
+        const header=`${nodeLabel(n)} · ${n.parentId===null?'根节点':'深度 '+n.depth}${active?' · 当前':''}`;
+        const lines=pending?['等待递归处理','划分条件尚未确定']:leaf?[`叶节点 · ${options.classNames[n.prediction]}`,`${n.n} 条 · 计数 [${n.counts.join(', ')}]`,`H ≈ ${fmt(n.entropy)} bit`,`p ≈ [${n.counts.map(c=>fmt(c/n.n)).join(', ')}]`]:[split?`${options.featureNames[n.best.feature]} ≤ ${short(n.best.threshold)} cm`:n.status==='count'?'统计类别与信息熵':'比较候选信息增益',`${n.n} 条 · 计数 [${n.counts.join(', ')}]`,`H ≈ ${fmt(n.entropy)} bit`,split?`信息增益 ≈ ${fmt(n.best.gain)}`:n.status==='count'?'检查纯度、深度与样本数限制':'尚未采用划分条件'];
+        svg+=`<g class="tree-node ${n.status}${active?' active current':''}${onpath?' onpath':''}" data-node-id="${n.id}" data-node="${n.id}" data-status="${n.status}" data-x="${n.x-n.w/2}" data-y="${n.y}" data-width="${n.w}" data-height="${n.h}"><title>${esc(header+'；'+lines.join('；'))}</title><rect x="${n.x-n.w/2}" y="${n.y}" width="${n.w}" height="${n.h}" rx="10" fill="${fill}" stroke="${stroke}" stroke-width="${active||onpath?3:1.8}" ${pending?'stroke-dasharray="6 4"':''}/><text x="${n.x}" y="${n.y+22}" text-anchor="middle" font-size="14" font-weight="700">${esc(header)}</text>`;
+        lines.forEach((line,i)=>svg+=`<text x="${n.x}" y="${n.y+45+i*23}" text-anchor="middle" font-size="${i===0?14:i===3?11.5:12}" ${i===0?'font-weight="600"':''}>${esc(line)}</text>`);
+        svg+='</g>';
+      }
+      viewport.innerHTML=graph.boxes.length?svg+'</svg>':'<div class="empty">当前尚无已经建立的节点。</div>';
+      [out,inside,fitButton,actual].forEach(b=>b.disabled=!graph.boxes.length);
+      if(!graph.boxes.length)label.textContent='等待根节点';
+      const key=nodes.map(n=>n.id+':'+n.status+':'+n.active).join('|')+';'+lastOptions.complete;
+      resize(key!==lastKey);lastKey=key;
+      return {nodes:graph.boxes.length,edges:graph.edges.length,leaves:nodes.filter(n=>n.status==='leaf').length,pending:nodes.filter(n=>n.status==='pending').length,width:graph.width,height:graph.height};
+    }
+    out.onclick=()=>{zoom=Math.max(.25,scale()-.2);resize(true);};
+    inside.onclick=()=>{zoom=Math.min(1.8,scale()+.2);resize(true);};
+    fitButton.onclick=()=>{zoom='fit';resize();};
+    actual.onclick=()=>{zoom=1;resize(true);};
+    window.addEventListener('resize',()=>resize(true));
+    return {render,reset(){zoom=null;lastKey='';viewport.scrollLeft=viewport.scrollTop=0;},getLayout(){return graph;}};
+  }
+  global.TreeDiagram={create};
+})(window);
+
+const $=id=>document.getElementById(id),F=DATA.featureNames,N=DATA.classNames,C=['#2474b5','#e38a34','#2e9a76'];
+const phaseNames={count:'统计类别与熵',compare:'比较候选划分',split:'确认划分',leaf:'确定叶节点'};
+let model,cursor=0,furthest=0,timer=null,playing=false,selectedCandidate=null,edited=false,validInput=true,lastMinLeaf=1,treeStats=null;
+const fmt=(v,d=6)=>Math.abs(v)<1e-12?(0).toFixed(d):v.toFixed(d),threshold=v=>Number(v.toFixed(4)).toString(),nodeName=n=>'N'+(n.id+1);
+const treeDiagram=TreeDiagram.create({viewport:'tree',zoomOut:'zoomOut',zoomIn:'zoomIn',fit:'fitTree',actual:'actualTree',label:'zoomLabel',featureNames:F,classNames:N,nodeLabel:nodeName});
+function countCards(counts){return '<div class="count-grid">'+counts.map((n,c)=>`<div class="count" style="--c:${C[c]}"><span>${['●','▲','■'][c]} ${N[c]}</span><strong>${n}</strong><span>条训练记录</span></div>`).join('')+'</div>';}
+function entropyFormula(counts,symbol='H(S)'){
+ const total=counts.reduce((s,v)=>s+v,0),terms=TreeLab.entropyTerms(counts),numeric=terms.filter(t=>t.count).map(t=>`${t.count}/${total} × log₂(${t.count}/${total})`).join(' + '),contributions=terms.map(t=>fmt(t.term)).join(' + ');
+ return `<div class="formula"><div class="formula-line">${symbol} = −[${numeric||'0'}]</div><div>${symbol} ≈ ${contributions} ≈ <b>${fmt(TreeLab.entropy(counts))} bit</b></div></div>`;
+}
+function stopMessage(n){const m={pure:'三类计数中只有一类非零，节点已经纯净，H(S) = 0。',max_depth:`当前深度 ${n.depth} 已达到最大深度 ${model.config.maxDepth}；即使类别混合，也停止划分。`,min_samples:`只有 ${n.n} 条记录，少于 2 × ${model.config.minLeaf} = ${2*model.config.minLeaf} 条，无法形成两个都满足最小叶大小的子节点。`,no_legal_split:'所有候选都不能让左右两组同时满足最小叶大小，或特征没有不同取值。',no_positive_gain:'合法候选的最大信息增益不为正，继续划分不能减少类别的不确定性。'};return m[n.stopReason]||'';}
+function pause(){clearInterval(timer);timer=null;playing=false;$('play').textContent='自动播放';}
+function readConfig(){const v=$('minLeaf').value.trim(),n=Number(v);validInput=v!==''&&Number.isInteger(n)&&n>=1&&n<=90;$('inputError').textContent=validInput?'':'叶节点最小样本数须是 1～90 的整数。请补全数值，再继续建树。';return validInput?{features:[0,1,2,3],maxDepth:$('depth').value==='null'?90:Number($('depth').value),minLeaf:n}:null;}
+function reset(repair=false){pause();if(repair&&(!$('minLeaf').value.trim()||!Number.isInteger(Number($('minLeaf').value))||Number($('minLeaf').value)<1||Number($('minLeaf').value)>90))$('minLeaf').value=lastMinLeaf;const config=readConfig();if(!config){render();return false;}lastMinLeaf=config.minLeaf;treeDiagram.reset();model=TreeLab.build(DATA,config);cursor=0;furthest=0;selectedCandidate=null;render();return true;}
+function advance(){if(!validInput||cursor>=model.events.length-1){pause();return false;}cursor++;furthest=Math.max(furthest,cursor);selectedCandidate=null;if(cursor===model.events.length-1)pause();render();return true;}
+function selectStep(i){pause();cursor=Math.max(0,Math.min(furthest,Number(i)));selectedCandidate=null;render();}
+function startPlay(){if(playing){pause();return;}if(!validInput||cursor>=model.events.length-1)return;playing=true;$('play').textContent='暂停播放';timer=setInterval(advance,Number($('speed').value));}
+function phaseExplanation(n,e){
+ if(e.phase==='count')return `<b>${nodeName(n)}：先统计类别，再计算熵。</b> 当前节点有 ${n.n} 条记录，分别数出三类条数，并除以 ${n.n} 得到比例。下一步检查停止条件或比较候选切分。`;
+ if(e.phase==='compare')return `<b>${nodeName(n)}：比较所有合法候选的信息增益。</b> 先按每项特征的相邻不同值生成中点，再将记录分到左右两组。下方可切换候选，核对加权熵和信息增益。`;
+ if(e.phase==='split')return `<b>${nodeName(n)}：确认 ${F[n.best.feature]} ≤ ${threshold(n.best.threshold)} cm。</b> 最佳候选的信息增益为 ${fmt(n.best.gain)} bit，正式产生左、右子节点；随后先处理左子树，再处理右子树。`;
+ return `<b>${nodeName(n)}：停止划分，保存叶节点。</b> ${stopMessage(n)} 叶节点按多数类输出 ${N[n.prediction]}，同时保留三类比例。`;
+}
+function renderCandidates(n,e){
+ const enabled=e.phase==='compare'||e.phase==='split';$('candidateSection').hidden=!enabled;$('stopDetail').innerHTML=e.phase==='leaf'?`<div class="note success"><b>叶节点输出：${N[n.prediction]}</b><br>三类比例依次为 ${n.counts.map(c=>`${c}/${n.n} ≈ ${fmt(c/n.n,4)}`).join('，')}。${n.counts.filter(c=>c===Math.max(...n.counts)).length>1?'多数类计数并列，按预先确定的类别顺序选择。':''}</div>`:'';
+ if(!enabled)return;
+ const legal=n.candidates.filter(c=>c.eligible),ranked=[...n.candidates].sort((a,b)=>Number(b.eligible)-Number(a.eligible)||(Math.abs(b.gain-a.gain)>1e-12?b.gain-a.gain:a.feature-b.feature||a.threshold-b.threshold));
+ const defaultCandidate=n.best||ranked[0];if(selectedCandidate===null||e.phase==='split'||!n.candidates.some(c=>c.id===selectedCandidate&&c.eligible))selectedCandidate=defaultCandidate?.id??null;
+ $('candidateSummary').textContent=`共 ${n.candidates.length} 个中点候选；${legal.length} 个满足两侧至少 ${model.config.minLeaf} 条的约束，${n.candidates.length-legal.length} 个被排除。表中按合法性与增益列出前 ${Math.min(8,ranked.length)} 个，最佳候选加注“最佳”。`;
+ $('candidateSelect').innerHTML=legal.length?legal.map(c=>`<option value="${c.id}">${F[c.feature]} ≤ ${threshold(c.threshold)} cm${c.id===n.best?.id?' · 最佳':''}</option>`).join(''):'<option>没有合法候选</option>';
+ $('candidateSelect').value=selectedCandidate;$('candidateSelect').disabled=e.phase==='split'||!legal.length;
+ const c=n.candidates.find(c=>c.id===selectedCandidate);
+ if(c){const nl=c.leftIds.length,nr=c.rightIds.length;$('splitDetail').innerHTML=`<div class="note ${e.phase==='split'?'success':'warm'}"><b>${e.phase==='split'?'正式切分':'当前试算'}：${F[c.feature]} ≤ ${threshold(c.threshold)} cm</b>${c.id===n.best?.id?' <span class="tag">最佳</span>':''}<br>${c.eligible?'左右子节点都满足样本数限制。':'该候选不满足最小叶大小，不能用于划分。'}</div><div class="split-grid"><div class="subnode"><b>左侧 Sₗ：条件成立，${nl} 条</b>${countCards(c.leftCounts)}${entropyFormula(c.leftCounts,'H(Sₗ)')}</div><div class="subnode"><b>右侧 Sᵣ：条件不成立，${nr} 条</b>${countCards(c.rightCounts)}${entropyFormula(c.rightCounts,'H(Sᵣ)')}</div></div><div class="formula-line formula">加权子节点熵 ≈ ${nl}/${n.n} × ${fmt(c.leftEntropy)} + ${nr}/${n.n} × ${fmt(c.rightEntropy)} ≈ <b>${fmt(c.weighted)} bit</b></div><div class="formula-line formula">ΔH ≈ ${fmt(n.entropy)} − ${fmt(c.weighted)} ≈ <b>${fmt(c.gain)} bit</b></div>`;}else $('splitDetail').innerHTML='<p class="note">当前特征没有可用的中点，下一步将确定叶节点。</p>';
+ $('candidateBody').innerHTML=ranked.slice(0,8).map(c=>`<tr class="${selectedCandidate===c.id?'selected':''}"><td><button data-candidate="${c.id}" ${e.phase==='split'||!c.eligible?'disabled':''}>${F[c.feature]} ≤ ${threshold(c.threshold)}</button>${c.id===n.best?.id?' <span class="tag">最佳</span>':''}${c.eligible?'':'<br><span class="small">样本数不足</span>'}</td><td>${c.leftIds.length} / ${c.rightIds.length}</td><td>${fmt(c.weighted,4)}</td><td>${fmt(c.gain,4)}</td></tr>`).join('');
+ $('candidateBody').querySelectorAll('button').forEach(b=>b.onclick=()=>{selectedCandidate=Number(b.dataset.candidate);renderCandidates(n,e);});
+}
+function renderTree(pathIds=[]){
+ const visible=TreeLab.visibleNodes(model,cursor),done=cursor===model.events.length-1;
+ treeStats=treeDiagram.render(visible,{rootId:model.rootId,complete:done,pathIds});
+ const leaves=visible.filter(n=>n.status==='leaf').length,splits=visible.filter(n=>n.status==='split').length,pending=visible.filter(n=>n.status==='pending').length;
+ $('treeSummary').innerHTML=`${done?'<b>这棵树已经建立完成。</b><br>':''}已确认 ${splits} 个判断节点、${leaves} 个叶节点${pending?`；${pending} 个分支等待处理`:''}。${done?`实际最大深度为 ${Math.max(...model.nodes.map(n=>n.depth))}。`:'继续前进，观察左右子节点怎样重复相同的计算。'}`;
+}
+function loadSample(){edited=false;const row=DATA.valid[Number($('sample').value)];row.x.forEach((v,j)=>$('q'+j).value=v);renderPrediction();}
+function renderPrediction(){
+ const done=validInput&&cursor===model.events.length-1;$('predictionControls').disabled=!done;$('predictionLock').hidden=done;$('predictionResult').hidden=!done;[0,1,2,3].forEach(j=>$('val'+j).textContent=Number($('q'+j).value).toFixed(2));
+ if(!done){renderTree();return;}
+ const x=[0,1,2,3].map(j=>Number($('q'+j).value)),result=TreeLab.predict(model,x),leaf=model.nodes[result.leafId],row=DATA.valid[Number($('sample').value)];
+ $('predictionText').textContent='预测：'+N[result.prediction];$('trueLabel').textContent=edited?'当前是自定义测量；没有对应的已知真实标签。':`载入记录 ${row.id}；真实类别：${N[row.y]}；本次${result.prediction===row.y?'判断正确':'判断错误'}。`;
+ $('path').innerHTML=result.path.map((s,j)=>`<div class="path-step"><b>第 ${j+1} 次判断 · ${nodeName(model.nodes[s.nodeId])}</b><br>${F[s.feature]} ${threshold(s.value)} cm ${s.left?'≤':'>'} ${threshold(s.threshold)} cm → 走${s.left?'左':'右'}分支。</div>`).join('')+`<div class="path-step"><b>到达 ${nodeName(leaf)}：输出 ${N[result.prediction]}</b><br>${result.path.length===0?'根节点就是叶节点，没有特征判断。':'选择叶内训练记录最多的类别。'} 该叶共有 ${leaf.n} 条记录，H ≈ ${fmt(leaf.entropy)} bit。</div>`;
+ $('votesTitle').hidden=false;$('votes').innerHTML=leaf.counts.map((n,c)=>`<div class="barrow"><span>${['●','▲','■'][c]} ${N[c]}</span><div class="bartrack"><div class="bar" style="width:${100*n/Math.max(...leaf.counts)}%;background:${C[c]}"></div></div><b>${n}</b></div>`).join('');$('metrics').hidden=false;$('metrics').innerHTML=`训练集：${model.trainCorrect}/${DATA.train.length} 条判断正确；验证集：${model.validCorrect}/${DATA.valid.length} 条判断正确。<br>验证标签只用于这里的核对，没有参与候选比较和建树。`;
+ renderTree([...result.path.map(s=>s.nodeId),result.leafId]);
+}
+function render(){
+ if(!model)return;const e=model.events[cursor],n=model.nodes[e.nodeId],done=cursor===model.events.length-1;
+ $('statStep').textContent=`${cursor+1} / ${model.events.length}`;$('statNode').textContent=`${nodeName(n)} / ${n.depth}`;$('statN').textContent=n.n;$('statH').textContent=fmt(n.entropy);
+ $('stagebar').innerHTML=['count','compare','split','leaf'].map(k=>`<span class="${e.phase===k?'active':''}">${phaseNames[k]}</span>`).join('');$('stageExplain').innerHTML=phaseExplanation(n,e);
+ $('entropyDetail').innerHTML=`<h3>${nodeName(n)} 的三类计数与信息熵</h3>${countCards(n.counts)}${entropyFormula(n.counts)}<p class="small">计数为 0 的类别对熵贡献 0；信息熵的单位是 bit。</p>`;
+ renderCandidates(n,e);renderPrediction();
+ $('back').disabled=!validInput||cursor===0;$('step').disabled=!validInput||done;$('play').disabled=!validInput||done;$('finish').disabled=!validInput||done;$('historyRange').disabled=!validInput||furthest===0;$('historyRange').max=furthest;$('historyRange').value=cursor;$('historyLabel').textContent=`第 ${cursor+1} 步，已展示到第 ${furthest+1} 步`;
+ $('timeline').innerHTML=model.events.slice(0,furthest+1).map((event,i)=>`<button data-step="${i}" aria-current="${i===cursor}">第 ${i+1} 步 · ${nodeName(model.nodes[event.nodeId])} · ${phaseNames[event.phase]}</button>`).join('');$('timeline').querySelectorAll('button').forEach(b=>b.onclick=()=>selectStep(Number(b.dataset.step)));
+}
+$('candidateSelect').onchange=()=>{selectedCandidate=Number($('candidateSelect').value);const e=model.events[cursor];renderCandidates(model.nodes[e.nodeId],e);};
+$('depth').onchange=()=>reset();$('minLeaf').oninput=()=>reset();$('back').onclick=()=>selectStep(cursor-1);$('step').onclick=()=>{pause();advance();};$('play').onclick=startPlay;$('finish').onclick=()=>{pause();if(validInput){cursor=model.events.length-1;furthest=cursor;selectedCandidate=null;render();}};$('reset').onclick=()=>reset(true);$('defaults').onclick=()=>{$('depth').value='2';$('minLeaf').value=1;$('sample').value='0';reset();loadSample();};$('speed').onchange=()=>{if(playing){pause();startPlay();}};$('historyRange').oninput=()=>selectStep($('historyRange').value);
+$('sample').innerHTML=DATA.valid.map((r,i)=>`<option value="${i}">${r.id}</option>`).join('');$('sample').onchange=loadSample;[0,1,2,3].forEach(j=>$('q'+j).oninput=()=>{edited=true;renderPrediction();});window.addEventListener('pagehide',pause);
+window.demo={getState:()=>structuredClone({model,cursor,furthest,playing,validInput,selectedCandidate,edited,input:[0,1,2,3].map(j=>Number($('q'+j).value)),event:model.events[cursor],visibleNodes:TreeLab.visibleNodes(model,cursor),treeStats}),step:()=>{pause();return advance();},reset:()=>reset(true),selectStep};
+reset();loadSample();
+
+</script></body></html>

@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="605.88pt" height="295.873062pt" viewBox="0 0 605.88 295.873062" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-09T20:49:39.373166</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 295.873062 
+L 605.88 295.873062 
+L 605.88 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 7.2 251.774391 
+L 276.054545 251.774391 
+L 276.054545 41.102391 
+L 7.2 41.102391 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="mce18e6c54b" d="M -6.708204 6.708204 
+L 6.708204 6.708204 
+L 6.708204 -6.708204 
+L -6.708204 -6.708204 
+z
+" style="stroke: #2476bd"/>
+    </defs>
+    <g clip-path="url(#p01e09859df)">
+     <use xlink:href="#mce18e6c54b" x="68.303306" y="191.582391" style="fill: #2476bd; stroke: #2476bd"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="m72ea02f7c2" d="M 0 6.708204 
+C 1.779036 6.708204 3.485448 6.001385 4.743416 4.743416 
+C 6.001385 3.485448 6.708204 1.779036 6.708204 0 
+C 6.708204 -1.779036 6.001385 -3.485448 4.743416 -4.743416 
+C 3.485448 -6.001385 1.779036 -6.708204 0 -6.708204 
+C -1.779036 -6.708204 -3.485448 -6.001385 -4.743416 -4.743416 
+C -6.001385 -3.485448 -6.708204 -1.779036 -6.708204 0 
+C -6.708204 1.779036 -6.001385 3.485448 -4.743416 4.743416 
+C -3.485448 6.001385 -1.779036 6.708204 0 6.708204 
+z
+" style="stroke: #e18a33"/>
+    </defs>
+    <g clip-path="url(#p01e09859df)">
+     <use xlink:href="#m72ea02f7c2" x="117.18595" y="191.582391" style="fill: #e18a33; stroke: #e18a33"/>
+    </g>
+   </g>
+   <g id="PathCollection_3">
+    <g clip-path="url(#p01e09859df)">
+     <use xlink:href="#mce18e6c54b" x="166.068595" y="191.582391" style="fill: #2476bd; stroke: #2476bd"/>
+    </g>
+   </g>
+   <g id="PathCollection_4">
+    <g clip-path="url(#p01e09859df)">
+     <use xlink:href="#m72ea02f7c2" x="214.95124" y="191.582391" style="fill: #e18a33; stroke: #e18a33"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m797c95d97a" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m797c95d97a" x="19.420661" y="251.774391" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: middle" x="19.420661" y="268.518531" transform="rotate(-0 19.420661 268.518531)">0.0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m797c95d97a" x="68.303306" y="251.774391" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: middle" x="68.303306" y="268.518531" transform="rotate(-0 68.303306 268.518531)">0.2</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m797c95d97a" x="117.18595" y="251.774391" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: middle" x="117.18595" y="268.518531" transform="rotate(-0 117.18595 268.518531)">0.4</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m797c95d97a" x="166.068595" y="251.774391" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: middle" x="166.068595" y="268.518531" transform="rotate(-0 166.068595 268.518531)">0.6</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m797c95d97a" x="214.95124" y="251.774391" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: middle" x="214.95124" y="268.518531" transform="rotate(-0 214.95124 268.518531)">0.8</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m797c95d97a" x="263.833884" y="251.774391" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: middle" x="263.833884" y="268.518531" transform="rotate(-0 263.833884 268.518531)">1.0</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: middle" x="141.627273" y="285.632047" transform="rotate(-0 141.627273 285.632047)">给定练习中的正类概率</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="line2d_7">
+    <path d="M 141.627273 251.774391 
+L 141.627273 41.102391 
+" clip-path="url(#p01e09859df)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #8665b4; stroke-width: 1.5"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 7.2 251.774391 
+L 7.2 41.102391 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 7.2 251.774391 
+L 276.054545 251.774391 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'" transform="translate(56.303306 139.362591)">0.20</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'" transform="translate(52.784868 152.457591)">真实0</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'" transform="translate(105.18595 139.362591)">0.40</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'" transform="translate(101.667513 152.457591)">真实1</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'" transform="translate(154.068595 139.362591)">0.60</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'" transform="translate(150.550158 152.457591)">真实0</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'" transform="translate(202.95124 139.362591)">0.80</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'" transform="translate(199.432802 152.457591)">真实1</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 14.4px; font-family: 'Microsoft YaHei'; fill: #184a78" transform="translate(93.012648 19.275891)">A：概率较温和</text>
+    <text style="font-weight: 700; font-size: 14.4px; font-family: 'Microsoft YaHei'; fill: #184a78" transform="translate(37.346523 35.102391)">AUC均为0.75，准确率均为50%</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 329.825455 251.774391 
+L 598.68 251.774391 
+L 598.68 41.102391 
+L 329.825455 41.102391 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="PathCollection_5">
+    <g clip-path="url(#p24a1cabba1)">
+     <use xlink:href="#mce18e6c54b" x="354.266777" y="191.582391" style="fill: #2476bd; stroke: #2476bd"/>
+    </g>
+   </g>
+   <g id="PathCollection_6">
+    <g clip-path="url(#p24a1cabba1)">
+     <use xlink:href="#m72ea02f7c2" x="415.370083" y="191.582391" style="fill: #e18a33; stroke: #e18a33"/>
+    </g>
+   </g>
+   <g id="PathCollection_7">
+    <g clip-path="url(#p24a1cabba1)">
+     <use xlink:href="#mce18e6c54b" x="513.135372" y="191.582391" style="fill: #2476bd; stroke: #2476bd"/>
+    </g>
+   </g>
+   <g id="PathCollection_8">
+    <g clip-path="url(#p24a1cabba1)">
+     <use xlink:href="#m72ea02f7c2" x="574.238678" y="191.582391" style="fill: #e18a33; stroke: #e18a33"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_7">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m797c95d97a" x="342.046116" y="251.774391" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: middle" x="342.046116" y="268.518531" transform="rotate(-0 342.046116 268.518531)">0.0</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m797c95d97a" x="390.92876" y="251.774391" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: middle" x="390.92876" y="268.518531" transform="rotate(-0 390.92876 268.518531)">0.2</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m797c95d97a" x="439.811405" y="251.774391" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: middle" x="439.811405" y="268.518531" transform="rotate(-0 439.811405 268.518531)">0.4</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m797c95d97a" x="488.69405" y="251.774391" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: middle" x="488.69405" y="268.518531" transform="rotate(-0 488.69405 268.518531)">0.6</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m797c95d97a" x="537.576694" y="251.774391" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: middle" x="537.576694" y="268.518531" transform="rotate(-0 537.576694 268.518531)">0.8</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m797c95d97a" x="586.459339" y="251.774391" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: middle" x="586.459339" y="268.518531" transform="rotate(-0 586.459339 268.518531)">1.0</text>
+     </g>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: middle" x="464.252727" y="285.632047" transform="rotate(-0 464.252727 285.632047)">给定练习中的正类概率</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4"/>
+   <g id="line2d_14">
+    <path d="M 464.252727 251.774391 
+L 464.252727 41.102391 
+" clip-path="url(#p24a1cabba1)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #8665b4; stroke-width: 1.5"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 329.825455 251.774391 
+L 329.825455 41.102391 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 329.825455 251.774391 
+L 598.68 251.774391 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'" transform="translate(342.266777 139.362591)">0.05</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'" transform="translate(338.748339 152.457591)">真实0</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'" transform="translate(403.370083 139.362591)">0.30</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'" transform="translate(399.851645 152.457591)">真实1</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'" transform="translate(501.135372 139.362591)">0.70</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'" transform="translate(497.616934 152.457591)">真实0</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'" transform="translate(562.238678 139.362591)">0.95</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'" transform="translate(558.72024 152.457591)">真实1</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 14.4px; font-family: 'Microsoft YaHei'; fill: #184a78" transform="translate(416.130852 19.275891)">B：概率更确信</text>
+    <text style="font-weight: 700; font-size: 14.4px; font-family: 'Microsoft YaHei'; fill: #184a78" transform="translate(359.971977 35.102391)">AUC均为0.75，准确率均为50%</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p01e09859df">
+   <rect x="7.2" y="41.102391" width="268.854545" height="210.672"/>
+  </clipPath>
+  <clipPath id="p24a1cabba1">
+   <rect x="329.825455" y="41.102391" width="268.854545" height="210.672"/>
+  </clipPath>
+ </defs>
+</svg>

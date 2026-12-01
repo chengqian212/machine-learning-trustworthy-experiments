@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="460.8pt" viewBox="0 0 864 460.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-14T11:54:45.237613</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 460.8 
+L 864 460.8 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 29.808 156.39552 
+L 834.192 156.39552 
+Q 842.4 156.39552 842.4 152.15616 
+L 842.4 92.80512 
+Q 842.4 88.56576 834.192 88.56576 
+L 29.808 88.56576 
+Q 21.6 88.56576 21.6 92.80512 
+L 21.6 152.15616 
+Q 21.6 156.39552 29.808 156.39552 
+z
+" clip-path="url(#pedcfc62ad9)" style="fill: #2474b5; fill-opacity: 0.05098; stroke: #2474b5; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 458.622896 122.48064 
+Q 505.871669 122.48064 551.10798 122.48064 
+" clip-path="url(#pedcfc62ad9)" style="fill: none; stroke: #2474b5; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 545.90798 119.88064 
+L 551.10798 122.48064 
+L 545.90798 125.08064 
+z
+" clip-path="url(#pedcfc62ad9)" style="fill: #2474b5; stroke: #2474b5; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 152.928 175.35258 
+Q 152.928 181.83272 152.928 186.300398 
+" clip-path="url(#pedcfc62ad9)" style="fill: none; stroke: #52657a; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 155.528 181.100398 
+L 152.928 186.300398 
+L 150.328 181.100398 
+z
+" clip-path="url(#pedcfc62ad9)" style="fill: #52657a; stroke: #52657a; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 432 175.35258 
+Q 432 181.83272 432 186.300398 
+" clip-path="url(#pedcfc62ad9)" style="fill: none; stroke: #52657a; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 434.6 181.100398 
+L 432 186.300398 
+L 429.4 181.100398 
+z
+" clip-path="url(#pedcfc62ad9)" style="fill: #52657a; stroke: #52657a; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 711.072 175.35258 
+Q 711.072 181.83272 711.072 186.300398 
+" clip-path="url(#pedcfc62ad9)" style="fill: none; stroke: #52657a; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 713.672 181.100398 
+L 711.072 186.300398 
+L 708.472 181.100398 
+z
+" clip-path="url(#pedcfc62ad9)" style="fill: #52657a; stroke: #52657a; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 29.808 376.84224 
+L 276.048 376.84224 
+Q 284.256 376.84224 284.256 372.60288 
+L 284.256 198.78912 
+Q 284.256 194.54976 276.048 194.54976 
+L 29.808 194.54976 
+Q 21.6 194.54976 21.6 198.78912 
+L 21.6 372.60288 
+Q 21.6 376.84224 29.808 376.84224 
+z
+" clip-path="url(#pedcfc62ad9)" style="fill: #2474b5; fill-opacity: 0.05098; stroke: #2474b5; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 308.88 376.84224 
+L 555.12 376.84224 
+Q 563.328 376.84224 563.328 372.60288 
+L 563.328 198.78912 
+Q 563.328 194.54976 555.12 194.54976 
+L 308.88 194.54976 
+Q 300.672 194.54976 300.672 198.78912 
+L 300.672 372.60288 
+Q 300.672 376.84224 308.88 376.84224 
+z
+" clip-path="url(#pedcfc62ad9)" style="fill: #2e9a76; fill-opacity: 0.05098; stroke: #2e9a76; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 587.952 376.84224 
+L 834.192 376.84224 
+Q 842.4 376.84224 842.4 372.60288 
+L 842.4 198.78912 
+Q 842.4 194.54976 834.192 194.54976 
+L 587.952 194.54976 
+Q 579.744 194.54976 579.744 198.78912 
+L 579.744 372.60288 
+Q 579.744 376.84224 587.952 376.84224 
+z
+" clip-path="url(#pedcfc62ad9)" style="fill: #8662aa; fill-opacity: 0.05098; stroke: #8662aa; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 432 156.39552 
+L 432 173.35296 
+" clip-path="url(#pedcfc62ad9)" style="fill: none; stroke: #52657a; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 152.928 173.35296 
+L 711.072 173.35296 
+" clip-path="url(#pedcfc62ad9)" style="fill: none; stroke: #52657a; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 38.016 334.44864 
+L 267.84 334.44864 
+" clip-path="url(#pedcfc62ad9)" style="fill: none; stroke: #2474b5; stroke-opacity: 0.376471; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 317.088 334.44864 
+L 546.912 334.44864 
+" clip-path="url(#pedcfc62ad9)" style="fill: none; stroke: #2e9a76; stroke-opacity: 0.376471; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 596.16 334.44864 
+L 825.984 334.44864 
+" clip-path="url(#pedcfc62ad9)" style="fill: none; stroke: #8662aa; stroke-opacity: 0.376471; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="21.6" y="40.067235" transform="rotate(-0 21.6 40.067235)">同一分布连接已见样本与未来预测</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #52657a" x="21.6" y="65.564719" transform="rotate(-0 21.6 65.564719)">基本前提：训练样本与未来待预测样本遵循相同的数据生成规律。</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2474b5" x="38.016" y="115.956595" transform="rotate(-0 38.016 115.956595)">同一任务的数据分布</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="38.016" y="141.507673" transform="rotate(-0 38.016 141.507673)">输入出现的范围与比例，以及输入和标签之间的关系</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #2474b5" x="686.448" y="119.802386" transform="rotate(-0 686.448 119.802386)">独立取样（理想情形）</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="686.448" y="143.638135" transform="rotate(-0 686.448 143.638135)">再按预定规则划分</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #2474b5" x="152.928" y="224.365363" transform="rotate(-0 152.928 224.365363)">训练集</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="152.928" y="259.848498" transform="rotate(-0 152.928 259.848498)">学习隐藏规律</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="152.928" y="290.891954" transform="rotate(-0 152.928 290.891954)">拟合预处理，确定模型参数</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #2474b5" x="152.928" y="317.451895" transform="rotate(-0 152.928 317.451895)">标签用于学习</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10.8px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="38.016" y="358.788514" transform="rotate(-0 38.016 358.788514)">鸢尾花 90 条  /  投篮 15,000 条</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #2e9a76" x="432" y="224.365363" transform="rotate(-0 432 224.365363)">验证集</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="432" y="259.809904" transform="rotate(-0 432 259.809904)">比较候选方案</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="432" y="290.887033" transform="rotate(-0 432 290.887033)">固定训练结果，比较候选设置</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #2e9a76" x="432" y="317.424043" transform="rotate(-0 432 317.424043)">标签用于选择</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10.8px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="317.088" y="358.788514" transform="rotate(-0 317.088 358.788514)">鸢尾花 30 条  /  投篮 5,000 条</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #8662aa" x="711.072" y="224.365363" transform="rotate(-0 711.072 224.365363)">测试集</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="711.072" y="259.823107" transform="rotate(-0 711.072 259.823107)">检查冻结方案</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="711.072" y="290.896876" transform="rotate(-0 711.072 290.896876)">方案确定后，评价未参与选择的记录</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #8662aa" x="711.072" y="317.463574" transform="rotate(-0 711.072 317.463574)">标签用于最终评价</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 10.8px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="596.16" y="358.788514" transform="rotate(-0 596.16 358.788514)">鸢尾花 30 条  /  投篮 5,000 条</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="21.6" y="412.164432" transform="rotate(-0 21.6 412.164432)">同分布 ≠ 同样本：三部分样本编号互不重叠，有限样本的统计量也不必完全相同。</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #52657a" x="21.6" y="439.294984" transform="rotate(-0 21.6 439.294984)">本章沿用课堂划分；已经用于教学观察的记录不称为独立盲测。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pedcfc62ad9">
+   <rect x="21.6" y="20.736" width="820.8" height="423.936"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="700" viewBox="0 0 1500 700">
+<title>XOR：局部信息增益与整棵树的分类结果</title>
+<desc>左侧四个 XOR 样本，两个根阈值候选的信息增益均为零；右侧是在允许首层零增益的对照规则下，深度为二且四个叶节点均纯净的分类树。</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#527a9a"/></marker></defs>
+<rect width="1500" height="700" fill="white"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#173f66">
+<text x="750" y="43" font-size="31" fill="#173f66" font-weight="bold" text-anchor="middle">XOR：当前没有正增益，下一层仍可能有用</text>
+<line x1="605" y1="83" x2="605" y2="672" stroke="#d5e2ed" stroke-width="2.5"/>
+<text x="304" y="99" font-size="25" fill="#173f66" font-weight="bold" text-anchor="middle">第一层：两个候选的增益都是 0</text>
+<text x="1055" y="99" font-size="25" fill="#173f66" font-weight="bold" text-anchor="middle">对照树：允许首层零增益，再向下分</text>
+<line x1="142" y1="448" x2="535" y2="448" stroke="#173f66" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="142" y1="448" x2="142" y2="140" stroke="#173f66" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="550" y="454" font-size="25" fill="#173f66" font-weight="normal" text-anchor="middle">x₁</text>
+<text x="130" y="130" font-size="25" fill="#173f66" font-weight="normal" text-anchor="middle">x₂</text>
+<line x1="142" y1="448" x2="142" y2="455" stroke="#173f66" stroke-width="2.5"/>
+<text x="142" y="482" font-size="21" fill="#173f66" font-weight="normal" text-anchor="middle">0</text>
+<line x1="311.0" y1="448" x2="311.0" y2="455" stroke="#173f66" stroke-width="2.5"/>
+<text x="311.0" y="482" font-size="21" fill="#173f66" font-weight="normal" text-anchor="middle">0.5</text>
+<line x1="480" y1="448" x2="480" y2="455" stroke="#173f66" stroke-width="2.5"/>
+<text x="480" y="482" font-size="21" fill="#173f66" font-weight="normal" text-anchor="middle">1</text>
+<line x1="135" y1="448" x2="142" y2="448" stroke="#173f66" stroke-width="2.5"/>
+<text x="120" y="455" font-size="21" fill="#173f66" font-weight="normal" text-anchor="end">0</text>
+<line x1="135" y1="314.0" x2="142" y2="314.0" stroke="#173f66" stroke-width="2.5"/>
+<text x="120" y="321.0" font-size="21" fill="#173f66" font-weight="normal" text-anchor="end">0.5</text>
+<line x1="135" y1="180" x2="142" y2="180" stroke="#173f66" stroke-width="2.5"/>
+<text x="120" y="187" font-size="21" fill="#173f66" font-weight="normal" text-anchor="end">1</text>
+<line x1="311.0" y1="438" x2="311.0" y2="156" stroke="#8c61b0" stroke-width="2.5" stroke-dasharray="8 6"/>
+<line x1="152" y1="314.0" x2="500" y2="314.0" stroke="#2a9d8f" stroke-width="2.5" stroke-dasharray="8 6"/>
+<circle cx="142" cy="448" r="14" fill="#2378b4" stroke="white" stroke-width="3"/>
+<path d="M142,163 L125,193 L159,193 Z" fill="#eb8c34" stroke="white" stroke-width="3"/>
+<path d="M480,431 L463,461 L497,461 Z" fill="#eb8c34" stroke="white" stroke-width="3"/>
+<circle cx="480" cy="180" r="14" fill="#2378b4" stroke="white" stroke-width="3"/>
+<circle cx="193" cy="520" r="10" fill="#2378b4"/>
+<text x="215" y="527" font-size="22" fill="#173f66" font-weight="normal" text-anchor="start">类别 0</text>
+<path d="M355,508 L342,530 L368,530 Z" fill="#eb8c34"/>
+<text x="378" y="527" font-size="22" fill="#173f66" font-weight="normal" text-anchor="start">类别 1</text>
+<text x="304" y="564" font-size="20" fill="#173f66" font-weight="normal" text-anchor="middle">两条虚线分别表示一个根节点候选</text>
+<text x="304" y="604" font-size="22" fill="#173f66" font-weight="normal" text-anchor="middle">H(S) = 1；左右子节点的熵均为 1</text>
+<text x="304" y="644" font-size="23" fill="#8c61b0" font-weight="bold" text-anchor="middle">ΔH = 1 − ½ × 1 − ½ × 1 = 0 bit</text>
+<line x1="1045" y1="244" x2="860" y2="306" stroke="#527a9a" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="1065" y1="244" x2="1250" y2="306" stroke="#527a9a" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="830" y1="415" x2="738" y2="493" stroke="#527a9a" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="880" y1="415" x2="953" y2="493" stroke="#527a9a" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="1230" y1="415" x2="1167" y2="493" stroke="#527a9a" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="1280" y1="415" x2="1382" y2="493" stroke="#527a9a" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="883" y="270" font-size="20" fill="#173f66" font-weight="normal" text-anchor="middle">是：x₁ = 0</text>
+<text x="1225" y="270" font-size="20" fill="#173f66" font-weight="normal" text-anchor="middle">否：x₁ = 1</text>
+<text x="711" y="459" font-size="20" fill="#173f66" font-weight="normal" text-anchor="middle">x₂ = 0</text>
+<text x="976" y="459" font-size="20" fill="#173f66" font-weight="normal" text-anchor="middle">x₂ = 1</text>
+<text x="1144" y="459" font-size="20" fill="#173f66" font-weight="normal" text-anchor="middle">x₂ = 0</text>
+<text x="1400" y="459" font-size="20" fill="#173f66" font-weight="normal" text-anchor="middle">x₂ = 1</text>
+<rect x="933.0" y="132" width="244" height="112" rx="7" fill="#edf4fa" stroke="#769ab5" stroke-width="2"/>
+<text x="1055" y="163" font-size="25" fill="#173f66" font-weight="bold" text-anchor="middle">x₁ ≤ 0.5</text>
+<text x="1055" y="196" font-size="22" fill="#173f66" font-weight="normal" text-anchor="middle">H(S) = 1；4 条</text>
+<text x="1055" y="228" font-size="22" fill="#8c61b0" font-weight="bold" text-anchor="middle">ΔH = 0 bit</text>
+<rect x="744.0" y="306" width="222" height="109" rx="7" fill="#edf4fa" stroke="#769ab5" stroke-width="2"/>
+<text x="855" y="338" font-size="25" fill="#173f66" font-weight="bold" text-anchor="middle">x₂ ≤ 0.5</text>
+<text x="855" y="371" font-size="22" fill="#173f66" font-weight="normal" text-anchor="middle">H = 1；2 条</text>
+<text x="855" y="402" font-size="22" fill="#8c61b0" font-weight="normal" text-anchor="middle">ΔH = 1 bit</text>
+<rect x="1144.0" y="306" width="222" height="109" rx="7" fill="#edf4fa" stroke="#769ab5" stroke-width="2"/>
+<text x="1255" y="338" font-size="25" fill="#173f66" font-weight="bold" text-anchor="middle">x₂ ≤ 0.5</text>
+<text x="1255" y="371" font-size="22" fill="#173f66" font-weight="normal" text-anchor="middle">H = 1；2 条</text>
+<text x="1255" y="402" font-size="22" fill="#8c61b0" font-weight="normal" text-anchor="middle">ΔH = 1 bit</text>
+<rect x="646.0" y="493" width="184" height="88" rx="7" fill="#dfedf7" stroke="#2378b4" stroke-width="2"/>
+<text x="738" y="528" font-size="23" fill="#173f66" font-weight="bold" text-anchor="middle">预测类别 0</text>
+<text x="738" y="561" font-size="22" fill="#173f66" font-weight="normal" text-anchor="middle">H = 0；1 条</text>
+<rect x="861.0" y="493" width="184" height="88" rx="7" fill="#faecd8" stroke="#eb8c34" stroke-width="2"/>
+<text x="953" y="528" font-size="23" fill="#173f66" font-weight="bold" text-anchor="middle">预测类别 1</text>
+<text x="953" y="561" font-size="22" fill="#173f66" font-weight="normal" text-anchor="middle">H = 0；1 条</text>
+<rect x="1075.0" y="493" width="184" height="88" rx="7" fill="#faecd8" stroke="#eb8c34" stroke-width="2"/>
+<text x="1167" y="528" font-size="23" fill="#173f66" font-weight="bold" text-anchor="middle">预测类别 1</text>
+<text x="1167" y="561" font-size="22" fill="#173f66" font-weight="normal" text-anchor="middle">H = 0；1 条</text>
+<rect x="1290.0" y="493" width="184" height="88" rx="7" fill="#dfedf7" stroke="#2378b4" stroke-width="2"/>
+<text x="1382" y="528" font-size="23" fill="#173f66" font-weight="bold" text-anchor="middle">预测类别 0</text>
+<text x="1382" y="561" font-size="22" fill="#173f66" font-weight="normal" text-anchor="middle">H = 0；1 条</text>
+<text x="1055" y="621" font-size="23" fill="#173f66" font-weight="normal" text-anchor="middle">正增益才分裂：根节点停止，判对 2/4</text>
+<text x="1055" y="658" font-size="23" fill="#8c61b0" font-weight="bold" text-anchor="middle">允许首层零增益：深度 2，判对 4/4</text>
+</g></svg>

@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="706.32pt" height="369.216pt" viewBox="0 0 706.32 369.216" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-20T21:53:49.521725</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 369.216 
+L 706.32 369.216 
+L 706.32 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 15.57 98.676 
+L 142.236 98.676 
+L 142.236 66.5208 
+L 15.57 66.5208 
+z
+" clip-path="url(#p2215c6f74e)" style="fill: #2474B5; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 142.236 98.676 
+L 349.254 98.676 
+L 349.254 66.5208 
+L 142.236 66.5208 
+z
+" clip-path="url(#p2215c6f74e)" style="fill: #2474B5; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 349.254 98.676 
+L 495.45 98.676 
+L 495.45 66.5208 
+L 349.254 66.5208 
+z
+" clip-path="url(#p2215c6f74e)" style="fill: #2474B5; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 495.45 98.676 
+L 687.96 98.676 
+L 687.96 66.5208 
+L 495.45 66.5208 
+z
+" clip-path="url(#p2215c6f74e)" style="fill: #2474B5; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 15.57 165.7584 
+L 142.236 165.7584 
+L 142.236 99.2304 
+L 15.57 99.2304 
+z
+" clip-path="url(#p2215c6f74e)" style="fill: #f3f8fd; stroke: #c9d9e9; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 142.236 165.7584 
+L 349.254 165.7584 
+L 349.254 99.2304 
+L 142.236 99.2304 
+z
+" clip-path="url(#p2215c6f74e)" style="fill: #f3f8fd; stroke: #c9d9e9; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 349.254 165.7584 
+L 495.45 165.7584 
+L 495.45 99.2304 
+L 349.254 99.2304 
+z
+" clip-path="url(#p2215c6f74e)" style="fill: #f3f8fd; stroke: #c9d9e9; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 495.45 165.7584 
+L 687.96 165.7584 
+L 687.96 99.2304 
+L 495.45 99.2304 
+z
+" clip-path="url(#p2215c6f74e)" style="fill: #f3f8fd; stroke: #c9d9e9; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 15.57 235.0584 
+L 142.236 235.0584 
+L 142.236 168.5304 
+L 15.57 168.5304 
+z
+" clip-path="url(#p2215c6f74e)" style="fill: #ffffff; stroke: #c9d9e9; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 142.236 235.0584 
+L 349.254 235.0584 
+L 349.254 168.5304 
+L 142.236 168.5304 
+z
+" clip-path="url(#p2215c6f74e)" style="fill: #ffffff; stroke: #c9d9e9; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 349.254 235.0584 
+L 495.45 235.0584 
+L 495.45 168.5304 
+L 349.254 168.5304 
+z
+" clip-path="url(#p2215c6f74e)" style="fill: #ffffff; stroke: #c9d9e9; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 495.45 235.0584 
+L 687.96 235.0584 
+L 687.96 168.5304 
+L 495.45 168.5304 
+z
+" clip-path="url(#p2215c6f74e)" style="fill: #ffffff; stroke: #c9d9e9; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 15.57 304.3584 
+L 142.236 304.3584 
+L 142.236 237.8304 
+L 15.57 237.8304 
+z
+" clip-path="url(#p2215c6f74e)" style="fill: #f3f8fd; stroke: #c9d9e9; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 142.236 304.3584 
+L 349.254 304.3584 
+L 349.254 237.8304 
+L 142.236 237.8304 
+z
+" clip-path="url(#p2215c6f74e)" style="fill: #f3f8fd; stroke: #c9d9e9; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 349.254 304.3584 
+L 495.45 304.3584 
+L 495.45 237.8304 
+L 349.254 237.8304 
+z
+" clip-path="url(#p2215c6f74e)" style="fill: #f3f8fd; stroke: #c9d9e9; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 495.45 304.3584 
+L 687.96 304.3584 
+L 687.96 237.8304 
+L 495.45 237.8304 
+z
+" clip-path="url(#p2215c6f74e)" style="fill: #f3f8fd; stroke: #c9d9e9; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 20px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="15.012" y="33.907325" transform="rotate(-0 15.012 33.907325)">从疫苗实验记录作出具体决定</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #59718a" x="15.012" y="57.620706" transform="rotate(-0 15.012 57.620706)">比较、证据、决定和范围一一对应；不省略表现退步的实验</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #ffffff" x="22.824" y="86.533571" transform="rotate(-0 22.824 86.533571)">比较对象</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #ffffff" x="149.49" y="86.527243" transform="rotate(-0 149.49 86.527243)">已观察到的证据</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #ffffff" x="356.508" y="86.539899" transform="rotate(-0 356.508 86.539899)">当前决定</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #ffffff" x="502.704" y="86.547282" transform="rotate(-0 502.704 86.547282)">结论边界</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 12.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="22.824" y="134.365674" transform="rotate(-0 22.824 134.365674)">线性 → 完整森林</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 12.1px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(149.49 134.746635)">MAE：0.1229 → 0.2139</text>
+    <text style="font-size: 12.1px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(149.49 156.222008)">三项 AUC 同时下降</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 12.1px; font-family: 'Microsoft YaHei', sans-serif; fill: #2E9A76" transform="translate(356.508 134.38269)">保留线性基线</text>
+    <text style="font-size: 12.1px; font-family: 'Microsoft YaHei', sans-serif; fill: #2E9A76" transform="translate(356.508 156.298578)">保存失败对照</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 12.1px; font-family: 'Microsoft YaHei', sans-serif; fill: #59718a" transform="translate(502.704 134.388362)">只覆盖这两套固定配置</text>
+    <text style="font-size: 12.1px; font-family: 'Microsoft YaHei', sans-serif; fill: #59718a" transform="translate(502.704 156.340172)">未证明所有森林都更差</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 12.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="22.824" y="203.677018" transform="rotate(-0 22.824 203.677018)">完整 → 去态度</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 12.1px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(149.49 204.046635)">MAE：0.2139 → 0.9821</text>
+    <text style="font-size: 12.1px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(149.49 225.610867)">第一种 AUC：0.8561 → 0.8097</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 12.1px; font-family: 'Microsoft YaHei', sans-serif; fill: #2E9A76" transform="translate(356.508 203.718612)">保留态度输入</text>
+    <text style="font-size: 12.1px; font-family: 'Microsoft YaHei', sans-serif; fill: #2E9A76" transform="translate(356.508 225.563602)">核查其处理是否合理</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 12.1px; font-family: 'Microsoft YaHei', sans-serif; fill: #59718a" transform="translate(502.704 203.659057)">说明当前可用预测信息</text>
+    <text style="font-size: 12.1px; font-family: 'Microsoft YaHei', sans-serif; fill: #59718a" transform="translate(502.704 225.598578)">不是现实干预的因果效应</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 12.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="22.824" y="272.971346" transform="rotate(-0 22.824 272.971346)">完整 → 去推荐</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 12.1px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(149.49 272.994033)">MAE 几乎不变</text>
+    <text style="font-size: 12.1px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(149.49 294.845641)">两项接种 AUC 均下降</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 12.1px; font-family: 'Microsoft YaHei', sans-serif; fill: #2E9A76" transform="translate(356.508 272.994979)">分任务解释贡献</text>
+    <text style="font-size: 12.1px; font-family: 'Microsoft YaHei', sans-serif; fill: #2E9A76" transform="translate(356.508 294.869274)">继续保留推荐信息</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 12.1px; font-family: 'Microsoft YaHei', sans-serif; fill: #59718a" transform="translate(502.704 273.000651)">意愿任务的微小变化</text>
+    <text style="font-size: 12.1px; font-family: 'Microsoft YaHei', sans-serif; fill: #59718a" transform="translate(502.704 294.916539)">不能替分类任务作结论</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2474B5" x="21.15" y="338.7312" transform="rotate(-0 21.15 338.7312)">下一步：从证据提出一个新问题，再设计能单独检验它的对照。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2215c6f74e">
+   <rect x="7.2" y="7.2" width="691.92" height="354.816"/>
+  </clipPath>
+ </defs>
+</svg>

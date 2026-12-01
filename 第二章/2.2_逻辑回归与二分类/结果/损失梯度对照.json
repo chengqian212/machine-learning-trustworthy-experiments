@@ -1,0 +1,24 @@
+{
+  "x": [
+    -2.0,
+    -1.0,
+    1.0,
+    2.0
+  ],
+  "y": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+  ],
+  "fixed_slope": 1,
+  "initial_b": -1.5,
+  "nearby_b": -1.4,
+  "initial_error_rate": 0.25,
+  "nearby_error_rate": 0.25,
+  "initial_cross_entropy": 0.3891985302313459,
+  "cross_entropy_gradient": -0.22370739730685005,
+  "learning_rate": 0.5,
+  "updated_b": -1.388146301346575,
+  "updated_cross_entropy": 0.36507003245994235
+}

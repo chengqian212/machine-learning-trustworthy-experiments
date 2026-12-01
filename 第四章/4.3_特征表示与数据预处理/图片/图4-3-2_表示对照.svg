@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="511.2pt" viewBox="0 0 864 511.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-15T14:14:08.112654</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 511.2 
+L 864 511.2 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 129.6 276.048 
+L 414.72 276.048 
+L 414.72 97.128 
+L 129.6 97.128 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 129.6 151.733455 
+L 380.88 151.733455 
+L 380.88 105.260727 
+L 129.6 105.260727 
+z
+" clip-path="url(#p3e5ef088aa)" style="fill: #2474b5"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 129.6 267.915273 
+L 361.44 267.915273 
+L 361.44 221.442545 
+L 129.6 221.442545 
+z
+" clip-path="url(#p3e5ef088aa)" style="fill: #e38a34"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 129.6 276.048 
+L 129.6 97.128 
+" clip-path="url(#p3e5ef088aa)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m3c2ad0cb8a" d="M 0 0 
+L 0 3.5 
+" style="stroke: #52657a; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m3c2ad0cb8a" x="129.6" y="276.048" style="fill: #52657a; stroke: #52657a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #52657a" x="129.6" y="292.792141" transform="rotate(-0 129.6 292.792141)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 194.4 276.048 
+L 194.4 97.128 
+" clip-path="url(#p3e5ef088aa)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m3c2ad0cb8a" x="194.4" y="276.048" style="fill: #52657a; stroke: #52657a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #52657a" x="194.4" y="292.792141" transform="rotate(-0 194.4 292.792141)">25</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 259.2 276.048 
+L 259.2 97.128 
+" clip-path="url(#p3e5ef088aa)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m3c2ad0cb8a" x="259.2" y="276.048" style="fill: #52657a; stroke: #52657a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #52657a" x="259.2" y="292.792141" transform="rotate(-0 259.2 292.792141)">50</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 324 276.048 
+L 324 97.128 
+" clip-path="url(#p3e5ef088aa)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m3c2ad0cb8a" x="324" y="276.048" style="fill: #52657a; stroke: #52657a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #52657a" x="324" y="292.792141" transform="rotate(-0 324 292.792141)">75</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 388.8 276.048 
+L 388.8 97.128 
+" clip-path="url(#p3e5ef088aa)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m3c2ad0cb8a" x="388.8" y="276.048" style="fill: #52657a; stroke: #52657a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #52657a" x="388.8" y="292.792141" transform="rotate(-0 388.8 292.792141)">100</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="272.16" y="309.905656" transform="rotate(-0 272.16 309.905656)">验证准确率（%）</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_11">
+      <defs>
+       <path id="m0a0d8e6d22" d="M 0 0 
+L -3.5 0 
+" style="stroke: #52657a; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m0a0d8e6d22" x="129.6" y="128.497091" style="fill: #52657a; stroke: #52657a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #52657a" x="122.6" y="133.509903" transform="rotate(-0 122.6 133.509903)">64 个像素</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m0a0d8e6d22" x="129.6" y="244.678909" style="fill: #52657a; stroke: #52657a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #52657a" x="122.6" y="249.691722" transform="rotate(-0 122.6 249.691722)">16 个行列均值</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_5">
+    <path d="M 129.6 276.048 
+L 129.6 97.128 
+" style="fill: none; stroke: #52657a; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 129.6 276.048 
+L 414.72 276.048 
+" style="fill: none; stroke: #52657a; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2474b5" x="383.472" y="131.569357" transform="rotate(-0 383.472 131.569357)">96.94%</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #ffffff" x="137.376" y="131.703526" transform="rotate(-0 137.376 131.703526)">错误 11 / 360</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #e38a34" x="364.032" y="247.751175" transform="rotate(-0 364.032 247.751175)">89.44%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #ffffff" x="137.376" y="247.885345" transform="rotate(-0 137.376 247.885345)">错误 38 / 360</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="table_1">
+    <g id="patch_7">
+     <path d="M 607.0464 162.5616 
+L 718.2432 162.5616 
+L 718.2432 121.6656 
+L 607.0464 121.6656 
+z
+" style="fill: #eaf3fb; stroke: #e4ebf2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="662.6448" y="145.17921" transform="rotate(-0 662.6448 145.17921)">16 均值：正确</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 718.2432 162.5616 
+L 829.44 162.5616 
+L 829.44 121.6656 
+L 718.2432 121.6656 
+z
+" style="fill: #eaf3fb; stroke: #e4ebf2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="773.8416" y="145.148859" transform="rotate(-0 773.8416 145.148859)">16 均值：错误</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 525.54015 203.4576 
+L 607.0464 203.4576 
+L 607.0464 162.5616 
+L 525.54015 162.5616 
+z
+" style="fill: #eaf3fb; stroke: #e4ebf2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="533.690775" y="186.07521" transform="rotate(-0 533.690775 186.07521)">64 像素：正确</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 607.0464 203.4576 
+L 718.2432 203.4576 
+L 718.2432 162.5616 
+L 607.0464 162.5616 
+z
+" style="fill: #ffffff; stroke: #e4ebf2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 17px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #2474b5" x="662.6448" y="187.757647" transform="rotate(-0 662.6448 187.757647)">319</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 718.2432 203.4576 
+L 829.44 203.4576 
+L 829.44 162.5616 
+L 718.2432 162.5616 
+z
+" style="fill: #ffffff; stroke: #e4ebf2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 17px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #e38a34" x="773.8416" y="187.757647" transform="rotate(-0 773.8416 187.757647)">30</text>
+    </g>
+    <g id="patch_12">
+     <path d="M 525.54015 244.3536 
+L 607.0464 244.3536 
+L 607.0464 203.4576 
+L 525.54015 203.4576 
+z
+" style="fill: #eaf3fb; stroke: #e4ebf2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="533.690775" y="226.961367" transform="rotate(-0 533.690775 226.961367)">64 像素：错误</text>
+    </g>
+    <g id="patch_13">
+     <path d="M 607.0464 244.3536 
+L 718.2432 244.3536 
+L 718.2432 203.4576 
+L 607.0464 203.4576 
+z
+" style="fill: #ffffff; stroke: #e4ebf2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 17px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #2474b5" x="662.6448" y="228.653647" transform="rotate(-0 662.6448 228.653647)">3</text>
+    </g>
+    <g id="patch_14">
+     <path d="M 718.2432 244.3536 
+L 829.44 244.3536 
+L 829.44 203.4576 
+L 718.2432 203.4576 
+z
+" style="fill: #ffffff; stroke: #e4ebf2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_20">
+     <text style="font-size: 17px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #e38a34" x="773.8416" y="228.653647" transform="rotate(-0 773.8416 228.653647)">8</text>
+    </g>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="492.48" y="90.9936" transform="rotate(-0 492.48 90.9936)">配对结果：同一条记录是否预测正确</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 10.9px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="492.48" y="270.936" transform="rotate(-0 492.48 270.936)">新增错误 30 条，修正错误 3 条 → 净增 27 条</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g clip-path="url(#p29dab4f4ef)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAQ4AAAEOCAYAAAB4sfmlAAAEYElEQVR4nO3WL6sXVhzH8aP8DDcYbtM1mUXLigaD4COwDJ+EVQcrJjEatiBYTGJbmYhNV/bHsJWxueq46m33MpELM1wfwztczhFfr37gwwlvvscOPhweDpZy7psnYwXv9t+NFbz8/uvZE8bJrROzJyzl+OwBwKdHOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBs059w1C5+dXqJT3783dOxgvsvLsyeMG5eOTt7wlJcHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEB27ODD4WF/xufg0p1nYwX/PP959oTx7+NvxwpObp0YK3BxAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwANlmLOLGj3+PFTy4fW/2BBZ0/8WrsYKbV86OFbg4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gGwzFnHj8pmxhFvXZy8Yv/y5O1awv38wVrD709PZE8bb//6fPWEpLg4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4g24xFfLG9NVZw9+r52RPGWGHDQravvZk9Ybzc2Z89YSkuDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiDb9CcctUd/vFrikx/+9nosYW939oKxt/fl7AlLcXEAmXAAmXAAmXAAmXAAmXAAmXAAmXAAwgEcPRcHkAkHkAkHkAkHkAkHkAkHkAkHkAkHkAkHkAkHkAkHkAkHkAkHkAkHkAkHkAkHkAkHkAkHkAkHkAkHkAkHkAkHkAkHkG36E47a7zvvl/jkX5//NZawfWr2gvHD9UuzJyzFxQFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgGM6iNk40KcmUyz7wAAAABJRU5ErkJggg==" id="image05f1a9902b" transform="scale(1 -1) translate(0 -97.2)" x="81" y="-352.8" width="97.2" height="97.2"/>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 9.8px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="129.6" y="461.51136" transform="rotate(-0 129.6 461.51136)">64 像素 → 7  |  16 均值 → 3</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="129.6" y="346.728" transform="rotate(-0 129.6 346.728)">编号 28 · 真实 7</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g clip-path="url(#p34d0dc1d83)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAQ4AAAEOCAYAAAB4sfmlAAAEeUlEQVR4nO3WL8ieVRzH4fPIBBcGvm2KCAMRZjAsLgmCTasmmwhTTA4MxmlxK4JBLCLMP2FJsDkGarC8DgZLg7EFN1YWhtzhCbfd9gkv99m8rn7gywkffrtlv66DqTxa9mMGpz+6Mmbwz/Xft54wfvru0zGDN06fHDN4ausBwONHOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBst+zXtT97cv39cNl6wnj986tbT5jK5XNnt54wTj77zJjB8wfHxwxcHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEB2bEzi+8M7YwYfvP/F1hOm8dXX58cMzpw62HoC/+HiADLhADLhADLhADLhADLhADLhADLhADLhADLhADLhADLhADLhADLhADLhADLhADLhADLhADLhADLhADLhADLhADLhADLhADLhADLhADLhADLhADLhADLhADLhADLhADLhALLdsl/XMYHD2w/HDC7fuLf1hPHLb7fHDO7/dThm8Os3H249YZw5dbD1hKm4OIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBst+zXtT/j/+DitVtjBp9d+GHrCePuz5+MGZw4/vSYgYsDyIQDyIQDyIQDyIQDyIQDyIQDyIQDyIQDyIQDyIQDyIQDyIQDyIQDyIQDyIQDyIQDyIQDyIQDyIQDyIQDyIQDyIQDyIQDyIQDyIQDyIQDyIQDyIQDyIQDyIQDyIQDyIQDyHbLfl37M47SxWu3pvjgj197aczghfd+3HrCePvNV8cMLr31ypiBiwPIhAPIhAPIhAPIhAPIhAPIhAPIhAPIhAPIhAPIhAPIhAPIhAPIhAPIhAPIhAPIhAPIhAPIhAPIhAPIhAPIhAPIhAPIhAPIhAPIhAPIhAPIhAPIhAPIhAPIhAPIhAPIhAPIjvUnHLWrNx9M8clX/ri79QQm5eIAMuEAMuEAMuEAMuEAMuEAMuEAMuEAhAM4ei4OIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOINst+3XtzzhKj5b9FB/84rvfbj1hGn9++c6YwcvPnRgzcHEAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAo/oX1D1RRvQuxEgAAAAASUVORK5CYII=" id="image64c74a634e" transform="scale(1 -1) translate(0 -97.2)" x="271.08" y="-352.8" width="97.2" height="97.2"/>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 9.8px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="319.68" y="461.51136" transform="rotate(-0 319.68 461.51136)">64 像素 → 2  |  16 均值 → 3</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="319.68" y="346.728" transform="rotate(-0 319.68 346.728)">编号 55 · 真实 2</text>
+   </g>
+  </g>
+  <g id="axes_5">
+   <g clip-path="url(#pe7eae47a50)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAQ4AAAEOCAYAAAB4sfmlAAAEZ0lEQVR4nO3WoaveZRyH4efIGWxhYW2c5LBMVlRQGCY3sIkyZGAZGOwmi07M+wdWlmQIY2mcNjEPlB1YWjCoZdoWDG94w2szvEXuMJ6H43XFHzzw4Rduvgeb7W43+Net+yfT/8bxo6djBT/d+XSs4J1LF2ZPYM9r+x8A/otwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwANlhf3K6ffn+pdkTlnH95u2xggfffzN7wvjwzYuzJyzFxQFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkB5vtbtef8X9w6/7JWMHxo6ezJ4yXD7+YPWEpLg4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gO+xPTre/N9vZE8Z3P/46VvDLsz/HCi6+fjR7AntcHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEAmHEB22J+cbu99+3j2hPHX7y/GCq5+cGWs4N5nb8+ewB4XB5AJB5AJB5AJB5AJB5AJB5AJB5AJB5AJB5AJB5AJB5AJB5AJB5AJB5AJB5AJB5AJB5AJB5AJB5AJB5AJB5AJB5AJB5AJB5AJB5AJB5AJB5AJB5AJB5AJB5AJB5AJB5AJB5Ad9ie8apffemOJn/zg83fHCo6fv5g9YXx09mis4Py5M2MFLg4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gO9hsd7uxgJPfXo4VXL95e/YE9lz+5Mb0f/Lk62uzJyzFxQFkwgFkwgFkwgFkwgFkwgFkwgFkwgEIB/DquTiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiATDiA7GCz3e36s9Prh5M/Zk8YX919Mlbw852PxwqOLpybPYE9Lg4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw5gVP8A67xAfOLpQeMAAAAASUVORK5CYII=" id="image7d4b751fad" transform="scale(1 -1) translate(0 -97.2)" x="461.16" y="-352.8" width="97.2" height="97.2"/>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 9.8px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="509.76" y="461.51136" transform="rotate(-0 509.76 461.51136)">64 像素 → 5  |  16 均值 → 8</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="509.76" y="346.728" transform="rotate(-0 509.76 346.728)">编号 121 · 真实 5</text>
+   </g>
+  </g>
+  <g id="axes_6">
+   <g clip-path="url(#p035a31c89c)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAQ4AAAEOCAYAAAB4sfmlAAAEdUlEQVR4nO3WP6sXVBzH8WP8GiQueQnikv2TEpIiajBahGhoCO7kEIiLQy0ukdHS1mLQnI+g5SJE4XYfQO1OPYJWhUtcQeG6NdztPcg5/ni99gMfzvDme+b48cnJ4H//Pjie/htX7/w9VvDPH7+PFfz4y7ezJ4zvP3t39oSlvDB7APD8EQ4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4gEw4g2/Qn2+2TH/6cPWF8tf/hWMHu7rWxgs/femX2BE5xcQCZcACZcACZcACZcACZcACZcACZcACZcACZcACZcACZcACZcACZcACZcACZcACZcACZcACZcACZcACZcACZcACZcACZcACZcACZcACZcACZcACZcACZcACZcACZcACZcADZpj/Zbm+8/ersCePg3v2xgv8eHo0VXLxxefYETnFxAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwAJlwANmmP9luh99dmT1hvLn/81jBSxcujhUcPXoye8LYOfvi7AlLcXEAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAAmXAA2aY/2W5Hj57MnjDG7t5Ywc65nbGC97/5bfaE8eDu17MnLMXFAWTCAWTCAWTCAWTCAWTCAWTCAWTCAWTCAWTCAWTCAWTCAWTCAWTCAWTCAWTCAWTCAWTCAWTCAWTCAWTCAWTCAWTCAWTCAWTCAWTCAWTCAWTCAWTCAWTCAWTCAWTCAWTCAWRnjh+fnPRn2+vLO3/NnjCuf3p+rODm7cOxgoOf9mdPGB/svTxW8Nru2bECFweQCQeQCQeQCQeQCQeQCQeQCQeQCQeQCQeQCQeQCQeQCQeQCQeQCQeQCQeQCQeQCQeQCQeQCQeQCQeQCQeQCQeQCQeQCQeQCQeQCQeQCQeQCQeQCQeQCQeQCQeQCQeQCQeQbfqT7Xbp9XOzJ4ybtw/HCt776J2xgi8u7c2ewCkuDiATDiATDiATDiATDiATDiATDiATDkA4gGfPxQFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkwgFkm/5ku926cmH2hHFw7/5Ywa/XPp49gUW5OIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBMOIBRPQUgyTV5RnnSiwAAAABJRU5ErkJggg==" id="image3e328ca6b0" transform="scale(1 -1) translate(0 -97.2)" x="651.24" y="-352.8" width="97.2" height="97.2"/>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 9.8px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="699.84" y="461.51136" transform="rotate(-0 699.84 461.51136)">64 像素 → 8  |  16 均值 → 1</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="699.84" y="346.728" transform="rotate(-0 699.84 346.728)">编号 171 · 真实 8</text>
+   </g>
+  </g>
+  <g id="text_31">
+   <text style="font-weight: 700; font-size: 18px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="34.56" y="25.279313" transform="rotate(-0 34.56 25.279313)">减少特征数之后，哪些错误发生了变化</text>
+  </g>
+  <g id="text_32">
+   <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #52657a" x="34.56" y="46.008" transform="rotate(-0 34.56 46.008)">同一训练与验证划分，同一逻辑回归配置；只把 64 个像素替换为 16 个行列均值。</text>
+  </g>
+  <g id="text_33">
+   <text style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2474b5" x="34.56" y="327.168" transform="rotate(-0 34.56 327.168)">像素表示正确、行列均值错误的实际记录</text>
+  </g>
+  <g id="text_34">
+   <text style="font-size: 11px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #52657a" x="34.56" y="493.308" transform="rotate(-0 34.56 493.308)">行列均值保留整体亮度分布，却可能丢失局部笔画位置；配对检查使总分差异落实到具体对象。</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3e5ef088aa">
+   <rect x="129.6" y="97.128" width="285.12" height="178.92"/>
+  </clipPath>
+  <clipPath id="p29dab4f4ef">
+   <rect x="81.036" y="352.728" width="97.128" height="97.128"/>
+  </clipPath>
+  <clipPath id="p34d0dc1d83">
+   <rect x="271.116" y="352.728" width="97.128" height="97.128"/>
+  </clipPath>
+  <clipPath id="pe7eae47a50">
+   <rect x="461.196" y="352.728" width="97.128" height="97.128"/>
+  </clipPath>
+  <clipPath id="p035a31c89c">
+   <rect x="651.276" y="352.728" width="97.128" height="97.128"/>
+  </clipPath>
+ </defs>
+</svg>

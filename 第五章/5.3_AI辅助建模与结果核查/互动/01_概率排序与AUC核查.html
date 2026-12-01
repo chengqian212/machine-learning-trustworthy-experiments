@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5.3 · 概率排序与 AUC 核查</title>
+<link rel="stylesheet" href="../../互动/workshop-common.css"><link rel="stylesheet" href="section53.css">
+<script defer src="../../互动/workshop-common.js"></script><script defer src="results-data.js"></script><script defer src="section53-core.js"></script><script defer src="auc-lab.js"></script></head>
+<body><header class="hero"><div class="crumbs"><a href="../../阅读预览.html#section3">← 第 5.3 节正文</a><a href="../../互动/疫苗机器学习实验台.html#review">完整机器学习实验台 →</a></div><div class="eyebrow">第 5.3 节 · 操作实验 1</div><h1>概率排序与 AUC 核查</h1><p>改动24 条真实记录的预测，逐对比较正负例，观察并列与阈值怎样改变评价。每次操作都重新计算 144 个正负配对和 ROC 面积。保留正文的 4 条记录，再按验证文件顺序补齐到正负例各 12 条；这组均衡练习样本不代表整体接种比例。</p></header>
+<main><section class="panel"><div class="section-top"><div><h2>先动手：让其中一对从胜出变成并列</h2><p class="caption">把 ID_02386 的概率改成 ID_14050 的概率，观察哪一格从 1 分变成半分，再试着降低阈值。</p></div><button id="reset" class="secondary" type="button">恢复24 条原始预测</button></div><div id="source-status" class="note"></div>
+<div class="table-scroll" style="max-height:440px"><table id="edit-table" class="editor-table"><thead><tr><th>真实编号 / 年龄组</th><th>真实标签</th><th>概率数值</th><th>拖动调整</th></tr></thead><tbody></tbody></table></div><p class="small-screen-tip">窄屏可横向滚动表格。输入 0—1 的数值；只编辑预测，真实标签保持固定。</p>
+<div class="actions"><button id="tie-all" class="quiet" type="button">所有概率并列为 0.5</button><button id="reverse" class="quiet" type="button">反转当前排序：p → 1 − p</button><button id="perfect" class="quiet" type="button">构造完全正确的排序</button><button id="copy-tie" class="quiet" type="button">让第一对概率相等</button></div>
+<div id="input-error" class="input-error" role="alert" hidden></div><p class="caption">这些原始概率来自本章线性基线的验证预测。修改后是评价计算练习，不代表重新训练，也不代表全部 2 587 条验证记录的成绩。</p></section>
+<div id="calculation" class="results"><div class="grid four" id="metric-grid"></div>
+<div class="grid two"><section class="panel"><h2>逐对检查：正例概率是否更高？</h2><p class="caption">行是已接种的 12 条正例，列是未接种的 12 条负例。胜出计 1 分，并列计 0.5 分，落后计 0 分。点击一格查看对应 ID 与概率；可用 Tab、Enter 操作。</p><div id="pair-matrix"></div><p id="pair-detail" class="note" aria-live="polite"></p><div id="pair-formula" class="formula pair-formula"></div><p id="pair-explanation" class="note"></p></section>
+<section class="panel"><h2>看24 条记录怎样排队</h2><div id="probability-map"></div><details><summary>展开 24 条记录的完整排序</summary><div id="ranking"></div></details><p class="caption">这里只比较排序，不把概率当作已经发生的事实。同分记录对应 ROC 的同一次阈值变化。</p><div id="roc-chart" class="chart"></div><p id="area-note" class="note"></p></section></div>
+<section class="panel"><div class="section-top"><div><h2>把概率变成类别，会丢掉什么？</h2><p>概率 ≥ 阈值时判为接种；下面同时保留原连续概率，便于比较两种计算。</p></div><label class="field">判定阈值：<output id="threshold-value">0.50</output><input id="threshold" type="range" min="0" max="1" step="0.01" value="0.5"></label></div>
+<div class="table-scroll"><table id="decision-table"></table></div><div id="threshold-note" class="note"></div>
+<details><summary>展开 ROC 的每一个计算点</summary><div class="table-scroll"><table id="roc-table"></table></div></details>
+</section></div>
+<section class="panel"><h2>保存这次核查</h2><p>导出包含24 条概率、配对得分、阈值、ROC 坐标和指标的 JSON；可在恢复原始值前记录自己的反例。</p><button id="download" type="button">下载核查记录 JSON</button><div id="download-status" class="status" role="status" aria-live="polite"></div><details class="source-box"><summary>数据出处与原始文件指纹</summary><p id="source-meta"></p><a href="../../5.1_疫苗任务解析与可复现基线/结果/L1_linear_验证预测.csv">查看本章完整验证预测 CSV</a></details></section>
+<footer class="footer-links"><a href="02_建议修复与证据复核.html">下一实验：修复完整评价流水线 →</a><a href="../../阅读预览.html#section3">返回第 5.3 节</a></footer></main><noscript>请允许 JavaScript；本页全部计算在本机离线完成。</noscript></body></html>

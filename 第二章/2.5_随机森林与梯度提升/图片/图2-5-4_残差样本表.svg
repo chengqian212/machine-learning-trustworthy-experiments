@@ -1,0 +1,584 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="661.68pt" height="211.280156pt" viewBox="0 0 661.68 211.280156" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-08T21:41:55.366281</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 211.280156 
+L 661.68 211.280156 
+L 661.68 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="table_1">
+    <g id="patch_2">
+     <path d="M 7.2 66.920156 
+L 99.668571 66.920156 
+L 99.668571 45.320156 
+L 7.2 45.320156 
+z
+" style="fill: #e7f0f9; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_1">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="53.434286" y="59.025723" transform="rotate(-0 53.434286 59.025723)">样本</text>
+    </g>
+    <g id="patch_3">
+     <path d="M 99.668571 66.920156 
+L 192.137143 66.920156 
+L 192.137143 45.320156 
+L 99.668571 45.320156 
+z
+" style="fill: #e7f0f9; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_2">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; fill: #183b56" transform="translate(130.902857 53.710195)">花瓣长</text>
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; fill: #183b56" transform="translate(135.370045 64.408437)">(cm)</text>
+    </g>
+    <g id="patch_4">
+     <path d="M 192.137143 66.920156 
+L 284.605714 66.920156 
+L 284.605714 45.320156 
+L 192.137143 45.320156 
+z
+" style="fill: #e7f0f9; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_3">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; fill: #183b56" transform="translate(228.371429 53.676602)">价格</text>
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; fill: #183b56" transform="translate(230.030804 64.374844)">(元)</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 284.605714 66.920156 
+L 377.074286 66.920156 
+L 377.074286 45.320156 
+L 284.605714 45.320156 
+z
+" style="fill: #e7f0f9; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_4">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; fill: #183b56" transform="translate(310.84 53.685977)">初始预测</text>
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; fill: #183b56" transform="translate(322.499375 64.384219)">(元)</text>
+    </g>
+    <g id="patch_6">
+     <path d="M 377.074286 66.920156 
+L 469.542857 66.920156 
+L 469.542857 45.320156 
+L 377.074286 45.320156 
+z
+" style="fill: #e7f0f9; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_5">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; fill: #183b56" transform="translate(413.308571 53.725039)">残差</text>
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; fill: #183b56" transform="translate(414.967946 64.423281)">(元)</text>
+    </g>
+    <g id="patch_7">
+     <path d="M 469.542857 66.920156 
+L 562.011429 66.920156 
+L 562.011429 45.320156 
+L 469.542857 45.320156 
+z
+" style="fill: #e7f0f9; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; fill: #183b56" transform="translate(495.777143 53.661758)">树的输出</text>
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; fill: #183b56" transform="translate(507.436518 64.36)">(元)</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 562.011429 66.920156 
+L 654.48 66.920156 
+L 654.48 45.320156 
+L 562.011429 45.320156 
+z
+" style="fill: #e7f0f9; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; fill: #183b56" transform="translate(585.313683 53.681289)">第1轮预测</text>
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; fill: #183b56" transform="translate(599.905089 64.379531)">(元)</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 7.2 88.520156 
+L 99.668571 88.520156 
+L 99.668571 66.920156 
+L 7.2 66.920156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="53.434286" y="80.513125" transform="rotate(-0 53.434286 80.513125)">IR084</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 99.668571 88.520156 
+L 192.137143 88.520156 
+L 192.137143 66.920156 
+L 99.668571 66.920156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="145.902857" y="80.513125" transform="rotate(-0 145.902857 80.513125)">1.00</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 192.137143 88.520156 
+L 284.605714 88.520156 
+L 284.605714 66.920156 
+L 192.137143 66.920156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="238.371429" y="80.513125" transform="rotate(-0 238.371429 80.513125)">9.33</text>
+    </g>
+    <g id="patch_12">
+     <path d="M 284.605714 88.520156 
+L 377.074286 88.520156 
+L 377.074286 66.920156 
+L 284.605714 66.920156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="330.84" y="80.513125" transform="rotate(-0 330.84 80.513125)">17.97</text>
+    </g>
+    <g id="patch_13">
+     <path d="M 377.074286 88.520156 
+L 469.542857 88.520156 
+L 469.542857 66.920156 
+L 377.074286 66.920156 
+z
+" style="fill: #fff0d8; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_12">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="423.308571" y="80.513125" transform="rotate(-0 423.308571 80.513125)">-8.64</text>
+    </g>
+    <g id="patch_14">
+     <path d="M 469.542857 88.520156 
+L 562.011429 88.520156 
+L 562.011429 66.920156 
+L 469.542857 66.920156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="515.777143" y="80.513125" transform="rotate(-0 515.777143 80.513125)">-5.41</text>
+    </g>
+    <g id="patch_15">
+     <path d="M 562.011429 88.520156 
+L 654.48 88.520156 
+L 654.48 66.920156 
+L 562.011429 66.920156 
+z
+" style="fill: #e3f2eb; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="608.245714" y="80.513125" transform="rotate(-0 608.245714 80.513125)">15.27</text>
+    </g>
+    <g id="patch_16">
+     <path d="M 7.2 110.120156 
+L 99.668571 110.120156 
+L 99.668571 88.520156 
+L 7.2 88.520156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="53.434286" y="102.113125" transform="rotate(-0 53.434286 102.113125)">IR018</text>
+    </g>
+    <g id="patch_17">
+     <path d="M 99.668571 110.120156 
+L 192.137143 110.120156 
+L 192.137143 88.520156 
+L 99.668571 88.520156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="145.902857" y="102.113125" transform="rotate(-0 145.902857 102.113125)">1.50</text>
+    </g>
+    <g id="patch_18">
+     <path d="M 192.137143 110.120156 
+L 284.605714 110.120156 
+L 284.605714 88.520156 
+L 192.137143 88.520156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="238.371429" y="102.113125" transform="rotate(-0 238.371429 102.113125)">13.46</text>
+    </g>
+    <g id="patch_19">
+     <path d="M 284.605714 110.120156 
+L 377.074286 110.120156 
+L 377.074286 88.520156 
+L 284.605714 88.520156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="330.84" y="102.113125" transform="rotate(-0 330.84 102.113125)">17.97</text>
+    </g>
+    <g id="patch_20">
+     <path d="M 377.074286 110.120156 
+L 469.542857 110.120156 
+L 469.542857 88.520156 
+L 377.074286 88.520156 
+z
+" style="fill: #fff0d8; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="423.308571" y="102.113125" transform="rotate(-0 423.308571 102.113125)">-4.51</text>
+    </g>
+    <g id="patch_21">
+     <path d="M 469.542857 110.120156 
+L 562.011429 110.120156 
+L 562.011429 88.520156 
+L 469.542857 88.520156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_20">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="515.777143" y="102.113125" transform="rotate(-0 515.777143 102.113125)">-5.41</text>
+    </g>
+    <g id="patch_22">
+     <path d="M 562.011429 110.120156 
+L 654.48 110.120156 
+L 654.48 88.520156 
+L 562.011429 88.520156 
+z
+" style="fill: #e3f2eb; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_21">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="608.245714" y="102.113125" transform="rotate(-0 608.245714 102.113125)">15.27</text>
+    </g>
+    <g id="patch_23">
+     <path d="M 7.2 131.720156 
+L 99.668571 131.720156 
+L 99.668571 110.120156 
+L 7.2 110.120156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_22">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="53.434286" y="123.713125" transform="rotate(-0 53.434286 123.713125)">IR015</text>
+    </g>
+    <g id="patch_24">
+     <path d="M 99.668571 131.720156 
+L 192.137143 131.720156 
+L 192.137143 110.120156 
+L 99.668571 110.120156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_23">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="145.902857" y="123.713125" transform="rotate(-0 145.902857 123.713125)">3.00</text>
+    </g>
+    <g id="patch_25">
+     <path d="M 192.137143 131.720156 
+L 284.605714 131.720156 
+L 284.605714 110.120156 
+L 192.137143 110.120156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_24">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="238.371429" y="123.713125" transform="rotate(-0 238.371429 123.713125)">12.36</text>
+    </g>
+    <g id="patch_26">
+     <path d="M 284.605714 131.720156 
+L 377.074286 131.720156 
+L 377.074286 110.120156 
+L 284.605714 110.120156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_25">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="330.84" y="123.713125" transform="rotate(-0 330.84 123.713125)">17.97</text>
+    </g>
+    <g id="patch_27">
+     <path d="M 377.074286 131.720156 
+L 469.542857 131.720156 
+L 469.542857 110.120156 
+L 377.074286 110.120156 
+z
+" style="fill: #fff0d8; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_26">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="423.308571" y="123.713125" transform="rotate(-0 423.308571 123.713125)">-5.61</text>
+    </g>
+    <g id="patch_28">
+     <path d="M 469.542857 131.720156 
+L 562.011429 131.720156 
+L 562.011429 110.120156 
+L 469.542857 110.120156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_27">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="515.777143" y="123.713125" transform="rotate(-0 515.777143 123.713125)">-5.41</text>
+    </g>
+    <g id="patch_29">
+     <path d="M 562.011429 131.720156 
+L 654.48 131.720156 
+L 654.48 110.120156 
+L 562.011429 110.120156 
+z
+" style="fill: #e3f2eb; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_28">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="608.245714" y="123.713125" transform="rotate(-0 608.245714 123.713125)">15.27</text>
+    </g>
+    <g id="patch_30">
+     <path d="M 7.2 153.320156 
+L 99.668571 153.320156 
+L 99.668571 131.720156 
+L 7.2 131.720156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_29">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="53.434286" y="145.313125" transform="rotate(-0 53.434286 145.313125)">IR067</text>
+    </g>
+    <g id="patch_31">
+     <path d="M 99.668571 153.320156 
+L 192.137143 153.320156 
+L 192.137143 131.720156 
+L 99.668571 131.720156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_30">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="145.902857" y="145.313125" transform="rotate(-0 145.902857 145.313125)">4.50</text>
+    </g>
+    <g id="patch_32">
+     <path d="M 192.137143 153.320156 
+L 284.605714 153.320156 
+L 284.605714 131.720156 
+L 192.137143 131.720156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_31">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="238.371429" y="145.313125" transform="rotate(-0 238.371429 145.313125)">18.04</text>
+    </g>
+    <g id="patch_33">
+     <path d="M 284.605714 153.320156 
+L 377.074286 153.320156 
+L 377.074286 131.720156 
+L 284.605714 131.720156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_32">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="330.84" y="145.313125" transform="rotate(-0 330.84 145.313125)">17.97</text>
+    </g>
+    <g id="patch_34">
+     <path d="M 377.074286 153.320156 
+L 469.542857 153.320156 
+L 469.542857 131.720156 
+L 377.074286 131.720156 
+z
+" style="fill: #fff0d8; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_33">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="423.308571" y="145.313125" transform="rotate(-0 423.308571 145.313125)">0.07</text>
+    </g>
+    <g id="patch_35">
+     <path d="M 469.542857 153.320156 
+L 562.011429 153.320156 
+L 562.011429 131.720156 
+L 469.542857 131.720156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_34">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="515.777143" y="145.313125" transform="rotate(-0 515.777143 145.313125)">3.95</text>
+    </g>
+    <g id="patch_36">
+     <path d="M 562.011429 153.320156 
+L 654.48 153.320156 
+L 654.48 131.720156 
+L 562.011429 131.720156 
+z
+" style="fill: #e3f2eb; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_35">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="608.245714" y="145.313125" transform="rotate(-0 608.245714 145.313125)">19.95</text>
+    </g>
+    <g id="patch_37">
+     <path d="M 7.2 174.920156 
+L 99.668571 174.920156 
+L 99.668571 153.320156 
+L 7.2 153.320156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_36">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="53.434286" y="166.913125" transform="rotate(-0 53.434286 166.913125)">IR088</text>
+    </g>
+    <g id="patch_38">
+     <path d="M 99.668571 174.920156 
+L 192.137143 174.920156 
+L 192.137143 153.320156 
+L 99.668571 153.320156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_37">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="145.902857" y="166.913125" transform="rotate(-0 145.902857 166.913125)">4.90</text>
+    </g>
+    <g id="patch_39">
+     <path d="M 192.137143 174.920156 
+L 284.605714 174.920156 
+L 284.605714 153.320156 
+L 192.137143 153.320156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_38">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="238.371429" y="166.913125" transform="rotate(-0 238.371429 166.913125)">21.00</text>
+    </g>
+    <g id="patch_40">
+     <path d="M 284.605714 174.920156 
+L 377.074286 174.920156 
+L 377.074286 153.320156 
+L 284.605714 153.320156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_39">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="330.84" y="166.913125" transform="rotate(-0 330.84 166.913125)">17.97</text>
+    </g>
+    <g id="patch_41">
+     <path d="M 377.074286 174.920156 
+L 469.542857 174.920156 
+L 469.542857 153.320156 
+L 377.074286 153.320156 
+z
+" style="fill: #fff0d8; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_40">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="423.308571" y="166.913125" transform="rotate(-0 423.308571 166.913125)">3.03</text>
+    </g>
+    <g id="patch_42">
+     <path d="M 469.542857 174.920156 
+L 562.011429 174.920156 
+L 562.011429 153.320156 
+L 469.542857 153.320156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_41">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="515.777143" y="166.913125" transform="rotate(-0 515.777143 166.913125)">3.95</text>
+    </g>
+    <g id="patch_43">
+     <path d="M 562.011429 174.920156 
+L 654.48 174.920156 
+L 654.48 153.320156 
+L 562.011429 153.320156 
+z
+" style="fill: #e3f2eb; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_42">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="608.245714" y="166.913125" transform="rotate(-0 608.245714 166.913125)">19.95</text>
+    </g>
+    <g id="patch_44">
+     <path d="M 7.2 196.520156 
+L 99.668571 196.520156 
+L 99.668571 174.920156 
+L 7.2 174.920156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_43">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="53.434286" y="188.513125" transform="rotate(-0 53.434286 188.513125)">IR086</text>
+    </g>
+    <g id="patch_45">
+     <path d="M 99.668571 196.520156 
+L 192.137143 196.520156 
+L 192.137143 174.920156 
+L 99.668571 174.920156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_44">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="145.902857" y="188.513125" transform="rotate(-0 145.902857 188.513125)">5.60</text>
+    </g>
+    <g id="patch_46">
+     <path d="M 192.137143 196.520156 
+L 284.605714 196.520156 
+L 284.605714 174.920156 
+L 192.137143 174.920156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_45">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="238.371429" y="188.513125" transform="rotate(-0 238.371429 188.513125)">24.58</text>
+    </g>
+    <g id="patch_47">
+     <path d="M 284.605714 196.520156 
+L 377.074286 196.520156 
+L 377.074286 174.920156 
+L 284.605714 174.920156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_46">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="330.84" y="188.513125" transform="rotate(-0 330.84 188.513125)">17.97</text>
+    </g>
+    <g id="patch_48">
+     <path d="M 377.074286 196.520156 
+L 469.542857 196.520156 
+L 469.542857 174.920156 
+L 377.074286 174.920156 
+z
+" style="fill: #fff0d8; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_47">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="423.308571" y="188.513125" transform="rotate(-0 423.308571 188.513125)">6.61</text>
+    </g>
+    <g id="patch_49">
+     <path d="M 469.542857 196.520156 
+L 562.011429 196.520156 
+L 562.011429 174.920156 
+L 469.542857 174.920156 
+z
+" style="fill: #ffffff; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_48">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="515.777143" y="188.513125" transform="rotate(-0 515.777143 188.513125)">3.95</text>
+    </g>
+    <g id="patch_50">
+     <path d="M 562.011429 196.520156 
+L 654.48 196.520156 
+L 654.48 174.920156 
+L 562.011429 174.920156 
+z
+" style="fill: #e3f2eb; stroke: #d9e3ed; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_49">
+     <text style="font-size: 10px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="608.245714" y="188.513125" transform="rotate(-0 608.245714 188.513125)">19.95</text>
+    </g>
+   </g>
+   <g id="text_50">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #183b56" x="330.84" y="19.760156" transform="rotate(-0 330.84 19.760156)">新预测 = 初始预测 + 0.5 × 第一棵树输出</text>
+   </g>
+  </g>
+ </g>
+</svg>

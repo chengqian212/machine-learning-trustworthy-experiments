@@ -1,0 +1,44 @@
+{
+  "source_url": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/main/sklearn/datasets/data/iris.csv",
+  "download_date": "2026-10-03",
+  "source_sha256": "f13ffa8fdd56fd8e6c8d16d4081a3fbd3114bcd0aae4256c43205169cd9d1449",
+  "source_rows": 150,
+  "comparison": "all original measurements and class labels match the existing teaching files after the documented seed-2026 shuffle",
+  "price_is_simulated": true,
+  "price_unit": "CNY per virtual potted plant",
+  "price_seed": 20261003,
+  "base_by_species": {
+    "setosa": 12.0,
+    "versicolor": 18.0,
+    "virginica": 24.0
+  },
+  "petal_length_coefficient": 2.8,
+  "petal_width_coefficient": 1.5,
+  "centering": "within-species median",
+  "gaussian_noise_standard_deviation": 1.2,
+  "minimum": 3.0,
+  "round_decimals": 2,
+  "formula": "round(max(3, base[species] + 2.8*(petal_length - class_median_length) + 1.5*(petal_width - class_median_width) + noise), 2)",
+  "price_plot_x": "petal_length_cm",
+  "price_plot_y": "price_yuan",
+  "price_plot_group": "species",
+  "summary": {
+    "rows": 150,
+    "columns": [
+      "sample_id",
+      "sepal_length_cm",
+      "sepal_width_cm",
+      "petal_length_cm",
+      "petal_width_cm",
+      "species",
+      "price_yuan"
+    ],
+    "min_price": 8.49,
+    "max_price": 29.11,
+    "class_counts": {
+      "virginica": 50,
+      "versicolor": 50,
+      "setosa": 50
+    }
+  }
+}

@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="706.32pt" height="369.216pt" viewBox="0 0 706.32 369.216" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-20T21:53:39.269348</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 369.216 
+L 706.32 369.216 
+L 706.32 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 18.918 149.6808 
+L 228.168 149.6808 
+Q 232.632 149.6808 232.632 145.2456 
+L 232.632 74.2824 
+Q 232.632 69.8472 228.168 69.8472 
+L 18.918 69.8472 
+Q 14.454 69.8472 14.454 74.2824 
+L 14.454 145.2456 
+Q 14.454 149.6808 18.918 149.6808 
+z
+" clip-path="url(#p0c23ceb4ce)" style="fill: #f3f8fd; stroke: #2474B5; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 247.14 149.6808 
+L 456.39 149.6808 
+Q 460.854 149.6808 460.854 145.2456 
+L 460.854 74.2824 
+Q 460.854 69.8472 456.39 69.8472 
+L 247.14 69.8472 
+Q 242.676 69.8472 242.676 74.2824 
+L 242.676 145.2456 
+Q 242.676 149.6808 247.14 149.6808 
+z
+" clip-path="url(#p0c23ceb4ce)" style="fill: #f3f8fd; stroke: #2E9A76; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 475.362 149.6808 
+L 684.612 149.6808 
+Q 689.076 149.6808 689.076 145.2456 
+L 689.076 74.2824 
+Q 689.076 69.8472 684.612 69.8472 
+L 475.362 69.8472 
+Q 470.898 69.8472 470.898 74.2824 
+L 470.898 145.2456 
+Q 470.898 149.6808 475.362 149.6808 
+z
+" clip-path="url(#p0c23ceb4ce)" style="fill: #f3f8fd; stroke: #E38A34; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 15.57 191.2608 
+L 687.96 191.2608 
+L 687.96 162.432 
+L 15.57 162.432 
+z
+" clip-path="url(#p0c23ceb4ce)" style="fill: #2474B5"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 15.57 221.7528 
+L 687.96 221.7528 
+L 687.96 191.2608 
+L 15.57 191.2608 
+z
+" clip-path="url(#p0c23ceb4ce)" style="fill: #f3f8fd"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 15.57 253.3536 
+L 687.96 253.3536 
+L 687.96 222.8616 
+L 15.57 222.8616 
+z
+" clip-path="url(#p0c23ceb4ce)" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 15.57 284.9544 
+L 687.96 284.9544 
+L 687.96 254.4624 
+L 15.57 254.4624 
+z
+" clip-path="url(#p0c23ceb4ce)" style="fill: #f3f8fd"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 15.57 316.5552 
+L 687.96 316.5552 
+L 687.96 286.0632 
+L 15.57 286.0632 
+z
+" clip-path="url(#p0c23ceb4ce)" style="fill: #ffffff"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 20px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="15.012" y="33.907325" transform="rotate(-0 15.012 33.907325)">同一疫苗任务，只替换预测模型</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #59718a" x="15.012" y="57.597269" transform="rotate(-0 15.012 57.597269)">先声明固定条件，再查看相同验证记录上的四项结果</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2474B5" x="24.498" y="91.117884" transform="rotate(-0 24.498 91.117884)">固定记录与输入</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 12.2px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(24.498 118.901937)">10 347 条训练 / 2 587 条验证</text>
+    <text style="font-size: 12.2px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(24.498 139.716281)">同一批编号 · 同样 35 个问卷字段</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2E9A76" x="252.72" y="91.117884" transform="rotate(-0 252.72 91.117884)">固定处理与评价</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 12.2px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(252.72 118.878109)">填补、编码方法与输出规则一致</text>
+    <text style="font-size: 12.2px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(252.72 139.681016)">意愿 MAE + 两项 AUC + 最小组 AUC</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #E38A34" x="480.942" y="91.170619" transform="rotate(-0 480.942 91.170619)">主动改动：模型</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 12.2px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(480.942 118.889547)">L1 线性回归 / 逻辑回归</text>
+    <text style="font-size: 12.2px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(480.942 139.662906)">F1 随机森林回归 / 分类</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #ffffff" x="25.056" y="180.616527" transform="rotate(-0 25.056 180.616527)">评价指标</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #ffffff" x="198.594" y="180.623636" transform="rotate(-0 198.594 180.623636)">L1 线性基线</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #ffffff" x="338.094" y="180.62973" transform="rotate(-0 338.094 180.62973)">F1 完整森林</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #ffffff" x="477.036" y="180.477259" transform="rotate(-0 477.036 180.477259)">F1 − L1</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #ffffff" x="595.89" y="180.649027" transform="rotate(-0 595.89 180.649027)">本次结果</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 13.3px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="25.056" y="211.815391" transform="rotate(-0 25.056 211.815391)">意愿 MAE ↓</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 13.3px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="198.594" y="211.607448" transform="rotate(-0 198.594 211.607448)">0.1229</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 13.3px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="338.094" y="211.607448" transform="rotate(-0 338.094 211.607448)">0.2139</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 13.3px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #E38A34" x="477.036" y="211.607448" transform="rotate(-0 477.036 211.607448)">+0.0910</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 13.3px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #E38A34" x="595.89" y="211.743696" transform="rotate(-0 595.89 211.743696)">退步</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 13.3px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="25.056" y="243.364238" transform="rotate(-0 25.056 243.364238)">第一种疫苗 AUC ↑</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 13.3px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="198.594" y="243.208248" transform="rotate(-0 198.594 243.208248)">0.8678</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 13.3px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="338.094" y="243.208248" transform="rotate(-0 338.094 243.208248)">0.8561</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 13.3px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #E38A34" x="477.036" y="243.208248" transform="rotate(-0 477.036 243.208248)">-0.0118</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 13.3px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #E38A34" x="595.89" y="243.344496" transform="rotate(-0 595.89 243.344496)">退步</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 13.3px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="25.056" y="274.965038" transform="rotate(-0 25.056 274.965038)">第二种疫苗 AUC ↑</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 13.3px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="198.594" y="274.809048" transform="rotate(-0 198.594 274.809048)">0.8487</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 13.3px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="338.094" y="274.809048" transform="rotate(-0 338.094 274.809048)">0.8387</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 13.3px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #E38A34" x="477.036" y="274.809048" transform="rotate(-0 477.036 274.809048)">-0.0100</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 13.3px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #E38A34" x="595.89" y="274.945296" transform="rotate(-0 595.89 274.945296)">退步</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 13.3px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="25.056" y="306.591814" transform="rotate(-0 25.056 306.591814)">最小年龄组 AUC ↑</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 13.3px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="198.594" y="306.409848" transform="rotate(-0 198.594 306.409848)">0.8375</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 13.3px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="338.094" y="306.409848" transform="rotate(-0 338.094 306.409848)">0.8126</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 13.3px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #E38A34" x="477.036" y="306.409848" transform="rotate(-0 477.036 306.409848)">-0.0250</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 13.3px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #E38A34" x="595.89" y="306.546096" transform="rotate(-0 595.89 306.546096)">退步</text>
+   </g>
+   <g id="text_34">
+    <text style="font-weight: 700; font-size: 13.2px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2474B5" x="21.15" y="340.9488" transform="rotate(-0 21.15 340.9488)">结论：保留线性基线；这次固定配置的森林替换没有改善四项指标。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p0c23ceb4ce">
+   <rect x="7.2" y="7.2" width="691.92" height="354.816"/>
+  </clipPath>
+ </defs>
+</svg>

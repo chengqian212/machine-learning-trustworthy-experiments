@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>第 5 章 实验证据、模型改进与竞赛交付</title><link rel="stylesheet" href="资源/数学排版/katex.min.css"><style>*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{margin:0;color:#173a5e;background:#edf2f5;font:18px/1.9 "Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+nav{position:sticky;top:0;z-index:3;background:#173a5e;padding:12px 20px;display:flex;gap:10px 20px;justify-content:center;flex-wrap:wrap}
+nav a{color:#fff;font-size:14px;text-decoration:none}
+nav a:hover,nav a:focus-visible{text-decoration:underline}
+article{max-width:1100px;background:#fff;margin:0 auto;padding:42px 65px;overflow-wrap:break-word}
+h1{font-size:36px;line-height:1.45}
+h2{font-size:30px;margin:65px 0 26px;padding-top:18px;border-top:5px solid #2474B5;line-height:1.5}
+h3{font-size:23px;line-height:1.5;margin-top:36px}
+p{margin:20px 0}
+img,svg,video{max-width:100%;height:auto}
+img{display:block;margin:24px auto 8px}
+img[src$=".jpg"]{max-height:510px;object-fit:contain}
+blockquote{margin:28px 0;padding:5px 22px;background:#eef5ff;border-left:5px solid #2474B5}
+em{font-size:15px;color:#52657A;font-style:normal}
+a{color:#2474B5;overflow-wrap:anywhere}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:24px 0;display:block;overflow-x:auto}
+th,td{padding:12px 14px;border:1px solid #d5e2e7;text-align:left}
+th{background:#e9f1fc}
+pre{background:#f0f4f6;padding:18px;overflow:auto;border-radius:8px;font-size:15px;line-height:1.6}
+code{background:#edf2f5;padding:1px 3px;font-size:.88em;overflow-wrap:anywhere}
+pre code{padding:0;overflow-wrap:normal}
+hr{border:0;border-top:1px solid #d7e3e8;margin:46px 0}
+li{margin:10px 0}
+.photo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.photo-grid img{margin:0;max-width:100%}
+figure{margin:0;min-width:0}
+figcaption{font-size:14px;color:#52657A}
+.gallery figure{margin:25px 0 50px;padding-bottom:20px;border-bottom:1px solid #d5e2e7}
+.gallery img{max-height:670px;object-fit:contain}
+.gallery .tools{font-size:14px}
+.katex-display{overflow-x:auto;overflow-y:hidden;padding:8px 0}
+.knowledge-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.knowledge-card{min-width:0;background:#eaf3ff;border:1px solid #c6dcf4;border-top:4px solid #2474B5;border-radius:10px;padding:20px 23px;break-inside:avoid}
+.knowledge-card h3{margin:0 0 12px;font-size:21px;color:#174d82}
+.knowledge-card p{font-size:17px;line-height:1.8;margin:10px 0 0}
+@media(max-width:700px){body{font-size:16px}article{padding:22px}h1{font-size:27px}h2{font-size:24px}h3{font-size:21px}nav{gap:8px;position:static}nav a{font-size:12px}.photo-grid,.knowledge-grid{grid-template-columns:1fr}article div[style*="grid-template-columns"]{grid-template-columns:1fr!important}th,td{padding:9px 10px}.knowledge-card{padding:17px}}
+@media print{nav{display:none}body{background:#fff}article{max-width:none;padding:0}h2{break-before:page}img{max-height:65vh;object-fit:contain}h1,h2,h3{break-after:avoid}table,blockquote,.knowledge-card{break-inside:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+
+article blockquote.math-reading{background:#f5f8fc;border-left:4px solid #7c94b2;font-style:normal;break-inside:auto}article blockquote.math-reading>p:first-child{color:#345574;break-after:avoid}article blockquote.math-reading img{max-width:100%}
+</style></head><body><nav aria-label="章节导航"><a href="#section1">5.1 疫苗任务解析与可复现基线</a>
+<a href="#section2">5.2 控制变量与消融实验</a>
+<a href="#section3">5.3 AI 辅助建模与结果核查</a>
+<a href="#section4">5.4 模型定型、预测交付与实验复盘</a>
+<a href="#section5">本章小结</a>
+<a href="#section6">本章思维导图</a>
+<a href="#section7">知识总结</a>
+<a href="#section8">学习资源</a></nav><article><h1>第 5 章 实验证据、模型改进与竞赛交付</h1>
+<link rel="stylesheet" href="资源/拓展阅读.css">
+
+<p>设想你在社区做志愿者，收回一叠关于疫苗的问卷：有人很愿意接种，有人仍在犹豫；有人听过专业人士的建议，也有人把几道题留了白。把这些回答录入表格后，怎样让模型作出有根据的预测？换一种方法，成绩提高了一点，又怎样知道它确实有帮助？这一章，我们就沿着一份疫苗问卷，从读懂任务、建立基线一路走到检验改动和交付结果，把前面学过的本领串成一次完整实验。</p>
+<p>第一遍先跟着一名受访者走：分清问卷输入和三个预测目标，再看一项改动怎样接受检验，最后核对预测是否交到正确的人。指标的改善方向、配对比较和结论边界属于必读；选读框中的完整循环与符号，运行实验时再回查也可以。求和、概率和参数更新的读法见<a href="../%E9%99%84%E5%BD%95/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#appendix-F">附录 F 数学回顾与速查</a>。</p>
+<p>这里使用 2026 年 IAIO 现场赛的公共卫生挑战（IAIO Public Health Challenge）数据。题面介绍，它源于一次大型公共卫生事件期间开展的全国性调查，匿名问卷记录了人们的风险认知、防护行为、疫苗态度和家庭背景。Train 提供 12934 条有标签记录，Test 提供 12954 条无标签记录；每条记录都有编号和 35 个输入特征，Train 另含意愿分数、第一种疫苗接种状态、第二种疫苗接种状态这 3 个目标。模型需要分别预测意愿分数和两种接种概率，并检查不同年龄组的表现。</p>
+<p>疫苗以 v1、v2 匿名表示，年龄组使用类别代码，不能据此猜测具体疾病或实际年龄范围。</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;align-items:start">
+<figure style="margin:0"><img src="章末图片/疫苗接种用品.jpg" alt="疫苗接种用品的实物照片" style="width:100%;height:auto"><figcaption>图 5-0-1 疫苗接种用品。照片用于介绍任务情境，不对应本章的具体记录或疫苗类别。</figcaption></figure>
+<figure style="margin:0"><img src="章末图片/填写问卷实景.jpg" alt="填写登记问卷的实景照片" style="width:100%;height:auto"><figcaption>图 5-0-2 问卷填写情境。把回答整理为结构一致的记录，是开展表格预测的起点。</figcaption></figure>
+</div>
+
+<p>下面的图是全章的推进顺序。沿箭头从 5.1 读到 5.4，每读完一节，回来找一找这一步留下了什么证据，下一步又会怎样使用它。</p>
+<p><img src="%E7%AB%A0%E6%9C%AB%E5%9B%BE%E7%89%87/%E6%9C%AC%E7%AB%A0%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF.svg" alt="第五章四节内容与证据流程"></p>
+<p>图 5-0-3 从任务解析、改动检验到预测交付的学习路线。</p>
+<table>
+<thead>
+<tr>
+<th>学习环节</th>
+<th>需要回答的问题</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>建立基线</td>
+<td>预测什么，用什么评价，哪些记录参与学习</td>
+</tr>
+<tr>
+<td>对照与消融</td>
+<td>改变什么，结果支持怎样的判断</td>
+</tr>
+<tr>
+<td>核查建议</td>
+<td>任务、代码和声称的成绩是否一致</td>
+</tr>
+<tr>
+<td>定型与交付</td>
+<td>为何选择该方案，预测能否对应正确记录</td>
+</tr>
+</tbody></table>
+<p>每节配有两项可独立操作的互动，分别练习正文中的关键判断。也可使用<a href="%E4%BA%92%E5%8A%A8/%E7%96%AB%E8%8B%97%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E5%AE%9E%E9%AA%8C%E5%8F%B0.html">疫苗机器学习实验台</a>，使用本章完整数据，在浏览器中完成处理、训练、验证、消融、全量重训和预测导出。正文图表对应配套 Notebook 的 sklearn 实测结果；实验台使用便于交互的线性与逻辑回归实现，运行结果以页面实际计算为准。</p>
+<h2 id="section1">5.1 疫苗任务解析与可复现基线</h2>
+<p>拿到一叠调查问卷，直接把它们塞给模型，就像还没看清题目便开始答卷：表里的编号、回答和答案，各有各的用途。有的空格需要处理，有的数字其实代表类别。我们先把这些角色分清，再建立一个能够重复运行的简单方案，把数据处理、训练和评价连起来，作为后续改动的比较起点。这就是基线。</p>
+<h3>明确三个目标与四项指标</h3>
+<p>先看数据表的一行。每行对应一名受访者，35 个输入描述认知、预防行为、专业建议、疫苗态度和匿名背景。沿着这一行分清问卷内容与预测目标：编号用于关联记录，三列答案用于学习，都不能混入输入。</p>
+<p><img src="%E7%AB%A0%E6%9C%AB%E5%9B%BE%E7%89%87/%E6%95%B0%E6%8D%AE%E5%89%8D%E4%BA%94%E6%9D%A1%E8%AE%B0%E5%BD%95.png" alt="问卷真实数据前五条记录与字段角色"></p>
+<p>图 5-1-1 数据表的前五条记录，选取部分字段展示。灰色列是编号，蓝色列是输入，橙色列是三个预测目标；左侧索引只是显示位置，不参加建模。</p>
+<p>意愿分数在 0～10 之间，是回归目标；两种接种状态各为 0 或 1，是两个分类目标，模型分别输出接种概率。意愿高不等于已经接种，三个目标需要独立学习。</p>
+<p><img src="5.1_%E7%96%AB%E8%8B%97%E4%BB%BB%E5%8A%A1%E8%A7%A3%E6%9E%90%E4%B8%8E%E5%8F%AF%E5%A4%8D%E7%8E%B0%E5%9F%BA%E7%BA%BF/%E5%9B%BE%E7%89%87/%E5%9B%BE5-1-2_%E4%BB%BB%E5%8A%A1%E4%B8%8E%E5%9B%9B%E9%A1%B9%E6%8C%87%E6%A0%87.png" alt="35 个问卷字段分别进入意愿回归器与两个接种分类器；第一种疫苗的同一组概率还按五个年龄组评价"></p>
+<p>图 5-1-2 35 个问卷字段分别进入意愿回归器与两个接种分类器；第一种疫苗的同一组概率还按五个年龄组评价。三个目标对应四项原始指标。</p>
+<table>
+<thead>
+<tr>
+<th>输出与评价对象</th>
+<th>原始指标</th>
+<th>改善方向</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>意愿预测</td>
+<td>MAE</td>
+<td>越低越好</td>
+</tr>
+<tr>
+<td>第一种疫苗概率</td>
+<td>整体 AUC</td>
+<td>越高越好</td>
+</tr>
+<tr>
+<td>第二种疫苗概率</td>
+<td>整体 AUC</td>
+<td>越高越好</td>
+</tr>
+<tr>
+<td>第一种概率在五个年龄组的表现</td>
+<td>最小年龄组 AUC</td>
+<td>越高越好</td>
+</tr>
+</tbody></table>
+<p><strong>必读｜指标的方向与分组含义</strong></p>
+<p>设第 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi></mrow><annotation encoding="application/x-tex">i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6595em;"></span><span class="mord mathnormal">i</span></span></span></span> 条验证记录的真实意愿为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">y_i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>、预测为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover accent="true"><mi>y</mi><mo>^</mo></mover><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\hat y_i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord accent"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1944em;"><span class="mord">^</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1944em;"><span></span></span></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>，共有 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 条记录。年龄组用 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi></mrow><annotation encoding="application/x-tex">g</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">g</span></span></span></span> 表示：</p>
+<p><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mrow><mi mathvariant="normal">M</mi><mi mathvariant="normal">A</mi><mi mathvariant="normal">E</mi></mrow><mo>=</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><mi mathvariant="normal">∣</mi><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><msub><mover accent="true"><mi>y</mi><mo>^</mo></mover><mi>i</mi></msub><mi mathvariant="normal">∣</mi><mo separator="true">,</mo><mspace width="2em"/><msub><mi>A</mi><mi>min</mi><mo>⁡</mo></msub><mo>=</mo><munder><mrow><mi>min</mi><mo>⁡</mo></mrow><mrow><mi>g</mi><mo>∈</mo><mo stretchy="false">{</mo><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">A</mi><mi mathvariant="normal">T</mi><mi mathvariant="normal">_</mi><mn>00</mn></mrow><mo separator="true">,</mo><mo>…</mo><mo separator="true">,</mo><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">A</mi><mi mathvariant="normal">T</mi><mi mathvariant="normal">_</mi><mn>04</mn></mrow><mo stretchy="false">}</mo></mrow></munder><msub><mrow><mi mathvariant="normal">A</mi><mi mathvariant="normal">U</mi><mi mathvariant="normal">C</mi></mrow><mi>g</mi></msub><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">
+\mathrm{MAE}=\frac{1}{n}\sum_{i=1}^{n}|y_i-\hat y_i|,
+\qquad
+A_{\min}=\min_{g\in\{\mathrm{CAT\_00},\ldots,\mathrm{CAT\_04}\}}\mathrm{AUC}_g .
+</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord"><span class="mord mathrm">MAE</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.9291em;vertical-align:-1.2777em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">n</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.6514em;"><span style="top:-1.8723em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span><span class="mrel mtight">=</span><span class="mord mtight">1</span></span></span></span><span style="top:-3.05em;"><span class="pstrut" style="height:3.05em;"></span><span><span class="mop op-symbol large-op">∑</span></span></span><span style="top:-4.3em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.2777em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">∣</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord accent"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1944em;"><span class="mord">^</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1944em;"><span></span></span></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord">∣</span><span class="mpunct">,</span><span class="mspace" style="margin-right:2em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3175em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mop mtight"><span class="mtight">m</span><span class="mtight">i</span><span class="mtight">n</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.6913em;vertical-align:-1.008em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-2.309em;margin-left:0em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.03588em;">g</span><span class="mrel mtight">∈</span><span class="mopen mtight">{</span><span class="mord mtight"><span class="mord mathrm mtight">CAT_00</span></span><span class="mpunct mtight">,</span><span class="minner mtight">…</span><span class="mpunct mtight">,</span><span class="mord mtight"><span class="mord mathrm mtight">CAT_04</span></span><span class="mclose mtight">}</span></span></span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span><span class="mop">min</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.008em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord"><span class="mord mathrm">AUC</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.03588em;">g</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mord">.</span></span></span></span></span></p>
+<p>读 MAE 的公式时，可以先看一条记录：真实值减去预测值，再取绝对值，便得到这条预测的偏差大小。把这些大小求平均，就得到 MAE。这样处理以后，预测偏高与偏低不会相互抵消。</p>
+<p>最小组 AUC 则先在各年龄组内评价第一种疫苗的概率排序，再取最小值。它复用同一目标与概率，没有增加第四个标签。年龄代码表示匿名类别，本章没有把代码的先后当作年龄大小；它既可作为输入，也可用于评价分组。</p>
+<p>AUC 关注接种记录能否排在未接种记录之前，应使用连续概率计算。0.51 与 0.95 可能被判为同一类别，却包含不同的排序信息。如果先把概率变成类别，这部分信息就丢失了。</p>
+<p><img src="5.1_%E7%96%AB%E8%8B%97%E4%BB%BB%E5%8A%A1%E8%A7%A3%E6%9E%90%E4%B8%8E%E5%8F%AF%E5%A4%8D%E7%8E%B0%E5%9F%BA%E7%BA%BF/%E5%9B%BE%E7%89%87/%E5%9B%BE5-1-3_%E7%96%AB%E8%8B%97%E9%AA%8C%E8%AF%81ROC.png" alt="线性基线在 2587 条疫苗验证记录上的 ROC 曲线与阈值检查"></p>
+<p>图 5-1-3 线性基线在 2587 条疫苗验证记录上的 ROC 曲线与阈值检查。横轴是假正例率，纵轴是真正例率；降低阈值会同时改变检出的接种记录与误报记录，整条曲线下的面积为 0.8678。</p>
+<p>图中的 ROC 曲线可以从一个阈值读起。本次验证共有 552 条接种记录、2035 条未接种记录。仍用 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi></mrow><annotation encoding="application/x-tex">p</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span></span></span></span> 表示接种概率、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi></mrow><annotation encoding="application/x-tex">t</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6151em;"></span><span class="mord mathnormal">t</span></span></span></span> 表示阈值，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>≥</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">p\ge t</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8304em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6151em;"></span><span class="mord mathnormal">t</span></span></span></span> 时判为接种。取 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">t=0.5</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6151em;"></span><span class="mord mathnormal">t</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0.5</span></span></span></span>，得到 280 个真正例和 117 个假正例，因此 ROC 上的对应坐标是</p>
+<p><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mrow><mi mathvariant="normal">T</mi><mi mathvariant="normal">P</mi><mi mathvariant="normal">R</mi></mrow><mo>=</mo><mfrac><mn>280</mn><mn>552</mn></mfrac><mo>≈</mo><mn>0.5072</mn><mo separator="true">,</mo><mspace width="2em"/><mrow><mi mathvariant="normal">F</mi><mi mathvariant="normal">P</mi><mi mathvariant="normal">R</mi></mrow><mo>=</mo><mfrac><mn>117</mn><mn>2035</mn></mfrac><mo>≈</mo><mn>0.0575.</mn></mrow><annotation encoding="application/x-tex">
+\mathrm{TPR}=\frac{280}{552}\approx0.5072,\qquad
+\mathrm{FPR}=\frac{117}{2035}\approx0.0575 .
+</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord"><span class="mord mathrm">TPR</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">552</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">280</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord">0.5072</span><span class="mpunct">,</span><span class="mspace" style="margin-right:2em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathrm">FPR</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">2035</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">117</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0.0575.</span></span></span></span></span></p>
+<p>这两个分母分别圈定了真实接种者与真实未接种者。纵坐标表示找回了多少接种记录，横坐标表示误报了多少未接种记录；两者都是各自人群中的比例。</p>
+<p>阈值降到 0.25 时，检出和误报都会增加，对应点也随之移动。一个阈值对应曲线上的一个点，整条曲线下的面积才是 AUC。</p>
+<blockquote>
+<p><strong>停一下，想一想：</strong> 整体 AUC 提高，能否说明每个年龄组都提高？还需要查看什么？</p>
+</blockquote>
+<h3>固定数据职责与处理规则</h3>
+<p>评价办法明确后，再确定学习与检查的数据职责。12934 条有标签记录固定分为 10347 条训练记录和 2587 条验证记录，三个目标共用同一划分。另有 12954 条无标签记录，留待方案定型后预测。</p>
+<p>划分兼顾年龄组和两项接种标签的组合，并保存编号清单。这样，更换方案时仍然预测同一批验证记录，分数变化不会混入更换样本的影响。后续用验证结果选择方案，报告的就是开发阶段的验证证据。</p>
+<p><img src="5.1_%E7%96%AB%E8%8B%97%E4%BB%BB%E5%8A%A1%E8%A7%A3%E6%9E%90%E4%B8%8E%E5%8F%AF%E5%A4%8D%E7%8E%B0%E5%9F%BA%E7%BA%BF/%E5%9B%BE%E7%89%87/%E5%9B%BE5-1-4_%E6%95%B0%E6%8D%AE%E8%81%8C%E8%B4%A3%E4%B8%8E%E6%8B%9F%E5%90%88%E8%BE%B9%E7%95%8C.png" alt="同一份编号清单固定 10347 条训练记录与 2587 条验证记录，三个任务共用该划分"></p>
+<p>图 5-1-4 同一份编号清单固定 10347 条训练记录与 2587 条验证记录，三个任务共用该划分。填补、编码与模型只在训练部分拟合；12954 条无标签记录留待方案定型后预测。</p>
+<p>划分固定后，先看看训练部分的标签分布。意愿分数可以落在两个整数之间，两种接种标签却各自只有 0 和 1；同一位受访者也可能接种两种疫苗，不能把它们当成二选一。</p>
+<p><img src="5.1_%E7%96%AB%E8%8B%97%E4%BB%BB%E5%8A%A1%E8%A7%A3%E6%9E%90%E4%B8%8E%E5%8F%AF%E5%A4%8D%E7%8E%B0%E5%9F%BA%E7%BA%BF/%E5%9B%BE%E7%89%87/%E5%9B%BE5-1-5_%E8%AE%AD%E7%BB%83%E7%9B%AE%E6%A0%87%E5%88%86%E5%B8%83.png" alt="固定训练部分的意愿分数分布与两种接种标签比例"></p>
+<p>图 5-1-5 10347 条训练记录的三个真实目标。左图按宽度为 1 的区间统计意愿分数；右图分别统计两种疫苗的接种与未接种记录，每条横带的分母都是 10347。</p>
+<p>第一种疫苗有 2207 条接种记录，占 21.3%；第二种有 4846 条，占 46.8%。假如把所有人都判成未接种，第一项也能碰对不少记录，但并没有学会区分谁更可能接种。这提醒我们：读评价结果时，要记得两类标签原本各有多少，不能只盯着一个看起来很高的数字。</p>
+<p>再看看问卷中的空白。下面只统计原始输入，不把目标列或编号混进来；所有比例仍使用同一批训练记录作为分母。</p>
+<p><img src="5.1_%E7%96%AB%E8%8B%97%E4%BB%BB%E5%8A%A1%E8%A7%A3%E6%9E%90%E4%B8%8E%E5%8F%AF%E5%A4%8D%E7%8E%B0%E5%9F%BA%E7%BA%BF/%E5%9B%BE%E7%89%87/%E5%9B%BE5-1-6_%E8%AE%AD%E7%BB%83%E5%AD%97%E6%AE%B5%E7%BC%BA%E5%A4%B1%E5%88%86%E5%B8%83.png" alt="固定训练部分缺失最多的八个输入字段及完整记录数量"></p>
+<p>图 5-1-6 训练部分缺失数量最多的 8 个输入字段。10347 条记录中，7736 条至少有一项输入缺失，只有 2611 条的 35 项输入全部有记录；图中空值不包括明确填写的“不清楚”类别。</p>
+<p>职业、行业和保险字段留下的空白较多。如果见到空白就删掉整行，会丢掉大量已经回答其他问题的人。空白也不能直接改成表示否的 0：没有记录与明确回答否，含义不同。</p>
+<p>接下来处理问卷中的空值和类别。数值字段用训练部分的中位数填补缺失，加入缺失标记，再标准化。填补使模型能够接收数值，缺失标记则保留这项回答原本是否缺失的信息。类别字段用独立标记填补缺失，再独热编码。</p>
+<p>字段里出现数字，并不一定意味着可以按大小比较。六项态度中的代码 3 表示不清楚，应作为类别处理，不能当作态度强弱的中点。</p>
+<p><img src="5.1_%E7%96%AB%E8%8B%97%E4%BB%BB%E5%8A%A1%E8%A7%A3%E6%9E%90%E4%B8%8E%E5%8F%AF%E5%A4%8D%E7%8E%B0%E5%9F%BA%E7%BA%BF/%E5%9B%BE%E7%89%87/%E5%9B%BE5-1-5_%E7%9C%9F%E5%AE%9E%E5%B9%B4%E9%BE%84%E7%BB%84%E7%8B%AC%E7%83%AD%E7%BC%96%E7%A0%81.png" alt="以实际问卷的匿名年龄组为例，把类别转换成五个指示列"></p>
+<p>图 5-1-7 以实际问卷的匿名年龄组为例，把类别转换成五个指示列。每行对应原记录，每列表示是否属于指定组；类别编码本身不表示年龄次序。</p>
+<p>沿图中的一行横向阅读，只有所属类别对应的列为 1，其余列为 0；再沿一列纵向阅读，就能找出属于同一类别的记录。</p>
+<p>这些步骤与模型组成 Pipeline，即顺序执行的处理流程。训练部分确定填补值、尺度和编码列；验证与最终预测复用已确定的规则。这样，同一列在各部分始终表达同一含义。验证中未见过的类别按既定方式处理，不重新拟合。</p>
+<h3>建立基线并检查分组</h3>
+<p>处理流程确定后，先用常数模型作朴素参照：意愿统一预测训练中位数，两种分类统一预测各自的训练接种比例。可以把它想成一个还没看问卷内容的预测者：不论谁来，它都给出同样的回答。随后用线性回归预测意愿、两个逻辑回归预测接种概率，在同一验证集上比较，观察利用问卷输入后是否有所改善。</p>
+<p><img src="5.1_%E7%96%AB%E8%8B%97%E4%BB%BB%E5%8A%A1%E8%A7%A3%E6%9E%90%E4%B8%8E%E5%8F%AF%E5%A4%8D%E7%8E%B0%E5%9F%BA%E7%BA%BF/%E5%9B%BE%E7%89%87/%E5%9B%BE5-1-6_%E5%9F%BA%E7%BA%BF%E6%AF%94%E8%BE%83.png" alt="朴素参照与线性模型的四项验证指标"></p>
+<p>图 5-1-8 相同验证集上的朴素参照与线性基线；MAE 向下改善，三项 AUC 向上改善，不能直接相加。</p>
+<p>读这组对照时，应在每一项指标内比较两个方案。线性基线的意愿 MAE 为 0.1229，两种接种 AUC 为 0.8678 和 0.8487，最小年龄组 AUC 为 0.8375。常数分类器没有排序能力，AUC 为 0.5；线性基线的提高表明输入提供了可利用的信息。这些原始指标方向、尺度不同，不能直接相加。</p>
+<blockquote>
+<p><strong>停一下，想一想：</strong> MAE 降低而最小年龄组 AUC 也降低时，怎样描述结果才准确？</p>
+</blockquote>
+<p>整体对照之后，再把第一种疫苗的预测按年龄组展开。最小值只能指出最弱表现，应结合每组 AUC、样本数和两类标签数量阅读下图，判断变化来自哪一组，以及涉及多少记录。</p>
+<p><img src="5.1_%E7%96%AB%E8%8B%97%E4%BB%BB%E5%8A%A1%E8%A7%A3%E6%9E%90%E4%B8%8E%E5%8F%AF%E5%A4%8D%E7%8E%B0%E5%9F%BA%E7%BA%BF/%E5%9B%BE%E7%89%87/%E5%9B%BE5-1-7_%E5%B9%B4%E9%BE%84%E7%BB%84%E8%AF%84%E4%BB%B7.png" alt="各年龄组验证 AUC 以及样本覆盖"></p>
+<p>图 5-1-9 第一种疫苗概率的分组 AUC 与各组验证记录数；图中最小值来自同一模型、同一验证划分。</p>
+<p>组内 AUC 需要比较正类与负类记录。若某组只有一类真实标签，就无法组成正负配对，按第三章介绍的通常定义不能计算 AUC。本赛题在计分时约定把这种情况记为 0.5，并保留说明；这只是本赛题的特殊规则，不能当作所有任务通用的 AUC 定义。有正负两类时，正常计算出的 AUC 可能低于 0.5，不能强行截高。这个指标检查五个年龄组的排序表现，不能据此宣称所有公平性问题都已解决。</p>
+<blockquote class="history-reading">
+<p><span id="history-5-1"></span><strong>【拓展阅读】自助法：只有一份样本，怎样估计结果的波动</strong></p>
+<figure class="history-figure"><img src="图片/拓展阅读/布拉德利埃弗龙_2007.jpg" alt="布拉德利·埃弗龙，2007 年。自助法把复杂统计量的不确定性估计转化为重复计算。"><figcaption>拓展图 5-1 布拉德利·埃弗龙，2007 年。自助法把复杂统计量的不确定性估计转化为重复计算。</figcaption></figure>
+
+<p>1979 年，斯坦福大学统计学家布拉德利·埃弗龙提出自助法（bootstrap），回应一个常见难题：已经算出平均值、中位数或预测误差，但如果重新采集一批数据，这个结果会变多少？真实总体通常未知，重新调查又昂贵；为每个复杂统计量单独推导误差公式，也很困难。埃弗龙在研究已有的刀切法时，发展出用计算模拟重复抽样的通用思路。</p>
+<p>做法是把手中的样本当作总体的近似，每次有放回地抽取同样数量的记录，再计算一次关心的统计量。反复进行，就得到一组可能的结果，用它们的分散程度估计不确定性。同一条记录可能被抽到多次，也可能一次没有出现。1987 年，埃弗龙进一步改进自助置信区间，对偏差和分布不对称等情况作调整，使许多难写出简洁公式的问题能够通过计算处理。</p>
+<p>例如，调查者想知道一批居民的通勤时间中位数是否稳定，可以对已有记录反复重抽，观察中位数怎样变化。不过，自助法不会凭空补出没有调查到的人群；若原样本漏掉了夜班工人，重抽再多次也不能弥补这一缺口。它最初关注的是估计结果有多不稳定；后来将多个重抽样模型的预测合并，则是另一种用途。</p>
+</blockquote>
+<h3>留下可复现的记录</h3>
+<p>一个基线不仅要得到分数，还应让别人能够找回分数的来由。复现需要保存数据版本、编号划分、处理与模型配置、软件环境、逐条预测和指标。随机种子只固定随机选择，不能替代这些记录。</p>
+<p><img src="5.1_%E7%96%AB%E8%8B%97%E4%BB%BB%E5%8A%A1%E8%A7%A3%E6%9E%90%E4%B8%8E%E5%8F%AF%E5%A4%8D%E7%8E%B0%E5%9F%BA%E7%BA%BF/%E5%9B%BE%E7%89%87/%E5%9B%BE5-1-8_%E5%A4%8D%E7%8E%B0%E8%AF%81%E6%8D%AE%E9%93%BE.png" alt="沿一次基线实验追溯数据版本、编号划分、字段处理、模型设置与逐条预测"></p>
+<p>图 5-1-10 沿一次基线实验追溯数据版本、编号划分、字段处理、模型设置与逐条预测。预测不同与指标不同指向不同的排查起点；随机种子只是复现条件之一。</p>
+<p>可以沿图中的联系，从指标追到逐条预测，再追到处理规则与原始问卷。重新运行后，若预测不同，先查输入与训练；若预测相同而分数不同，先查标签对应和指标。逐条预测使结果可以复算，数据文件指纹帮助识别版本变化。</p>
+<blockquote>
+<p><strong>停一下，想一想：</strong> 两人使用相同种子和模型名，却得到不同成绩，应优先核对哪些条件？</p>
+</blockquote>
+<p>现在，问卷的输入与目标、训练与验证的职责，以及四项评价标准都有了明确位置；简单模型也给出了可以复算的比较起点。接下来，我们要试着改动它。保留这份基线和同一批验证记录，才能看清换模型或删去一组信息之后，究竟发生了什么变化。</p>
+<h3>配套学习</h3>
+<ul>
+<li><a href="5.1_%E7%96%AB%E8%8B%97%E4%BB%BB%E5%8A%A1%E8%A7%A3%E6%9E%90%E4%B8%8E%E5%8F%AF%E5%A4%8D%E7%8E%B0%E5%9F%BA%E7%BA%BF/%E4%BA%92%E5%8A%A8/01_%E9%97%AE%E5%8D%B7%E9%A2%84%E5%A4%84%E7%90%86%E5%B7%A5%E5%9D%8A.html">问卷预处理工坊</a>：修改记录副本与填补方式，查看训练统计、标准化和独热编码，比较训练与验证的职责。</li>
+<li><a href="5.1_%E7%96%AB%E8%8B%97%E4%BB%BB%E5%8A%A1%E8%A7%A3%E6%9E%90%E4%B8%8E%E5%8F%AF%E5%A4%8D%E7%8E%B0%E5%9F%BA%E7%BA%BF/%E4%BA%92%E5%8A%A8/02_%E5%9F%BA%E7%BA%BF%E8%AE%AD%E7%BB%83%E4%B8%8E%E5%88%86%E7%BB%84%E8%AF%8A%E6%96%AD.html">基线训练与分组诊断</a>：实际训练两种基线，观察损失曲线、四项指标、年龄组与逐条预测，并导出证据。</li>
+<li><a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E7%AC%AC%E4%BA%94%E7%AB%A0/5.1_%E7%96%AB%E8%8B%97%E4%BB%BB%E5%8A%A1%E8%A7%A3%E6%9E%90%E4%B8%8E%E5%8F%AF%E5%A4%8D%E7%8E%B0%E5%9F%BA%E7%BA%BF/%E5%AE%9E%E9%AA%8C/%E7%96%AB%E8%8B%97%E4%BB%BB%E5%8A%A1%E8%A7%A3%E6%9E%90%E4%B8%8E%E5%8F%AF%E5%A4%8D%E7%8E%B0%E5%9F%BA%E7%BA%BF.ipynb">疫苗任务解析与可复现基线</a>：运行正文的 sklearn 基线，保存逐条预测和分组结果。</li>
+</ul>
+<h2 id="section2">5.2 控制变量与消融实验</h2>
+<p>做一道熟悉的菜时，如果同时换了调料、火候和食材，即使味道变好了，也很难说清是哪一步起了作用。改进模型也有类似的难题：换模型的同时删掉几列问卷，分数变化该算在谁身上？接下来，我们先在相同条件下比较模型，再把态度、推荐等信息分组移除，观察模型少知道一件事以后会怎样。这就是控制变量与消融实验要帮我们回答的问题。</p>
+<h3>从模型对照走向组成分析</h3>
+<p>回答删字段的问题之前，先看一次模型对照。固定输入、划分、处理与评价，用指定配置的随机森林替换线性基线。两个方案分别训练，再预测同一批 2587 条验证记录，主动改变的只有模型。这样，比较面对的是相同的问题，不会把验证记录的难易变化也算作模型的变化。</p>
+<p><img src="5.2_%E6%8E%A7%E5%88%B6%E5%8F%98%E9%87%8F%E4%B8%8E%E6%B6%88%E8%9E%8D%E5%AE%9E%E9%AA%8C/%E5%9B%BE%E7%89%87/%E5%9B%BE5-2-1_%E5%8F%97%E6%8E%A7%E6%A8%A1%E5%9E%8B%E5%AF%B9%E7%85%A7.png" alt="疫苗模型对照的条件与四项实测指标"></p>
+<p>图 5-2-1 上方列出模型替换时的固定条件，下方比较四项验证指标。意愿 MAE 越低越好，三项 AUC 越高越好；每一行都比较相同的验证记录。</p>
+<p>读图时，可以先看每项指标的改善方向，再比较同一行中的两个结果。完整森林的意愿 MAE 为 0.2139，高于线性基线的 0.1229；三项 AUC 也下降。因此，本次配置不足以支持替换基线。这个判断对应眼前的配置和划分，还不能推广成所有森林都更差。</p>
+<p>模型对照回答哪套方案更好，却没有单独检验态度字段。若要研究这组字段的作用，就要把问题收窄：固定模型设置，只改变输入组成。<strong>消融实验</strong>就是从完整方案移除指定组成部分，重新训练和评价，观察性能变化。它是控制变量的一种具体实验方法。</p>
+<p>下面继续使用这套森林，研究它怎样利用态度和推荐信息，并不把它选为最终交付方案。结论也只描述这套森林：若想知道线性基线是否同样依赖这些字段，还要在基线上重复消融。</p>
+<blockquote>
+<p><strong>停一下，想一想：</strong> 一个方案既删态度字段又增加树数，能单独说明态度字段的作用吗？应补做什么对照？</p>
+</blockquote>
+<h3>明确移除对象与比较背景</h3>
+<p>先把输入分为三组：六项疫苗态度、两项专业推荐，以及其余 27 项输入。态度包含两种疫苗的效果、风险与副作用意见；推荐记录专业人士是否推荐。</p>
+<p>推荐字段为什么值得单独检查？先观察训练记录，把有推荐、未推荐和未记录三类回答分别数一遍，再看每类中有多少人接种。</p>
+<p><img src="5.2_%E6%8E%A7%E5%88%B6%E5%8F%98%E9%87%8F%E4%B8%8E%E6%B6%88%E8%9E%8D%E5%AE%9E%E9%AA%8C/%E5%9B%BE%E7%89%87/%E5%9B%BE5-2-2_%E4%B8%93%E4%B8%9A%E6%8E%A8%E8%8D%90%E4%B8%8E%E6%8E%A5%E7%A7%8D%E6%AF%94%E4%BE%8B.png" alt="固定训练部分按专业推荐回答分组的两种疫苗实际接种比例"></p>
+<p>图 5-2-2 两种疫苗分别按对应的专业推荐回答分组。横条表示组内实际接种比例，下方列出接种人数与组内总人数；空白回答单列，没有并入未推荐组。</p>
+<p>第一种疫苗中，有推荐组的接种比例约为 52.1%，未推荐组约为 14.0%。这样的差异值得提出假设：推荐字段可能为预测提供信息。不过，两组人在年龄、健康状况等方面也可能不同，比例差不能直接说明推荐造成了多少变化。要检验模型是否利用了这组信息，还得在相同条件下比较保留与移除它的方案。</p>
+<div class="paired-comparison">
+
+<p><strong>必读｜先走通一对比较</strong></p>
+<p>先只看意愿预测，并且只比较两个森林：一个保留全部输入，另一个删去六项态度，推荐和其余输入都保留。删去发生在训练之前，两个版本都要重新拟合，再预测同一批 2587 条验证记录。先把这一次比较看明白，再扩展到其他字段组合。</p>
+<table>
+<thead>
+<tr>
+<th>意愿预测版本</th>
+<th align="right">保留的原始字段数</th>
+<th align="right">验证 MAE</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>完整森林</td>
+<td align="right">35</td>
+<td align="right">0.2139</td>
+</tr>
+<tr>
+<td>去态度森林</td>
+<td align="right">29</td>
+<td align="right">0.9821</td>
+</tr>
+</tbody></table>
+<p>仍用前文的 MAE 比较两个版本。在推荐字段都保留的条件下，用删除态度后的 MAE 减去完整版本的 MAE，得到误差增量：</p>
+<p><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mn>0.9821</mn><mo>−</mo><mn>0.2139</mn><mo>=</mo><mn>0.7682.</mn></mrow><annotation encoding="application/x-tex">
+0.9821-0.2139=0.7682.
+</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">0.9821</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0.2139</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0.7682.</span></span></span></span></span></p>
+<p>这个差值为正，表示删去态度使误差增加，支持态度字段在当前条件下提供了有用信息。对 AUC，若也用正差表示删除后表现变差，就用保留该组时的值减去移除后的值。先统一差值的含义，才容易把不同指标的观察放在一起解释。</p>
+</div>
+
+<p>这张小表只回答意愿目标上的一个问题。接下来再改变推荐是否保留，看看态度的作用会不会随背景变化；最后才把同样的比较方法用于两种接种预测和年龄组评价。</p>
+<p>分别决定态度与推荐是否保留，就得到完整、去态度、去推荐、两组都去四种组合，分别含 35、29、33、27 个原始字段，编码后的列数另算。四格把要运行的版本列全，也帮助读者看清每次比较究竟少了什么。</p>
+<p><img src="5.2_%E6%8E%A7%E5%88%B6%E5%8F%98%E9%87%8F%E4%B8%8E%E6%B6%88%E8%9E%8D%E5%AE%9E%E9%AA%8C/%E5%9B%BE%E7%89%87/%E5%9B%BE5-2-2_%E5%9B%9B%E6%A0%BC%E6%B6%88%E8%9E%8D%E9%87%8D%E8%AE%AD.png" alt="态度与推荐两组字段的四格消融及重新训练路径"></p>
+<p>图 5-2-3 两组字段各有保留和移除两种状态，组合成四个森林版本。每格都重新拟合处理与模型，再预测同一批验证记录；六项态度与两项推荐以外的 27 项输入始终保留。</p>
+<p>一次删去整组态度，检验的是该组整体的作用，结果不能用来排出六个字段的重要性。若有从态度派生的特征，也应同时移除，否则换一种写法的信息仍留在输入中。删字段不删记录：四个版本使用相同受访者、标签和编号，才是在同一批问题上比较信息的增减。</p>
+<p>同一组字段有没有用，还与模型已经知道什么有关。四格实验正好能把这个背景分开看。比较完整版本与去态度版本，考察的是推荐仍存在时的态度作用；比较去推荐与两组都去，考察的是没有推荐时的态度作用。每一对都只有态度这一组发生变化，但两对的起点不同。因此，“态度贡献了多少”还需要说明是在怎样的输入背景下比较。</p>
+<blockquote class="history-reading">
+<p><span id="history-5-2"></span><strong>【拓展阅读】田间试验的启发：怎样分清肥料的作用</strong></p>
+<figure class="history-figure history-document"><a href="图片/拓展阅读/洛桑草地试验_未施肥与铵盐_1905.jpg" title="查看原图"><img src="图片/拓展阅读/洛桑草地试验_未施肥与铵盐_1905.jpg" alt="1905 年书中的洛桑草地试验样本：左为未施肥的 3 号地块，右为仅施铵盐的 5 号地块。这是费希尔到来前的长期试验背景，并非他后来提出的随机化设计。"></a><figcaption>拓展图 5-2 1905 年书中的洛桑草地试验样本：左为未施肥的 3 号地块，右为仅施铵盐的 5 号地块。这是费希尔到来前的长期试验背景，并非他后来提出的随机化设计。</figcaption></figure>
+
+<p>1919 年，罗纳德·费希尔来到英国洛桑试验站，面对的是多年积累的农作物试验记录。判断肥料是否增产，看似只需比较收成，却会遇到土壤肥力、地块位置和天气等干扰。假如一种肥料恰好施在更肥沃的土地上，收成较高就未必是肥料的功劳。1926 年，他在田间试验设计论文中系统讨论怎样提高比较精度，并给出可信的误差估计。</p>
+<p>他的关键思路包括重复试验、随机安排处理，以及把条件相近的地块组成区组。在每个区组内安排不同处理，可以减少土地差异对比较的干扰；随机分配则避免人为安排与处理混杂。随后，1935 年的《实验设计》进一步系统阐述相关原则。研究者还通过因素组合试验考察两种处理一起使用时的效果，识别某个因素的作用是否取决于另一个因素。</p>
+<p>设想同时研究两种肥料：都不用、只用第一种、只用第二种、两种都用，就组成四种处理。第一种肥料是否增产，可以分别在第二种存在与不存在时比较；若两次效果不同，便说明因素之间可能存在相互作用。把处理安排清楚，再记录没有获益的结果，能让研究者知道结论是在什么条件下成立的。</p>
+</blockquote>
+<h3>移除后必须重新训练</h3>
+<p>删去字段后，为什么还要重新训练？完整森林已经根据态度字段建立分裂规则。如果只在验证时把态度值改成零，旧规则仍在使用，零也可能有特定含义。模型经历的是输入突然改变，并没有机会学习怎样依靠剩余字段预测。这是在检查模型对输入扰动的反应，不能代表从未使用态度信息的方案。</p>
+<p>因此，消融从训练之前开始：先选定保留字段，再新建处理流程与模型，重新学习填补、编码和预测规则。固定的是处理方法与模型配置，不是要求学出的规则相同。输入改变后，模型可以重新利用剩余信息；验证部分则始终只应用已学到的规则，用来检验这种学习的结果。</p>
+<p>四个版本各训练一个回归器和两个分类器，共 12 个模型；每个版本报告四项主要指标，年龄组评价复用第一种疫苗的概率。本次森林统一使用 100 棵树、最大深度 10、叶节点最少 10 条记录，按固定配置运行一次。若删字段后又调整参数，差值便混入了两种改动的影响，需要另立实验。</p>
+<blockquote class="math-reading">
+<p><strong>选读｜用循环核对完整消融实验</strong></p>
+<p>用 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span>、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi></mrow><annotation encoding="application/x-tex">R</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.00773em;">R</span></span></span></span>、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi></mrow><annotation encoding="application/x-tex">U</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">U</span></span></span></span> 分别表示态度、推荐和其余字段组。<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mrow><mi mathvariant="normal">t</mi><mi mathvariant="normal">r</mi></mrow></msub></mrow><annotation encoding="application/x-tex">D_{\mathrm{tr}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.02778em;">D</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2806em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathrm mtight">tr</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mrow><mi mathvariant="normal">v</mi><mi mathvariant="normal">a</mi></mrow></msub></mrow><annotation encoding="application/x-tex">D_{\mathrm{va}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.02778em;">D</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathrm mtight">va</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> 是固定的训练和验证记录，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi></mrow><annotation encoding="application/x-tex">S</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.05764em;">S</span></span></span></span> 是保留字段集合。四种输入可写为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>∪</mo><mi>A</mi><mo>∪</mo><mi>R</mi></mrow><annotation encoding="application/x-tex">U\cup A\cup R</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">U</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∪</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∪</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.00773em;">R</span></span></span></span>、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>∪</mo><mi>R</mi></mrow><annotation encoding="application/x-tex">U\cup R</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">U</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∪</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.00773em;">R</span></span></span></span>、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>∪</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">U\cup A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">U</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∪</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span>、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi></mrow><annotation encoding="application/x-tex">U</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">U</span></span></span></span>。符号 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∪</mo></mrow><annotation encoding="application/x-tex">\cup</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5556em;"></span><span class="mord">∪</span></span></span></span> 表示把字段组合并保留。下面的循环把刚才的配对实验扩展到全部版本和目标，便于运行时逐项核对。</p>
+<p>表 5-2-1 四格消融实验伪代码</p>
+<table class="ablation-algorithm" style="width:100%;border-collapse:collapse;font-size:.95em">
+<thead><tr><th style="width:51%;text-align:left;padding:10px;border-bottom:2px solid #2474B5">执行步骤</th><th style="text-align:left;padding:10px;border-bottom:2px solid #2474B5">逐步解释</th></tr></thead>
+<tbody>
+<tr><td colspan="2" style="padding:9px 10px;border-top:2px solid #2474B5;background:#f3f8fd"><strong>输入与初始化</strong></td></tr>
+<tr><td style="padding:7px 10px">1. 输入 Dₜᵣ、Dᵥₐ、字段组 U、A、R</td><td style="padding:7px 10px">使用保存的同一划分，保留真实标签和编号。</td></tr>
+<tr><td style="padding:7px 10px">2. 固定处理方法、森林配置、种子和评价规则</td><td style="padding:7px 10px">本次只改变输入集合，不追加参数搜索。</td></tr>
+<tr><td style="padding:7px 10px">3. 列出四个 S：U∪A∪R、U∪R、U∪A、U</td><td style="padding:7px 10px">完整版本与三个删块版本预先确定。</td></tr>
+<tr><td colspan="2" style="padding:9px 10px;border-top:2px solid #2474B5;background:#f3f8fd"><strong>循环训练与验证</strong></td></tr>
+<tr><td style="padding:7px 10px">4. 对每个字段集合 S：</td><td style="padding:7px 10px">逐一执行四个版本，不能沿用上一版本的模型。</td></tr>
+<tr><td style="padding:7px 10px">5.　为当前版本建立按编号保存的预测表</td><td style="padding:7px 10px">验证记录及其标签不因字段删除而改变。</td></tr>
+<tr><td style="padding:7px 10px">6.　对意愿、接种一、接种二的各个目标：</td><td style="padding:7px 10px">目标独立训练，共用当前字段集合与划分。</td></tr>
+<tr><td style="padding:7px 10px">7.　　新建处理流程与当前目标的森林</td><td style="padding:7px 10px">数值填补与类别编码只处理 S 中的字段。</td></tr>
+<tr><td style="padding:7px 10px">8.　　仅在 Dₜᵣ 的 S 列及当前目标上拟合</td><td style="padding:7px 10px">重新学习处理规则与模型，验证标签不参与。</td></tr>
+<tr><td style="padding:7px 10px">9.　　预测 Dᵥₐ 的 S 列，按编号写入预测表</td><td style="padding:7px 10px">回归保留连续值，分类保留正类概率。</td></tr>
+<tr><td style="padding:7px 10px">10.　计算四项指标与各年龄组 AUC</td><td style="padding:7px 10px">第一种疫苗概率同时用于整体与组内评价。</td></tr>
+<tr><td colspan="2" style="padding:9px 10px;border-top:2px solid #2474B5;background:#f3f8fd"><strong>比较与返回</strong></td></tr>
+<tr><td style="padding:7px 10px">11. 在其余字段相同的版本之间计算差值</td><td style="padding:7px 10px">先明确比较背景，再解释单组贡献。</td></tr>
+<tr><td style="padding:7px 10px;border-bottom:2px solid #2474B5">12. 返回预测、配置、指标、差值与结论</td><td style="padding:7px 10px;border-bottom:2px solid #2474B5">保留全部版本，包括表现退步的实验。</td></tr>
+</tbody>
+</table>
+
+<p>字段集合在外层变化，每个目标在内层重新拟合；年龄组评价复用第一种疫苗的概率。按此逐项核对，可以检查程序有没有漏掉某个版本，或意外沿用上一版本的模型。</p>
+</blockquote>
+<p>运行前还要写下判据：完整报告四项指标和分组结果，区分局部改善与整体改善；很小的差异必要时再安排重复验证。例如，只看到意愿误差下降，还不足以判断接种预测是否也改善。先说明准备怎样解读结果，成功与失败便有共同的判断依据。</p>
+<blockquote>
+<p><strong>停一下，想一想：</strong> 验证时把态度置零，与删去态度后重新训练，从哪一步开始成为不同的实验？</p>
+</blockquote>
+<h3>用差值解释条件贡献</h3>
+<p><img src="5.2_%E6%8E%A7%E5%88%B6%E5%8F%98%E9%87%8F%E4%B8%8E%E6%B6%88%E8%9E%8D%E5%AE%9E%E9%AA%8C/%E5%9B%BE%E7%89%87/%E5%9B%BE5-2-3_%E5%9B%9B%E6%8C%87%E6%A0%87%E6%B6%88%E8%9E%8D.png" alt="四个森林版本在四项指标上的消融结果"></p>
+<p>图 5-2-4 四格消融的实测指标。所有柱形从零开始，分别标明改善方向；态度删除对意愿误差影响明显，推荐删除对两项接种 AUC 也有影响。</p>
+<p>图中每个面板对应一项指标。先在意愿 MAE 面板找回前面那对比较：完整版本为 0.2139，去态度版本为 0.9821，去推荐版本约为 0.2140。再把视线移到另外几个面板，仍在同一指标内比较版本，不能把不同指标的柱高直接相比。</p>
+<p>只去推荐时，意愿误差几乎不变，但两种接种 AUC 分别从 0.8561、0.8387 降至 0.8271、0.8227。因此，对一个目标影响小，不等于对所有目标无用。</p>
+<p><strong>必读｜同一组信息在不同背景下的作用</strong></p>
+<p>贡献也不一定相加：保留推荐时，删除态度使第一种疫苗 AUC 下降约 0.0464；没有推荐时，下降约 0.0791。同一组态度，在不同背景下得到不同差值，正是保留四格对照的意义。信息可能重叠或互补，重新拟合也会改变模型的利用方式，不能把一次差值当成该组字段恒定的分值。</p>
+<h3>合并整体与分组证据</h3>
+<p><img src="5.2_%E6%8E%A7%E5%88%B6%E5%8F%98%E9%87%8F%E4%B8%8E%E6%B6%88%E8%9E%8D%E5%AE%9E%E9%AA%8C/%E5%9B%BE%E7%89%87/%E5%9B%BE5-2-4_%E5%B9%B4%E9%BE%84%E7%BB%84%E6%B6%88%E8%9E%8D.png" alt="四格消融的年龄组 AUC 及各组样本量"></p>
+<p>图 5-2-5 五个匿名年龄组的第一种疫苗 AUC。橙框标出各方案的最低组；两组输入都移除后，最低组从 CAT_02 转为 CAT_03，不能只比较最小值而忽略组别。</p>
+<p>沿图中同一行比较，检查一个年龄组随消融怎样变化；沿列比较，寻找某方案的薄弱组。完整森林的最低值为 CAT_02 的 0.8126；两组都移除后，最低值变成 CAT_03 的 0.7151。只保留最小数值，会丢掉组别变化。</p>
+<p>从这些观察走向结论，还需要回到实验究竟改变了什么。消融改变的是模型可见的信息，受访者及其真实标签并没有改变。成绩下降支持当前流程依赖这些信息，<strong>不能证明改变受访者的回答会导致接种行为改变</strong>。</p>
+<p>成绩近似不变也不证明字段无关：其他字段可能提供相近信息，或当前模型未能有效利用它。因而，消融结论总要连同当前数据、字段组合和训练方法一起理解。</p>
+<p><img src="5.2_%E6%8E%A7%E5%88%B6%E5%8F%98%E9%87%8F%E4%B8%8E%E6%B6%88%E8%9E%8D%E5%AE%9E%E9%AA%8C/%E5%9B%BE%E7%89%87/%E5%9B%BE5-2-5_%E8%AF%81%E6%8D%AE%E4%B8%8E%E5%86%B3%E5%AE%9A.png" alt="本章模型对照与消融的证据决策记录"></p>
+<p>图 5-2-6 把具体比较、观察到的变化、当前决定和结论边界逐项连接。每个决定都指向已保存的验证结果，也保留尚未回答的问题。</p>
+<p>本次证据支持保留线性基线；森林消融则说明态度和推荐在不同目标、不同背景下的作用。沿图中的记录，从比较对象读到观察结果，再读到决定与边界，可以检查结论是否超出了证据。模型对照帮助选择方案，消融帮助理解方案，两类实验回答不同问题，都应保存。</p>
+<blockquote>
+<p><strong>停一下，想一想：</strong> 完整森林仍弱于线性基线，是否意味着森林上的消融没有价值？它回答了什么，尚未回答什么？</p>
+</blockquote>
+<p>一次有说服力的比较，需要说清改变了什么、哪些条件保持不变，以及结果能支持多大的结论。模型对照帮助选择方案，四格消融帮助辨认信息在不同背景下的作用。接下来，即使改进点子来自 AI 助手，我们也可以沿着这套办法，把建议变成能够核查的实验。</p>
+<h3>配套学习</h3>
+<ul>
+<li><a href="5.2_%E6%8E%A7%E5%88%B6%E5%8F%98%E9%87%8F%E4%B8%8E%E6%B6%88%E8%9E%8D%E5%AE%9E%E9%AA%8C/%E4%BA%92%E5%8A%A8/01_%E5%8D%95%E5%9B%A0%E7%B4%A0%E5%AF%B9%E7%85%A7%E8%AE%BE%E8%AE%A1%E4%B8%8E%E8%BF%90%E8%A1%8C.html">单因素对照设计与运行</a>：亲手配置 A/B 方案，辨认改变的因素，真实训练后比较指标差值。</li>
+<li><a href="5.2_%E6%8E%A7%E5%88%B6%E5%8F%98%E9%87%8F%E4%B8%8E%E6%B6%88%E8%9E%8D%E5%AE%9E%E9%AA%8C/%E4%BA%92%E5%8A%A8/02_%E5%9B%9B%E6%A0%BC%E6%B6%88%E8%9E%8D%E4%B8%8E%E6%9D%A1%E4%BB%B6%E8%B4%A1%E7%8C%AE.html">四格消融与条件贡献</a>：先写假设与判据，再重训四种字段组合，比较不同背景下的条件贡献。</li>
+<li><a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E7%AC%AC%E4%BA%94%E7%AB%A0/5.2_%E6%8E%A7%E5%88%B6%E5%8F%98%E9%87%8F%E4%B8%8E%E6%B6%88%E8%9E%8D%E5%AE%9E%E9%AA%8C/%E5%AE%9E%E9%AA%8C/%E6%8E%A7%E5%88%B6%E5%8F%98%E9%87%8F%E4%B8%8E%E6%B6%88%E8%9E%8D%E5%AE%9E%E9%AA%8C.ipynb">控制变量与消融实验</a>：运行正文的森林对照与四格消融，对照伪代码核查每次重训。</li>
+</ul>
+<h2 id="section3">5.3 AI 辅助建模与结果核查</h2>
+<p>写实验代码时，屏幕上忽然跳出一长串报错，AI 助手很快给出了一段修改建议；程序跑通了，还附上一份条理清楚的解释。此时先别急着放心：它是否预测了正确的目标，评价时有没有把概率误当成类别？这一节，我们练习把看似顺畅的建议拆成可以检查的步骤，先核对任务和实现，再用受控实验决定是否采用。使用工具须遵守所在学习活动的规则。</p>
+<p><img src="5.3_AI%E8%BE%85%E5%8A%A9%E5%BB%BA%E6%A8%A1%E4%B8%8E%E7%BB%93%E6%9E%9C%E6%A0%B8%E6%9F%A5/%E5%9B%BE%E7%89%87/%E5%9B%BE5-3-1_%E5%BB%BA%E8%AE%AE%E5%AE%A1%E6%9F%A5%E4%B8%8E%E5%8E%BB%E7%95%99.png" alt="把疫苗建模建议转成可检查的行动：符合任务的建议进入对照，指标或实现有误的建议先修正，违反输入和验证边界的建议拒绝"></p>
+<p>图 5-3-1 把疫苗建模建议转成可检查的行动：符合任务的建议进入对照，指标或实现有误的建议先修正，违反输入和验证边界的建议拒绝。是否保留模型由实际验证证据决定。</p>
+<h3>把建议变成可检验的假设</h3>
+<p>如果只要求换更强模型，工具并不知道我们准备改变什么、怎样判断效果。可以把要求改写得具体一些：固定问卷输入、划分与处理，用指定森林替换线性方案，比较四项验证指标和各年龄组 AUC。这样，建议才对应一次可以执行的比较。</p>
+<p><img src="5.3_AI%E8%BE%85%E5%8A%A9%E5%BB%BA%E6%A8%A1%E4%B8%8E%E7%BB%93%E6%9E%9C%E6%A0%B8%E6%9F%A5/%E5%9B%BE%E7%89%87/%E5%9B%BE5-3-2_%E7%96%AB%E8%8B%97%E8%AF%B7%E6%B1%82%E4%B8%8E%E5%81%87%E8%AE%BE%E5%8D%A1.png" alt="一份疫苗建模请求同时写清输入、三个目标、固定条件、唯一改动和评价要求；假设卡提前规定需要报告的四项指标及结论的证据边界"></p>
+<p>图 5-3-2 一份疫苗建模请求同时写清输入、三个目标、固定条件、唯一改动和评价要求；假设卡提前规定需要报告的四项指标及结论的证据边界。</p>
+<p>写假设时，先说明当前问题可能出在哪里，再写清唯一改动、固定条件和判据即可。收到多项建议，可以先拆开检查；组合使用是否更好，另作实验。提前要求报告全部指标与运行成本，才能看见一次改动的得失，避免只挑有利数字。</p>
+<table>
+<thead>
+<tr>
+<th>建议</th>
+<th>可检验的问题</th>
+<th>需固定的条件</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>改进缺失处理</td>
+<td>加入缺失标记有无帮助</td>
+<td>填补方式、划分、模型</td>
+</tr>
+<tr>
+<td>换模型</td>
+<td>哪些指标改善或退步</td>
+<td>输入、划分、评价</td>
+</tr>
+<tr>
+<td>删字段</td>
+<td>移除指定字段组后怎样变化</td>
+<td>其余输入、样本、训练设置</td>
+</tr>
+</tbody></table>
+<p>回看本章基线，它已经包含缺失标记。因此，检验表中第一项时，应另建不含标记的版本，再与基线比较。先弄清已有流程，才能确定建议是否真的带来了改动；写出实验设计还不等于已经得到结果。</p>
+<blockquote>
+<p><strong>停一下，想一想：</strong> 同时删除年龄字段、换模型、加训练轮次后成绩提高，能否断定删除年龄字段有效？</p>
+</blockquote>
+<h3>沿着一条记录核查实现</h3>
+<p><img src="5.3_AI%E8%BE%85%E5%8A%A9%E5%BB%BA%E6%A8%A1%E4%B8%8E%E7%BB%93%E6%9E%9C%E6%A0%B8%E6%9F%A5/%E5%9B%BE%E7%89%87/%E5%9B%BE5-3-3_%E5%9B%9B%E5%B1%82%E6%A0%B8%E6%9F%A5.png" alt="按目标、信息流、指标和文件四层核查疫苗方案"></p>
+<p>图 5-3-3 按目标、信息流、指标和文件四层核查疫苗方案。每一层都对应具体字段或数值，并给出可以执行的检查；提交表格整齐不能弥补目标错误或验证泄漏。</p>
+<p>不妨挑一条问卷，跟着它走一遍程序。先看三列答案的去向：意愿和两个接种标签要分别训练，三列目标都排除在输入外。如果程序只删除当前目标、使用其余所有列，就会把另外两个答案泄漏给模型。逐列确认输入角色，比只看模型名称更容易发现这类问题。</p>
+<p>接着沿程序的信息流往下看。填补、编码、特征选择和模型拟合只能使用训练部分；需要检查的是每一步实际看到了哪些记录。先用完整有标签数据筛选相关字段、再划分，同样泄漏验证信息，后面的划分无法收回已经使用过的答案。</p>
+<p>到了指标层，检查 MAE 是否使用连续意愿值，AUC 是否使用连续正类概率，分组任务是否取最小值。文件层再核对目标列、编号与年龄组的对应。两种接种概率都在合法范围内，写反以后也可能不报错，所以还要确认每一列究竟回答哪个目标。</p>
+<h3>用四条真实记录复核 AUC</h3>
+<p><strong>必读｜用正负配对核查排序</strong></p>
+<p>先暂时放下评分函数，从线性基线验证预测取出四条记录，保留原编号、标签和概率。圈出两条已接种记录，再把它们分别与未接种记录配对。我们要检查的，是每一对中谁得到更高的接种概率。</p>
+<table>
+<thead>
+<tr>
+<th>记录编号</th>
+<th>年龄组</th>
+<th align="right">真实接种状态</th>
+<th align="right">第一种疫苗概率</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>ID_02386</td>
+<td>CAT_00</td>
+<td align="right">1</td>
+<td align="right">0.8496</td>
+</tr>
+<tr>
+<td>ID_14050</td>
+<td>CAT_04</td>
+<td align="right">0</td>
+<td align="right">0.6202</td>
+</tr>
+<tr>
+<td>ID_05886</td>
+<td>CAT_04</td>
+<td align="right">1</td>
+<td align="right">0.3574</td>
+</tr>
+<tr>
+<td>ID_17727</td>
+<td>CAT_01</td>
+<td align="right">0</td>
+<td align="right">0.1101</td>
+</tr>
+</tbody></table>
+<p>沿表比较，概率 0.8496 高于两条负例的概率；另一条正例的 0.3574 只高于 0.1101。两条正例和两条负例组成四对，其中三对正例概率较高。沿用第三章的配对计数办法：正类得分较高记 1 分，得分相同记半分，较低记 0 分。把各对的得分相加，再除以全部正负配对数：</p>
+<p><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mrow><mi mathvariant="normal">A</mi><mi mathvariant="normal">U</mi><mi mathvariant="normal">C</mi></mrow><mo>=</mo><mfrac><mrow><mn>3</mn><mo>+</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mo>×</mo><mn>0</mn></mrow><mrow><mn>2</mn><mo>×</mo><mn>2</mn></mrow></mfrac><mo>=</mo><mn>0.75.</mn></mrow><annotation encoding="application/x-tex">
+\mathrm{AUC}=\frac{3+\tfrac12\times0}{2\times2}=0.75.
+</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord"><span class="mord mathrm">AUC</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.3494em;vertical-align:-0.7693em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.5801em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">2</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.735em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">3</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">0</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.7693em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0.75.</span></span></span></span></span></p>
+<p>这四条记录没有并列，所以式中的并列计数为 0。这种配对计算与 ROC 曲线面积对应，我们可以用两种算法核对同一组预测，检查计算是否一致。</p>
+<p><img src="5.3_AI%E8%BE%85%E5%8A%A9%E5%BB%BA%E6%A8%A1%E4%B8%8E%E7%BB%93%E6%9E%9C%E6%A0%B8%E6%9F%A5/%E5%9B%BE%E7%89%87/%E5%9B%BE5-3-4_%E7%9C%9F%E5%AE%9E%E5%9B%9B%E8%AE%B0%E5%BD%95%E6%89%8B%E7%AE%97%E6%A0%B8%E6%9F%A5.png" alt="四条真实疫苗记录的概率排序与阈值核查"></p>
+<p>图 5-3-4 四条验证记录组成四个正负配对，连续概率保留三对正确排序。按 0.5 阈值转成类别后变为一胜、两平、一负，AUC 降为 0.50；这里核查的是这四条记录的计算，不是全体验证成绩。</p>
+<p>再沿表按 0.5 阈值作判断，预测变为 1、1、0、0。第一条正例与概率 0.6202 的负例都变成 1，另一条正例与概率 0.1101 的负例都变成 0。原先两对正确排序变成并列，AUC 为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><mn>2</mn><mo>×</mo><mn>0.5</mn><mo stretchy="false">)</mo><mi mathvariant="normal">/</mi><mn>4</mn><mo>=</mo><mn>0.50</mn></mrow><annotation encoding="application/x-tex">(1+2\times0.5)/4=0.50</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">0.5</span><span class="mclose">)</span><span class="mord">/4</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0.50</span></span></span></span>。</p>
+<p>准确率也恰好为 2/4：它逐条核对预测标签，而 AUC 比较正负记录之间的排序。两个数值相等，并不意味着评价的是同一件事。要评价原有概率的排序，就应保留概率计算，不能提前四舍五入成标签。</p>
+<p>小表让我们看清了计算的每一步，完整指标仍要回到全部 2587 条验证记录。这四条中的 CAT_04 只有一正一负，不能代表该组全部 514 条记录。还可用并列概率、单一类别等小输入检查边界处理，再到完整记录中复算。</p>
+<blockquote>
+<p><strong>停一下，想一想：</strong> 所有概率都在 0 到 1 之间，能否证明预测可用？还需核对哪些对应关系？</p>
+</blockquote>
+<h3>依据结果采用、修改或拒绝</h3>
+<p>核查结束后，把判断落实为下一步行动：符合任务的建议进入对照；实现错误先修正；违反输入和验证边界的建议拒绝。运行成功后，再核对实际输入列、模型配置与新生成的预测，确认程序执行了声称的改动。</p>
+<p>若建议声称某项成绩提高，可以从这个数字往回查：对应哪列验证标签、哪组预测、哪段评价过程。每个具体成绩都应能沿这条路线复算。找不到这些材料的数字只能待核实；局部提升也应写明改善哪项、退步哪项。</p>
+<p>运行前，可以先写下一句预测：这项改动可能改善什么，为什么？如果结果没有按预想发生，就回查数据与条件。把猜想和观察并排记下来，下一次便更容易找出值得检验的问题。</p>
+<blockquote>
+<p><strong>停一下，想一想：</strong> 年龄字段作用小，能否推出模型已经公平？应如何结合分组结果修正这个判断？</p>
+</blockquote>
+<p>核查建议时，我们依次检查任务是否对齐、代码是否按预期运行、指标能否复算，再决定假设是否得到支持。能写出解释并不等于已经拿到证据；能重算出同样的结果，判断才有了落脚点。接下来，就把经过核查的方案固定下来，完成最终训练和预测交付。</p>
+<h3>配套学习</h3>
+<ul>
+<li><a href="5.3_AI%E8%BE%85%E5%8A%A9%E5%BB%BA%E6%A8%A1%E4%B8%8E%E7%BB%93%E6%9E%9C%E6%A0%B8%E6%9F%A5/%E4%BA%92%E5%8A%A8/01_%E6%A6%82%E7%8E%87%E6%8E%92%E5%BA%8F%E4%B8%8EAUC%E6%A0%B8%E6%9F%A5.html">概率排序与 AUC 核查</a>：编辑 24 条真实验证记录的预测概率，制造并列或反序，观察 144 组正负配对、ROC 与阈值结果。</li>
+<li><a href="5.3_AI%E8%BE%85%E5%8A%A9%E5%BB%BA%E6%A8%A1%E4%B8%8E%E7%BB%93%E6%9E%9C%E6%A0%B8%E6%9F%A5/%E4%BA%92%E5%8A%A8/02_%E5%BB%BA%E8%AE%AE%E4%BF%AE%E5%A4%8D%E4%B8%8E%E8%AF%81%E6%8D%AE%E5%A4%8D%E6%A0%B8.html">建议修复与证据复核</a>：实际改变标签、概率列、编号关联和汇总规则，重算完整验证集，逐步修复错误建议。</li>
+<li><a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E7%AC%AC%E4%BA%94%E7%AB%A0/5.3_AI%E8%BE%85%E5%8A%A9%E5%BB%BA%E6%A8%A1%E4%B8%8E%E7%BB%93%E6%9E%9C%E6%A0%B8%E6%9F%A5/%E5%AE%9E%E9%AA%8C/%E5%BB%BA%E8%AE%AE%E5%AE%A1%E6%9F%A5%E4%B8%8E%E6%8C%87%E6%A0%87%E5%A4%8D%E6%A0%B8.ipynb">建议审查与指标复核</a>：核查输入角色，复算真实指标，形成建议审查表。</li>
+</ul>
+<h2 id="section4">5.4 模型定型、预测交付与实验复盘</h2>
+<p>老师批完一叠试卷，若把分数登到了另一个同学名下，计算再仔细也会出错。预测交付同样如此：模型选好了，结果还必须准确地回到对应的受访者。我们将根据已有证据固定方案，用全部有标签记录重新训练，再逐列、逐行核对预测文件。最后回头看看哪些判断有了依据、哪些问题仍然悬而未决，让这次实验成为下一次探索的起点。</p>
+<h3>固定方案，再用全部标签重训</h3>
+<p>根据验证结果固定输入、处理、模型设置和输出规则，这就是模型定型。本次线性方案在相同验证记录上的四项指标均优于指定森林，因此意愿保留线性回归，两种接种各保留逻辑回归。</p>
+<p><img src="5.4_%E6%A8%A1%E5%9E%8B%E5%AE%9A%E5%9E%8B%E9%A2%84%E6%B5%8B%E4%BA%A4%E4%BB%98%E4%B8%8E%E5%AE%9E%E9%AA%8C%E5%A4%8D%E7%9B%98/%E5%9B%BE%E7%89%87/%E5%9B%BE5-4-1_%E5%AE%9A%E5%9E%8B%E8%AF%81%E6%8D%AE%E4%B8%8E%E9%80%89%E6%8B%A9.png" alt="定型时并列检查四项指标与证据条件"></p>
+<p>图 5-4-1 固定验证记录上的四项结果共同支持本次选择。下方把比较条件、最终方案与结论边界连接起来；不同量纲的原始指标没有直接相加。</p>
+<p>这里的定型针对已比较的候选成立。三个目标可以分别选择模型；效果接近时，再比较成本和复杂程度。未获胜的版本也应保留，使读者能看见完整的比较范围，避免只留下有利结果。</p>
+<blockquote class="history-reading">
+<p><span id="history-5-3"></span><strong>【拓展阅读】排行榜也会过拟合：从分数反馈到阶梯算法</strong></p>
+<p>隐藏测试标签，就能保证比赛成绩始终可靠吗？2015 年，阿夫里姆·布卢姆与莫里茨·哈特研究了机器学习竞赛中的排行榜问题：选手根据一次提交的分数修改下一版方案，多次重复后，模型可能逐渐适应这批测试记录的偶然特点。标签虽然没有直接公布，分数却不断提供反馈。公开榜上看似进步的方案，换一批记录评价时可能失去优势。</p>
+<figure class="history-figure history-wide"><a href="图片/拓展阅读/排行榜_Ladder阶梯反馈.svg" title="查看原图"><img src="图片/拓展阅读/排行榜_Ladder阶梯反馈.svg" alt="Ladder 的反馈机制示意。只有足够大的改善才触发更新，并控制分数精度；蓝色阶梯表示公开成绩的变化方式，不是实际比赛数据。"></a><figcaption>拓展图 5-3 Ladder 的反馈机制示意。只有足够大的改善才触发更新，并控制分数精度；蓝色阶梯表示公开成绩的变化方式，不是实际比赛数据。</figcaption></figure>
+
+<p>两人提出 Ladder，即阶梯算法。其核心是只有当新方案比此前最好方案改善到足够程度时，才更新公布的成绩，并控制分数精度。微小起伏不再每次都成为反馈，榜单像阶梯一样跳动，减少选手追逐样本噪声的机会。2017 年，哈特又研究在这一机制中加入随机性的改进版本，在论文设定下进一步缩小排行榜估计误差。</p>
+<p>这些研究说明，评价是否可信，不只取决于最后一次怎样计算，还取决于此前看过多少反馈、据此作过什么选择。阶梯机制需要主办方实施，也有假设与误差界限，不能理解成任何榜单都能无限反复试验。排行榜因此不只是展示成绩的窗口：公布到什么精度、多久更新一次、怎样保留独立评测，都可能影响选手作出的选择和最终结论。</p>
+</blockquote>
+<p>方案确定后，将训练与验证合并，使用全部 12934 条有标签记录重新拟合处理流程与模型。此时我们已经完成方案选择，让更多有标签记录参与学习，是最终拟合的下一步；填补与编码等规则也要随之重新学习。</p>
+<p>留意图中验证记录的职责变化：它们已参与最终训练，不能再独立评价这个最终模型。旧验证成绩继续作为选择方案的历史证据，所描述的仍是定型前、按原划分训练的模型。</p>
+<p><img src="5.4_%E6%A8%A1%E5%9E%8B%E5%AE%9A%E5%9E%8B%E9%A2%84%E6%B5%8B%E4%BA%A4%E4%BB%98%E4%B8%8E%E5%AE%9E%E9%AA%8C%E5%A4%8D%E7%9B%98/%E5%9B%BE%E7%89%87/%E5%9B%BE5-4-2_%E6%95%B0%E6%8D%AE%E8%81%8C%E8%B4%A3%E4%B8%8E%E6%9C%80%E7%BB%88%E6%8E%A8%E7%90%86.png" alt="开发阶段与最终拟合的数据职责及实际预测"></p>
+<p>图 5-4-2 最终拟合使用全部有标签记录，再由同一已拟合流程处理 12954 条无标签记录。下方显示真实编号的一组三目标预测，输出不是已知答案。</p>
+<p>沿图中的一条新记录看结果：编号 <code>ID_07217</code> 的最终预测约为意愿 8.2994、第一种接种概率 0.0294、第二种 0.1121。三个目标描述不同内容，两个接种概率也不必相加为 1。无标签表能用于检查输入和预测是否完整，不能提供本地测试成绩。</p>
+<blockquote>
+<p><strong>停一下，想一想：</strong> 原验证记录加入最终训练后，此前保存的验证预测还有什么价值？</p>
+</blockquote>
+<h3>按编号生成并读回六列预测</h3>
+<p>组装文件时，先把各目标的输出放到约定位置。六列依次是 <code>ID</code>、<code>age_tier</code>、<code>willingness_score</code>、<code>outcome_v1</code>、<code>outcome_v2</code>、<code>outcome_v1fairness</code>。意愿保留连续值并限制在 0～10；接种保留概率。分组评价复用第一种概率，第四列与第六列一致。</p>
+<p>年龄组 <code>CAT_00</code> 至 <code>CAT_04</code> 按规定映射为 0 至 4，仅表示组别。原始表和预测表可能按不同方式排序，编号提供共同的查找依据。先保留编号与预测配对，再按提交模板的编号一对一关联，就能恢复所需的输出顺序。</p>
+<p><img src="5.4_%E6%A8%A1%E5%9E%8B%E5%AE%9A%E5%9E%8B%E9%A2%84%E6%B5%8B%E4%BA%A4%E4%BB%98%E4%B8%8E%E5%AE%9E%E9%AA%8C%E5%A4%8D%E7%9B%98/%E5%9B%BE%E7%89%87/%E5%9B%BE5-4-3_%E5%85%AD%E5%88%97%E8%BE%93%E5%87%BA%E4%B8%8E%E7%BC%96%E5%8F%B7%E5%85%B3%E8%81%94.png" alt="实际六列表格以及按编号恢复顺序"></p>
+<p>图 5-4-3 上方为实际预测文件的前三行，下方用其中第一种接种概率演示重排。按编号关联后，每个值仍归属于同一记录；显示的小数位数不改变文件精度。</p>
+<p>观察图中的重排过程，可以先找同一个编号，再检查它旁边的概率是否保持不变。排序改变位置，不改变编号。若把重排后的概率按位置粘贴，行数与取值范围可以全部正确，预测却已分给别人；年龄组也必须随编号关联。</p>
+<table>
+<thead>
+<tr>
+<th>核查层次</th>
+<th>关键检查</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>结构</td>
+<td>六列名称与顺序、12954 行、编号唯一且无遗漏</td>
+</tr>
+<tr>
+<td>数值</td>
+<td>无空值或无限值，意愿与概率在合法范围内</td>
+</tr>
+<tr>
+<td>语义</td>
+<td>目标列、正类概率方向、年龄组与编号对应正确</td>
+</tr>
+</tbody></table>
+<p><img src="5.4_%E6%A8%A1%E5%9E%8B%E5%AE%9A%E5%9E%8B%E9%A2%84%E6%B5%8B%E4%BA%A4%E4%BB%98%E4%B8%8E%E5%AE%9E%E9%AA%8C%E5%A4%8D%E7%9B%98/%E5%9B%BE%E7%89%87/%E5%9B%BE5-4-4_%E9%A2%84%E6%B5%8B%E5%88%86%E5%B8%83%E4%B8%8E%E8%AF%BB%E5%9B%9E%E6%A3%80%E6%9F%A5.png" alt="真实测试预测分布和文件读回检查"></p>
+<p>图 5-4-4 三幅直方图各含 12954 条实际预测，横轴分别为意愿值及两种接种概率。下方列出文件读回后通过的检查；分布本身不能说明未知标签上的成绩。</p>
+<p>文件写出后，再把它读回来，检查实际交付对象是否符合表中的三层要求。这一步把注意力从程序里的变量转到别人将收到的文件。若所有预测相同，或两个目标突然输出相同数组，应回查程序；分布图用于发现异常，不能证明未知标签上的准确程度。</p>
+<blockquote>
+<p><strong>停一下，想一想：</strong> 一份表的编号唯一、概率合法，却曾改变行序。怎样发现按位置拼接造成的错配？</p>
+</blockquote>
+<h3>区分原始指标与换算分</h3>
+<p><strong>必读｜先统一尺度，再按任务平均</strong></p>
+<p>四项原始指标的方向和尺度不同，不能直接把它们相加。换算时，先为每项指标约定一个较差参照和一个较好参照：达到较差参照记 0 分，达到较好参照记 100 分，两者之间按改善的比例换算，超出后限制在 0～100 分。</p>
+<p><img src="5.4_%E6%A8%A1%E5%9E%8B%E5%AE%9A%E5%9E%8B%E9%A2%84%E6%B5%8B%E4%BA%A4%E4%BB%98%E4%B8%8E%E5%AE%9E%E9%AA%8C%E5%A4%8D%E7%9B%98/%E5%9B%BE%E7%89%87/%E5%9B%BE5-4-5_%E5%BD%92%E4%B8%80%E5%8C%96%E4%B8%8E%E4%B8%89%E4%BB%BB%E5%8A%A1%E6%B1%87%E6%80%BB.png" alt="本章验证结果在固定参照下的换算过程"></p>
+<p>图 5-4-5 本章线性方案的真实验证指标代入一组固定参考边界。两种接种各自换算后先平均，再与意愿及分组任务平均；图中数值是换算演示，计算使用完整精度。</p>
+<p>以第二种接种为例，AUC 约为 0.8487，较差与较好参照分别为 0.7894、0.8560。先算它比较差参照高出多少，再除以两个参照之间的距离，最后乘 100，就得到约 89.052 分。这里用的是未舍入的指标；拿表中四位小数手算，末几位会略有差别。对 MAE 则反过来，看误差比较差参照降低了多少。</p>
+<p>接下来只需做两次平均。图中两种接种的换算分分别为 100、89.052，先平均得 94.526；再与意愿任务的 100 分、分组任务的 100 分平均，得到约 98.175 分。这样，三项任务各占总分的三分之一，两种接种各占六分之一。若直接平均四个原始指标，就改变了任务之间的权重。</p>
+<p>换算改变的是成绩的表达方式，不能替代原始指标。正式比赛的较好参照还结合参赛者最佳私榜表现确定，MAE 取更小、AUC 取更大。因此，图中的固定参照演示不代表平台最终成绩。读到一个总分时，也应查看它使用的参照和各项原始结果。</p>
+<h3>用残差定位问题，再解释失败</h3>
+<p><strong>必读｜残差的正负与平均误差</strong></p>
+<p>交付完成后，我们仍可以从验证错误中寻找下一步问题。这里回到定型前保存的验证预测，使误差仍来自未参与当次拟合的记录。真实意愿为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">y_i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>、预测为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover accent="true"><mi>y</mi><mo>^</mo></mover><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\hat y_i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord accent"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1944em;"><span class="mord">^</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1944em;"><span></span></span></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>，残差定义为</p>
+<p><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>r</mi><mi>i</mi></msub><mo>=</mo><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><msub><mover accent="true"><mi>y</mi><mo>^</mo></mover><mi>i</mi></msub><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">
+r_i=y_i-\hat y_i.
+</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.02778em;">r</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7778em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord accent"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1944em;"><span class="mord">^</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1944em;"><span></span></span></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord">.</span></span></span></span></span></p>
+<p>残差为正，表示预测低于真实值，也就是低估；为负则表示高估。读散点图时先找到零线，再看点在上下两侧的分布。散点图显示偏差随预测值怎样变化，组别分布补充总体数字，帮助我们把一个平均误差展开来看。</p>
+<p><img src="5.4_%E6%A8%A1%E5%9E%8B%E5%AE%9A%E5%9E%8B%E9%A2%84%E6%B5%8B%E4%BA%A4%E4%BB%98%E4%B8%8E%E5%AE%9E%E9%AA%8C%E5%A4%8D%E7%9B%98/%E5%9B%BE%E7%89%87/%E5%9B%BE5-4-6_%E7%9C%9F%E5%AE%9E%E6%84%8F%E6%84%BF%E6%AE%8B%E5%B7%AE.png" alt="真实验证意愿残差与年龄组分布"></p>
+<p>图 5-4-6 散点展示全部 2587 条验证记录，箱线图汇总五个匿名年龄组。零线区分高估与低估，下方列出绝对残差最大的两条记录供核查。</p>
+<p>例如，<code>ID_00950</code> 的真实意愿约 5.2494，预测约 5.8234，残差约 −0.5739。真实值减去预测值为负，说明这一条被高估。接下来先查编号、字段与编码，再考虑模型遗漏；不能只因误差较大就删掉记录。</p>
+<p>本次平均残差约 0.0061，MAE 约 0.1229。把两者放在一起读：前者允许正负抵消，后者不会。平均残差接近零，只说明总体上高估与低估接近抵消，不等于逐条预测准确。</p>
+<blockquote>
+<p><strong>停一下，想一想：</strong> 两个模型的平均残差都为零，准确程度能相差很大吗？请给出一个例子。</p>
+</blockquote>
+<p><img src="5.4_%E6%A8%A1%E5%9E%8B%E5%AE%9A%E5%9E%8B%E9%A2%84%E6%B5%8B%E4%BA%A4%E4%BB%98%E4%B8%8E%E5%AE%9E%E9%AA%8C%E5%A4%8D%E7%9B%98/%E5%9B%BE%E7%89%87/%E5%9B%BE5-4-7_%E5%A4%8D%E7%9B%98%E8%AF%8A%E6%96%AD%E4%B8%8E%E8%AF%81%E6%8D%AE%E8%BE%B9%E7%95%8C.png" alt="从失败层次到下一步证据的复盘"></p>
+<p>图 5-4-7 任务、实现与建模假设分别对应不同的核查和行动。下方区分已经完成的工作、尚需补充的验证与当前证据不能支持的结论。</p>
+<p>现在可以把发现的问题放回相应层次：预测错目标，要修正任务；编号错位，要修复实现；正确完成对照却无收益，才说明当前假设未获支持。向同学解释时，先说改了什么，再指着结果说明为什么保留或放弃；还没验证的部分也要说清楚。</p>
+<p>本章只有一次固定划分。检查稳定性需要预先安排新划分或轮换验证，每次重新拟合全部流程；反复寻找有利划分，或反复按公开反馈改方案，会削弱评价的独立性。</p>
+<p>从固定方案、全量重训到按编号交付预测，每一步都要留下能够追查的记录；复盘则把已证实的判断与仍需检验的问题分开。保存好预测文件、配置和实验依据后，可以回看这次任务的完整路线，再试着把它用到一份新的数据上。</p>
+<h3>配套学习</h3>
+<ul>
+<li><a href="5.4_%E6%A8%A1%E5%9E%8B%E5%AE%9A%E5%9E%8B%E9%A2%84%E6%B5%8B%E4%BA%A4%E4%BB%98%E4%B8%8E%E5%AE%9E%E9%AA%8C%E5%A4%8D%E7%9B%98/%E4%BA%92%E5%8A%A8/01_%E9%A2%84%E6%B5%8B%E7%BB%84%E8%A3%85%E4%B8%8E%E6%8F%90%E4%BA%A4%E8%87%AA%E6%A3%80.html">预测组装与提交自检</a>：重排全部预测、选择拼接方法、注入错误或导入 CSV，追查编号后修复并下载。</li>
+<li><a href="5.4_%E6%A8%A1%E5%9E%8B%E5%AE%9A%E5%9E%8B%E9%A2%84%E6%B5%8B%E4%BA%A4%E4%BB%98%E4%B8%8E%E5%AE%9E%E9%AA%8C%E5%A4%8D%E7%9B%98/%E4%BA%92%E5%8A%A8/02_%E8%AF%84%E5%88%86%E6%8D%A2%E7%AE%97%E4%B8%8E%E6%AE%8B%E5%B7%AE%E5%A4%8D%E7%9B%98.html">评分换算与残差复盘</a>：改变指标与评分参照，计算三任务汇总；对真实预测施加偏移，比较平均残差与 MAE。</li>
+<li><a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E7%AC%AC%E4%BA%94%E7%AB%A0/5.4_%E6%A8%A1%E5%9E%8B%E5%AE%9A%E5%9E%8B%E9%A2%84%E6%B5%8B%E4%BA%A4%E4%BB%98%E4%B8%8E%E5%AE%9E%E9%AA%8C%E5%A4%8D%E7%9B%98/%E5%AE%9E%E9%AA%8C/%E6%A8%A1%E5%9E%8B%E5%AE%9A%E5%9E%8B%E4%B8%8E%E6%8F%90%E4%BA%A4%E8%87%AA%E6%A3%80.ipynb">模型定型与提交自检</a>：运行正文方案的全量重训与文件读回检查。</li>
+<li><a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E7%AC%AC%E4%BA%94%E7%AB%A0/5.4_%E6%A8%A1%E5%9E%8B%E5%AE%9A%E5%9E%8B%E9%A2%84%E6%B5%8B%E4%BA%A4%E4%BB%98%E4%B8%8E%E5%AE%9E%E9%AA%8C%E5%A4%8D%E7%9B%98/%E5%AE%9E%E9%AA%8C/%E5%AE%9E%E9%AA%8C%E5%A4%8D%E7%9B%98%E4%B8%8E%E8%AF%81%E6%8D%AE%E6%8A%A5%E5%91%8A.ipynb">实验复盘与证据报告</a>：扩展实验；复核验证结果、真实残差并生成报告。</li>
+</ul>
+<h2 id="section5">本章小结</h2>
+<p>回看这次疫苗实验，我们从一张问卷表走到了可以逐条检查的预测文件。一路上，任务、数据职责与评价方法始终是比较的依据：先让基线走通流程，再用对照辨认改动，用消融检验组成部分在给定条件下的贡献。遇到辅助建议时，也可以沿着同一条路线检查它究竟改变了什么。</p>
+<p>本次线性方案优于指定森林；森林消融显示态度与推荐对不同目标有不同作用。这些结果教给我们的，是怎样根据证据作出有限而清楚的判断。一次没有收益的实验，只要条件明确、过程正确，也能帮助我们缩小下一步的尝试范围。</p>
+<p>定型后，再用全部标签重新拟合，按编号交付预测，并说明结论适用的范围。试着合上本章，用自己的话解释最终方案为何被保留、哪项证据最关键、还有什么尚未验证。下一次独立面对一份新数据时，可以从这些问题出发：先把任务和比较起点弄清楚，再让每一次改动接受证据的检验。算法还会继续学，实验也会遇到新难题，而认真记录、合理比较、如实解释的习惯，会一直帮助我们作出判断。</p>
+<h2 id="section6">本章思维导图</h2>
+<p><img src="%E7%AB%A0%E6%9C%AB%E5%9B%BE%E7%89%87/%E6%9C%AC%E7%AB%A0%E6%80%9D%E7%BB%B4%E5%AF%BC%E5%9B%BE.svg" alt="第五章结构与核心内容思维导图"></p>
+<p>图 5-0-4 本章以实验证据为中心，连接任务、改动、核查、交付与论证。</p>
+<h2 id="section7">知识总结</h2>
+<div class="knowledge-grid">
+<div class="knowledge-card"><h3>可复现基线</h3><p>基线是能够重复运行的比较起点。复现须保存数据、划分、配置、环境与逐条预测。</p></div>
+<div class="knowledge-card"><h3>处理流程（Pipeline）</h3><p>处理流程串联填补、编码、缩放与模型。验证实验只用训练部分拟合，再应用同一套规则。</p></div>
+<div class="knowledge-card"><h3>控制变量</h3><p>比较时只改变计划考察的因素，固定其他关键条件。实验前写清假设与判据，才能解释差异。</p></div>
+<div class="knowledge-card"><h3>消融实验</h3><p>移除指定组成后重新训练与评价，检验其条件贡献。它反映预测依赖，不能直接证明现实因果。</p></div>
+<div class="knowledge-card"><h3>分组评价</h3><p>在预先约定的组内分别计算指标，观察总体数值掩盖的差异。解释时还需结合样本量与标签分布。</p></div>
+<div class="knowledge-card"><h3>辅助建议核查</h3><p>核对任务、信息流、指标和输出，决定建议的去留。小例子检查计算含义，真实验证检查方案效果。</p></div>
+<div class="knowledge-card"><h3>定型与重拟合</h3><p>先依据验证证据固定方案，再用全部有标签记录重新学习。原验证记录进入训练后，不再独立评价最终模型。</p></div>
+<div class="knowledge-card"><h3>预测交付</h3><p>按编号连接预测，核对结构、数值与语义。文件合法与预测准确需要不同证据。</p></div>
+</div>
+
+<h2 id="section8">学习资源</h2>
+<p>图源和资料见<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E5%9B%BE%E7%89%87%E4%B8%8E%E6%95%B0%E6%8D%AE%E6%9D%A5%E6%BA%90.md">图片与数据来源</a>，数据与评分约定见<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E9%99%84%E5%BD%95_%E6%95%B0%E6%8D%AE%E9%9B%86%E8%AF%B4%E6%98%8E.md">数据集附录</a>。另附 <a href="%E5%9B%BE%E7%89%87/%E5%8F%82%E8%80%83%E6%8F%92%E5%9B%BE%E6%B5%8F%E8%A7%88.html">100 张参考插图</a>、<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E7%AC%AC%E4%BA%94%E7%AB%A0/%E5%9B%BE%E7%89%87/%E7%B2%BE%E9%80%89%E6%8F%92%E5%9B%BE%E7%B4%A2%E5%BC%95.md">正文插图索引</a>与<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E7%AC%AC%E4%BA%94%E7%AB%A0/README.md">学习导航</a>。</p>
+</article></body></html>

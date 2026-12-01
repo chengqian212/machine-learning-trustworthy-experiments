@@ -1,0 +1,40 @@
+Variable Name;Data Type;Description & Values;
+respondent_id;Identifier;"Unique; randomized identifier for each respondent.";
+concern_level;Ordinal;"Level of concern regarding the public health event.  (0=None; 1=Low; 2=Medium; 3=High)";
+knowledge_level;Ordinal;"Self-reported knowledge of the risk factors.  (0=None; 1=A little; 2=A lot)";
+prev_medication;Binary;"Has taken recommended antiviral medications. (0=No; 1=Yes)";
+prev_avoidance;Binary;"Avoided close contact with symptomatic individuals. (0=No; 1=Yes)";
+prev_mask;Binary;"Has purchased or used a face mask. (0=No; 1=Yes)";
+prev_sanitizing;Binary;"Frequent hand washing or use of sanitizer. (0=No; 1=Yes)";
+prev_distancing_gatherings;Binary;"Reduced time spent at large public gatherings. (0=No; 1=Yes)";
+prev_distancing_external;Binary;"Reduced contact with people outside own household. (0=No; 1=Yes)";
+prev_avoid_touch;Binary;"Avoided touching eyes; nose; or mouth. (0=No; 1=Yes)";
+prof_rec_v1;Binary;"Intervention 1 was recommended by a professional. (0=No; 1=Yes)";
+prof_rec_v2;Binary;"Intervention 2 was recommended by a professional. (0=No; 1=Yes)";
+vulnerability_idx;Binary;"Presence of chronic respiratory or immune conditions. (0=No; 1=Yes)";
+household_infant;Binary;"Regular close contact with a child under 6 months. (0=No; 1=Yes)";
+industry_worker;Binary;"Individual is a healthcare or frontline worker. (0=No; 1=Yes)";
+insurance_status;Binary;"Respondent has health insurance coverage. (0=No; 1=Yes)";
+opinion_v1_eff;Ordinal;Perceived effectiveness of Intervention 1.  (1=Low ... 5=High, 3=Unknown)
+opinion_v1_risk;Ordinal;Perceived risk of illness without Intervention 1.  (1=Low ... 5=High, 3=Unknown)
+opinion_v1_sick;Ordinal;Worry of side effects from Intervention 1.  (1=None ... 5=High, 3=Unknown)
+opinion_v2_eff;Ordinal;Perceived effectiveness of Intervention 2.  (1=Low ... 5=High, 3=Unknown)
+opinion_v2_risk;Ordinal;Perceived risk of illness without Intervention 2.  (1=Low ... 5=High, 3=Unknown)
+opinion_v2_sick;Ordinal;Worry of side effects from Intervention 2.  (1=None ... 5=High, 3=Unknown)
+age_tier;Categorical;"Anonymized age bracket (Encoded: CAT_00; CAT_01; etc.).";
+edu_level;Categorical;Highest self-reported education level (Encoded).;
+demographic_group;Categorical;Race identifier for fairness analysis (Encoded).;
+gender_id;Categorical;Sex of the respondent (Encoded).;
+economic_status;Categorical;Household income relative to census poverty thresholds (Encoded).;
+social_status;Categorical;Marital status of respondent (Encoded).;
+housing_type;Categorical;Housing situation: Rent vs. Own (Encoded).;
+employment_type;Categorical;Current employment status (Encoded).;
+region_id;String;Randomized character string for geographic classification.;
+residence_type;Categorical;Residence within metropolitan statistical areas (Encoded).;
+adults_in_res;Integer;Number of other adults in household (top-coded to 3).;
+children_in_res;Integer;Number of children in household (top-coded to 3).;
+ind_code;String;Anonymized industry code (Random string).;
+occ_code;String;Anonymized occupation code (Random string).;
+outcome_v1;Target (Prob);"Primary adoption status. (0=No; 1=Yes). Submit probabilities.";
+outcome_v2;Target (Prob);"Secondary adoption status. (0=No; 1=Yes). Submit probabilities.";
+willingness_score;Target (Cont);Latent propensity index. 10.0 = High Willingness, 0.0 = High Hesitancy.

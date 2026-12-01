@@ -1,0 +1,445 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1008pt" height="597.6pt" viewBox="0 0 1008 597.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-20T21:56:10.930577</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 597.6 
+L 1008 597.6 
+L 1008 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 41.76 99.36 
+L 249.12 99.36 
+Q 257.76 99.36 257.76 108 
+L 257.76 455.04 
+Q 257.76 463.68 249.12 463.68 
+L 41.76 463.68 
+Q 33.12 463.68 33.12 455.04 
+L 33.12 108 
+Q 33.12 99.36 41.76 99.36 
+z
+" clip-path="url(#p10b06383e0)" style="fill: #f3f8fd; stroke: #d5e3ee; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 44.64 114.48 
+L 48.24 114.48 
+L 48.24 130.32 
+L 44.64 130.32 
+z
+" clip-path="url(#p10b06383e0)" style="fill: #2474B5"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 48.96 177.12 
+L 240.48 177.12 
+L 240.48 210.24 
+L 48.96 210.24 
+z
+" clip-path="url(#p10b06383e0)" style="fill: #2474B5"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 48.96 210.24 
+L 240.48 210.24 
+L 240.48 252 
+L 48.96 252 
+z
+" clip-path="url(#p10b06383e0)" style="fill: #f3f8fd"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 48.96 252 
+L 240.48 252 
+L 240.48 293.76 
+L 48.96 293.76 
+z
+" clip-path="url(#p10b06383e0)" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 48.96 293.76 
+L 240.48 293.76 
+L 240.48 335.52 
+L 48.96 335.52 
+z
+" clip-path="url(#p10b06383e0)" style="fill: #f3f8fd"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 48.96 335.52 
+L 240.48 335.52 
+L 240.48 377.28 
+L 48.96 377.28 
+z
+" clip-path="url(#p10b06383e0)" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 311.04 99.36 
+L 665.28 99.36 
+Q 673.92 99.36 673.92 108 
+L 673.92 197.28 
+Q 673.92 205.92 665.28 205.92 
+L 311.04 205.92 
+Q 302.4 205.92 302.4 197.28 
+L 302.4 108 
+Q 302.4 99.36 311.04 99.36 
+z
+" clip-path="url(#p10b06383e0)" style="fill: #f3f8fd; stroke: #d5e3ee; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 313.92 114.48 
+L 317.52 114.48 
+L 317.52 130.32 
+L 313.92 130.32 
+z
+" clip-path="url(#p10b06383e0)" style="fill: #2474B5"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 721.44 118.08 
+L 964.8 118.08 
+Q 973.44 118.08 973.44 126.72 
+L 973.44 178.56 
+Q 973.44 187.2 964.8 187.2 
+L 721.44 187.2 
+Q 712.8 187.2 712.8 178.56 
+L 712.8 126.72 
+Q 712.8 118.08 721.44 118.08 
+z
+" clip-path="url(#p10b06383e0)" style="fill: #ffffff; stroke: #d5e3ee; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 724.32 133.2 
+L 727.92 133.2 
+L 727.92 149.04 
+L 724.32 149.04 
+z
+" clip-path="url(#p10b06383e0)" style="fill: #2474B5"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 311.04 224.64 
+L 665.28 224.64 
+Q 673.92 224.64 673.92 233.28 
+L 673.92 322.56 
+Q 673.92 331.2 665.28 331.2 
+L 311.04 331.2 
+Q 302.4 331.2 302.4 322.56 
+L 302.4 233.28 
+Q 302.4 224.64 311.04 224.64 
+z
+" clip-path="url(#p10b06383e0)" style="fill: #f3f8fd; stroke: #d5e3ee; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 313.92 239.76 
+L 317.52 239.76 
+L 317.52 255.6 
+L 313.92 255.6 
+z
+" clip-path="url(#p10b06383e0)" style="fill: #2E9A76"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 721.44 243.36 
+L 964.8 243.36 
+Q 973.44 243.36 973.44 252 
+L 973.44 303.84 
+Q 973.44 312.48 964.8 312.48 
+L 721.44 312.48 
+Q 712.8 312.48 712.8 303.84 
+L 712.8 252 
+Q 712.8 243.36 721.44 243.36 
+z
+" clip-path="url(#p10b06383e0)" style="fill: #ffffff; stroke: #d5e3ee; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 724.32 258.48 
+L 727.92 258.48 
+L 727.92 274.32 
+L 724.32 274.32 
+z
+" clip-path="url(#p10b06383e0)" style="fill: #2E9A76"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 311.04 349.92 
+L 665.28 349.92 
+Q 673.92 349.92 673.92 358.56 
+L 673.92 447.84 
+Q 673.92 456.48 665.28 456.48 
+L 311.04 456.48 
+Q 302.4 456.48 302.4 447.84 
+L 302.4 358.56 
+Q 302.4 349.92 311.04 349.92 
+z
+" clip-path="url(#p10b06383e0)" style="fill: #f3f8fd; stroke: #d5e3ee; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 313.92 365.04 
+L 317.52 365.04 
+L 317.52 380.88 
+L 313.92 380.88 
+z
+" clip-path="url(#p10b06383e0)" style="fill: #E38A34"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 721.44 368.64 
+L 964.8 368.64 
+Q 973.44 368.64 973.44 377.28 
+L 973.44 429.12 
+Q 973.44 437.76 964.8 437.76 
+L 721.44 437.76 
+Q 712.8 437.76 712.8 429.12 
+L 712.8 377.28 
+Q 712.8 368.64 721.44 368.64 
+z
+" clip-path="url(#p10b06383e0)" style="fill: #ffffff; stroke: #d5e3ee; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 724.32 383.76 
+L 727.92 383.76 
+L 727.92 399.6 
+L 724.32 399.6 
+z
+" clip-path="url(#p10b06383e0)" style="fill: #E38A34"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 311.04 496.8 
+L 964.8 496.8 
+Q 973.44 496.8 973.44 505.44 
+L 973.44 556.56 
+Q 973.44 565.2 964.8 565.2 
+L 311.04 565.2 
+Q 302.4 565.2 302.4 556.56 
+L 302.4 505.44 
+Q 302.4 496.8 311.04 496.8 
+z
+" clip-path="url(#p10b06383e0)" style="fill: #f5f2fa; stroke: #d5e3ee; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 313.92 511.92 
+L 317.52 511.92 
+L 317.52 527.76 
+L 313.92 527.76 
+z
+" clip-path="url(#p10b06383e0)" style="fill: #8662AA"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 33.12 77.76 
+L 974.88 77.76 
+" clip-path="url(#p10b06383e0)" style="fill: none; stroke: #d5e3ee; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 48.96 252 
+L 240.48 252 
+" clip-path="url(#p10b06383e0)" style="fill: none; stroke: #d5e3ee; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 48.96 293.76 
+L 240.48 293.76 
+" clip-path="url(#p10b06383e0)" style="fill: none; stroke: #d5e3ee; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 48.96 335.52 
+L 240.48 335.52 
+" clip-path="url(#p10b06383e0)" style="fill: none; stroke: #d5e3ee; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 48.96 377.28 
+L 240.48 377.28 
+" clip-path="url(#p10b06383e0)" style="fill: none; stroke: #d5e3ee; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="33.12" y="33.418594" transform="rotate(-0 33.12 33.418594)">一条问卷，三个预测目标，四项评价</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12.6px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #60798e" x="33.12" y="59.826797" transform="rotate(-0 33.12 59.826797)">实例：ID_26044；显示的是 L1 线性基线在验证部分的真实预测。</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2474B5" x="57.6" y="126.530859" transform="rotate(-0 57.6 126.530859)">允许输入：35 个字段</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2474B5" x="50.4" y="157.215469" transform="rotate(-0 50.4 157.215469)">这条问卷的部分输入</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 11.6px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #ffffff" x="110.52" y="196.874531" transform="rotate(-0 110.52 196.874531)">输入字段</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 11.6px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #ffffff" x="206.28" y="196.874531" transform="rotate(-0 206.28 196.874531)">值</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11.6px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="59.04" y="234.275562" transform="rotate(-0 59.04 234.275562)">concern_level</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11.6px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="206.28" y="234.314531" transform="rotate(-0 206.28 234.314531)">2</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 11.6px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="59.04" y="276.103531" transform="rotate(-0 59.04 276.103531)">prof_rec_v1</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11.6px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="206.28" y="276.074531" transform="rotate(-0 206.28 276.074531)">0</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 11.6px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="59.04" y="317.863531" transform="rotate(-0 59.04 317.863531)">opinion_v1_eff</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 11.6px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="206.28" y="317.834531" transform="rotate(-0 206.28 317.834531)">4</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 11.6px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="59.04" y="359.516594" transform="rotate(-0 59.04 359.516594)">age_tier</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 11.6px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="206.28" y="359.516594" transform="rotate(-0 206.28 359.516594)">CAT_00</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 12.7px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #60798e" x="50.4" y="413.897461" transform="rotate(-0 50.4 413.897461)">ID 只用于对应记录</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 12.7px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #60798e" x="50.4" y="443.417461" transform="rotate(-0 50.4 443.417461)">三个目标均排除在输入外</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2474B5" x="326.88" y="126.530859" transform="rotate(-0 326.88 126.530859)">意愿评分 · 线性回归</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 12.6px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #60798e" x="320.4" y="158.947594" transform="rotate(-0 320.4 158.947594)">willingness_score</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2474B5" x="320.4" y="187.010859" transform="rotate(-0 320.4 187.010859)">预测 7.1539      真实 7.4274</text>
+   </g>
+   <g id="patch_23">
+    <path d="M 259.2 154.08 
+Q 277.2 154.08 292.963932 154.08 
+" style="fill: none; stroke: #2474B5; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 287.763932 151.48 
+L 292.963932 154.08 
+L 287.763932 156.68 
+z
+" style="fill: #2474B5; stroke: #2474B5; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2474B5" x="737.28" y="145.250859" transform="rotate(-0 737.28 145.250859)">MAE ↓</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="730.8" y="160.264688" transform="rotate(-0 730.8 160.264688)">汇总全部 2 587 条验证记录</text>
+   </g>
+   <g id="patch_24">
+    <path d="M 675.36 154.08 
+Q 689.76 154.08 701.923932 154.08 
+" style="fill: none; stroke: #2474B5; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 696.723932 151.48 
+L 701.923932 154.08 
+L 696.723932 156.68 
+z
+" style="fill: #2474B5; stroke: #2474B5; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2E9A76" x="326.88" y="251.810859" transform="rotate(-0 326.88 251.810859)">疫苗一 · 逻辑回归</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 12.6px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #60798e" x="320.4" y="284.185266" transform="rotate(-0 320.4 284.185266)">outcome_v1</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2E9A76" x="320.4" y="312.290859" transform="rotate(-0 320.4 312.290859)">预测 0.0456      真实 1</text>
+   </g>
+   <g id="patch_25">
+    <path d="M 259.2 279.36 
+Q 277.2 279.36 292.963932 279.36 
+" style="fill: none; stroke: #2E9A76; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 287.763932 276.76 
+L 292.963932 279.36 
+L 287.763932 281.96 
+z
+" style="fill: #2E9A76; stroke: #2E9A76; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2E9A76" x="737.28" y="270.530859" transform="rotate(-0 737.28 270.530859)">整体 AUC ↑</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="730.8" y="285.544688" transform="rotate(-0 730.8 285.544688)">汇总全部 2 587 条验证记录</text>
+   </g>
+   <g id="patch_26">
+    <path d="M 675.36 279.36 
+Q 689.76 279.36 701.923932 279.36 
+" style="fill: none; stroke: #2E9A76; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 696.723932 276.76 
+L 701.923932 279.36 
+L 696.723932 281.96 
+z
+" style="fill: #2E9A76; stroke: #2E9A76; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #E38A34" x="326.88" y="377.090859" transform="rotate(-0 326.88 377.090859)">疫苗二 · 逻辑回归</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 12.6px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #60798e" x="320.4" y="409.465266" transform="rotate(-0 320.4 409.465266)">outcome_v2</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #E38A34" x="320.4" y="437.570859" transform="rotate(-0 320.4 437.570859)">预测 0.0744      真实 1</text>
+   </g>
+   <g id="patch_27">
+    <path d="M 259.2 404.64 
+Q 277.2 404.64 292.963932 404.64 
+" style="fill: none; stroke: #E38A34; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 287.763932 402.04 
+L 292.963932 404.64 
+L 287.763932 407.24 
+z
+" style="fill: #E38A34; stroke: #E38A34; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #E38A34" x="737.28" y="395.810859" transform="rotate(-0 737.28 395.810859)">整体 AUC ↑</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="730.8" y="410.824688" transform="rotate(-0 730.8 410.824688)">汇总全部 2 587 条验证记录</text>
+   </g>
+   <g id="patch_28">
+    <path d="M 675.36 404.64 
+Q 689.76 404.64 701.923932 404.64 
+" style="fill: none; stroke: #E38A34; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 696.723932 402.04 
+L 701.923932 404.64 
+L 696.723932 407.24 
+z
+" style="fill: #E38A34; stroke: #E38A34; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #8662AA" x="326.88" y="523.970859" transform="rotate(-0 326.88 523.970859)">疫苗一概率还按年龄组评价</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="320.4" y="545.236406" transform="rotate(-0 320.4 545.236406)">同一概率 p → 5 个年龄组分别计算 AUC → 取最小值；不增加第四个真实目标</text>
+   </g>
+   <g id="patch_29">
+    <path d="M 692.64 279.36 
+Q 692.64 382.32 692.64 483.379342 
+" style="fill: none; stroke: #8662AA; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 695.24 478.179342 
+L 692.64 483.379342 
+L 690.04 478.179342 
+z
+" style="fill: #8662AA; stroke: #8662AA; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', sans-serif; fill: #60798e" transform="translate(37.44 528.653672)">单条预测的对错</text>
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', sans-serif; fill: #60798e" transform="translate(37.44 550.968047)">不能代表总体表现</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p10b06383e0">
+   <rect x="0" y="0" width="1008" height="597.6"/>
+  </clipPath>
+ </defs>
+</svg>

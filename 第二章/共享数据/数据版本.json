@@ -1,0 +1,55 @@
+{
+  "seed_iris_classification": 20261008,
+  "seed_basketball": 20261004,
+  "files": {
+    "iris_with_price.csv": {
+      "rows": 150,
+      "columns": [
+        "sample_id",
+        "sepal_length_cm",
+        "sepal_width_cm",
+        "petal_length_cm",
+        "petal_width_cm",
+        "species",
+        "price_yuan"
+      ],
+      "sha256": "d9a26ab41db2bf39454fc8cd083f56ad87f9d2dc2d8ea280e78003075f585fab"
+    },
+    "价格任务划分.csv": {
+      "rows": 150,
+      "columns": [
+        "sample_id",
+        "split"
+      ],
+      "sha256": "b0e84b16351d075fb3b65afad437fcbed3c69ef2237114f11fc0d15ce9ef4cf1"
+    },
+    "分类任务划分.csv": {
+      "rows": 150,
+      "columns": [
+        "sample_id",
+        "split"
+      ],
+      "sha256": "c43fe648e878b9f91fe9b4202fa40e85f00301fa70e58f9103d392df5e159d99"
+    },
+    "投篮任务划分.csv": {
+      "rows": 25000,
+      "columns": [
+        "shot_id",
+        "split"
+      ],
+      "sha256": "03dc9bf6ac48ace36ad5abedc0789c2c2ea3b265203990d0fe33f6a94434febb"
+    },
+    "投篮记录.csv": {
+      "rows": 25000,
+      "columns": [
+        "loc_x",
+        "loc_y",
+        "minutes_remaining",
+        "shot_distance",
+        "shot_made_flag",
+        "shot_id"
+      ],
+      "sha256": "b7ca4656d798e393127abbec2ff982cc2c294d0ec3488c4829f481637099b044"
+    }
+  }
+}

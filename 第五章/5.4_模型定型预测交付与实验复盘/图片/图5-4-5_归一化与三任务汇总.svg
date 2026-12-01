@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1008pt" height="561.6pt" viewBox="0 0 1008 561.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-20T21:59:57.650449</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 561.6 
+L 1008 561.6 
+L 1008 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="table_1">
+    <g id="patch_2">
+     <path d="M 40.32 132.5376 
+L 272.16 132.5376 
+L 272.16 84.24 
+L 40.32 84.24 
+z
+" style="fill: #2474B5; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_1">
+     <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #ffffff" x="156.24" y="112.013922" transform="rotate(-0 156.24 112.013922)">原始指标</text>
+    </g>
+    <g id="patch_3">
+     <path d="M 272.16 132.5376 
+L 448.3584 132.5376 
+L 448.3584 84.24 
+L 272.16 84.24 
+z
+" style="fill: #2474B5; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_2">
+     <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #ffffff" x="360.2592" y="112.020758" transform="rotate(-0 360.2592 112.020758)">本地验证值</text>
+    </g>
+    <g id="patch_4">
+     <path d="M 448.3584 132.5376 
+L 624.5568 132.5376 
+L 624.5568 84.24 
+L 448.3584 84.24 
+z
+" style="fill: #2474B5; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_3">
+     <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #ffffff" x="536.4576" y="112.081305" transform="rotate(-0 536.4576 112.081305)">较差参照</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 624.5568 132.5376 
+L 800.7552 132.5376 
+L 800.7552 84.24 
+L 624.5568 84.24 
+z
+" style="fill: #2474B5; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_4">
+     <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #ffffff" x="712.656" y="112.051031" transform="rotate(-0 712.656 112.051031)">较好参照</text>
+    </g>
+    <g id="patch_6">
+     <path d="M 800.7552 132.5376 
+L 967.68 132.5376 
+L 967.68 84.24 
+L 800.7552 84.24 
+z
+" style="fill: #2474B5; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_5">
+     <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #ffffff" x="884.2176" y="112.051031" transform="rotate(-0 884.2176 112.051031)">固定参照换算分</text>
+    </g>
+    <g id="patch_7">
+     <path d="M 40.32 180.8352 
+L 272.16 180.8352 
+L 272.16 132.5376 
+L 40.32 132.5376 
+z
+" style="fill: #f3f8fd; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="156.24" y="160.193358" transform="rotate(-0 156.24 160.193358)">MAE ↓</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 272.16 180.8352 
+L 448.3584 180.8352 
+L 448.3584 132.5376 
+L 272.16 132.5376 
+z
+" style="fill: #f3f8fd; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="360.2592" y="160.177611" transform="rotate(-0 360.2592 160.177611)">0.1229</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 448.3584 180.8352 
+L 624.5568 180.8352 
+L 624.5568 132.5376 
+L 448.3584 132.5376 
+z
+" style="fill: #f3f8fd; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="536.4576" y="160.177611" transform="rotate(-0 536.4576 160.177611)">0.6108</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 624.5568 180.8352 
+L 800.7552 180.8352 
+L 800.7552 132.5376 
+L 624.5568 132.5376 
+z
+" style="fill: #f3f8fd; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="712.656" y="160.177611" transform="rotate(-0 712.656 160.177611)">0.1250</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 800.7552 180.8352 
+L 967.68 180.8352 
+L 967.68 132.5376 
+L 800.7552 132.5376 
+z
+" style="fill: #f3f8fd; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="884.2176" y="160.177611" transform="rotate(-0 884.2176 160.177611)">100.000</text>
+    </g>
+    <g id="patch_12">
+     <path d="M 40.32 229.1328 
+L 272.16 229.1328 
+L 272.16 180.8352 
+L 40.32 180.8352 
+z
+" style="fill: #f3f8fd; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="156.24" y="208.621817" transform="rotate(-0 156.24 208.621817)">第一种 AUC ↑</text>
+    </g>
+    <g id="patch_13">
+     <path d="M 272.16 229.1328 
+L 448.3584 229.1328 
+L 448.3584 180.8352 
+L 272.16 180.8352 
+z
+" style="fill: #f3f8fd; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_12">
+     <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="360.2592" y="208.475211" transform="rotate(-0 360.2592 208.475211)">0.8678</text>
+    </g>
+    <g id="patch_14">
+     <path d="M 448.3584 229.1328 
+L 624.5568 229.1328 
+L 624.5568 180.8352 
+L 448.3584 180.8352 
+z
+" style="fill: #f3f8fd; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="536.4576" y="208.475211" transform="rotate(-0 536.4576 208.475211)">0.7675</text>
+    </g>
+    <g id="patch_15">
+     <path d="M 624.5568 229.1328 
+L 800.7552 229.1328 
+L 800.7552 180.8352 
+L 624.5568 180.8352 
+z
+" style="fill: #f3f8fd; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="712.656" y="208.475211" transform="rotate(-0 712.656 208.475211)">0.8650</text>
+    </g>
+    <g id="patch_16">
+     <path d="M 800.7552 229.1328 
+L 967.68 229.1328 
+L 967.68 180.8352 
+L 800.7552 180.8352 
+z
+" style="fill: #f3f8fd; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="884.2176" y="208.475211" transform="rotate(-0 884.2176 208.475211)">100.000</text>
+    </g>
+    <g id="patch_17">
+     <path d="M 40.32 277.4304 
+L 272.16 277.4304 
+L 272.16 229.1328 
+L 40.32 229.1328 
+z
+" style="fill: #f3f8fd; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="156.24" y="256.919417" transform="rotate(-0 156.24 256.919417)">第二种 AUC ↑</text>
+    </g>
+    <g id="patch_18">
+     <path d="M 272.16 277.4304 
+L 448.3584 277.4304 
+L 448.3584 229.1328 
+L 272.16 229.1328 
+z
+" style="fill: #f3f8fd; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="360.2592" y="256.772811" transform="rotate(-0 360.2592 256.772811)">0.8487</text>
+    </g>
+    <g id="patch_19">
+     <path d="M 448.3584 277.4304 
+L 624.5568 277.4304 
+L 624.5568 229.1328 
+L 448.3584 229.1328 
+z
+" style="fill: #f3f8fd; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="536.4576" y="256.772811" transform="rotate(-0 536.4576 256.772811)">0.7894</text>
+    </g>
+    <g id="patch_20">
+     <path d="M 624.5568 277.4304 
+L 800.7552 277.4304 
+L 800.7552 229.1328 
+L 624.5568 229.1328 
+z
+" style="fill: #f3f8fd; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="712.656" y="256.772811" transform="rotate(-0 712.656 256.772811)">0.8560</text>
+    </g>
+    <g id="patch_21">
+     <path d="M 800.7552 277.4304 
+L 967.68 277.4304 
+L 967.68 229.1328 
+L 800.7552 229.1328 
+z
+" style="fill: #f3f8fd; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_20">
+     <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="884.2176" y="256.772811" transform="rotate(-0 884.2176 256.772811)">89.052</text>
+    </g>
+    <g id="patch_22">
+     <path d="M 40.32 325.728 
+L 272.16 325.728 
+L 272.16 277.4304 
+L 40.32 277.4304 
+z
+" style="fill: #f3f8fd; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_21">
+     <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="156.24" y="305.271705" transform="rotate(-0 156.24 305.271705)">最差年龄组 AUC ↑</text>
+    </g>
+    <g id="patch_23">
+     <path d="M 272.16 325.728 
+L 448.3584 325.728 
+L 448.3584 277.4304 
+L 272.16 277.4304 
+z
+" style="fill: #f3f8fd; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_22">
+     <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="360.2592" y="305.070411" transform="rotate(-0 360.2592 305.070411)">0.8375</text>
+    </g>
+    <g id="patch_24">
+     <path d="M 448.3584 325.728 
+L 624.5568 325.728 
+L 624.5568 277.4304 
+L 448.3584 277.4304 
+z
+" style="fill: #f3f8fd; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_23">
+     <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="536.4576" y="305.070411" transform="rotate(-0 536.4576 305.070411)">0.7459</text>
+    </g>
+    <g id="patch_25">
+     <path d="M 624.5568 325.728 
+L 800.7552 325.728 
+L 800.7552 277.4304 
+L 624.5568 277.4304 
+z
+" style="fill: #f3f8fd; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_24">
+     <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="712.656" y="305.070411" transform="rotate(-0 712.656 305.070411)">0.8309</text>
+    </g>
+    <g id="patch_26">
+     <path d="M 800.7552 325.728 
+L 967.68 325.728 
+L 967.68 277.4304 
+L 800.7552 277.4304 
+z
+" style="fill: #f3f8fd; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_25">
+     <text style="font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="884.2176" y="305.070411" transform="rotate(-0 884.2176 305.070411)">100.000</text>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_27">
+    <path d="M 61.64928 476.2368 
+L 287.92512 476.2368 
+Q 306.47232 476.2368 306.47232 473.4288 
+L 306.47232 360.5472 
+Q 306.47232 357.7392 287.92512 357.7392 
+L 61.64928 357.7392 
+Q 43.10208 357.7392 43.10208 360.5472 
+L 43.10208 473.4288 
+Q 43.10208 476.2368 61.64928 476.2368 
+z
+" clip-path="url(#p4462cafb6c)" style="fill: #f3f8fd; stroke: #2474B5; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 390.86208 476.2368 
+L 626.41152 476.2368 
+Q 644.95872 476.2368 644.95872 473.4288 
+L 644.95872 360.5472 
+Q 644.95872 357.7392 626.41152 357.7392 
+L 390.86208 357.7392 
+Q 372.31488 357.7392 372.31488 360.5472 
+L 372.31488 473.4288 
+Q 372.31488 476.2368 390.86208 476.2368 
+z
+" clip-path="url(#p4462cafb6c)" style="fill: #f3f8fd; stroke: #E38A34; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 724.71168 476.2368 
+L 941.71392 476.2368 
+Q 960.26112 476.2368 960.26112 473.4288 
+L 960.26112 360.5472 
+Q 960.26112 357.7392 941.71392 357.7392 
+L 724.71168 357.7392 
+Q 706.16448 357.7392 706.16448 360.5472 
+L 706.16448 473.4288 
+Q 706.16448 476.2368 724.71168 476.2368 
+z
+" clip-path="url(#p4462cafb6c)" style="fill: #f3f8fd; stroke: #2E9A76; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2474B5" x="77.4144" y="378.323688" transform="rotate(-0 77.4144 378.323688)">意愿任务</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(77.4144 404.255113)">意愿 = 100.000</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(77.4144 422.461715)">误差越小，换算分越高</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #E38A34" x="406.6272" y="378.297281" transform="rotate(-0 406.6272 378.297281)">两种接种任务</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(406.6272 403.299801)">接种 = (100.000 + 89.052) / 2</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(406.6272 422.76734)">      = 94.526</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2E9A76" x="740.4768" y="378.323688" transform="rotate(-0 740.4768 378.323688)">分组任务</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(740.4768 404.255113)">分组 = 100.000</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(740.4768 422.450465)">取各年龄组 AUC 的最小值</text>
+   </g>
+  </g>
+  <g id="text_32">
+   <text style="font-weight: 700; font-size: 19px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2474B5" x="45.36" y="30.044531" transform="rotate(-0 45.36 30.044531)">先独立归一化，再把三项任务等权平均</text>
+  </g>
+  <g id="text_33">
+   <text style="font-weight: 700; font-size: 14px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #8662AA" x="504" y="513.864" transform="rotate(-0 504 513.864)">固定参照演示：(100 + 94.526 + 100) / 3 ≈ 98.175 分</text>
+  </g>
+  <g id="text_34">
+   <text style="font-size: 11px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #62758b" x="45.36" y="539.156402" transform="rotate(-0 45.36 539.156402)">较好参照使用给定参考值。正式参照还取决于参赛最佳私榜表现；本图不是平台最终成绩。</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p4462cafb6c">
+   <rect x="40.32" y="348.192" width="927.36" height="140.4"/>
+  </clipPath>
+ </defs>
+</svg>

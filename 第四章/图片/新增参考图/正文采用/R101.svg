@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="544.695625pt" height="291.975625pt" viewBox="0 0 544.695625 291.975625" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-15T14:11:12.666373</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 291.975625 
+L 544.695625 291.975625 
+L 544.695625 0 
+L 0 0 
+z
+" style="fill: #f4f8fc"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 29.535625 262.44 
+L 531.735625 262.44 
+L 531.735625 12.96 
+L 29.535625 12.96 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 29.535625 262.44 
+L 155.085625 262.44 
+L 155.085625 12.96 
+L 29.535625 12.96 
+z
+" clip-path="url(#p8bbf9f19d4)" style="fill: #fcebd8; opacity: 0.55; stroke: #fcebd8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 155.085625 262.44 
+L 320.811625 262.44 
+L 320.811625 12.96 
+L 155.085625 12.96 
+z
+" clip-path="url(#p8bbf9f19d4)" style="fill: #e3f4ed; opacity: 0.65; stroke: #e3f4ed; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 320.811625 262.44 
+L 531.735625 262.44 
+L 531.735625 12.96 
+L 320.811625 12.96 
+z
+" clip-path="url(#p8bbf9f19d4)" style="fill: #eee8f6; opacity: 0.5; stroke: #eee8f6; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="text_1">
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #17364c" x="280.635625" y="276.0325" transform="rotate(-0 280.635625 276.0325)">模型复杂度增加 →</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="text_2">
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #17364c" x="22.5525" y="137.7" transform="rotate(-90 22.5525 137.7)">误差（机制示意）</text>
+    </g>
+   </g>
+   <g id="line2d_1">
+    <path d="M 29.535625 55.3716 
+L 37.106479 63.645356 
+L 44.677334 71.553258 
+L 52.248188 79.111482 
+L 59.819042 86.335492 
+L 67.389896 93.240066 
+L 74.960751 99.839329 
+L 82.531605 106.146781 
+L 90.102459 112.175326 
+L 97.673313 117.937297 
+L 105.244168 123.444481 
+L 112.815022 128.708144 
+L 120.385876 133.739055 
+L 127.956731 138.547507 
+L 135.527585 143.143334 
+L 143.098439 147.535941 
+L 153.192911 153.092101 
+L 163.287384 158.323119 
+L 173.381856 163.24802 
+L 183.476329 167.88472 
+L 193.570801 172.250082 
+L 203.665273 176.359987 
+L 213.759746 180.229382 
+L 223.854218 183.872343 
+L 233.94869 187.30212 
+L 244.043163 190.531188 
+L 256.661253 194.303105 
+L 269.279344 197.801158 
+L 281.897434 201.04523 
+L 294.515524 204.053763 
+L 307.133615 206.843859 
+L 319.751705 209.431376 
+L 334.893414 212.289628 
+L 350.035122 214.900691 
+L 365.176831 217.285945 
+L 380.31854 219.464917 
+L 397.983866 221.770047 
+L 415.649193 223.844317 
+L 433.314519 225.710849 
+L 453.503464 227.616245 
+L 473.692409 229.305161 
+L 496.404972 230.976942 
+L 519.117535 232.436614 
+L 531.735625 233.165942 
+L 531.735625 233.165942 
+" clip-path="url(#p8bbf9f19d4)" style="fill: none; stroke: #2476bd; stroke-width: 2.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 29.535625 55.3716 
+L 34.582861 61.073247 
+L 42.153715 69.20725 
+L 49.72457 76.865256 
+L 57.295424 84.07512 
+L 64.866278 90.863068 
+L 72.437133 97.253789 
+L 80.007987 103.270529 
+L 87.578841 108.935174 
+L 95.149695 114.268327 
+L 102.72055 119.289387 
+L 110.291404 124.016617 
+L 117.862258 128.467214 
+L 125.433112 132.657364 
+L 133.003967 136.602309 
+L 140.574821 140.316398 
+L 148.145675 143.813142 
+L 155.71653 147.105258 
+L 163.287384 150.204721 
+L 173.381856 154.057047 
+L 183.476329 157.611763 
+L 193.570801 160.891861 
+L 203.665273 163.918556 
+L 211.236128 166.004543 
+L 218.806982 167.872604 
+L 226.377836 169.527722 
+L 233.94869 170.976716 
+L 241.519545 172.226008 
+L 249.090399 173.281645 
+L 256.661253 174.149318 
+L 264.232107 174.834386 
+L 271.802962 175.341896 
+L 279.373816 175.676596 
+L 289.468288 175.86174 
+L 299.562761 175.757472 
+L 309.657233 175.372913 
+L 319.751705 174.716477 
+L 329.846178 173.795932 
+L 339.94065 172.618442 
+L 350.035122 171.19062 
+L 360.129595 169.518568 
+L 370.224067 167.607914 
+L 380.31854 165.463854 
+L 390.413012 163.091182 
+L 400.507484 160.49432 
+L 410.601957 157.677352 
+L 420.696429 154.644042 
+L 430.790901 151.397867 
+L 440.885374 147.942033 
+L 450.979846 144.279499 
+L 461.074318 140.412996 
+L 471.168791 136.345043 
+L 481.263263 132.077965 
+L 491.357736 127.613908 
+L 503.975826 121.759835 
+L 516.593916 115.604597 
+L 529.212007 109.15139 
+L 531.735625 107.825251 
+L 531.735625 107.825251 
+" clip-path="url(#p8bbf9f19d4)" style="fill: none; stroke: #e18a33; stroke-width: 2.6; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 29.535625 262.44 
+L 29.535625 12.96 
+" style="fill: none; stroke: #7990a3; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 29.535625 262.44 
+L 531.735625 262.44 
+" style="fill: none; stroke: #7990a3; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #17364c" transform="translate(59.667625 31.732325)">表示能力不足</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #17364c" transform="translate(59.667625 45.018606)">两类误差可能都较高</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #17364c" transform="translate(190.239625 31.732325)">比较候选模型</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #17364c" transform="translate(190.239625 45.018606)">以验证证据选取</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #17364c" transform="translate(360.987625 31.732325)">继续降低训练误差</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #17364c" transform="translate(360.987625 45.018606)">可能扩大泛化差距</text>
+   </g>
+   <g id="legend_1">
+    <g id="line2d_3">
+     <path d="M 39.435625 228.927813 
+L 50.435625 228.927813 
+L 61.435625 228.927813 
+" style="fill: none; stroke: #2476bd; stroke-width: 2.6; stroke-linecap: square"/>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 11px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #17364c" x="70.235625" y="232.777813" transform="rotate(-0 70.235625 232.777813)">训练误差</text>
+    </g>
+    <g id="line2d_4">
+     <path d="M 39.435625 245.955469 
+L 50.435625 245.955469 
+L 61.435625 245.955469 
+" style="fill: none; stroke: #e18a33; stroke-width: 2.6; stroke-linecap: square"/>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 11px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #17364c" x="70.235625" y="249.805469" transform="rotate(-0 70.235625 249.805469)">新样本误差的典型趋势</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8bbf9f19d4">
+   <rect x="29.535625" y="12.96" width="502.2" height="249.48"/>
+  </clipPath>
+ </defs>
+</svg>

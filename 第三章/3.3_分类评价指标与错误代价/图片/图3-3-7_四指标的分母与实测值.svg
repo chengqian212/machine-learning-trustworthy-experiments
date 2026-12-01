@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="648pt" viewBox="0 0 864 648" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-14T12:31:43.303734</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 648 
+L 864 648 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 193.968 184.1616 
+L 440.208 184.1616 
+Q 448.416 184.1616 448.416 178.2 
+L 448.416 142.4304 
+Q 448.416 136.4688 440.208 136.4688 
+L 193.968 136.4688 
+Q 185.76 136.4688 185.76 142.4304 
+L 185.76 178.2 
+Q 185.76 184.1616 193.968 184.1616 
+z
+" clip-path="url(#paff1148fc1)" style="fill: #2474b5; fill-opacity: 0.05098; stroke: #2474b5; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 473.04 184.1616 
+L 719.28 184.1616 
+Q 727.488 184.1616 727.488 178.2 
+L 727.488 142.4304 
+Q 727.488 136.4688 719.28 136.4688 
+L 473.04 136.4688 
+Q 464.832 136.4688 464.832 142.4304 
+L 464.832 178.2 
+Q 464.832 184.1616 473.04 184.1616 
+z
+" clip-path="url(#paff1148fc1)" style="fill: #e38a34; fill-opacity: 0.05098; stroke: #e38a34; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 193.968 243.7776 
+L 440.208 243.7776 
+Q 448.416 243.7776 448.416 237.816 
+L 448.416 202.0464 
+Q 448.416 196.0848 440.208 196.0848 
+L 193.968 196.0848 
+Q 185.76 196.0848 185.76 202.0464 
+L 185.76 237.816 
+Q 185.76 243.7776 193.968 243.7776 
+z
+" clip-path="url(#paff1148fc1)" style="fill: #8662aa; fill-opacity: 0.05098; stroke: #8662aa; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 473.04 243.7776 
+L 719.28 243.7776 
+Q 727.488 243.7776 727.488 237.816 
+L 727.488 202.0464 
+Q 727.488 196.0848 719.28 196.0848 
+L 473.04 196.0848 
+Q 464.832 196.0848 464.832 202.0464 
+L 464.832 237.816 
+Q 464.832 243.7776 473.04 243.7776 
+z
+" clip-path="url(#paff1148fc1)" style="fill: #2e9a76; fill-opacity: 0.05098; stroke: #2e9a76; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 29.808 355.25952 
+L 834.192 355.25952 
+Q 842.4 355.25952 842.4 349.29792 
+L 842.4 281.93184 
+Q 842.4 275.97024 834.192 275.97024 
+L 29.808 275.97024 
+Q 21.6 275.97024 21.6 281.93184 
+L 21.6 349.29792 
+Q 21.6 355.25952 29.808 355.25952 
+z
+" clip-path="url(#paff1148fc1)" style="fill: #2474b5; fill-opacity: 0.05098; stroke: #2474b5; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 29.808 441.40464 
+L 834.192 441.40464 
+Q 842.4 441.40464 842.4 435.44304 
+L 842.4 368.07696 
+Q 842.4 362.11536 834.192 362.11536 
+L 29.808 362.11536 
+Q 21.6 362.11536 21.6 368.07696 
+L 21.6 435.44304 
+Q 21.6 441.40464 29.808 441.40464 
+z
+" clip-path="url(#paff1148fc1)" style="fill: #2e9a76; fill-opacity: 0.05098; stroke: #2e9a76; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 29.808 527.54976 
+L 834.192 527.54976 
+Q 842.4 527.54976 842.4 521.58816 
+L 842.4 454.22208 
+Q 842.4 448.26048 834.192 448.26048 
+L 29.808 448.26048 
+Q 21.6 448.26048 21.6 454.22208 
+L 21.6 521.58816 
+Q 21.6 527.54976 29.808 527.54976 
+z
+" clip-path="url(#paff1148fc1)" style="fill: #8662aa; fill-opacity: 0.05098; stroke: #8662aa; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 29.808 613.69488 
+L 834.192 613.69488 
+Q 842.4 613.69488 842.4 607.73328 
+L 842.4 540.3672 
+Q 842.4 534.4056 834.192 534.4056 
+L 29.808 534.4056 
+Q 21.6 534.4056 21.6 540.3672 
+L 21.6 607.73328 
+Q 21.6 613.69488 29.808 613.69488 
+z
+" clip-path="url(#paff1148fc1)" style="fill: #e38a34; fill-opacity: 0.05098; stroke: #e38a34; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="21.6" y="50.23035" transform="rotate(-0 21.6 50.23035)">四种指标从同一个混淆矩阵出发，回答不同问题</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #52657a" x="21.6" y="88.238389" transform="rotate(-0 21.6 88.238389)">同一批 5,000 条投篮验证记录，阈值 0.50；0 为未命中，1 为命中。</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="317.088" y="116.341746" transform="rotate(-0 317.088 116.341746)">预测 = 0</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="596.16" y="116.341746" transform="rotate(-0 596.16 116.341746)">预测 = 1</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #173a5e" x="152.928" y="164.092436" transform="rotate(-0 152.928 164.092436)">真实 = 0</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #173a5e" x="152.928" y="223.708436" transform="rotate(-0 152.928 223.708436)">真实 = 1</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #2474b5" x="317.088" y="164.225356" transform="rotate(-0 317.088 164.225356)">TN = 2377</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #e38a34" x="596.16" y="164.225356" transform="rotate(-0 596.16 164.225356)">FP = 386</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #8662aa" x="317.088" y="223.841356" transform="rotate(-0 317.088 223.841356)">FN = 1591</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #2e9a76" x="596.16" y="223.841356" transform="rotate(-0 596.16 223.841356)">TP = 646</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2474b5" x="38.016" y="303.490468" transform="rotate(-0 38.016 303.490468)">Accuracy 准确率</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10.7px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="38.016" y="334.239043" transform="rotate(-0 38.016 334.239043)">全部记录中，判断正确的比例</text>
+   </g>
+   <g id="text_13">
+    <!-- $\frac{TP+TN}{TP+TN+FP+FN}$ -->
+    <g style="fill: #173a5e" transform="translate(377.608 319.12448)">
+     <text>
+      <tspan x="1.25" y="6.159375" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">T</tspan>
+      <tspan x="9.801758" y="6.159375" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">P</tspan>
+      <tspan x="35.429688" y="6.159375" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">T</tspan>
+      <tspan x="36.25" y="-7.795313" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">T</tspan>
+      <tspan x="43.981445" y="6.159375" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">N</tspan>
+      <tspan x="44.801758" y="-7.795313" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">P</tspan>
+      <tspan x="70.429688" y="-7.795313" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">T</tspan>
+      <tspan x="71.639648" y="6.159375" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">F</tspan>
+      <tspan x="78.981445" y="-7.795313" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">N</tspan>
+      <tspan x="79.692383" y="6.159375" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">P</tspan>
+      <tspan x="105.320312" y="6.159375" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">F</tspan>
+      <tspan x="113.373047" y="6.159375" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">N</tspan>
+      <tspan x="20.97168" y="6.159375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">+</tspan>
+      <tspan x="55.97168" y="-7.795313" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">+</tspan>
+      <tspan x="57.181641" y="6.159375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">+</tspan>
+      <tspan x="90.862305" y="6.159375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">+</tspan>
+     </text>
+     <rect x="1.25" y="-6.295313" width="122.595703" height="1.25"/>
+    </g>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #2474b5" x="834.192" y="303.307851" transform="rotate(-0 834.192 303.307851)">3023 / 5000 = 60.46%</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10.3px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #173a5e" x="834.192" y="336.506898" transform="rotate(-0 834.192 336.506898)">每条记录计一次；类别不均衡时多数类影响大</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2e9a76" x="38.016" y="389.605437" transform="rotate(-0 38.016 389.605437)">Precision 精确率</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10.7px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="38.016" y="420.384163" transform="rotate(-0 38.016 420.384163)">预测为命中的记录中，确实命中的比例</text>
+   </g>
+   <g id="text_18">
+    <!-- $\frac{TP}{TP+FP}$ -->
+    <g style="fill: #173a5e" transform="translate(413.608 405.2696)">
+     <text>
+      <tspan x="1.25" y="6.159375" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">T</tspan>
+      <tspan x="9.801758" y="6.159375" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">P</tspan>
+      <tspan x="18.25" y="-7.795313" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">T</tspan>
+      <tspan x="26.801758" y="-7.795313" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">P</tspan>
+      <tspan x="35.429688" y="6.159375" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">F</tspan>
+      <tspan x="43.482422" y="6.159375" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">P</tspan>
+      <tspan x="20.97168" y="6.159375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">+</tspan>
+     </text>
+     <rect x="1.25" y="-6.295313" width="50.674805" height="1.25"/>
+    </g>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #2e9a76" x="834.192" y="389.452971" transform="rotate(-0 834.192 389.452971)">646 / 1032 ≈ 62.60%</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 10.3px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #173a5e" x="834.192" y="422.64719" transform="rotate(-0 834.192 422.64719)">从预测为正出发，分母中包含误报 FP</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #8662aa" x="38.016" y="475.738838" transform="rotate(-0 38.016 475.738838)">Recall 召回率</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 10.7px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="38.016" y="506.524267" transform="rotate(-0 38.016 506.524267)">真实命中的记录中，被找出的比例</text>
+   </g>
+   <g id="text_23">
+    <!-- $\frac{TP}{TP+FN}$ -->
+    <g style="fill: #173a5e" transform="translate(412.508 491.41472)">
+     <text>
+      <tspan x="1.25" y="6.159375" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">T</tspan>
+      <tspan x="9.801758" y="6.159375" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">P</tspan>
+      <tspan x="19.25" y="-7.795313" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">T</tspan>
+      <tspan x="27.801758" y="-7.795313" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">P</tspan>
+      <tspan x="35.429688" y="6.159375" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">F</tspan>
+      <tspan x="43.482422" y="6.159375" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">N</tspan>
+      <tspan x="20.97168" y="6.159375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">+</tspan>
+     </text>
+     <rect x="1.25" y="-6.295313" width="52.705078" height="1.25"/>
+    </g>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #8662aa" x="834.192" y="475.598091" transform="rotate(-0 834.192 475.598091)">646 / 2237 ≈ 28.88%</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 10.3px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #173a5e" x="834.192" y="508.79231" transform="rotate(-0 834.192 508.79231)">从真实为正出发，分母中包含漏报 FN</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #e38a34" x="38.016" y="561.743211" transform="rotate(-0 38.016 561.743211)">F1</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 10.7px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="38.016" y="592.706169" transform="rotate(-0 38.016 592.706169)">综合精确率与召回率</text>
+   </g>
+   <g id="text_28">
+    <!-- $\frac{2\,TP}{2\,TP+FP+FN}$ -->
+    <g style="fill: #173a5e" transform="translate(390.108 577.55984)">
+     <text>
+      <tspan x="1.25" y="6.53125" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">2</tspan>
+      <tspan x="32.151901" y="6.53125" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">+</tspan>
+      <tspan x="36.25" y="-7.609375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">2</tspan>
+      <tspan x="65.832565" y="6.53125" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">+</tspan>
+      <tspan x="12.430221" y="6.53125" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">T</tspan>
+      <tspan x="20.981979" y="6.53125" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">P</tspan>
+      <tspan x="46.609909" y="6.53125" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">F</tspan>
+      <tspan x="47.430221" y="-7.609375" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">T</tspan>
+      <tspan x="54.662643" y="6.53125" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">P</tspan>
+      <tspan x="55.981979" y="-7.609375" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">P</tspan>
+      <tspan x="80.290573" y="6.53125" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">F</tspan>
+      <tspan x="88.343307" y="6.53125" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #173a5e">N</tspan>
+     </text>
+     <rect x="1.25" y="-6.109375" width="97.565963" height="1.25"/>
+    </g>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #e38a34" x="834.192" y="561.743211" transform="rotate(-0 834.192 561.743211)">1292 / 3269 ≈ 0.3952</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 10.3px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #173a5e" x="834.192" y="594.968008" transform="rotate(-0 834.192 594.968008)">调和平均；不单独奖励 TN，不等于任务代价</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="paff1148fc1">
+   <rect x="21.6" y="29.16" width="820.8" height="596.16"/>
+  </clipPath>
+ </defs>
+</svg>

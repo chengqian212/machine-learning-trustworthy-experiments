@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="841pt" height="243.4pt" viewBox="0 0 841 243.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-08T21:29:22.927361</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 243.4 
+L 841 243.4 
+L 841 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 19.599 186.278 
+L 217.983 186.278 
+Q 227.9022 186.278 227.9022 183.53 
+L 227.9022 57.58 
+Q 227.9022 54.832 217.983 54.832 
+L 19.599 54.832 
+Q 9.6798 54.832 9.6798 57.58 
+L 9.6798 183.53 
+Q 9.6798 186.278 19.599 186.278 
+z
+" clip-path="url(#pcdc6020ed6)" style="fill: #2474B5; fill-opacity: 0.098039; stroke: #2474B5; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 304.776 186.278 
+L 527.958 186.278 
+Q 537.8772 186.278 537.8772 183.53 
+L 537.8772 57.58 
+Q 537.8772 54.832 527.958 54.832 
+L 304.776 54.832 
+Q 294.8568 54.832 294.8568 57.58 
+L 294.8568 183.53 
+Q 294.8568 186.278 304.776 186.278 
+z
+" clip-path="url(#pcdc6020ed6)" style="fill: #2E9A76; fill-opacity: 0.098039; stroke: #2E9A76; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 618.884 186.278 
+L 817.268 186.278 
+Q 827.1872 186.278 827.1872 183.53 
+L 827.1872 57.58 
+Q 827.1872 54.832 817.268 54.832 
+L 618.884 54.832 
+Q 608.9648 54.832 608.9648 57.58 
+L 608.9648 183.53 
+Q 608.9648 186.278 618.884 186.278 
+z
+" clip-path="url(#pcdc6020ed6)" style="fill: #E38A34; fill-opacity: 0.098039; stroke: #E38A34; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #2474B5" x="118.791" y="82.780924" transform="rotate(-0 118.791 82.780924)">输入信息</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #173654" transform="translate(69.291 139.959741)">萼片长度、萼片宽度</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #173654" transform="translate(69.291 159.29729)">花瓣长度、花瓣宽度</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #2E9A76" x="416.367" y="82.749439" transform="rotate(-0 416.367 82.749439)">相加形成预测</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #173654" transform="translate(366.867 139.884116)">四项测量分别乘权重</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #173654" transform="translate(377.867 159.216509)">再加上一个截距</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #E38A34" x="718.076" y="82.768736" transform="rotate(-0 718.076 82.768736)">输出与核查</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #173654" transform="translate(696.076 139.895288)">预测价格</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #173654" transform="translate(663.076 159.329087)">在同一验证集比较误差</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 228.251679 121.7 
+Q 261.378878 121.7 292.27001 121.7 
+" style="fill: none; stroke: #173654; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 287.87001 119.5 
+L 292.27001 121.7 
+L 287.87001 123.9 
+" style="fill: none; stroke: #173654; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 538.226426 121.7 
+Q 573.421439 121.7 606.380383 121.7 
+" style="fill: none; stroke: #173654; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 601.980383 119.5 
+L 606.380383 121.7 
+L 601.980383 123.9 
+" style="fill: none; stroke: #173654; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #173654" x="420.5" y="220.17" transform="rotate(-0 420.5 220.17)">单特征直线扩展为多项加权求和；增加输入并不自动保证泛化更好。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pcdc6020ed6">
+   <rect x="7.2" y="7.2" width="826.6" height="229"/>
+  </clipPath>
+ </defs>
+</svg>

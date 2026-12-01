@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="628.2pt" height="213.984pt" viewBox="0 0 628.2 213.984" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-09T20:49:40.626294</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 213.984 
+L 628.2 213.984 
+L 628.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 16.407 154.89216 
+L 145.305 154.89216 
+Q 151.443 154.89216 151.443 152.89632 
+L 151.443 37.1376 
+Q 151.443 35.14176 145.305 35.14176 
+L 16.407 35.14176 
+Q 10.269 35.14176 10.269 37.1376 
+L 10.269 152.89632 
+Q 10.269 154.89216 16.407 154.89216 
+z
+" clip-path="url(#pa1bfbb6fce)" style="fill: #2476bd; opacity: 0.13"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 169.857 154.89216 
+L 298.755 154.89216 
+Q 304.893 154.89216 304.893 152.89632 
+L 304.893 37.1376 
+Q 304.893 35.14176 298.755 35.14176 
+L 169.857 35.14176 
+Q 163.719 35.14176 163.719 37.1376 
+L 163.719 152.89632 
+Q 163.719 154.89216 169.857 154.89216 
+z
+" clip-path="url(#pa1bfbb6fce)" style="fill: #329a7b; opacity: 0.13"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 323.307 154.89216 
+L 452.205 154.89216 
+Q 458.343 154.89216 458.343 152.89632 
+L 458.343 37.1376 
+Q 458.343 35.14176 452.205 35.14176 
+L 323.307 35.14176 
+Q 317.169 35.14176 317.169 37.1376 
+L 317.169 152.89632 
+Q 317.169 154.89216 323.307 154.89216 
+z
+" clip-path="url(#pa1bfbb6fce)" style="fill: #8665b4; opacity: 0.13"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 476.757 154.89216 
+L 605.655 154.89216 
+Q 611.793 154.89216 611.793 152.89632 
+L 611.793 37.1376 
+Q 611.793 35.14176 605.655 35.14176 
+L 476.757 35.14176 
+Q 470.619 35.14176 470.619 37.1376 
+L 470.619 152.89632 
+Q 470.619 154.89216 476.757 154.89216 
+z
+" clip-path="url(#pa1bfbb6fce)" style="fill: #e18a33; opacity: 0.13"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 20px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #2476bd" x="80.856" y="67.0752" transform="rotate(-0 80.856 67.0752)">训练</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #17364c" transform="translate(57.263813 100.65288)">15000条</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #17364c" transform="translate(44.856 120.96288)">学习模型参数</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 151.603044 97.0128 
+Q 158.196414 97.0128 162.553716 97.0128 
+" style="fill: none; stroke: #17364c; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 157.753716 94.6128 
+L 162.553716 97.0128 
+L 157.753716 99.4128 
+" style="fill: none; stroke: #17364c; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 20px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #329a7b" x="234.306" y="67.0752" transform="rotate(-0 234.306 67.0752)">验证</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #17364c" transform="translate(214.23225 100.63038)">5000条</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #17364c" transform="translate(192.306 120.96288)">比较阈值与代价</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 305.053044 97.0128 
+Q 311.646414 97.0128 316.003716 97.0128 
+" style="fill: none; stroke: #17364c; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 311.203716 94.6128 
+L 316.003716 97.0128 
+L 311.203716 99.4128 
+" style="fill: none; stroke: #17364c; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 20px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #8665b4" x="387.756" y="67.0752" transform="rotate(-0 387.756 67.0752)">冻结</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #17364c" transform="translate(339.756 100.51788)">模型、特征、阈值</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #17364c" transform="translate(345.756 120.96288)">及并列选择规则</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 458.503044 97.0128 
+Q 465.096414 97.0128 469.453716 97.0128 
+" style="fill: none; stroke: #17364c; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 464.653716 94.6128 
+L 469.453716 97.0128 
+L 464.653716 99.4128 
+" style="fill: none; stroke: #17364c; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 20px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #e18a33" x="541.206" y="67.0752" transform="rotate(-0 541.206 67.0752)">测试</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #17364c" transform="translate(521.13225 100.60038)">5000条</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #17364c" transform="translate(493.206 120.96288)">报告一次最终结果</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #17364c" x="314.1" y="192.81312" transform="rotate(-0 314.1 192.81312)">测试结果用于描述冻结方案，不返回修改阈值</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa1bfbb6fce">
+   <rect x="7.2" y="7.2" width="613.8" height="199.584"/>
+  </clipPath>
+ </defs>
+</svg>

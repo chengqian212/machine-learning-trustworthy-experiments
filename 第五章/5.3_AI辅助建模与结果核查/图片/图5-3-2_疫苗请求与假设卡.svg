@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1008pt" height="619.2pt" viewBox="0 0 1008 619.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-20T21:56:13.197852</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 619.2 
+L 1008 619.2 
+L 1008 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 43.2 102.96 
+L 475.92 102.96 
+Q 484.56 102.96 484.56 111.6 
+L 484.56 555.12 
+Q 484.56 563.76 475.92 563.76 
+L 43.2 563.76 
+Q 34.56 563.76 34.56 555.12 
+L 34.56 111.6 
+Q 34.56 102.96 43.2 102.96 
+z
+" clip-path="url(#p2ac157db8a)" style="fill: #f3f8fd; stroke: #d5e3ee; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 46.08 118.08 
+L 49.68 118.08 
+L 49.68 133.92 
+L 46.08 133.92 
+z
+" clip-path="url(#p2ac157db8a)" style="fill: #2474B5"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 524.88 102.96 
+L 964.8 102.96 
+Q 973.44 102.96 973.44 111.6 
+L 973.44 555.12 
+Q 973.44 563.76 964.8 563.76 
+L 524.88 563.76 
+Q 516.24 563.76 516.24 555.12 
+L 516.24 111.6 
+Q 516.24 102.96 524.88 102.96 
+z
+" clip-path="url(#p2ac157db8a)" style="fill: #f3f8fd; stroke: #d5e3ee; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 527.76 118.08 
+L 531.36 118.08 
+L 531.36 133.92 
+L 527.76 133.92 
+z
+" clip-path="url(#p2ac157db8a)" style="fill: #2E9A76"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 33.12 77.76 
+L 974.88 77.76 
+" clip-path="url(#p2ac157db8a)" style="fill: none; stroke: #d5e3ee; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 51.84 236.16 
+L 467.28 236.16 
+" clip-path="url(#p2ac157db8a)" style="fill: none; stroke: #d5e3ee; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 51.84 334.08 
+L 467.28 334.08 
+" clip-path="url(#p2ac157db8a)" style="fill: none; stroke: #d5e3ee; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 51.84 432 
+L 467.28 432 
+" clip-path="url(#p2ac157db8a)" style="fill: none; stroke: #d5e3ee; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="33.12" y="33.418594" transform="rotate(-0 33.12 33.418594)">把疫苗建模请求写成可检验的假设</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12.6px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #60798e" x="33.12" y="59.629922" transform="rotate(-0 33.12 59.629922)">示例：比较线性方案与完整字段森林；请求中同时规定任务内容、固定条件和返回格式。</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2474B5" x="59.04" y="130.130859" transform="rotate(-0 59.04 130.130859)">一份完整请求</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2474B5" x="51.84" y="168.735469" transform="rotate(-0 51.84 168.735469)">输入</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 12.1px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(51.84 197.0384)">使用允许的 35 个问卷字段；排除 ID</text>
+    <text style="font-size: 12.1px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(51.84 215.624756)">以及 willingness_score、outcome_v1、outcome_v2。</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2474B5" x="51.84" y="266.655469" transform="rotate(-0 51.84 266.655469)">任务</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12.1px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(51.84 294.912978)">分别预测意愿分数、疫苗一概率、疫苗二概率；</text>
+    <text style="font-size: 12.1px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(51.84 313.590179)">按 age_tier 检查疫苗一的最弱组。</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2474B5" x="51.84" y="364.575469" transform="rotate(-0 51.84 364.575469)">约束</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 12.1px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(51.84 393.212095)">沿用保存的训练 / 验证 ID；只在训练内拟合；</text>
+    <text style="font-size: 12.1px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(51.84 411.212358)">只替换模型，保留连续概率和原始精度。</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2474B5" x="51.84" y="462.495469" transform="rotate(-0 51.84 462.495469)">返回</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 12.1px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(51.84 491.132095)">给出运行配置、逐条验证预测、四项指标；</text>
+    <text style="font-size: 12.1px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(51.84 509.132358)">解释改善与退步，不预先宣称森林更好。</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2E9A76" x="540.72" y="130.130859" transform="rotate(-0 540.72 130.130859)">由请求生成的假设卡</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2E9A76" x="533.52" y="166.575469" transform="rotate(-0 533.52 166.575469)">候选解释</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 11.9px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="533.52" y="196.957148" transform="rotate(-0 533.52 196.957148)">输入可能包含线性模型未充分表示的关系。</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2E9A76" x="533.52" y="244.335469" transform="rotate(-0 533.52 244.335469)">唯一改动</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 11.9px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="533.52" y="274.717148" transform="rotate(-0 533.52 274.717148)">三个目标的模型换为指定配置的随机森林。</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2E9A76" x="533.52" y="322.095469" transform="rotate(-0 533.52 322.095469)">保持不变</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 11.9px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="533.52" y="352.477148" transform="rotate(-0 533.52 352.477148)">输入、划分、处理设计、指标与分组定义。</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2E9A76" x="533.52" y="399.855469" transform="rotate(-0 533.52 399.855469)">事先判据</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 11.9px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(533.52 421.38578)">逐项比较 MAE、两个整体 AUC、最弱组 AUC；</text>
+    <text style="font-size: 11.9px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(533.52 439.088517)">出现取舍时分别说明，不能用单项提高代替全局改善。</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2E9A76" x="533.52" y="477.615469" transform="rotate(-0 533.52 477.615469)">证据边界</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 11.9px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(533.52 499.14578)">一次固定划分只支持当前条件下的比较；</text>
+    <text style="font-size: 11.9px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(533.52 516.848517)">运行前的候选解释还不是实验结论。</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #60798e" x="43.2" y="599.740078" transform="rotate(-0 43.2 599.740078)">先写请求和判据，再读取实验结果；假设卡需要允许结果否定原来的猜测。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2ac157db8a">
+   <rect x="0" y="0" width="1008" height="619.2"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,17 @@
+# Notebook实际验证环境为Python 3.12.3
+numpy==2.5.3
+pandas==3.0.6
+matplotlib==3.11.2
+scikit-learn==1.9.1
+ipython==9.17.1
+nbformat==5.11.1
+nbclient==0.11.0
+ipykernel
+jupyterlab
+
+# 权重衰减实验使用线性层与普通 SGD，不需要显卡
+torch==2.7.1
+
+# 可选 MLP 架构复算使用 L-BFGS-B
+scipy==1.18.1
+threadpoolctl==3.7.0

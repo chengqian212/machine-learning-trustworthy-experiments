@@ -1,0 +1,60 @@
+{
+  "data_date": "2026-10-11",
+  "seed": 20261011,
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "sklearn": "1.9.1"
+  },
+  "files": [
+    {
+      "path": "共享数据/任务配置.json",
+      "sha256": "5d910b66e35ec187dfa1e689b8ac1d3ce40ee60f6c7ef83691aa97cf344dd4cd",
+      "bytes": 2564
+    },
+    {
+      "path": "共享数据/保留测试/allhypo.test",
+      "sha256": "4dc8a3964d76944ad84e7c242c7155684a3d603576245f2ed64e2c6d072d9422",
+      "bytes": 84461
+    },
+    {
+      "path": "共享数据/保留测试/手写数字_保留测试.csv",
+      "sha256": "00a3a0648e8afcec5898ee9b7ee0c205f0279560067daa0e67c9f31d657ecb27",
+      "bytes": 57375
+    },
+    {
+      "path": "共享数据/原始数据/allhypo.data",
+      "sha256": "273bfa43c6ad226204cb42d17365143723786db447b074abb71a23a632c1ff53",
+      "bytes": 243239
+    },
+    {
+      "path": "共享数据/原始数据/allhypo.names",
+      "sha256": "b06f841e7bc9d5e48ec7300c5772ef91d46af08457212bc95627d5564e067089",
+      "bytes": 894
+    },
+    {
+      "path": "共享数据/手写数字_开发.csv",
+      "sha256": "d307d4363398ce5b8ea666edd3c978bb2528a6dee0b7aac2907beb9685f2a667",
+      "bytes": 230430
+    },
+    {
+      "path": "共享数据/筛查记录_开发.csv",
+      "sha256": "952bc3ab70b907c4dec4d9baa91a6260809af5c894584c23500f37b64f6e200b",
+      "bytes": 278191
+    }
+  ],
+  "verified_date": "2026-11-13",
+  "verification": {
+    "method": "三个开发/保留 CSV 的逐字段内容与原始数据及 seed 固定划分在内存中重建核对，数值、缺失、类别、标签、编号、顺序和角色完全一致；SHA-256 按当前交付文件字节登记。",
+    "data_rebuilt_or_changed": false,
+    "counts": {
+      "digits_train": 1077,
+      "digits_validation": 360,
+      "digits_reserved": 360,
+      "screen_train": 2240,
+      "screen_validation": 560
+    },
+    "serialization_note": "此前登记的三个 SHA-256 均对应同一 CSV 内容的 UTF-8 BOM + CRLF 版本；当前文件不带 BOM，仍使用 CRLF。已同时核对序列化变体与逐字段重建结果，数据未更换。"
+  }
+}

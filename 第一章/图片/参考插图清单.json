@@ -1,0 +1,3872 @@
+[
+  {
+    "id": "C1REF001",
+    "file": "C1REF001_人工智能与机器学习的范围.png",
+    "title": "人工智能与机器学习的范围",
+    "source": "D:\\AI资料\\其他资料\\鸢尾花书\\Book7_Visualizations-for-Machine-Learning-main\\Book7_Ch01_机器学习__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 2,
+    "page_note": "PDF物理页，1起",
+    "crop": [
+      151,
+      247,
+      449,
+      444
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.1",
+    "anchor": "样本、模型与学习过程",
+    "explanation": "嵌套圆形表示人工智能、机器学习与深度学习的包含关系。学习数据中的规律只是人工智能的一类方法，不能把三个名称完全等同。",
+    "caveat": "这是领域范围的概念示意，圆形面积不表示实际研究数量、能力强弱或技术发展比例。",
+    "rights": "原PDF标注版权归清华大学出版社所有、请勿商用、引用请注明出处；未取得新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      828,
+      547
+    ],
+    "original_figure": "图1",
+    "sha256": "07a7676cf57f9b83085e2c7421c621b62b0d5e2b98bc228e9f71fb87edeada8a",
+    "selected_recommendation": false,
+    "source_key": "book1",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S01",
+    "source_file": "Book7_Ch01_机器学习__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF001_人工智能与机器学习的范围.png"
+  },
+  {
+    "id": "C1REF002",
+    "file": "C1REF002_监督与无监督任务的分支.png",
+    "title": "监督与无监督任务的分支",
+    "source": "D:\\AI资料\\其他资料\\鸢尾花书\\Book7_Visualizations-for-Machine-Learning-main\\Book7_Ch01_机器学习__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 2,
+    "page_note": "PDF物理页，1起",
+    "crop": [
+      132,
+      575,
+      463,
+      699
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.2",
+    "anchor": "分类、回归与聚类",
+    "explanation": "树状图把监督学习分为分类与回归，把无监督学习列出聚类与降维。不同分支关注标签情况和输出含义，并不是按算法运行速度排序。",
+    "caveat": "图为简化分类框架，不覆盖强化学习等全部学习方式；降维仅作备用背景，不展开算法。",
+    "rights": "原PDF标注版权归清华大学出版社所有、请勿商用、引用请注明出处；未取得新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      919,
+      345
+    ],
+    "original_figure": "图2",
+    "sha256": "66b86e7f1ace1e7aaa41be765d0c22e38b9eaf6321acd23c7e251379f1f816e6",
+    "selected_recommendation": false,
+    "source_key": "book1",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S01",
+    "source_file": "Book7_Ch01_机器学习__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF002_监督与无监督任务的分支.png"
+  },
+  {
+    "id": "C1REF003",
+    "file": "C1REF003_完整标签缺失标签与部分标签.png",
+    "title": "完整标签缺失标签与部分标签",
+    "source": "D:\\AI资料\\其他资料\\鸢尾花书\\Book7_Visualizations-for-Machine-Learning-main\\Book7_Ch01_机器学习__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 3,
+    "page_note": "PDF物理页，1起",
+    "crop": [
+      83,
+      488,
+      503,
+      659
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.2",
+    "anchor": "特征与标签的任务角色",
+    "explanation": "三组蓝色方格都表示特征，旁边的黄色与灰色格子表示标签是否已知。标签完整、标签缺失和部分样本带标签，分别对应图中的监督、无监督与半监督设置。",
+    "caveat": "方格是数据角色示意，并不是本章CSV的实际行列数；NaN在此表示标签未观测，不表示特征列必须缺失。",
+    "rights": "原PDF标注版权归清华大学出版社所有、请勿商用、引用请注明出处；未取得新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      1166,
+      475
+    ],
+    "original_figure": "图3",
+    "sha256": "fde3ccffc49d6583aaf66716d709493471fd8c59261cb3d00ff6ad45c9a216c1",
+    "selected_recommendation": false,
+    "source_key": "book1",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S01",
+    "source_file": "Book7_Ch01_机器学习__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF003_完整标签缺失标签与部分标签.png"
+  },
+  {
+    "id": "C1REF004",
+    "file": "C1REF004_有标签花卉与待判断的新位置.png",
+    "title": "有标签花卉与待判断的新位置",
+    "source": "D:\\AI资料\\其他资料\\鸢尾花书\\Book7_Visualizations-for-Machine-Learning-main\\Book7_Ch01_机器学习__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 10,
+    "page_note": "PDF物理页，1起",
+    "crop": [
+      76,
+      69,
+      488,
+      450
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.2",
+    "anchor": "分类、回归与聚类",
+    "explanation": "横轴为萼片长，纵轴为萼片宽，单位均为厘米；左图用颜色标出已知花名，右上图的问号指向一条待分类记录。右下方叉号表示一批待判断的位置，它们尚没有预测类别，也不表示另一次实际采样。",
+    "caveat": "坐标为萼片长和萼片宽，单位厘米；图中未给出所有网格点的预测，不应臆造分类边界或模型准确率。",
+    "rights": "原PDF标注版权归清华大学出版社所有、请勿商用、引用请注明出处；未取得新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      1145,
+      1058
+    ],
+    "original_figure": "图13",
+    "sha256": "69862057d094b368ee2950db301eabc7b318e548c18d067692f9c40fdf418ef5",
+    "selected_recommendation": true,
+    "source_key": "book1",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "figure_number": "图1-2-5",
+    "source_id": "C1S01",
+    "source_file": "Book7_Ch01_机器学习__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "selected": true,
+    "usage": "重绘采用",
+    "chapter_file": "1.2_鸢尾花数据与学习任务类型/图片/图1-2-5_有标签花卉与待判断的新位置.svg",
+    "redrawn_file": "1.2_鸢尾花数据与学习任务类型/图片/图1-2-5_有标签花卉与待判断的新位置.svg",
+    "redrawn_sha256": "d15e3bcd076d6735759b1c4bc4ae9894ee17f440c73928d99fa19347a4ee95b6",
+    "chapter_explanation": "三图横轴均为萼片长，纵轴均为萼片宽，单位为厘米，坐标范围与尺度相同。左图用颜色和点形标出150条记录的已知花名；中图紫叉是一条待判断的输入，灰点为已有记录。右图49个紫叉表示规则排列的待判断位置，尚未给出预测类别，也不表示另一次实际采样。",
+    "redraw_note": "保留原图的已知类别、单个待判断输入和规则网格三种视图；已有记录使用随书iris_with_price.csv的150条真实萼片测量，每类50条。中间紫叉为人为设定的(6.3,4.05)厘米，右侧49个规则网格位置为待判断输入，均不声称是真实采样或已训练模型的输出。"
+  },
+  {
+    "id": "C1REF005",
+    "file": "C1REF005_不使用花名观察两组测量.png",
+    "title": "不使用花名观察两组测量",
+    "source": "D:\\AI资料\\其他资料\\鸢尾花书\\Book7_Visualizations-for-Machine-Learning-main\\Book7_Ch01_机器学习__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 16,
+    "page_note": "PDF物理页，1起",
+    "crop": [
+      91,
+      196,
+      503,
+      371
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.3",
+    "anchor": "簇与植物类别",
+    "explanation": "左图去掉花名，仅保留两项萼片测量的位置，右图按分布勾画出两个区域。这个示例说明，无标签分组的数量与数据集中已知植物类别的数量不必相同。",
+    "caveat": "原图仅依据两项萼片测量示意两簇，不是本章四特征KMeans三簇实测结果；椭圆不是算法误差界。",
+    "rights": "原PDF标注版权归清华大学出版社所有、请勿商用、引用请注明出处；未取得新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      1144,
+      487
+    ],
+    "original_figure": "图21",
+    "sha256": "16f39f8a8828a6d474475497efcb4e5808715e83c96f077dc6b2d38097f2e65d",
+    "selected_recommendation": false,
+    "source_key": "book1",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S01",
+    "source_file": "Book7_Ch01_机器学习__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF005_不使用花名观察两组测量.png"
+  },
+  {
+    "id": "C1REF006",
+    "file": "C1REF006_已有分组与新位置的簇分配.png",
+    "title": "已有分组与新位置的簇分配",
+    "source": "D:\\AI资料\\其他资料\\鸢尾花书\\Book7_Visualizations-for-Machine-Learning-main\\Book7_Ch01_机器学习__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 17,
+    "page_note": "PDF物理页，1起",
+    "crop": [
+      104,
+      175,
+      498,
+      351
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.3",
+    "anchor": "投影观察与局限",
+    "explanation": "左图把已有样本分组并画出分界，右图用同一分界展示新位置如何划入两侧。得到能够分配新输入的聚类模型后，组别判断可以用于未参与分组的样本。",
+    "caveat": "这是两特征、两组的一般示意，叉号为待判断位置；不能据此声称所有聚类算法都具有直接predict接口。",
+    "rights": "原PDF标注版权归清华大学出版社所有、请勿商用、引用请注明出处；未取得新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      1094,
+      489
+    ],
+    "original_figure": "图22",
+    "sha256": "7b34062507d1ab77dc78b06c279d07d3415fd110a682f4146a556689261c4324",
+    "selected_recommendation": false,
+    "source_key": "book1",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S01",
+    "source_file": "Book7_Ch01_机器学习__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF006_已有分组与新位置的簇分配.png"
+  },
+  {
+    "id": "C1REF007",
+    "file": "C1REF007_从采集数据到应用预测的流程.png",
+    "title": "从采集数据到应用预测的流程",
+    "source": "D:\\AI资料\\其他资料\\鸢尾花书\\Book7_Visualizations-for-Machine-Learning-main\\Book7_Ch01_机器学习__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 18,
+    "page_note": "PDF物理页，1起",
+    "crop": [
+      136,
+      65,
+      459,
+      479
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.5",
+    "anchor": "把各个环节连成完整流程",
+    "explanation": "流程图依次连接数据整理、特征处理、学习、检查与应用预测，并加入部署后的观察。它提醒我们，得到训练模型只是整个应用流程中的一个环节。",
+    "caveat": "仅作流程参考备用：原图把特征工程画在划分前，并在测试通过判断后画回调；实际有学习统计量的处理只能在训练集拟合，不能用测试结果反复选模。",
+    "rights": "原PDF标注版权归清华大学出版社所有、请勿商用、引用请注明出处；未取得新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      897,
+      1150
+    ],
+    "original_figure": "图23",
+    "sha256": "8777d056c7aa5483445542bc14cb0ec2283bd867c56df1758ae75aac37113941",
+    "selected_recommendation": false,
+    "source_key": "book1",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S01",
+    "source_file": "Book7_Ch01_机器学习__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF007_从采集数据到应用预测的流程.png"
+  },
+  {
+    "id": "C1REF008",
+    "file": "C1REF008_跳棋学习的早期任务情境.png",
+    "title": "跳棋学习的早期任务情境",
+    "source": "D:\\AI资料\\其他资料\\北航人工智能导论-课件2025年2月\\3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "page": 7,
+    "page_note": "原PPT物理幻灯片序号，与导出PDF物理页一一对应",
+    "crop": [
+      86,
+      259,
+      899,
+      503
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.1",
+    "anchor": "任务情境与求解方式",
+    "explanation": "照片与跳棋棋盘展示机器学习早期使用过的一类任务情境。棋盘规则可以明确给出，但如何选择较好的走法仍需要评价经验中的决策。",
+    "caveat": "保留原课件在图下给出的论文出处；图像不展示具体训练记录，也不能从这张图读出胜率。",
+    "rights": "本地课件摘图；课件未完整标明内部素材作者与开放许可，权利归原权利人，未核实新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      2258,
+      678
+    ],
+    "original_figure": "未编号独立插图",
+    "sha256": "99441875c2625e100bbd2e1ca1975c212453ef2fce7b0d4245439af1e9908ee1",
+    "selected_recommendation": false,
+    "source_key": "buaa",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S02",
+    "source_file": "3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF008_跳棋学习的早期任务情境.png"
+  },
+  {
+    "id": "C1REF009",
+    "file": "C1REF009_人类学习与机器学习的比较框架.png",
+    "title": "人类学习与机器学习的比较框架",
+    "source": "D:\\AI资料\\其他资料\\北航人工智能导论-课件2025年2月\\3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "page": 9,
+    "page_note": "原PPT物理幻灯片序号，与导出PDF物理页一一对应",
+    "crop": [
+      25,
+      72,
+      933,
+      480
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.1",
+    "anchor": "样本、模型与学习过程",
+    "explanation": "并列表格从学习依据、反馈方式与知识抽象等角度比较人类学习和机器学习。对应关系有助于理解从经验中改进表现的共同思路，也提示两者并不完全相同。",
+    "caveat": "原图下半部关于样本量、泛化和创造的表述是概括性对照，不是适用于所有人类或所有模型的普遍定理；只作教师备课素材。",
+    "rights": "本地课件摘图；课件未完整标明内部素材作者与开放许可，权利归原权利人，未核实新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      2523,
+      1133
+    ],
+    "original_figure": "未编号独立插图",
+    "sha256": "fc607058217f270cf77f8729279c0ff5d29fd42fdf078fa900da73e3c7c354b4",
+    "selected_recommendation": false,
+    "source_key": "buaa",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S02",
+    "source_file": "3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF009_人类学习与机器学习的比较框架.png"
+  },
+  {
+    "id": "C1REF010",
+    "file": "C1REF010_训练数据确定模型后再处理输入.png",
+    "title": "训练数据确定模型后再处理输入",
+    "source": "D:\\AI资料\\其他资料\\北航人工智能导论-课件2025年2月\\3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "page": 27,
+    "page_note": "原PPT物理幻灯片序号，与导出PDF物理页一一对应",
+    "crop": [
+      230,
+      78,
+      727,
+      252
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.1",
+    "anchor": "样本、模型与学习过程",
+    "explanation": "训练数据经过学习算法确定模型，新的特征再进入该模型得到输出。模型形成过程与固定模型的使用过程，虽然相互连接，却承担不同工作。",
+    "caveat": "图中的f表示一般模型，红色x和y不是本章某一条花卉记录的数值；不把所有学习算法都限定为某一种优化实现。",
+    "rights": "本地课件摘图；课件未完整标明内部素材作者与开放许可，权利归原权利人，未核实新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      1380,
+      483
+    ],
+    "original_figure": "未编号独立插图",
+    "sha256": "8d857311acbe500d6297462a2f5aa8270dda5affeacca24180f856f04d7dabfe",
+    "selected_recommendation": false,
+    "source_key": "buaa",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S02",
+    "source_file": "3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF010_训练数据确定模型后再处理输入.png"
+  },
+  {
+    "id": "C1REF011",
+    "file": "C1REF011_初始模型训练与测试的对照.png",
+    "title": "初始模型训练与测试的对照",
+    "source": "D:\\AI资料\\其他资料\\北航人工智能导论-课件2025年2月\\3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "page": 13,
+    "page_note": "原PPT物理幻灯片序号，与导出PDF物理页一一对应",
+    "crop": [
+      58,
+      169,
+      877,
+      381
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.1",
+    "anchor": "样本、模型与学习过程",
+    "explanation": "三个面板分别标出初始模型、训练阶段和测试阶段，颜色与点形用于区分类别。测试面板使用另一组样本，帮助区分学过的记录与用于检查的记录。",
+    "caveat": "三个面板的边界形态不一致：中间为负斜率，右侧为正斜率，因此只能作阶段概念对照，不能称为同一模型固定后测试的演示；不推荐正文采用，也不从面板计算准确率。",
+    "rights": "本地课件摘图；课件未完整标明内部素材作者与开放许可，权利归原权利人，未核实新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      2275,
+      589
+    ],
+    "original_figure": "未编号独立插图",
+    "sha256": "05f76af0683cdb0148ae9d22a28f0d66ba8d2991fb1cdc0a62d8805e9aa20228",
+    "selected_recommendation": false,
+    "source_key": "buaa",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S02",
+    "source_file": "3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF011_初始模型训练与测试的对照.png"
+  },
+  {
+    "id": "C1REF012",
+    "file": "C1REF012_关系过简适当与过度复杂的对照.png",
+    "title": "关系过简适当与过度复杂的对照",
+    "source": "D:\\AI资料\\其他资料\\北航人工智能导论-课件2025年2月\\3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "page": 15,
+    "page_note": "原PPT物理幻灯片序号，与导出PDF物理页一一对应",
+    "crop": [
+      86,
+      79,
+      912,
+      412
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.1",
+    "anchor": "经验范围与泛化能力",
+    "explanation": "上排以回归曲线、下排以分类边界，对照不同复杂程度的关系形状。贴近每一个训练点并不自动意味着能够更好处理新样本。",
+    "caveat": "为概念示意，图中没有独立测试成绩；不用它建立“图形越平滑越正确”等普遍结论，欠拟合和过拟合术语可留待后续章节。",
+    "rights": "本地课件摘图；课件未完整标明内部素材作者与开放许可，权利归原权利人，未核实新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      2294,
+      925
+    ],
+    "original_figure": "未编号独立插图",
+    "sha256": "9e2ecefe3c636bb151c9247a80c4307cfadfbdd8b42ef608a1ed76b420cb81e8",
+    "selected_recommendation": false,
+    "source_key": "buaa",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S02",
+    "source_file": "3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF012_关系过简适当与过度复杂的对照.png"
+  },
+  {
+    "id": "C1REF013",
+    "file": "C1REF013_按标签与输出类型整理学习任务.png",
+    "title": "按标签与输出类型整理学习任务",
+    "source": "D:\\AI资料\\其他资料\\北航人工智能导论-课件2025年2月\\3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "page": 19,
+    "page_note": "原PPT物理幻灯片序号，与导出PDF物理页一一对应",
+    "crop": [
+      93,
+      82,
+      823,
+      487
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.2",
+    "anchor": "分类、回归与聚类",
+    "explanation": "四格图把分类、回归、聚类和降维放在监督情况与输出类型两个方向上比较。读图时先看任务是否有目标标签，再看输出是类别还是数值表示。",
+    "caveat": "原图是任务概览，不表示监督学习只有两种方法或降维只能处理无标签数据；与现有Book7图4内容相近，仅备用。",
+    "rights": "本地课件摘图；课件未完整标明内部素材作者与开放许可，权利归原权利人，未核实新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      2028,
+      1125
+    ],
+    "original_figure": "未编号独立插图",
+    "sha256": "0c3d49260cec7e587fa408a432fce50b5071af30478925010395c25417c84e88",
+    "selected_recommendation": false,
+    "source_key": "buaa",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S02",
+    "source_file": "3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF013_按标签与输出类型整理学习任务.png"
+  },
+  {
+    "id": "C1REF014",
+    "file": "C1REF014_三种学习方式的任务侧重.png",
+    "title": "三种学习方式的任务侧重",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\AI基础课\\机器学习基础.pdf",
+    "page": 19,
+    "page_note": "PDF物理页，1起",
+    "crop": [
+      100,
+      135,
+      841,
+      475
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.2",
+    "anchor": "分类、回归与聚类",
+    "explanation": "表格比较监督学习、无监督学习和强化学习各自关注的任务。预测标签、探索结构和依据反馈选择行动，是理解这三类设置的不同入口。",
+    "caveat": "表中“最优”描述强化学习目标，不保证任何实际训练都能找到全局最优策略；为类型概览，不展开算法。",
+    "rights": "本地课件摘图；课件未完整标明内部素材作者与开放许可，权利归原权利人，未核实新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      2058,
+      944
+    ],
+    "original_figure": "未编号独立插图",
+    "sha256": "348cc23888a92c57ebb394fb283847ed41552ee6193f213cd1285138704e94f0",
+    "selected_recommendation": false,
+    "source_key": "basic",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S03",
+    "source_file": "机器学习基础.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF014_三种学习方式的任务侧重.png"
+  },
+  {
+    "id": "C1REF015",
+    "file": "C1REF015_监督无监督与半监督的点集对照.png",
+    "title": "监督无监督与半监督的点集对照",
+    "source": "D:\\AI资料\\其他资料\\北航人工智能导论-课件2025年2月\\3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "page": 23,
+    "page_note": "原PPT物理幻灯片序号，与导出PDF物理页一一对应",
+    "crop": [
+      25,
+      111,
+      934,
+      459
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.2",
+    "anchor": "分类、回归与聚类",
+    "explanation": "左图利用已知类别区分样本，中图依据无标签样本的分布形成区域。右图同时出现带类别信息的样本与未标明类别的样本，展示半监督设置的区别。",
+    "caveat": "原课件以点形和颜色表示标注情况，黑色菱形不是第四个已知类别；虚线为概念分区，不是本章Iris实测结果。",
+    "rights": "本地课件摘图；课件未完整标明内部素材作者与开放许可，权利归原权利人，未核实新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      2525,
+      967
+    ],
+    "original_figure": "未编号独立插图",
+    "sha256": "45be8491b98a3587784f412ce4dc4ddf051fe59d01f0b1fb51c68167e402049a",
+    "selected_recommendation": false,
+    "source_key": "buaa",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S02",
+    "source_file": "3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF015_监督无监督与半监督的点集对照.png"
+  },
+  {
+    "id": "C1REF016",
+    "file": "C1REF016_数值预测的训练与使用流程.png",
+    "title": "数值预测的训练与使用流程",
+    "source": "D:\\AI资料\\其他资料\\北航人工智能导论-课件2025年2月\\3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "page": 28,
+    "page_note": "原PPT物理幻灯片序号，与导出PDF物理页一一对应",
+    "crop": [
+      20,
+      73,
+      940,
+      497
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.4",
+    "anchor": "训练、验证与测试的分工",
+    "explanation": "上半图把输入表和数值标签共同送入训练过程，得到一个回归模型。下半图只把新的输入送入固定模型，产生尚待核对的数值预测。",
+    "caveat": "原例为飞行记录和燃油消耗，不能当作鸢尾花价格数据；图中“测试过程”仅画到预测，完整评价还需与保留标签比较。",
+    "rights": "本地课件摘图；课件未完整标明内部素材作者与开放许可，权利归原权利人，未核实新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      2555,
+      1178
+    ],
+    "original_figure": "未编号独立插图",
+    "sha256": "b8723d5f7bbc4f64eb7d2ebea2ee603a12d14ba1fe8e11a6ae31a5a1c3c2dca8",
+    "selected_recommendation": false,
+    "source_key": "buaa",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S02",
+    "source_file": "3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF016_数值预测的训练与使用流程.png"
+  },
+  {
+    "id": "C1REF017",
+    "file": "C1REF017_两个输入对应的数值预测平面.png",
+    "title": "两个输入对应的数值预测平面",
+    "source": "D:\\AI资料\\其他资料\\北航人工智能导论-课件2025年2月\\3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "page": 35,
+    "page_note": "原PPT物理幻灯片序号，与导出PDF物理页一一对应",
+    "crop": [
+      459,
+      82,
+      903,
+      482
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.4",
+    "anchor": "直线模型与训练",
+    "explanation": "平面上的高度表示模型在两个输入给定时作出的数值预测，红点展示一次代入得到的输出。增加输入项后，预测仍然可以理解为从一组输入取得一个输出。",
+    "caveat": "是原课件双特征燃油示例，不是本章单花瓣长度回归；坐标缩放与具体输入单位须回查原PPT，正文不据此报告实验结果。",
+    "rights": "本地课件摘图；课件未完整标明内部素材作者与开放许可，权利归原权利人，未核实新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      1233,
+      1111
+    ],
+    "original_figure": "未编号独立插图",
+    "sha256": "7aa0b8f5a8dec5c656803c8c5a81c10d08dac158ffcecfa944b75b46b606b1be",
+    "selected_recommendation": false,
+    "source_key": "buaa",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S02",
+    "source_file": "3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF017_两个输入对应的数值预测平面.png"
+  },
+  {
+    "id": "C1REF018",
+    "file": "C1REF018_相近点形成不同的簇.png",
+    "title": "相近点形成不同的簇",
+    "source": "D:\\AI资料\\其他资料\\北航人工智能导论-课件2025年2月\\3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "page": 43,
+    "page_note": "原PPT物理幻灯片序号，与导出PDF物理页一一对应",
+    "crop": [
+      108,
+      274,
+      906,
+      474
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.3",
+    "anchor": "簇与中心",
+    "explanation": "左侧点集没有类别标签，右侧用两种颜色与虚线圈表示分组结果。聚类输出的是依据特征关系得到的簇，需要另外解释这些组有什么实际意义。",
+    "caveat": "坐标未给单位，点数为机制示意；图中圈线不是KMeans固定形状的边界，也不是本章150条记录的结果。",
+    "rights": "本地课件摘图；课件未完整标明内部素材作者与开放许可，权利归原权利人，未核实新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      2217,
+      556
+    ],
+    "original_figure": "未编号独立插图",
+    "sha256": "1886cab373ca21a07a7f9ccceb27cf3d9eb004ebcef47197ec8ea93b46f0bf30",
+    "selected_recommendation": false,
+    "source_key": "buaa",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S02",
+    "source_file": "3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF018_相近点形成不同的簇.png"
+  },
+  {
+    "id": "C1REF019",
+    "file": "C1REF019_交通工具分组与语义类别的差异.png",
+    "title": "交通工具分组与语义类别的差异",
+    "source": "D:\\AI资料\\其他资料\\北航人工智能导论-课件2025年2月\\3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "page": 46,
+    "page_note": "原PPT物理幻灯片序号，与导出PDF物理页一一对应",
+    "crop": [
+      23,
+      140,
+      930,
+      421
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.3",
+    "anchor": "簇与植物类别",
+    "explanation": "图中先把无标签交通工具分成两组，再展示新对象进入组别时可能与人的类别理解不一致。分组能揭示相似性，但簇编号本身不会自动获得“汽车”或“自行车”的真实语义。",
+    "caveat": "原图将汽车和自行车名称附在簇旁作事后解释，不能认为这些名称曾作为训练标签；原页“聚类通常比分类准确性低”未纳入裁切且不是一般性结论。",
+    "rights": "本地课件摘图；课件未完整标明内部素材作者与开放许可，权利归原权利人，未核实新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      2519,
+      780
+    ],
+    "original_figure": "未编号独立插图",
+    "sha256": "00080e36057ca2623170a165b23f2bb8e9d3f411895596c7de87ec50016cfaeb",
+    "selected_recommendation": false,
+    "source_key": "buaa",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S02",
+    "source_file": "3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF019_交通工具分组与语义类别的差异.png"
+  },
+  {
+    "id": "C1REF020",
+    "file": "C1REF020_中心位置与当前的分配区域.png",
+    "title": "中心位置与当前的分配区域",
+    "source": "D:\\AI资料\\其他资料\\北航人工智能导论-课件2025年2月\\3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "page": 48,
+    "page_note": "原PPT物理幻灯片序号，与导出PDF物理页一一对应",
+    "crop": [
+      579,
+      120,
+      925,
+      438
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.3",
+    "anchor": "样本分配",
+    "explanation": "样本以颜色表示当前归属，圆圈表示代表位置，直线分隔按距离判断的区域。图中的初始分配还未完成后续中心更新，因此颜色不等于最终稳定结果。",
+    "caveat": "原图为动画初始帧，保留Iteration #0标注；坐标无业务单位，不作为本章21个教学点的某次迭代。",
+    "rights": "本地课件摘图；课件未完整标明内部素材作者与开放许可，权利归原权利人，未核实新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      961,
+      884
+    ],
+    "original_figure": "未编号独立插图",
+    "sha256": "268c8889c0583fd5c1be88dc3e243de81576b3f5d6324f18a34bb5fcff5862c9",
+    "selected_recommendation": false,
+    "source_key": "buaa",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S02",
+    "source_file": "3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF020_中心位置与当前的分配区域.png"
+  },
+  {
+    "id": "C1REF021",
+    "file": "C1REF021_叶片样本中的共同点与差异.png",
+    "title": "叶片样本中的共同点与差异",
+    "source": "D:\\AI资料\\其他资料\\北航人工智能导论-课件2025年2月\\3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "page": 60,
+    "page_note": "原PPT物理幻灯片序号，与导出PDF物理页一一对应",
+    "crop": [
+      597.84,
+      121.8,
+      959.82,
+      447.78
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.2",
+    "anchor": "同一批花与三种任务",
+    "explanation": "多片叶子在颜色、轮廓、大小和纹理上既有相似之处，也有可见差异。把实物整理成数据表时，需要明确选取哪些可以记录和比较的特征。",
+    "caveat": "照片为课件中的独立素材，原摄影作者与开放许可未标明；没有物种标签和测量尺，不能凭照片断言每片叶子的物种或实际尺寸。",
+    "rights": "本地课件摘图；课件未完整标明内部素材作者与开放许可，权利归原权利人，未核实新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      1006,
+      906
+    ],
+    "original_figure": "未编号独立插图",
+    "sha256": "544cc9830aaaec16c5f5006ab8a8f5693802ff26815fb3fcc1694c1f0d97d38e",
+    "selected_recommendation": false,
+    "source_key": "buaa",
+    "extraction_method": "原PDF完整嵌入图像及其软蒙版在白底合成；crop记录页面放置范围，未裁掉叶片",
+    "source_id": "C1S02",
+    "source_file": "3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF021_叶片样本中的共同点与差异.png"
+  },
+  {
+    "id": "C1REF022",
+    "file": "C1REF022_不同学习方式的交叉使用.png",
+    "title": "不同学习方式的交叉使用",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\AI基础课\\机器学习基础.pdf",
+    "page": 38,
+    "page_note": "PDF物理页，1起",
+    "crop": [
+      45,
+      105,
+      907,
+      486
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.2",
+    "anchor": "分类、回归与聚类",
+    "explanation": "重叠矩形表示监督、无监督与强化学习可以在同一个系统中结合使用。一个应用可能先利用无标签记录学习表示，再借助标签或奖励改进行为。",
+    "caveat": "图中半监督、模仿学习和内在奖励等仅作教师背景材料，不加入本章知识要求；面积没有统计含义，交叉举例不表示每个大语言模型都使用三类训练。",
+    "rights": "本地课件摘图；课件未完整标明内部素材作者与开放许可，权利归原权利人，未核实新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      2394,
+      1058
+    ],
+    "original_figure": "未编号独立插图",
+    "sha256": "c98c48a2b0e1af26879be9de8d38cd48a629e6366de41cedfbb71cf6f5ffaffa",
+    "selected_recommendation": false,
+    "source_key": "basic",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S03",
+    "source_file": "机器学习基础.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF022_不同学习方式的交叉使用.png"
+  },
+  {
+    "id": "C1REF023",
+    "file": "C1REF023_相似外观不等于可靠的类别规则.png",
+    "title": "相似外观不等于可靠的类别规则",
+    "source": "D:\\AI资料\\其他资料\\北航人工智能导论-课件2025年2月\\3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "page": 59,
+    "page_note": "原PPT物理幻灯片序号，与导出PDF物理页一一对应",
+    "crop": [
+      513,
+      87,
+      925,
+      524
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.1",
+    "anchor": "经验范围与泛化能力",
+    "explanation": "训练示例只有无叶苹果，遇到带叶苹果或红色草莓时，过于依赖局部外观的规则可能判断错误。它提醒我们，记住训练样本的表面共同点，不等于学到了能用于新对象的可靠关系。",
+    "caveat": "原图为教学假设，带叶苹果与草莓的预测不是实际运行结果；图中欠拟合和过拟合名称不要求在第一章形式化掌握。",
+    "rights": "本地课件摘图；课件未完整标明内部素材作者与开放许可，权利归原权利人，未核实新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      1144,
+      1214
+    ],
+    "original_figure": "未编号独立插图",
+    "sha256": "144bbce8e135e45dcc6b6b95b9448749525a4150e9bacd44b48a661b898fec8b",
+    "selected_recommendation": false,
+    "source_key": "buaa",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S02",
+    "source_file": "3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF023_相似外观不等于可靠的类别规则.png"
+  },
+  {
+    "id": "C1REF024",
+    "file": "C1REF024_训练验证与测试记录的分工.png",
+    "title": "训练验证与测试记录的分工",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\AI基础课\\机器学习基础.pdf",
+    "page": 60,
+    "page_note": "PDF物理页，1起",
+    "crop": [
+      146,
+      139,
+      814,
+      315
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.4",
+    "anchor": "训练、验证与测试的分工",
+    "explanation": "全部数据经过划分，分别形成训练、验证与测试三部分。它们对应确定模型、比较选择和最后检查等不同角色，不能把同一批记录当作所有阶段的独立证据。",
+    "caveat": "色块宽度不是本章90/30/30或投篮划分比例，图中也没有声明随机抽样方式；这里只表达记录分工。",
+    "rights": "本地课件摘图；课件未完整标明内部素材作者与开放许可，权利归原权利人，未核实新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      1855,
+      489
+    ],
+    "original_figure": "未编号独立插图",
+    "sha256": "57988e1d593845c18d09b5fb4b3fbc29d2e9e2e3b2546fbc2b5182572029b755",
+    "selected_recommendation": false,
+    "source_key": "basic",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S03",
+    "source_file": "机器学习基础.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF024_训练验证与测试记录的分工.png"
+  },
+  {
+    "id": "C1REF025",
+    "file": "C1REF025_预测偏离与重复结果分散程度.png",
+    "title": "预测偏离与重复结果分散程度",
+    "source": "D:\\AI资料\\其他资料\\北航人工智能导论-课件2025年2月\\3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "page": 70,
+    "page_note": "原PPT物理幻灯片序号，与导出PDF物理页一一对应",
+    "crop": [
+      66,
+      233,
+      935,
+      462
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.5",
+    "anchor": "阅读整体评价结果",
+    "explanation": "靶心表示目标位置，蓝点的偏离和分散展示两种不同的结果特征。只看单个预测接近目标还不够，还需要观察多次结果及其稳定程度。",
+    "caveat": "这是类比图，不是投篮落点数据，不能据此计算命中率；偏差方差的正式分解与原图泛化解释不在本章展开。",
+    "rights": "本地课件摘图；课件未完整标明内部素材作者与开放许可，权利归原权利人，未核实新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      2414,
+      636
+    ],
+    "original_figure": "未编号独立插图",
+    "sha256": "169e221d563c0b527e0168425db97be4ad7a1a42af40ddd58f715c6315b25bb4",
+    "selected_recommendation": false,
+    "source_key": "buaa",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S02",
+    "source_file": "3.人工智能导论-机器学习概述-20250214 - 副本.pptx",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF025_预测偏离与重复结果分散程度.png"
+  },
+  {
+    "id": "C1REF026",
+    "file": "C1REF026_逐字预测中的候选输出.png",
+    "title": "逐字预测中的候选输出",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\AI基础课\\机器学习基础.pdf",
+    "page": 23,
+    "page_note": "PDF物理页，1起",
+    "crop": [
+      94,
+      163,
+      867,
+      464
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.2",
+    "anchor": "分类、回归与聚类",
+    "explanation": "每一步都列出若干候选文字及其概率，再把选出的文字接到已有上下文后。虽然任务名称包含“自回归”，下一步文字仍是从离散候选中选择的输出。",
+    "caveat": "是语言生成机制示意，图中只显示部分候选，所列概率不要求合计为1；不把它当作本章训练的语言模型结果。",
+    "rights": "本地课件摘图；课件未完整标明内部素材作者与开放许可，权利归原权利人，未核实新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      2147,
+      836
+    ],
+    "original_figure": "未编号独立插图",
+    "sha256": "511a197f161cdd3bbcc2ce3ed76f8652ffbc5601febc45701360a46959405eac",
+    "selected_recommendation": false,
+    "source_key": "basic",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S03",
+    "source_file": "机器学习基础.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF026_逐字预测中的候选输出.png"
+  },
+  {
+    "id": "C1REF027",
+    "file": "C1REF027_关系网络中的群体结构.png",
+    "title": "关系网络中的群体结构",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\AI基础课\\机器学习基础.pdf",
+    "page": 28,
+    "page_note": "PDF物理页，1起",
+    "crop": [
+      153,
+      111,
+      808,
+      479
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.3",
+    "anchor": "簇与植物类别",
+    "explanation": "节点之间的连线表示关系，不同阴影区域概括相互联系较密集的群体。分组依据也可以来自连接结构，而不限于花瓣长度这类测量值。",
+    "caveat": "原图含重叠社交群体，不能直接等同于本章KMeans的互斥簇；连线不表示二维欧氏距离，位置也没有厘米单位。",
+    "rights": "本地课件摘图；课件未完整标明内部素材作者与开放许可，权利归原权利人，未核实新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      1819,
+      1023
+    ],
+    "original_figure": "未编号独立插图",
+    "sha256": "0e71bb80261d44ba431379e7b0874b4bd136a652870eaf37c437f0f712cc2e55",
+    "selected_recommendation": false,
+    "source_key": "basic",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S03",
+    "source_file": "机器学习基础.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF027_关系网络中的群体结构.png"
+  },
+  {
+    "id": "C1REF028",
+    "file": "C1REF028_从卷曲点集到平面表示.png",
+    "title": "从卷曲点集到平面表示",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\AI基础课\\机器学习基础.pdf",
+    "page": 30,
+    "page_note": "PDF物理页，1起",
+    "crop": [
+      39,
+      124,
+      880,
+      486
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.3",
+    "anchor": "投影观察与局限",
+    "explanation": "左侧点集位于三维卷曲结构中，右侧用二维位置表达这些点之间的关系。改变表示方式可以帮助观察结构，但也需要说明这种变化保留了什么信息。",
+    "caveat": "这是嵌入与降维的独立示意，不是将本章Iris四特征直接选两列作图；颜色为点的位置编码，不是植物品类。",
+    "rights": "本地课件摘图；课件未完整标明内部素材作者与开放许可，权利归原权利人，未核实新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      2336,
+      1006
+    ],
+    "original_figure": "未编号独立插图",
+    "sha256": "e57fb7df3b30b4cf61247482699a6cc7f262f49cbc865a50f631fe2816f5f942",
+    "selected_recommendation": false,
+    "source_key": "basic",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S03",
+    "source_file": "机器学习基础.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF028_从卷曲点集到平面表示.png"
+  },
+  {
+    "id": "C1REF029",
+    "file": "C1REF029_从用户与物品相似性提出推荐.png",
+    "title": "从用户与物品相似性提出推荐",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\AI基础课\\机器学习基础.pdf",
+    "page": 33,
+    "page_note": "PDF物理页，1起",
+    "crop": [
+      65,
+      105,
+      896,
+      452
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.1",
+    "anchor": "任务情境与求解方式",
+    "explanation": "左图借助相似用户的偏好提出候选物品，右图借助物品之间的关系作推荐。两种思路都把已有记录中的联系转成对新选择的建议。",
+    "caveat": "图中“可能喜欢”不是已观测标签或确定事实；仅作为基于记录作判断的扩展案例，不展开协同过滤算法。",
+    "rights": "本地课件摘图；课件未完整标明内部素材作者与开放许可，权利归原权利人，未核实新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      2308,
+      964
+    ],
+    "original_figure": "未编号独立插图",
+    "sha256": "77af6c8f50b92b4cb3feb18fbd1250dbf6967778b8ebfd9f824db01bf1fc26b0",
+    "selected_recommendation": false,
+    "source_key": "basic",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S03",
+    "source_file": "机器学习基础.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF029_从用户与物品相似性提出推荐.png"
+  },
+  {
+    "id": "C1REF030",
+    "file": "C1REF030_行动观察与奖励形成反馈回路.png",
+    "title": "行动观察与奖励形成反馈回路",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\AI基础课\\机器学习基础.pdf",
+    "page": 35,
+    "page_note": "PDF物理页，1起",
+    "crop": [
+      174,
+      203,
+      786,
+      469
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.2",
+    "anchor": "分类、回归与聚类",
+    "explanation": "智能体作出行动，环境返回新的观察与奖励，构成持续反馈的回路。强化学习根据这种交互改进行动选择，与直接读取一张固定答案表的任务设置不同。",
+    "caveat": "仅保留原图，不调色重画；原图浅灰箭头和文字对比度较弱，适合素材库备用，不优先进入印刷正文。",
+    "rights": "本地课件摘图；课件未完整标明内部素材作者与开放许可，权利归原权利人，未核实新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      1700,
+      739
+    ],
+    "original_figure": "未编号独立插图",
+    "sha256": "cfd856b221178283a38bae2002ee25fc7726c905035390aeb4241d94e950adbc",
+    "selected_recommendation": false,
+    "source_key": "basic",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S03",
+    "source_file": "机器学习基础.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF030_行动观察与奖励形成反馈回路.png"
+  },
+  {
+    "id": "C1REF031",
+    "file": "C1REF031_驾驶场景中的观察与控制量.png",
+    "title": "驾驶场景中的观察与控制量",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\AI基础课\\机器学习基础.pdf",
+    "page": 36,
+    "page_note": "PDF物理页，1起",
+    "crop": [
+      151,
+      95,
+      810,
+      472
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.1",
+    "anchor": "任务说明的四个要素",
+    "explanation": "驾驶画面显示道路观察，画面中的转向、油门和刹车数值代表控制输出。这样的任务需要同时明确可观察的信息和可执行的行动，而不是只给出一个算法名称。",
+    "caveat": "这是原课件的演示视频静帧，不是本章实验；黄色区域是画面中的标示，不能据此确认具体训练算法或真实道路部署效果。",
+    "rights": "本地课件摘图；课件未完整标明内部素材作者与开放许可，权利归原权利人，未核实新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      1831,
+      1047
+    ],
+    "original_figure": "未编号独立插图",
+    "sha256": "573c9cd4776ee5eb3f08b865ae0b67a5ba28836d75b75a7e500de3f4ced5bab2",
+    "selected_recommendation": false,
+    "source_key": "basic",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S03",
+    "source_file": "机器学习基础.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF031_驾驶场景中的观察与控制量.png"
+  },
+  {
+    "id": "C1REF032",
+    "file": "C1REF032_球场环境中的两个行动主体.png",
+    "title": "球场环境中的两个行动主体",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\AI基础课\\机器学习基础.pdf",
+    "page": 37,
+    "page_note": "PDF物理页，1起",
+    "crop": [
+      151,
+      95,
+      810,
+      473
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.2",
+    "anchor": "分类、回归与聚类",
+    "explanation": "虚拟球场中同时出现守门与踢球两个主体，动作会改变球的位置和任务结果。图中明确标注尚未训练且随机移动，说明学习效果必须通过训练前后的行为证据来判断。",
+    "caveat": "原图为仿真视频静帧，保留No training标注；不能把该画面描述成已经学会配合、得分或真实机器人比赛。",
+    "rights": "本地课件摘图；课件未完整标明内部素材作者与开放许可，权利归原权利人，未核实新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      1831,
+      1050
+    ],
+    "original_figure": "未编号独立插图",
+    "sha256": "477aded6ecc92ebf2e7bfd0d322f94cf2ee2b6791d11983ed893135c97cd9e95",
+    "selected_recommendation": false,
+    "source_key": "basic",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S03",
+    "source_file": "机器学习基础.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF032_球场环境中的两个行动主体.png"
+  },
+  {
+    "id": "C1REF033",
+    "file": "C1REF033_候选模型训练数据与学习方法.png",
+    "title": "候选模型训练数据与学习方法",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\AI基础课\\机器学习基础.pdf",
+    "page": 41,
+    "page_note": "PDF物理页，1起",
+    "crop": [
+      31,
+      105,
+      929,
+      446
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.5",
+    "anchor": "把各个环节连成完整流程",
+    "explanation": "图中把候选关系、评价方式、学习算法和训练数据连接起来，最后得到一个模型。它强调模型并非凭空出现，而是由数据与学习过程共同确定。",
+    "caveat": "图中损失、优化器和假设空间为后续章节术语，只作备课总览；不为容纳此图扩写第一章技术细节。",
+    "rights": "本地课件摘图；课件未完整标明内部素材作者与开放许可，权利归原权利人，未核实新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      2495,
+      947
+    ],
+    "original_figure": "未编号独立插图",
+    "sha256": "72077052bd8c902b8d33744c81c59cf21647ffa82dbb53f4953de60f953d7079",
+    "selected_recommendation": false,
+    "source_key": "basic",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S03",
+    "source_file": "机器学习基础.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF033_候选模型训练数据与学习方法.png"
+  },
+  {
+    "id": "C1REF034",
+    "file": "C1REF034_数值预测偏差与两种误差汇总.png",
+    "title": "数值预测偏差与两种误差汇总",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\AI基础课\\机器学习基础.pdf",
+    "page": 54,
+    "page_note": "PDF物理页，1起",
+    "crop": [
+      49,
+      116,
+      919,
+      493
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.4",
+    "anchor": "绝对误差与平均绝对误差",
+    "explanation": "黑色实心点表示观测值，空心点表示对应预测，竖直虚线显示它们的差距。右侧分别把这些差距按绝对值或平方汇总，说明同一批预测可以采用不同误差尺度。",
+    "caveat": "保留完整图例与原图下方来源链接；本章核心只要求MAE，MSE公式作为素材内容不另加掌握要求，坐标X与Y未给业务单位。",
+    "rights": "本地课件摘图；课件未完整标明内部素材作者与开放许可，权利归原权利人，未核实新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      2417,
+      1047
+    ],
+    "original_figure": "未编号独立插图",
+    "sha256": "1d3780475da30fe0c07d0abcbe31ef1f58cc2ea13ffb8b21e10ce51e7ed7a7ed",
+    "selected_recommendation": false,
+    "source_key": "basic",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "source_id": "C1S03",
+    "source_file": "机器学习基础.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF034_数值预测偏差与两种误差汇总.png"
+  },
+  {
+    "id": "C1REF035",
+    "file": "C1REF035_训练与新样本的分布差异.png",
+    "title": "训练与新样本的分布差异",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\AI基础课\\机器学习基础.pdf",
+    "page": 57,
+    "page_note": "PDF物理页，1起",
+    "crop": [
+      147,
+      193,
+      811,
+      468
+    ],
+    "crop_units": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]；PPT按960×540导出页面坐标",
+    "section": "1.1",
+    "anchor": "经验范围与泛化能力",
+    "explanation": "紫色方形与橙色三角形表示两个类别，红线表示已经学到的区分关系，左右面板使用同一条边界。训练图中能够区分样本的关系，在新样本上仍可能出错；图形位置是概念示意，不表示具体花卉测量。",
+    "caveat": "训练与新样本的概念示意，不是本章实测数据；仅凭新样本出现误判，不能断定分布已经改变。",
+    "rights": "本地课件摘图；课件未完整标明内部素材作者与开放许可，权利归原权利人，未核实新增出版授权。",
+    "dpi": 200,
+    "pixels": [
+      1845,
+      764
+    ],
+    "original_figure": "未编号独立插图",
+    "sha256": "8cac96cc3e049abd8e9a6f6f75433a07a3f13bc8fad98c9f0d3dc11ec0bf5702",
+    "selected_recommendation": true,
+    "source_key": "basic",
+    "extraction_method": "按原页面200dpi渲染裁切，未改绘内容",
+    "figure_number": "图1-1-10",
+    "source_id": "C1S03",
+    "source_file": "机器学习基础.pdf",
+    "selected": true,
+    "usage": "重绘采用",
+    "chapter_file": "1.1_机器学习任务的定义/图片/图1-1-10_训练与新样本的分布差异.svg",
+    "redrawn_file": "1.1_机器学习任务的定义/图片/图1-1-10_训练与新样本的分布差异.svg",
+    "redrawn_sha256": "4b4b8b1369d451eb05ca1ac7cf0b8933dbd82272090a0adaddba3abe1df51fa3",
+    "chapter_explanation": "蓝圆与橙三角表示样本的真实类别，紫线表示固定的区分边界。左右各有40个示意点，使用相同坐标与边界；右图红圈标出5个误判点。训练样本中能区分类别的边界，在新样本上仍可能出错。",
+    "redraw_note": "依据原图的训练／新样本对照含义重新构造两组各40个教学点；固定边界为两特征之和等于8。训练组误判0点，新样本组误判5点。示意点不表示花卉或投篮观测，不用于估计总体误差。",
+    "scope_role": "正文采用；仅用于图注明确的概念或机制说明"
+  },
+  {
+    "id": "C1REF036",
+    "title": "KMeans几何与评价知识结构",
+    "page": 2,
+    "section": "1.3",
+    "anchor": "迭代目标",
+    "explanation": "图中把KMeans相关知识组织为算法、肘部法则、轮廓图和空间分区四条分支。算法分支进一步区分几何观察、优化目标与迭代求解。",
+    "caveat": "知识范围超出第一章；仅作教师选材索引，不建议整图放入本章。",
+    "original_figure": "本章知识结构图",
+    "recommended": false,
+    "source": "D:\\AI资料\\其他资料\\鸢尾花书\\Book7_Visualizations-for-Machine-Learning-main\\Book7_Ch20_k均值聚类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF036_KMeans几何与评价知识结构.png",
+    "crop": [
+      107.8571,
+      120.0,
+      482.1429,
+      351.4286
+    ],
+    "crop_units": "PDF pt（1/72英寸）；左上原点，顺序左上右下",
+    "extraction": "PDF以200 dpi渲染，仅矩形裁取完整图区，不修改图内元素",
+    "pixels": [
+      1039,
+      643
+    ],
+    "sha256": "b9f38185b7423586790010bc86f065f4be594a69854f5e6d9914c72132cdc267",
+    "pixel_sha256": "d47d4ce0af9c43f324f39938affe58f0ae438e2d7028194ac8aeb0606dfa829d",
+    "source_id": "C1S04",
+    "source_file": "Book7_Ch20_k均值聚类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF036_KMeans几何与评价知识结构.png"
+  },
+  {
+    "id": "C1REF037",
+    "title": "两个中心与等距分界",
+    "page": 3,
+    "section": "1.3",
+    "anchor": "样本分配",
+    "explanation": "两组同心圆表示到两个中心的距离层次，斜线标出两中心的等距位置。A、B、C三个点用于对照距离较近和距离相等的情形。",
+    "caveat": "示意坐标没有物理单位，中心已经给定；此图不是重新估计中心的过程。",
+    "original_figure": "图1",
+    "recommended": false,
+    "source": "D:\\AI资料\\其他资料\\鸢尾花书\\Book7_Visualizations-for-Machine-Learning-main\\Book7_Ch20_k均值聚类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF037_两个中心与等距分界.png",
+    "crop": [
+      150.0,
+      437.1429,
+      447.8571,
+      734.2857
+    ],
+    "crop_units": "PDF pt（1/72英寸）；左上原点，顺序左上右下",
+    "extraction": "PDF以200 dpi渲染，仅矩形裁取完整图区，不修改图内元素",
+    "pixels": [
+      827,
+      826
+    ],
+    "sha256": "8ac625c4c7bdbe9dce2b23249e6a75693d66b9a51c3e1353229e732d4a674a0a",
+    "pixel_sha256": "73ffadeb5e01d14c27d832483343085020587566aa0e878142ce8bf514068a13",
+    "source_id": "C1S04",
+    "source_file": "Book7_Ch20_k均值聚类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF037_两个中心与等距分界.png"
+  },
+  {
+    "id": "C1REF038",
+    "title": "三个中心划分二维空间",
+    "page": 5,
+    "section": "1.3",
+    "anchor": "样本分配",
+    "explanation": "三个中心将平面划分成三个区域，区域内的点按最近中心获得簇编号。虚线与中心间的连接帮助观察分界线的几何位置。",
+    "caveat": "合成二维示意数据，不是本章150条鸢尾花实验；颜色仅表示簇。",
+    "original_figure": "图2",
+    "recommended": false,
+    "source": "D:\\AI资料\\其他资料\\鸢尾花书\\Book7_Visualizations-for-Machine-Learning-main\\Book7_Ch20_k均值聚类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF038_三个中心划分二维空间.png",
+    "crop": [
+      152.8571,
+      178.5714,
+      445.0,
+      467.1429
+    ],
+    "crop_units": "PDF pt（1/72英寸）；左上原点，顺序左上右下",
+    "extraction": "PDF以200 dpi渲染，仅矩形裁取完整图区，不修改图内元素",
+    "pixels": [
+      811,
+      802
+    ],
+    "sha256": "d6ff69b495aa87c2602a0aa07333202ff833659628ee1f1c5d52b57a06ad12f2",
+    "pixel_sha256": "801d2d6627ede331510828ef11d292aca18f197352a1bcaade1ea4863626dc03",
+    "source_id": "C1S04",
+    "source_file": "Book7_Ch20_k均值聚类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF038_三个中心划分二维空间.png"
+  },
+  {
+    "id": "C1REF039",
+    "title": "把簇编号显示为不同高度",
+    "page": 6,
+    "section": "1.3",
+    "anchor": "簇与植物类别",
+    "explanation": "同一二维点集按聚类编号被放在三个不同的显示高度。高度分层使各簇更容易分辨，但没有增加新的测量特征。",
+    "caveat": "z轴0、1、2是类别编号的显示位置，不是第三项数值特征，也不表示类别大小。",
+    "original_figure": "图3",
+    "recommended": false,
+    "source": "D:\\AI资料\\其他资料\\鸢尾花书\\Book7_Visualizations-for-Machine-Learning-main\\Book7_Ch20_k均值聚类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF039_把簇编号显示为不同高度.png",
+    "crop": [
+      147.8571,
+      67.8571,
+      452.8571,
+      310.7143
+    ],
+    "crop_units": "PDF pt（1/72英寸）；左上原点，顺序左上右下",
+    "extraction": "PDF以200 dpi渲染，仅矩形裁取完整图区，不修改图内元素",
+    "pixels": [
+      847,
+      675
+    ],
+    "sha256": "3f592f456f957a41102d1d3d70f28dcfa6be4313ab59303a4a8efa4aa0eebcc6",
+    "pixel_sha256": "dde85b08df169d7f1c90912aa2dbdf4eba331f92017d74bbe893d9ca385b6df0",
+    "source_id": "C1S04",
+    "source_file": "Book7_Ch20_k均值聚类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF039_把簇编号显示为不同高度.png"
+  },
+  {
+    "id": "C1REF040",
+    "title": "鸢尾花聚类中心的移动轨迹",
+    "page": 7,
+    "section": "1.3",
+    "anchor": "均值更新",
+    "explanation": "黄色标记指出初始中心，连续的位置标记展示中心在迭代中的移动轨迹。中心经过多次重新分配与均值更新，逐渐移向数据较集中的位置。",
+    "caveat": "横轴萼片长、纵轴萼片宽，单位均为cm；这是资料中的二维示例，不代表本章四特征归一化实验。",
+    "original_figure": "图4",
+    "recommended": false,
+    "source": "D:\\AI资料\\其他资料\\鸢尾花书\\Book7_Visualizations-for-Machine-Learning-main\\Book7_Ch20_k均值聚类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF040_鸢尾花聚类中心的移动轨迹.png",
+    "crop": [
+      119.2857,
+      68.5714,
+      469.2857,
+      335.0
+    ],
+    "crop_units": "PDF pt（1/72英寸）；左上原点，顺序左上右下",
+    "extraction": "PDF以200 dpi渲染，仅矩形裁取完整图区，不修改图内元素",
+    "pixels": [
+      973,
+      741
+    ],
+    "sha256": "4d285832130fa429b6c27a5ec5c7518efab96f3159539417d181887fabfa018b",
+    "pixel_sha256": "ffae58b31c6fe51b460e24c89cf549078309a83a46d05e2a95d917c8305264e5",
+    "source_id": "C1S04",
+    "source_file": "Book7_Ch20_k均值聚类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF040_鸢尾花聚类中心的移动轨迹.png"
+  },
+  {
+    "id": "C1REF041",
+    "title": "萼片平面上的鸢尾花聚类分区",
+    "page": 7,
+    "section": "1.3",
+    "anchor": "投影观察与局限",
+    "explanation": "蓝点显示鸢尾花在萼片长与萼片宽平面上的位置，红叉标出三个簇中心。红色边界把平面划分为三个最近中心区域。",
+    "caveat": "二维萼片实验，未按植物类别给点着色；不能把三个背景区域直接命名为三种鸢尾花。",
+    "original_figure": "图5",
+    "recommended": false,
+    "source": "D:\\AI资料\\其他资料\\鸢尾花书\\Book7_Visualizations-for-Machine-Learning-main\\Book7_Ch20_k均值聚类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF041_萼片平面上的鸢尾花聚类分区.png",
+    "crop": [
+      118.5714,
+      442.1429,
+      470.0,
+      707.1429
+    ],
+    "crop_units": "PDF pt（1/72英寸）；左上原点，顺序左上右下",
+    "extraction": "PDF以200 dpi渲染，仅矩形裁取完整图区，不修改图内元素",
+    "pixels": [
+      977,
+      736
+    ],
+    "sha256": "ec853c29b9111f64f755277f1ad3dbd75fcbb8142689d53e649d669246123429",
+    "pixel_sha256": "41796d76279e476902d7a88e3159613702a7ce89d9930b0078a3d60d54413f11",
+    "source_id": "C1S04",
+    "source_file": "Book7_Ch20_k均值聚类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF041_萼片平面上的鸢尾花聚类分区.png"
+  },
+  {
+    "id": "C1REF042",
+    "title": "样本到所属簇中心的距离",
+    "page": 9,
+    "section": "1.3",
+    "anchor": "迭代目标",
+    "explanation": "每种颜色代表一个簇，黑色叉号表示中心，细线连接样本与所属中心，黄色线段强调个别样本的距离。图内的距离记号表示直线距离；计算簇内距离平方和时，需要先把各条距离平方，再相加。",
+    "caveat": "线段表示距离本身，目标函数使用距离平方；图中合成点集不是本章21点或150条鸢尾花。",
+    "original_figure": "图6",
+    "recommended": true,
+    "source": "D:\\AI资料\\其他资料\\鸢尾花书\\Book7_Visualizations-for-Machine-Learning-main\\Book7_Ch20_k均值聚类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF042_样本到所属簇中心的距离.png",
+    "crop": [
+      157.1429,
+      139.2857,
+      451.4286,
+      366.4286
+    ],
+    "crop_units": "PDF pt（1/72英寸）；左上原点，顺序左上右下",
+    "extraction": "PDF以200 dpi渲染，仅矩形裁取完整图区，不修改图内元素",
+    "pixels": [
+      817,
+      631
+    ],
+    "sha256": "cc64596c0f4b2d2fa5197eddf6619c0f4851106603d4f06e5ccef293c4bd42cb",
+    "pixel_sha256": "413739787eb0aa23154c34c48f3eee6d0ee0351d791ca43dfde0a898b2a36d6a",
+    "figure_number": null,
+    "source_id": "C1S04",
+    "source_file": "Book7_Ch20_k均值聚类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "chapter_file": "图片/C1REF042_样本到所属簇中心的距离.png",
+    "selected_recommendation": false
+  },
+  {
+    "id": "C1REF043",
+    "title": "簇数与簇内偏差的变化曲线",
+    "page": 10,
+    "section": "1.3",
+    "anchor": "初始化对照",
+    "explanation": "横轴为簇的数量，纵轴为该示例的簇内偏差，曲线随簇数增加而下降。阴影提示下降速度开始变化的范围，可用于讨论簇数选择。",
+    "caveat": "仅供后续选材；肘部不是总能明确出现，图中范围不推出所有数据的最佳簇数。",
+    "original_figure": "图7",
+    "recommended": false,
+    "source": "D:\\AI资料\\其他资料\\鸢尾花书\\Book7_Visualizations-for-Machine-Learning-main\\Book7_Ch20_k均值聚类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF043_簇数与簇内偏差的变化曲线.png",
+    "crop": [
+      148.5714,
+      63.5714,
+      455.0,
+      299.2857
+    ],
+    "crop_units": "PDF pt（1/72英寸）；左上原点，顺序左上右下",
+    "extraction": "PDF以200 dpi渲染，仅矩形裁取完整图区，不修改图内元素",
+    "pixels": [
+      851,
+      654
+    ],
+    "sha256": "009fb1e6d1621facf503b7721314d5ada7247fdce9e0a82b22587ce3749b7659",
+    "pixel_sha256": "b98e360e635e0300ff2589a2974aab465d26a1fd4bf99dabc01809b2ec54a387",
+    "source_id": "C1S04",
+    "source_file": "Book7_Ch20_k均值聚类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF043_簇数与簇内偏差的变化曲线.png"
+  },
+  {
+    "id": "C1REF044",
+    "title": "簇内与簇间的样本距离对照",
+    "page": 11,
+    "section": "1.3",
+    "anchor": "迭代目标",
+    "explanation": "左图连接一个样本与同簇其他样本，右图连接该样本与另一簇样本。两组连线分别帮助理解簇内紧密程度与簇间分离程度。",
+    "caveat": "这是样本到其他样本的平均距离概念，不能误写成样本到中心的距离；轮廓系数仅作备用拓展。",
+    "original_figure": "图8",
+    "recommended": false,
+    "source": "D:\\AI资料\\其他资料\\鸢尾花书\\Book7_Visualizations-for-Machine-Learning-main\\Book7_Ch20_k均值聚类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF044_簇内与簇间的样本距离对照.png",
+    "crop": [
+      147.1429,
+      70.7143,
+      449.2857,
+      167.1429
+    ],
+    "crop_units": "PDF pt（1/72英寸）；左上原点，顺序左上右下",
+    "extraction": "PDF以200 dpi渲染，仅矩形裁取完整图区，不修改图内元素",
+    "pixels": [
+      839,
+      268
+    ],
+    "sha256": "9d6a355b32dc26040ddd3ff495687015c20e01c87c08611e6ddc4ef1fa325b17",
+    "pixel_sha256": "84417d831e9ef6f9a7d87c0f50e93e57fc714f4982e296234781a5d76a0acdb2",
+    "source_id": "C1S04",
+    "source_file": "Book7_Ch20_k均值聚类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF044_簇内与簇间的样本距离对照.png"
+  },
+  {
+    "id": "C1REF045",
+    "title": "四簇鸢尾花分区与轮廓图",
+    "page": 12,
+    "section": "1.3",
+    "anchor": "初始化对照",
+    "explanation": "左图显示四个中心形成的萼片平面分区，右图显示各簇样本的轮廓系数分布。虚线给出本次示例的平均轮廓系数0.4248。",
+    "caveat": "二维资料实验，簇编号不是植物类别；轮廓评价不列为第一章必修，不与本章四维结果混用。",
+    "original_figure": "图10",
+    "recommended": false,
+    "source": "D:\\AI资料\\其他资料\\鸢尾花书\\Book7_Visualizations-for-Machine-Learning-main\\Book7_Ch20_k均值聚类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF045_四簇鸢尾花分区与轮廓图.png",
+    "crop": [
+      85.7143,
+      65.0,
+      505.7143,
+      250.7143
+    ],
+    "crop_units": "PDF pt（1/72英寸）；左上原点，顺序左上右下",
+    "extraction": "PDF以200 dpi渲染，仅矩形裁取完整图区，不修改图内元素",
+    "pixels": [
+      1167,
+      515
+    ],
+    "sha256": "dfa3e53df87102b53dad8741696cac1c36d3a808950efd6c42ede65cd230ed72",
+    "pixel_sha256": "ad8a3f539facffec55c042335bc30af06d5dedaf5c9b61ccde3f6e16d7ada4f1",
+    "source_id": "C1S04",
+    "source_file": "Book7_Ch20_k均值聚类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF045_四簇鸢尾花分区与轮廓图.png"
+  },
+  {
+    "id": "C1REF046",
+    "title": "五簇鸢尾花分区与轮廓图",
+    "page": 12,
+    "section": "1.3",
+    "anchor": "初始化对照",
+    "explanation": "左图把萼片平面划分为五个簇，右图展示五簇对应的轮廓系数分布。示例的平均轮廓系数为0.4116，可与同条件其他簇数作对照。",
+    "caveat": "二维资料实验，不能据簇数增多就认定聚类改善；只作备用，不与上一幅同时塞入正文。",
+    "original_figure": "图11",
+    "recommended": false,
+    "source": "D:\\AI资料\\其他资料\\鸢尾花书\\Book7_Visualizations-for-Machine-Learning-main\\Book7_Ch20_k均值聚类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF046_五簇鸢尾花分区与轮廓图.png",
+    "crop": [
+      85.7143,
+      270.0,
+      505.7143,
+      455.0
+    ],
+    "crop_units": "PDF pt（1/72英寸）；左上原点，顺序左上右下",
+    "extraction": "PDF以200 dpi渲染，仅矩形裁取完整图区，不修改图内元素",
+    "pixels": [
+      1167,
+      514
+    ],
+    "sha256": "9dab56f612821df1165e74b362facc9b1f81b442c3e26852483588a0a37a72d4",
+    "pixel_sha256": "910c836d889ecc685c54e42e361acc4e190f579b0ee404fafffbbfcc580455d8",
+    "source_id": "C1S04",
+    "source_file": "Book7_Ch20_k均值聚类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF046_五簇鸢尾花分区与轮廓图.png"
+  },
+  {
+    "id": "C1REF047",
+    "title": "四个中心形成的最近中心区域",
+    "page": 13,
+    "section": "1.3",
+    "anchor": "样本分配",
+    "explanation": "四个中心使平面形成四块最近中心区域，区域内的位置具有同一个最近中心。虚线给出中心之间的几何联系，帮助观察边界如何形成。",
+    "caveat": "给定中心的几何分区示意，不是KMeans完整训练结果；无需在第一章讲授沃罗诺伊图术语。",
+    "original_figure": "图12",
+    "recommended": false,
+    "source": "D:\\AI资料\\其他资料\\鸢尾花书\\Book7_Visualizations-for-Machine-Learning-main\\Book7_Ch20_k均值聚类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF047_四个中心形成的最近中心区域.png",
+    "crop": [
+      175.7143,
+      150.7143,
+      419.2857,
+      392.8571
+    ],
+    "crop_units": "PDF pt（1/72英寸）；左上原点，顺序左上右下",
+    "extraction": "PDF以200 dpi渲染，仅矩形裁取完整图区，不修改图内元素",
+    "pixels": [
+      677,
+      672
+    ],
+    "sha256": "fabea467193619e5fb755c0ebdc9d6177331c98613e433ae04931e277d7e4a5d",
+    "pixel_sha256": "59bdb437471dc38098acf34f7cd90824103544b2a3e20987723a25388cf809a7",
+    "source_id": "C1S04",
+    "source_file": "Book7_Ch20_k均值聚类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF047_四个中心形成的最近中心区域.png"
+  },
+  {
+    "id": "C1REF048",
+    "title": "多个中心形成的多色空间分区",
+    "page": 13,
+    "section": "1.3",
+    "anchor": "样本分配",
+    "explanation": "图中多个中心把平面分成许多彩色区域，每块区域内的位置离本区域中心最近。不同区域的边界随中心的空间位置而变化。",
+    "caveat": "图中中心数量与本章三簇实验不同，颜色是分区编码，不表示数值大小；只作图库备用。",
+    "original_figure": "图13",
+    "recommended": false,
+    "source": "D:\\AI资料\\其他资料\\鸢尾花书\\Book7_Visualizations-for-Machine-Learning-main\\Book7_Ch20_k均值聚类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF048_多个中心形成的多色空间分区.png",
+    "crop": [
+      148.5714,
+      421.4286,
+      448.5714,
+      720.7143
+    ],
+    "crop_units": "PDF pt（1/72英寸）；左上原点，顺序左上右下",
+    "extraction": "PDF以200 dpi渲染，仅矩形裁取完整图区，不修改图内元素",
+    "pixels": [
+      833,
+      831
+    ],
+    "sha256": "6e69c90c5765e91cdd8c411b2cd4a1d45ca9c334a53bd41bc698a2aeb7ad0006",
+    "pixel_sha256": "aa19d48df3d3138bbb2755cb88f0748b983fd775cd57368ea9353dda323b54bc",
+    "source_id": "C1S04",
+    "source_file": "Book7_Ch20_k均值聚类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF048_多个中心形成的多色空间分区.png"
+  },
+  {
+    "id": "C1REF049",
+    "title": "监督学习与无监督分组漫画",
+    "page": 2,
+    "section": "1.2",
+    "anchor": "分类、回归与聚类",
+    "explanation": "左侧用有名称反馈的水果例子表现监督学习，右侧表现按相似外观自行分组。两种情境的差别在于训练时是否提供目标标签。",
+    "caveat": "保留漫画原有署名；机器人对白只是类比，不能解释为无监督算法会自动理解类别语义。",
+    "original_figure": "整幅四格漫画",
+    "recommended": false,
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\AI基础课\\无监督学习.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF049_监督学习与无监督分组漫画.png",
+    "crop": [
+      0,
+      0,
+      1806,
+      670
+    ],
+    "crop_units": "PDF内嵌原图像素；左上原点，右下不含；完整原图，无裁剪",
+    "extraction": "直接提取PDF内嵌完整图；保留原生像素，PNG dpi元数据设为200，未放大或重绘",
+    "embedded_name": "Im6.png",
+    "pixels": [
+      1806,
+      670
+    ],
+    "sha256": "2b4c51125ba50d0b25f744fdaa695e0f3f5846b5a8f20a831cf592d054a73ead",
+    "pixel_sha256": "d4ea6a7a8a7bb824555c8f3392e0aa09d58bf93ecb251fd15d05a1955de0bbd9",
+    "source_id": "C1S05",
+    "source_file": "无监督学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF049_监督学习与无监督分组漫画.png"
+  },
+  {
+    "id": "C1REF050",
+    "title": "二维点集的两个自然组团",
+    "page": 8,
+    "section": "1.3",
+    "anchor": "簇与中心",
+    "explanation": "蓝点与红点分别聚集在平面的两个区域，叉号标示各组的中心位置。点的远近使无标签分组的直觉容易观察。",
+    "caveat": "横纵坐标是未命名的示意特征，不能自行命名为购买频率或消费金额。",
+    "original_figure": "客户分组示意散点图",
+    "recommended": false,
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\AI基础课\\无监督学习.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF050_二维点集的两个自然组团.png",
+    "crop": [
+      0,
+      0,
+      752,
+      557
+    ],
+    "crop_units": "PDF内嵌原图像素；左上原点，右下不含；完整原图，无裁剪",
+    "extraction": "直接提取PDF内嵌完整图；保留原生像素，PNG dpi元数据设为200，未放大或重绘",
+    "embedded_name": "Im67.png",
+    "pixels": [
+      752,
+      557
+    ],
+    "sha256": "b1aa5711b975f49a456c5d52210a5b44b6fa5f7e6a858ae53530241a2a887ec9",
+    "pixel_sha256": "ee4745ac178802d90db27a522f5bd919a13812edf63d64b9d9ce095a37505ed7",
+    "source_id": "C1S05",
+    "source_file": "无监督学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF050_二维点集的两个自然组团.png"
+  },
+  {
+    "id": "C1REF051",
+    "title": "分配与更新交替进行的九步图",
+    "page": 11,
+    "section": "1.3",
+    "anchor": "均值更新",
+    "explanation": "九个面板从初始点集和中心出发，依次显示分配、中心更新与边界变化。后面的面板显示中心和分组逐渐稳定的状态。",
+    "caveat": "完整保留九面板，不能拆成九张；从PDF内嵌原图提取，避免页面底部裁掉最后一排坐标刻度。",
+    "original_figure": "九面板KMeans迭代图",
+    "recommended": false,
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\AI基础课\\无监督学习.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF051_分配与更新交替进行的九步图.png",
+    "crop": [
+      0,
+      0,
+      924,
+      803
+    ],
+    "crop_units": "PDF内嵌原图像素；左上原点，右下不含；完整原图，无裁剪",
+    "extraction": "直接提取PDF内嵌完整图；保留原生像素，PNG dpi元数据设为200，未放大或重绘",
+    "embedded_name": "Im102.png",
+    "pixels": [
+      924,
+      803
+    ],
+    "sha256": "8b9fed58c696712198909bbcc08792f5fcb8e028e0d2179ca0a27043bd2fe285",
+    "pixel_sha256": "1387caed9ad49165f61e91e0727d32e64c28b10d5dd909886180b6941e13b995",
+    "source_id": "C1S05",
+    "source_file": "无监督学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF051_分配与更新交替进行的九步图.png"
+  },
+  {
+    "id": "C1REF052",
+    "title": "数据形状与规模影响聚类结果",
+    "page": 14,
+    "section": "1.3",
+    "anchor": "投影观察与局限",
+    "explanation": "四个面板对照簇数设定偏少、方向拉伸、不同离散程度以及不均衡样本量。颜色显示KMeans在这些点集上的分组方式并不总与直觉中的组团一致。",
+    "caveat": "不同条件的独立合成示例；不得把近似球形或簇规模接近写成算法执行的硬性前提。",
+    "original_figure": "完整四面板失败案例",
+    "recommended": false,
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\AI基础课\\无监督学习.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF052_数据形状与规模影响聚类结果.png",
+    "crop": [
+      0,
+      0,
+      1088,
+      867
+    ],
+    "crop_units": "PDF内嵌原图像素；左上原点，右下不含；完整原图，无裁剪",
+    "extraction": "直接提取PDF内嵌完整图；保留原生像素，PNG dpi元数据设为200，未放大或重绘",
+    "embedded_name": "Im136.png",
+    "pixels": [
+      1088,
+      867
+    ],
+    "sha256": "86ee9a4b4ba256d01decacead0d47af83e88c65279410d6c0b1a8c2b15c0950f",
+    "pixel_sha256": "9a41465d3bc8e7d819fb037ccfeca67c272a76382016666f8079da3c093303af",
+    "source_id": "C1S05",
+    "source_file": "无监督学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF052_数据形状与规模影响聚类结果.png"
+  },
+  {
+    "id": "C1REF053",
+    "title": "聚类颜色数改变照片的细节",
+    "page": 16,
+    "section": "1.3",
+    "anchor": "像素分组与图像分割",
+    "explanation": "四幅照片依次显示原图以及用3、6、12种代表色重建的结果。代表色增加时，照片中的颜色层次与部分细节得到更充分的保留。",
+    "caveat": "这是颜色量化而非猫识别或语义分割；MSE448.3/212.6/89.0是原示例的图像重建误差，原页未给计算公式及通道平均约定，不与本章价格MAE或分类准确率比较。",
+    "original_figure": "完整四照片颜色量化对照",
+    "recommended": true,
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\AI基础课\\无监督学习.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF053_聚类颜色数改变照片的细节.png",
+    "crop": [
+      0,
+      0,
+      2234,
+      1042
+    ],
+    "crop_units": "PDF内嵌原图像素；左上原点，右下不含；完整原图，无裁剪",
+    "extraction": "直接提取PDF内嵌完整图；保留原生像素，PNG dpi元数据设为200，未放大或重绘",
+    "embedded_name": "Im147.png",
+    "pixels": [
+      2234,
+      1042
+    ],
+    "sha256": "b2f341dc280745408b919c797f3f3010e051eaf2c634c1924abcc98766b0351f",
+    "pixel_sha256": "aec03cc72e1dc45045918ea03c046d619f5f2cbb24d794c7dabb333e7fd2155f",
+    "source_id": "C1S05",
+    "source_file": "无监督学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF053_聚类颜色数改变照片的细节.png"
+  },
+  {
+    "id": "C1REF054",
+    "title": "手写数字与笔画表示的对照",
+    "page": 18,
+    "section": "1.2",
+    "anchor": "一行记录与七列信息",
+    "explanation": "图中白色数字展示手写图像的外观，绿色线条描出部分笔画位置。它提示同一对象可以用像素或其他结构化描述表示。",
+    "caveat": "这是特征表示直觉图，不是聚类输出；不能据图断言某个固定数量的点足以表示所有数字。",
+    "original_figure": "三行数字与笔画图",
+    "recommended": false,
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\AI基础课\\无监督学习.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF054_手写数字与笔画表示的对照.png",
+    "crop": [
+      0,
+      0,
+      750,
+      399
+    ],
+    "crop_units": "PDF内嵌原图像素；左上原点，右下不含；完整原图，无裁剪",
+    "extraction": "直接提取PDF内嵌完整图；保留原生像素，PNG dpi元数据设为200，未放大或重绘",
+    "embedded_name": "Im159.png",
+    "pixels": [
+      750,
+      399
+    ],
+    "sha256": "d98398d4057eb4537231ab850772a32b51ecece02eca53ef79ecb8b265bb97e3",
+    "pixel_sha256": "473c2d46ed14fd05e3e87e84e2efbc8868653a33f797cb59bf2c9ef79cdb9dd4",
+    "source_id": "C1S05",
+    "source_file": "无监督学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF054_手写数字与笔画表示的对照.png"
+  },
+  {
+    "id": "C1REF055",
+    "title": "二维和三维数据的投影示意",
+    "page": 19,
+    "section": "1.3",
+    "anchor": "投影观察与局限",
+    "explanation": "左图把二维点投影到一条直线，右图把三维点投影到一个平面。投影改变了显示和表示的维数，也可能丢掉某些方向的信息。",
+    "caveat": "PCA投影仅作图库拓展；第一章二维坐标展示不能直接宣称采用了PCA。",
+    "original_figure": "完整两面板投影图",
+    "recommended": false,
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\AI基础课\\无监督学习.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF055_二维和三维数据的投影示意.png",
+    "crop": [
+      0,
+      0,
+      1000,
+      392
+    ],
+    "crop_units": "PDF内嵌原图像素；左上原点，右下不含；完整原图，无裁剪",
+    "extraction": "直接提取PDF内嵌完整图；保留原生像素，PNG dpi元数据设为200，未放大或重绘",
+    "embedded_name": "Im165.png",
+    "pixels": [
+      1000,
+      392
+    ],
+    "sha256": "4d53d51e349b1389f55633f61e3839dbc52bfd360847452a66090be6fbcf0ee3",
+    "pixel_sha256": "33d0af4c48a289cddf5877696a39038237d15fb29e7e23a9d2f422c4aa302177",
+    "source_id": "C1S05",
+    "source_file": "无监督学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF055_二维和三维数据的投影示意.png"
+  },
+  {
+    "id": "C1REF056",
+    "title": "人脸与手写数字的主成分示例",
+    "page": 22,
+    "section": "1.2",
+    "anchor": "一行记录与七列信息",
+    "explanation": "左侧排列人脸图像的主成分图样，右侧把手写数字样本与相关主成分、重建图并列。灰度纹理展示了从一批图像中提取共同变化模式的一种方式。",
+    "caveat": "涉及PCA，仅作后续图像特征教学备用；图样不是一张张真实人物照片，也不是聚类簇中心。",
+    "original_figure": "完整人脸与数字双主题图",
+    "recommended": false,
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\AI基础课\\无监督学习.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF056_人脸与手写数字的主成分示例.png",
+    "crop": [
+      17.1429,
+      30.7143,
+      442.1429,
+      242.1429
+    ],
+    "crop_units": "PDF pt（1/72英寸）；左上原点，顺序左上右下",
+    "extraction": "PDF以200 dpi渲染，仅矩形裁取完整图区，不修改图内元素",
+    "pixels": [
+      1180,
+      588
+    ],
+    "sha256": "c7b2642d111a0ede6cb219f51d82ae1a2719b92e0f5a128c2040bb047b545061",
+    "pixel_sha256": "d1c5e4550acc7881819403c9fe238bea82ac9bf9de776fbb5a49831a8d1712a2",
+    "source_id": "C1S05",
+    "source_file": "无监督学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF056_人脸与手写数字的主成分示例.png"
+  },
+  {
+    "id": "C1REF057",
+    "title": "从图像块学习的八个主成分",
+    "page": 25,
+    "section": "1.2",
+    "anchor": "一行记录与七列信息",
+    "explanation": "八个带编号的图像块展示PCA学习到的颜色与纹理变化模式。它们作为表示图像块的基底，用于组合重建而不是直接命名物体。",
+    "caveat": "PCA属于后续备用内容；PC1至PC8不是八个类别或KMeans的八个中心。",
+    "original_figure": "PC1至PC8完整组图",
+    "recommended": false,
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\AI基础课\\无监督学习.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF057_从图像块学习的八个主成分.png",
+    "crop": [
+      0,
+      0,
+      1531,
+      257
+    ],
+    "crop_units": "PDF内嵌原图像素；左上原点，右下不含；完整原图，无裁剪",
+    "extraction": "直接提取PDF内嵌完整图；保留原生像素，PNG dpi元数据设为200，未放大或重绘",
+    "embedded_name": "Im194.png",
+    "pixels": [
+      1531,
+      257
+    ],
+    "sha256": "24adba0c44cf24afa0db883e129d923662d19c2a19dd7ddea1b6552b976af8ec",
+    "pixel_sha256": "63b61885af6503500dd3c5e8df2bd2a5b0646b93eef9763d8288515fb8593774",
+    "source_id": "C1S05",
+    "source_file": "无监督学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF057_从图像块学习的八个主成分.png"
+  },
+  {
+    "id": "C1REF058",
+    "title": "从图像块学习的纹理字典",
+    "page": 32,
+    "section": "1.2",
+    "anchor": "一行记录与七列信息",
+    "explanation": "编号0至31的小图展示字典学习得到的颜色、边缘和纹理图样。图像块可以借助少量图样的组合得到近似表示。",
+    "caveat": "字典学习属于拓展素材，不是本章KMeans结果；不要求第一章学生掌握稀疏编码。",
+    "original_figure": "完整32原子图组",
+    "recommended": false,
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\AI基础课\\无监督学习.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF058_从图像块学习的纹理字典.png",
+    "crop": [
+      0,
+      0,
+      1265,
+      654
+    ],
+    "crop_units": "PDF内嵌原图像素；左上原点，右下不含；完整原图，无裁剪",
+    "extraction": "直接提取PDF内嵌完整图；保留原生像素，PNG dpi元数据设为200，未放大或重绘",
+    "embedded_name": "Im232.png",
+    "pixels": [
+      1265,
+      654
+    ],
+    "sha256": "600b498145074dd3600527f8f1f65b4153415c5c51d716831d5081f33c562f03",
+    "pixel_sha256": "766f67bb4b976f59ab4c9979caa9240bc43d36963322616e663840c0258f49a8",
+    "source_id": "C1S05",
+    "source_file": "无监督学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF058_从图像块学习的纹理字典.png"
+  },
+  {
+    "id": "C1REF059",
+    "title": "通过下降趋势观察簇数选择",
+    "page": 13,
+    "section": "1.3",
+    "anchor": "初始化对照",
+    "explanation": "曲线记录簇数增加时总距离的下降趋势，并在4附近标出弯折位置。弯折提示继续增加簇数带来的改善开始减缓。",
+    "caveat": "纵轴原标为Total distance，不擅自改称本章目标函数数值；完整内嵌图保留了页上被裁掉的横轴标签。",
+    "original_figure": "完整肘部曲线",
+    "recommended": false,
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\AI基础课\\无监督学习.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF059_通过下降趋势观察簇数选择.png",
+    "crop": [
+      0,
+      0,
+      532,
+      453
+    ],
+    "crop_units": "PDF内嵌原图像素；左上原点，右下不含；完整原图，无裁剪",
+    "extraction": "直接提取PDF内嵌完整图；保留原生像素，PNG dpi元数据设为200，未放大或重绘",
+    "embedded_name": "Im118.png",
+    "pixels": [
+      532,
+      453
+    ],
+    "sha256": "d5d8dcabf79e0e10d708200a274d3c2212272daac70035b31b9c71f98c4dec9c",
+    "pixel_sha256": "64f6434cdfde1f77e2b2892126c17b7878db0c4ac527291c9b95413214f2346b",
+    "source_id": "C1S05",
+    "source_file": "无监督学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF059_通过下降趋势观察簇数选择.png"
+  },
+  {
+    "id": "C1REF060",
+    "title": "多种写法的手写数字样本",
+    "page": 66,
+    "section": "1.1",
+    "anchor": "样本、模型与学习过程",
+    "explanation": "网格中排列了同一类数字的不同笔迹和多个数字类别。分类任务需要从图像样本中学习能够适应这些外观变化的规律。",
+    "caveat": "仅展示数字图像样本，网格位置不是样本标签或数据划分；没有复用第二章的单个数字7插图。",
+    "original_figure": "图3.2",
+    "recommended": false,
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\姚期智《人工智能》第3-6章Markdown\\人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF060_多种写法的手写数字样本.png",
+    "crop": [
+      125.0,
+      211.4286,
+      267.1429,
+      354.2857
+    ],
+    "crop_units": "PDF pt（1/72英寸）；左上原点，顺序左上右下",
+    "extraction": "PDF以200 dpi渲染，仅矩形裁取完整图区，不修改图内元素",
+    "pixels": [
+      395,
+      397
+    ],
+    "sha256": "9fc8de67f3239af380c3a8400aa92b6311c830a69fab7056fc6a3d5d28780540",
+    "pixel_sha256": "ee88527b673695fabcb693949c7fece42a9b383a83fca21569a9d35b4be47729",
+    "source_id": "C1S06",
+    "source_file": "人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF060_多种写法的手写数字样本.png"
+  },
+  {
+    "id": "C1REF061",
+    "title": "自然图像分类样本与类别",
+    "page": 66,
+    "section": "1.1",
+    "anchor": "任务情境与求解方式",
+    "explanation": "图中以多张自然照片展示物体类别和背景的多样性，并附有类别文字。图像分类的输入是整张图像，输出则按任务设定为类别。",
+    "caveat": "扫描原图较小，类别小字不适合逐字识读，只适合说明图像样本的多样性；不推荐入正文。",
+    "original_figure": "图3.3",
+    "recommended": false,
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\姚期智《人工智能》第3-6章Markdown\\人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF061_自然图像分类样本与类别.png",
+    "crop": [
+      324.2857,
+      215.7143,
+      491.4286,
+      352.8571
+    ],
+    "crop_units": "PDF pt（1/72英寸）；左上原点，顺序左上右下",
+    "extraction": "PDF以200 dpi渲染，仅矩形裁取完整图区，不修改图内元素",
+    "pixels": [
+      464,
+      381
+    ],
+    "sha256": "73279f7c77f6dae35d8e68f93a8f315736006a93d33d7d16a15cb785bb7d42e6",
+    "pixel_sha256": "41d0a93f0fc1ddc075b44c9ed8871e3dd37077120cbc01d38ae4cba31dce2d8e",
+    "source_id": "C1S06",
+    "source_file": "人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF061_自然图像分类样本与类别.png"
+  },
+  {
+    "id": "C1REF062",
+    "title": "轮换验证部分的数据安排",
+    "page": 68,
+    "section": "1.4",
+    "anchor": "训练、验证与测试的分工",
+    "explanation": "各行使用不同的灰色部分进行验证，其余白色部分用于相应轮次的训练。轮换安排让不同部分的数据都能承担一次验证任务。",
+    "caveat": "原图中的调优集指验证部分，不是最终测试集；交叉验证仅作第三章后续选材。",
+    "original_figure": "图3.4",
+    "recommended": false,
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\姚期智《人工智能》第3-6章Markdown\\人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF062_轮换验证部分的数据安排.png",
+    "crop": [
+      158.5714,
+      494.2857,
+      477.1429,
+      643.5714
+    ],
+    "crop_units": "PDF pt（1/72英寸）；左上原点，顺序左上右下",
+    "extraction": "PDF以200 dpi渲染，仅矩形裁取完整图区，不修改图内元素",
+    "pixels": [
+      885,
+      415
+    ],
+    "sha256": "0ee879fe3e1ba6de9fe7e7521e681e03946e70e1cce3557daa2bac833f739cc7",
+    "pixel_sha256": "274a8db31b7f87ec320715c8e34f4368c37a596440c6e9770b86b29441971ec2",
+    "source_id": "C1S06",
+    "source_file": "人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF062_轮换验证部分的数据安排.png"
+  },
+  {
+    "id": "C1REF063",
+    "title": "猫与狗的图像样本",
+    "page": 69,
+    "section": "1.1",
+    "anchor": "样本、模型与学习过程",
+    "explanation": "一张狗的照片与一张猫的照片提供了图像分类样本的直观例子。模型学习的是训练样本与类别的关系，单独两张照片不足以证明泛化能力。",
+    "caveat": "保留完整成对照片；与第一章北航重绘猫狗图的原照片不同，扫描色彩和清晰度受源文件限制。",
+    "original_figure": "图3.5",
+    "recommended": false,
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\姚期智《人工智能》第3-6章Markdown\\人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF063_猫与狗的图像样本.png",
+    "crop": [
+      146.4286,
+      655.0,
+      412.8571,
+      771.4286
+    ],
+    "crop_units": "PDF pt（1/72英寸）；左上原点，顺序左上右下",
+    "extraction": "PDF以200 dpi渲染，仅矩形裁取完整图区，不修改图内元素",
+    "pixels": [
+      740,
+      324
+    ],
+    "sha256": "dbe7567dd22785616b4e26ce58b9fed1fdc8efc1e052eb15df970694794bc679",
+    "pixel_sha256": "96fb9baef40aace67e9ee81c6c5a2e20362eaa8dde81debfe2befba72b1a9024",
+    "source_id": "C1S06",
+    "source_file": "人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF063_猫与狗的图像样本.png"
+  },
+  {
+    "id": "C1REF064",
+    "title": "复杂程度不同的分类边界",
+    "page": 71,
+    "section": "1.1",
+    "anchor": "经验范围与泛化能力",
+    "explanation": "三个面板依次画出过于曲折、较平滑和过于简单的分类边界。对照提示模型既可能追逐局部细节，也可能无法表达数据中的主要结构。",
+    "caveat": "这是机制示意，不含独立测试成绩；图中的最优拟合是作者示意名称，不是经过本章实验验证的最优模型。",
+    "original_figure": "图3.6",
+    "recommended": false,
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\姚期智《人工智能》第3-6章Markdown\\人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF064_复杂程度不同的分类边界.png",
+    "crop": [
+      98.5714,
+      62.8571,
+      464.2857,
+      190.0
+    ],
+    "crop_units": "PDF pt（1/72英寸）；左上原点，顺序左上右下",
+    "extraction": "PDF以200 dpi渲染，仅矩形裁取完整图区，不修改图内元素",
+    "pixels": [
+      1016,
+      353
+    ],
+    "sha256": "3a0fde4822355b45ac750b6a54e3fa29399f3d40265dc769982befd701ab4770",
+    "pixel_sha256": "72547cf051b5c3113484aa6d8039bad3f778c2802a318de2149aa11961fc2217",
+    "source_id": "C1S06",
+    "source_file": "人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF064_复杂程度不同的分类边界.png"
+  },
+  {
+    "id": "C1REF065",
+    "title": "图像中的多种对象与轮廓",
+    "page": 72,
+    "section": "1.1",
+    "anchor": "任务情境与求解方式",
+    "explanation": "拼图展示交通工具、人物、动物等不同对象及其所在场景。部分轮廓或局部突出显示，使读者看到图像任务可能关注对象的范围。",
+    "caveat": "这是标注样本的示例拼图，不是本章训练模型得到的预测；不据图推断分割精度。",
+    "original_figure": "图3.7",
+    "recommended": false,
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\姚期智《人工智能》第3-6章Markdown\\人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF065_图像中的多种对象与轮廓.png",
+    "crop": [
+      93.5714,
+      160.7143,
+      523.5714,
+      296.4286
+    ],
+    "crop_units": "PDF pt（1/72英寸）；左上原点，顺序左上右下",
+    "extraction": "PDF以200 dpi渲染，仅矩形裁取完整图区，不修改图内元素",
+    "pixels": [
+      1194,
+      377
+    ],
+    "sha256": "9037253adbe8a466163891d0955f3c11d33e205925cf725a61c72a71f606140c",
+    "pixel_sha256": "6f9dd03c1225108743ad45e190196eee0e74df807cede7cdcc5735286e6101b0",
+    "source_id": "C1S06",
+    "source_file": "人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF065_图像中的多种对象与轮廓.png"
+  },
+  {
+    "id": "C1REF066",
+    "title": "把图像标注拆成逐步任务",
+    "page": 72,
+    "section": "1.2",
+    "anchor": "特征与标签的任务角色",
+    "explanation": "三幅图从确认对象类别和位置，过渡到对象标记，再显示分离出的对象轮廓。它说明标签既可以是一个类别，也可以是图像中对象的位置和区域。",
+    "caveat": "该图表现人工标注任务步骤，不是模型训练或自动预测流程；保留三面板和连接箭头。",
+    "original_figure": "图3.8",
+    "recommended": false,
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\姚期智《人工智能》第3-6章Markdown\\人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF066_把图像标注拆成逐步任务.png",
+    "crop": [
+      95.0,
+      395.0,
+      522.1429,
+      516.4286
+    ],
+    "crop_units": "PDF pt（1/72英寸）；左上原点，顺序左上右下",
+    "extraction": "PDF以200 dpi渲染，仅矩形裁取完整图区，不修改图内元素",
+    "pixels": [
+      1186,
+      338
+    ],
+    "sha256": "b9265634d6b1e98426fa9fee2ad863116f2abb27383f8975d082eea827447f8f",
+    "pixel_sha256": "3fc6f689f5bf44c74f33b53fb9377629819fd8ca30e08e66668103e654289893",
+    "source_id": "C1S06",
+    "source_file": "人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF066_把图像标注拆成逐步任务.png"
+  },
+  {
+    "id": "C1REF067",
+    "title": "无标签点集形成三个组团",
+    "page": 73,
+    "section": "1.3",
+    "anchor": "簇与中心",
+    "explanation": "三个颜色标出点集中的三个主要组团，附近的点具有较明显的空间相似性。位于组团之间的少数点也提醒读者，分组边界并非总是明显。",
+    "caveat": "位置为抽象示意，无物理坐标；颜色用于展示一种分组，不是事先提供给算法的植物类别。",
+    "original_figure": "图3.10",
+    "recommended": false,
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\姚期智《人工智能》第3-6章Markdown\\人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF067_无标签点集形成三个组团.png",
+    "crop": [
+      177.1429,
+      584.2857,
+      389.2857,
+      728.5714
+    ],
+    "crop_units": "PDF pt（1/72英寸）；左上原点，顺序左上右下",
+    "extraction": "PDF以200 dpi渲染，仅矩形裁取完整图区，不修改图内元素",
+    "pixels": [
+      589,
+      401
+    ],
+    "sha256": "28720125924b02f1c2b5c629f78c716ee41f8c8b2040e792c936b9d8c0374177",
+    "pixel_sha256": "3099702c2f782a29f77917e938122d60c76ffb8a70173849a616867883c36fa5",
+    "source_id": "C1S06",
+    "source_file": "人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF067_无标签点集形成三个组团.png"
+  },
+  {
+    "id": "C1REF068",
+    "title": "KMeans从初始化到稳定的完整过程",
+    "page": 74,
+    "section": "1.3",
+    "anchor": "KMeans算法的形式化描述",
+    "explanation": "完整流程从原始点集开始，依次显示选择三个中心、样本分配与中心更新。最后的分配和更新不再改变组团，展示一次迭代运行达到稳定状态。",
+    "caveat": "原图跨物理74—75页，按原顺序合为一张，不拆成多个编号；小点集是示意，不替换本章21点实验。",
+    "original_figure": "图3.11（含续图）",
+    "recommended": false,
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\姚期智《人工智能》第3-6章Markdown\\人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF068_KMeans从初始化到稳定的完整过程.png",
+    "crop": [
+      154.2857,
+      651.4286,
+      468.5714,
+      750.7143
+    ],
+    "crop_units": "PDF pt（1/72英寸）；左上原点，顺序左上右下",
+    "extraction": "PDF以200 dpi渲染，仅矩形裁取完整图区，不修改图内元素；跨页原图按原顺序拼接，白色间隔20像素，不改写标注",
+    "extra_crops": [
+      {
+        "page": 75,
+        "crop": [
+          132.1429,
+          62.1429,
+          465.7143,
+          761.4286
+        ],
+        "crop_units": "PDF pt（1/72英寸）；左上原点，顺序左上右下"
+      }
+    ],
+    "pixels": [
+      927,
+      2237
+    ],
+    "sha256": "da7473984ceb9c2c285d3fcee71b5f239f376dd34a6636b99324e966547da45a",
+    "pixel_sha256": "8b54f3ecc974d18c35eddc0760c2dbd943e7fd8d684e9b7304972572b16f9f1a",
+    "pages": [
+      74,
+      75
+    ],
+    "crops_by_page": [
+      {
+        "page": 74,
+        "crop": [
+          154.2857,
+          651.4286,
+          468.5714,
+          750.7143
+        ],
+        "crop_units": "PDF pt（1/72英寸）；左上原点，顺序左上右下"
+      },
+      {
+        "page": 75,
+        "crop": [
+          132.1429,
+          62.1429,
+          465.7143,
+          761.4286
+        ],
+        "crop_units": "PDF pt（1/72英寸）；左上原点，顺序左上右下"
+      }
+    ],
+    "source_id": "C1S06",
+    "source_file": "人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF068_KMeans从初始化到稳定的完整过程.png"
+  },
+  {
+    "id": "C1REF069",
+    "title": "同一点集的两种稳定分组",
+    "page": 76,
+    "section": "1.3",
+    "anchor": "初始化对照",
+    "explanation": "上方按横向连接三组点，下方按纵向连接同一组位置中的点。该例说明某些初始中心可能使迭代停在簇内距离更大的分组上。",
+    "caveat": "这是9点、3簇的初始化与局部结果示意，不应误解释为非球形数据必然失败。",
+    "original_figure": "图3.12",
+    "recommended": false,
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\姚期智《人工智能》第3-6章Markdown\\人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF069_同一点集的两种稳定分组.png",
+    "crop": [
+      81.4286,
+      77.8571,
+      220.0,
+      177.1429
+    ],
+    "crop_units": "PDF pt（1/72英寸）；左上原点，顺序左上右下",
+    "extraction": "PDF以200 dpi渲染，仅矩形裁取完整图区，不修改图内元素",
+    "pixels": [
+      385,
+      276
+    ],
+    "sha256": "92695ff0bede3ce20762cace0ceb68e390f238a88218097be572d05d3a596c35",
+    "pixel_sha256": "8119232b3ca9c5f105b3eece12c5d20c2a80a64bfc583185d1c812c198cef59d",
+    "source_id": "C1S06",
+    "source_file": "人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF069_同一点集的两种稳定分组.png"
+  },
+  {
+    "id": "C1REF070",
+    "title": "内外圆环的形状分组",
+    "page": 76,
+    "section": "1.3",
+    "anchor": "投影观察与局限",
+    "explanation": "横、纵坐标表示平面上的两个数值特征，红色与深色强调内外圆环的形状分组，不是KMeans运行后得到的两簇。这个例子说明，围绕均值中心寻找紧凑点群的规则有其适用范围，不能保证得到所有直观上合理的分组。",
+    "caveat": "颜色表示直观的环状分组，不是KMeans预测结果；仅说明原平面欧氏距离KMeans的局限，不引入谱聚类推导。",
+    "original_figure": "图3.13",
+    "recommended": true,
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\姚期智《人工智能》第3-6章Markdown\\人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "rights": "版权归原作者、作者所属机构或出版社；本次为用户本地资料选材，公开出版授权状态未核实。",
+    "dpi": 200,
+    "file": "C1REF070_内外圆环形成的两个簇.png",
+    "crop": [
+      197.1429,
+      407.1429,
+      412.8571,
+      590.0
+    ],
+    "crop_units": "PDF pt（1/72英寸）；左上原点，顺序左上右下",
+    "extraction": "PDF以200 dpi渲染，仅矩形裁取完整图区，不修改图内元素",
+    "pixels": [
+      599,
+      508
+    ],
+    "sha256": "22f5d48cab5dbc80e2ed88818ab69c7f72f0ada8286b9140d959b7235fd9940c",
+    "pixel_sha256": "426a1aac6818350fff4cbca2fd3e6f7310d192732f565c2abdd59a81f37af793",
+    "figure_number": "图 1-3-11",
+    "source_id": "C1S06",
+    "source_file": "人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "selected": true,
+    "usage": "重绘采用",
+    "chapter_file": "1.3_KMeans聚类的基本原理/图片/图1-3-10_内外圆环的形状分组.svg",
+    "redrawn_file": "1.3_KMeans聚类的基本原理/图片/图1-3-10_内外圆环的形状分组.svg",
+    "redrawn_sha256": "0a5fd803af364734e655d364acfbba6dcfb3109a88240950e354c9943e46153f",
+    "chapter_explanation": "左图用蓝圆、橙三角区分内外圆环；右图保持相同点位，并用空心圆、空心三角标出各环的均值中心。两环在形状上分离，均值中心却都接近圆心。两轴表示示意特征，颜色表示按圆环形状作出的分组，不是KMeans运行结果。",
+    "redraw_note": "依据原图的非凸圆环分组含义，以种子42构造内环120点、外环220点。两幅图点位完全相同；新增均值中心由这些点计算，内环约(-0.05248,-0.03275)，外环约(0.19859,-0.08089)，中心间距约0.25564示意单位。未运行或声称展示KMeans输出。",
+    "scope_role": "正文采用；仅用于图注明确的概念或机制说明"
+  },
+  {
+    "id": "C1REF071",
+    "title": "显式编程与从数据学习",
+    "page": 2,
+    "section": "1.1",
+    "anchor": "样本、模型与学习过程",
+    "explanation": "左图由开发者直接编写处理输入的程序，右图由学习算法利用数据得到模型。两条路径最后都接收输入并输出结果，区别在于处理规则的获得方式。",
+    "caveat": "原图中的非显式编程是一种概念对照，并不表示机器学习无需编写程序。",
+    "file": "C1REF071_显式编程与从数据学习.png",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\动手学机器学习（上海交大）\\博宇AI机器学习讲义（第1-8章）\\01_初探机器学习.pdf",
+    "crop": [
+      306,
+      1455,
+      1351,
+      1808
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "本地教学资料中的原图，未发现明确开放再版授权；商业出版使用权与第三方原图授权尚未核实。",
+    "dpi": 200,
+    "native_page_points": [
+      594.9599609375,
+      841.9199829101562
+    ],
+    "rendered_page_pixels": [
+      1653,
+      2339
+    ],
+    "image_pixels": [
+      1045,
+      353
+    ],
+    "sha256": "431f4e212b3600dd77f6f8ef2a5eda8c771d81747ac72f5f07a84ad45d8666d6",
+    "source_id": "C1S07",
+    "source_file": "01_初探机器学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF071_显式编程与从数据学习.png"
+  },
+  {
+    "id": "C1REF072",
+    "title": "两类数据与两种分界形状",
+    "page": 5,
+    "section": "1.1",
+    "anchor": "经验范围与泛化能力",
+    "explanation": "两幅散点图分别用直线和圆形边界区分类别，颜色与形状对应已有类别标签。图形说明不同模型能表达的分界形状不同，选择模型应结合任务与数据。",
+    "caveat": "这是概念性平面示意，并非本章鸢尾花或投篮实验结果；不在第一章展开归纳偏置或边界方程。",
+    "file": "C1REF072_两类数据与两种分界形状.png",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\动手学机器学习（上海交大）\\博宇AI机器学习讲义（第1-8章）\\01_初探机器学习.pdf",
+    "crop": [
+      281,
+      363,
+      1392,
+      842
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "本地教学资料中的原图，未发现明确开放再版授权；商业出版使用权与第三方原图授权尚未核实。",
+    "dpi": 200,
+    "native_page_points": [
+      594.9599609375,
+      841.9199829101562
+    ],
+    "rendered_page_pixels": [
+      1653,
+      2339
+    ],
+    "image_pixels": [
+      1111,
+      479
+    ],
+    "sha256": "c9ddac3d19ca7fcf268b4cd4449be77ad8f0426ff99aec78ebcee73f982d3573",
+    "source_id": "C1S07",
+    "source_file": "01_初探机器学习.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF072_两类数据与两种分界形状.png"
+  },
+  {
+    "id": "C1REF073",
+    "title": "监督学习的训练与预测路径",
+    "page": 3,
+    "section": "1.5",
+    "anchor": "训练模型并生成预测",
+    "explanation": "上方路径使用成对的输入与标签训练模型，下方路径将新的输入交给训练后的预测系统。蓝色与绿色区分学习阶段和应用阶段，说明训练完成后还需要实际生成预测。",
+    "caveat": "x 表示输入、y 表示标签或预测结果，N+1 表示新样本；底部含概率和取最大值符号，正文若采用只解释流程，不展开推导。",
+    "file": "C1REF073_监督学习的训练与预测路径.png",
+    "source": "D:\\AI资料\\202408清华AI营资料\\07_30_class\\监督学习，贝叶斯分类器与感知机.pdf",
+    "crop": [
+      220,
+      435,
+      1752,
+      1287
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "本地教学资料中的原图，未发现明确开放再版授权；商业出版使用权与第三方原图授权尚未核实。",
+    "dpi": 200,
+    "native_page_points": [
+      720.0,
+      540.0
+    ],
+    "rendered_page_pixels": [
+      2000,
+      1500
+    ],
+    "image_pixels": [
+      1532,
+      852
+    ],
+    "sha256": "4aefacbcd34c705c85fc31eb3df0e61efa296930418db0c333c6d950ef5f310b",
+    "source_id": "C1S08",
+    "source_file": "监督学习，贝叶斯分类器与感知机.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF073_监督学习的训练与预测路径.png"
+  },
+  {
+    "id": "C1REF074",
+    "title": "模型连接输入与输出",
+    "page": 7,
+    "section": "1.1",
+    "anchor": "任务说明的四个要素",
+    "explanation": "图中输入 x 经过模型 h 后得到输出 y。它把模型的作用概括为从输入到输出的映射，便于先明确任务再讨论算法。",
+    "caveat": "这是抽象映射示意，没有暗示所有问题都只有一个数值特征，也未给出训练方法。",
+    "file": "C1REF074_模型连接输入与输出.png",
+    "source": "D:\\AI资料\\202408清华AI营资料\\07_30_class\\监督学习，贝叶斯分类器与感知机.pdf",
+    "crop": [
+      1148,
+      618,
+      1684,
+      764
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "本地教学资料中的原图，未发现明确开放再版授权；商业出版使用权与第三方原图授权尚未核实。",
+    "dpi": 200,
+    "native_page_points": [
+      720.0,
+      540.0
+    ],
+    "rendered_page_pixels": [
+      2000,
+      1500
+    ],
+    "image_pixels": [
+      536,
+      146
+    ],
+    "sha256": "e154e636603a74c563ce1af0ab5e276bceddcc1ab8ad319e45bfbb9bf7204ec9",
+    "source_id": "C1S08",
+    "source_file": "监督学习，贝叶斯分类器与感知机.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF074_模型连接输入与输出.png"
+  },
+  {
+    "id": "C1REF075",
+    "title": "欠拟合与合适拟合及过拟合",
+    "page": 11,
+    "section": "1.4",
+    "anchor": "从误差中认识模型的范围",
+    "explanation": "三个面板使用相同类别的样本展示过于简单、适中与过度曲折的分界线。图形提醒读者，迎合已有样本中的细节不一定有助于处理新的样本。",
+    "caveat": "此图是分类边界的概念示意，不能当作本章线性回归实测结果；保留图内标识与原页来源文字。",
+    "file": "C1REF075_欠拟合与合适拟合及过拟合.png",
+    "source": "D:\\AI资料\\202408清华AI营资料\\07_30_class\\监督学习，贝叶斯分类器与感知机.pdf",
+    "crop": [
+      132,
+      240,
+      1946,
+      1060
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "本地教学资料中的原图，未发现明确开放再版授权；商业出版使用权与第三方原图授权尚未核实。 已随图保留原页图片来源署名。",
+    "dpi": 200,
+    "native_page_points": [
+      720.0,
+      540.0
+    ],
+    "rendered_page_pixels": [
+      2000,
+      1500
+    ],
+    "image_pixels": [
+      1814,
+      872
+    ],
+    "sha256": "730607b1a21a1a09dc63b292602926a8b69f3de8e10f5540861828501eab552b",
+    "attribution_crop": [
+      1636,
+      1452,
+      1954,
+      1490
+    ],
+    "layout_note": "主图完整裁切；原页署名条另裁并附于图底，不删除署名。",
+    "source_id": "C1S08",
+    "source_file": "监督学习，贝叶斯分类器与感知机.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF075_欠拟合与合适拟合及过拟合.png"
+  },
+  {
+    "id": "C1REF076",
+    "title": "训练与验证误差的不同变化",
+    "page": 14,
+    "section": "1.4",
+    "anchor": "训练、验证与测试的分工",
+    "explanation": "图中训练误差继续下降时，验证误差可能先下降再上升。验证记录帮助发现模型对新数据的表现开始变差，不能只依据训练误差作判断。",
+    "caveat": "横轴 M 是训练步数，曲线是概念示意且没有数值刻度；Sweet spot 表示示意中的合适停止位置，不是本章实测最优轮数。",
+    "file": "C1REF076_训练与验证误差的不同变化.png",
+    "source": "D:\\AI资料\\202408清华AI营资料\\07_30_class\\监督学习，贝叶斯分类器与感知机.pdf",
+    "crop": [
+      320,
+      608,
+      1880,
+      1248
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "本地教学资料中的原图，未发现明确开放再版授权；商业出版使用权与第三方原图授权尚未核实。 已随图保留原页图片来源署名。",
+    "dpi": 200,
+    "native_page_points": [
+      720.0,
+      540.0
+    ],
+    "rendered_page_pixels": [
+      2000,
+      1500
+    ],
+    "image_pixels": [
+      1560,
+      692
+    ],
+    "sha256": "e5badd3738cfea13fd0e85af69be61eb72c8d4e6b5673201ba45ffe1ea6818f1",
+    "attribution_crop": [
+      1540,
+      1452,
+      1974,
+      1490
+    ],
+    "layout_note": "主图完整裁切；原页署名条另裁并附于图底，不删除署名。",
+    "source_id": "C1S08",
+    "source_file": "监督学习，贝叶斯分类器与感知机.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF076_训练与验证误差的不同变化.png"
+  },
+  {
+    "id": "C1REF077",
+    "title": "二分类预测与实际结果的四种组合",
+    "page": 16,
+    "section": "1.5",
+    "anchor": "把预测与实际结果对照",
+    "explanation": "表格的行表示实际类别，列表示预测类别，绿色单元格对应预测正确。红色单元格分别表示把实际正类判为负类，以及把实际负类判为正类。",
+    "caveat": "保留原图英语及 TP、FN、FP、TN 缩写；本章已有中文评价图时无需重复插入，也不据此增加新的指标定义。",
+    "file": "C1REF077_二分类预测与实际结果的四种组合.png",
+    "source": "D:\\AI资料\\202408清华AI营资料\\07_30_class\\监督学习，贝叶斯分类器与感知机.pdf",
+    "crop": [
+      634,
+      256,
+      1832,
+      651
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "本地教学资料中的原图，未发现明确开放再版授权；商业出版使用权与第三方原图授权尚未核实。",
+    "dpi": 200,
+    "native_page_points": [
+      720.0,
+      540.0
+    ],
+    "rendered_page_pixels": [
+      2000,
+      1500
+    ],
+    "image_pixels": [
+      1198,
+      395
+    ],
+    "sha256": "0be400a31579b08668c2096d07f81ad40ddce7d9eaf88921779b60605247903a",
+    "source_id": "C1S08",
+    "source_file": "监督学习，贝叶斯分类器与感知机.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF077_二分类预测与实际结果的四种组合.png"
+  },
+  {
+    "id": "C1REF078",
+    "title": "两个数值变量的散点关系",
+    "page": 20,
+    "section": "1.4",
+    "anchor": "直线模型与训练",
+    "explanation": "每个点表示同一条记录的两个数值，点云大体沿右上方向分布。这样的图可以用于观察输入变化与数值标签变化之间是否存在近似规律。",
+    "caveat": "原图只给数值刻度，没有坐标名称与单位；不得将其冒充鸢尾花价格数据或自行补充原图未提供的单位。",
+    "file": "C1REF078_两个数值变量的散点关系.png",
+    "source": "D:\\AI资料\\NOAI2026备考课程\\人工智能课程讲义汇总.pdf",
+    "crop": [
+      157,
+      147,
+      1309,
+      1010
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "本地教学资料中的原图，未发现明确开放再版授权；商业出版使用权与第三方原图授权尚未核实。",
+    "dpi": 200,
+    "native_page_points": [
+      594.9599609375,
+      841.9199829101562
+    ],
+    "rendered_page_pixels": [
+      1653,
+      2339
+    ],
+    "image_pixels": [
+      1152,
+      863
+    ],
+    "sha256": "d9bd04ba754a4c2ae0de65384d4077f2cc78e61cb0614b851f9811051ff2377f",
+    "source_id": "C1S09",
+    "source_file": "人工智能课程讲义汇总.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF078_两个数值变量的散点关系.png"
+  },
+  {
+    "id": "C1REF079",
+    "title": "带类别标签的二维散点",
+    "page": 35,
+    "section": "1.2",
+    "anchor": "分类、回归与聚类",
+    "explanation": "蓝色叉号与橙色圆点表示两个类别的样本，横纵坐标分别为两个输入特征。不同类别在部分区域混合，提示分类任务可能无法依靠简单规则完全区分。",
+    "caveat": "横纵坐标原名为 X1 axis 和 X2 axis，数值约在 0 到 1；是原讲义示例，不是本章真实鸢尾花测量值。",
+    "file": "C1REF079_带类别标签的二维散点.png",
+    "source": "D:\\AI资料\\NOAI2026备考课程\\人工智能课程讲义汇总.pdf",
+    "crop": [
+      192,
+      196,
+      1362,
+      1078
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "本地教学资料中的原图，未发现明确开放再版授权；商业出版使用权与第三方原图授权尚未核实。",
+    "dpi": 200,
+    "native_page_points": [
+      594.9599609375,
+      841.9199829101562
+    ],
+    "rendered_page_pixels": [
+      1653,
+      2339
+    ],
+    "image_pixels": [
+      1170,
+      882
+    ],
+    "sha256": "6b4947cebcf1bc1ee1a082a86c3f05bdf4912ae1b8ddd7f70203764d3b57dfad",
+    "source_id": "C1S09",
+    "source_file": "人工智能课程讲义汇总.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF079_带类别标签的二维散点.png"
+  },
+  {
+    "id": "C1REF080",
+    "title": "扫地机器人场景与动作循环",
+    "page": 5,
+    "section": "1.1",
+    "anchor": "任务情境与求解方式",
+    "explanation": "照片展示扫地机器人，彩色循环依次列出自动寻址、移动、清扫与返回充电。一个完整设备任务可以分成若干相互衔接的动作，而数据学习可能服务于其中的部分判断。",
+    "caveat": "动作循环不等于机器学习训练流程，不能据图认定所有步骤都使用机器学习；照片仅作场景材料。",
+    "file": "C1REF080_扫地机器人场景与动作循环.png",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\中学机器学习十五讲\\（链接不动）中学机器学习十五讲\\[2]课件汇总.pdf",
+    "crop": [
+      240,
+      276,
+      1484,
+      862
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "课件封面允许教学使用，注明未经允许不得以盈利为目的分享；这不等于取得图书商业再版许可。原图或照片的第三方权利仍需核实。 已随图保留原页图片来源署名。",
+    "dpi": 200,
+    "native_page_points": [
+      595.0,
+      334.6875
+    ],
+    "rendered_page_pixels": [
+      1653,
+      930
+    ],
+    "image_pixels": [
+      1244,
+      629
+    ],
+    "sha256": "1f0e2661b8d99c78dfaf5d3a07caa67189fd0e0e57667d62b5c29e1b22115927",
+    "attribution_crop": [
+      132,
+      894,
+      418,
+      923
+    ],
+    "layout_note": "主图完整裁切；原页署名条另裁并附于图底，不删除署名。",
+    "source_id": "C1S10",
+    "source_file": "[2]课件汇总.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF080_扫地机器人场景与动作循环.png"
+  },
+  {
+    "id": "C1REF081",
+    "title": "三种校园机器人实物",
+    "page": 6,
+    "section": "1.1",
+    "anchor": "任务情境与求解方式",
+    "explanation": "三张照片并列展示不同结构的校园机器人，并保留各自名称。相同的智能任务可能依靠不同设备执行，输入和输出应围绕具体任务说明。",
+    "caveat": "照片只能说明设备外观，不能据外观判断是否使用机器学习或具体学习算法。",
+    "file": "C1REF081_三种校园机器人实物.png",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\中学机器学习十五讲\\（链接不动）中学机器学习十五讲\\[2]课件汇总.pdf",
+    "crop": [
+      152,
+      314,
+      1569,
+      735
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "课件封面允许教学使用，注明未经允许不得以盈利为目的分享；这不等于取得图书商业再版许可。原图或照片的第三方权利仍需核实。 已随图保留原页图片来源署名。",
+    "dpi": 200,
+    "native_page_points": [
+      595.0,
+      334.6875
+    ],
+    "rendered_page_pixels": [
+      1653,
+      930
+    ],
+    "image_pixels": [
+      1417,
+      465
+    ],
+    "sha256": "9652d6a4f612ce152ecd2312f289d22ec948376ab10363d8c47005dbb1b8e8f2",
+    "attribution_crop": [
+      132,
+      893,
+      661,
+      923
+    ],
+    "layout_note": "主图完整裁切；原页署名条另裁并附于图底，不删除署名。",
+    "source_id": "C1S10",
+    "source_file": "[2]课件汇总.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF081_三种校园机器人实物.png"
+  },
+  {
+    "id": "C1REF082",
+    "title": "智能家居设备与交互场景",
+    "page": 9,
+    "section": "1.1",
+    "anchor": "任务说明的四个要素",
+    "explanation": "上方示意图展示家居设备的互联关系，下方照片展示用户通过终端进行交互。可据此区分任务涉及的观察信息、用户指令与设备动作。",
+    "caveat": "该图是场景示意，未给出训练数据或模型；互联和远程控制本身不等同于机器学习。",
+    "file": "C1REF082_智能家居设备与交互场景.png",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\中学机器学习十五讲\\（链接不动）中学机器学习十五讲\\[2]课件汇总.pdf",
+    "crop": [
+      866,
+      228,
+      1524,
+      804
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "课件封面允许教学使用，注明未经允许不得以盈利为目的分享；这不等于取得图书商业再版许可。原图或照片的第三方权利仍需核实。 已随图保留原页图片来源署名。",
+    "dpi": 200,
+    "native_page_points": [
+      595.0,
+      334.6875
+    ],
+    "rendered_page_pixels": [
+      1653,
+      930
+    ],
+    "image_pixels": [
+      658,
+      619
+    ],
+    "sha256": "bef4e3c1761ed3cfe14809d89748869f8c39c32e296830ab9ac815a4d023de9b",
+    "attribution_crop": [
+      132,
+      894,
+      418,
+      923
+    ],
+    "layout_note": "主图完整裁切；原页署名条另裁并附于图底，不删除署名。",
+    "source_id": "C1S10",
+    "source_file": "[2]课件汇总.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF082_智能家居设备与交互场景.png"
+  },
+  {
+    "id": "C1REF083",
+    "title": "声音输入与终端交互场景",
+    "page": 11,
+    "section": "1.1",
+    "anchor": "任务说明的四个要素",
+    "explanation": "照片中的人通过麦克风向计算机提供声音输入。描述语音任务时，需要继续明确期望输出是文字、类别还是其他结果。",
+    "caveat": "场景照片不构成语音模型效果证据；原页给出图片聚合站来源，原摄影作者与商业出版许可未核实。",
+    "file": "C1REF083_声音输入与终端交互场景.png",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\中学机器学习十五讲\\（链接不动）中学机器学习十五讲\\[2]课件汇总.pdf",
+    "crop": [
+      926,
+      232,
+      1506,
+      605
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "课件封面允许教学使用，注明未经允许不得以盈利为目的分享；这不等于取得图书商业再版许可。原图或照片的第三方权利仍需核实。 已随图保留原页图片来源署名。",
+    "dpi": 200,
+    "native_page_points": [
+      595.0,
+      334.6875
+    ],
+    "rendered_page_pixels": [
+      1653,
+      930
+    ],
+    "image_pixels": [
+      580,
+      416
+    ],
+    "sha256": "4f14343865da2a333b7bb56d00c7a4f6d40830ad9efa7cce7f9d7a68c1c9c883",
+    "attribution_crop": [
+      132,
+      894,
+      579,
+      923
+    ],
+    "layout_note": "主图完整裁切；原页署名条另裁并附于图底，不删除署名。",
+    "source_id": "C1S10",
+    "source_file": "[2]课件汇总.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF083_声音输入与终端交互场景.png"
+  },
+  {
+    "id": "C1REF084",
+    "title": "车内观察与道路场景",
+    "page": 14,
+    "section": "1.1",
+    "anchor": "预测时刻与信息可用性",
+    "explanation": "照片展示车辆内部设备与前方道路环境。若把行车中的某项判断写成学习任务，需要限定作出判断时已经能够观测到的信息。",
+    "caveat": "照片不证明车辆具备何种自动化能力；不从图片推断传感器类型、模型结构或安全水平。",
+    "file": "C1REF084_车内观察与道路场景.png",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\中学机器学习十五讲\\（链接不动）中学机器学习十五讲\\[2]课件汇总.pdf",
+    "crop": [
+      960,
+      230,
+      1509,
+      593
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "课件封面允许教学使用，注明未经允许不得以盈利为目的分享；这不等于取得图书商业再版许可。原图或照片的第三方权利仍需核实。 已随图保留原页图片来源署名。",
+    "dpi": 200,
+    "native_page_points": [
+      595.0,
+      334.6875
+    ],
+    "rendered_page_pixels": [
+      1653,
+      930
+    ],
+    "image_pixels": [
+      549,
+      406
+    ],
+    "sha256": "4da9c279d765d5730043d141a0887bb32bf6d238748f22add6dffd8fd2d9af49",
+    "attribution_crop": [
+      132,
+      894,
+      579,
+      923
+    ],
+    "layout_note": "主图完整裁切；原页署名条另裁并附于图底，不删除署名。",
+    "source_id": "C1S10",
+    "source_file": "[2]课件汇总.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF084_车内观察与道路场景.png"
+  },
+  {
+    "id": "C1REF085",
+    "title": "道路画面中的机器感知标注",
+    "page": 16,
+    "section": "1.1",
+    "anchor": "任务情境与求解方式",
+    "explanation": "道路视频画面上叠加了线段、目标框与文字读数，体现从画面到结构化信息的一种输出形式。任务定义可以先明确需要输出哪些道路信息，再讨论如何用样本学习。",
+    "caveat": "保留原画面标注与品牌信息；仅作为历史演示帧，不解释画面中的诊断参数，也不作为当前产品性能证据。",
+    "file": "C1REF085_道路画面中的机器感知标注.png",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\中学机器学习十五讲\\（链接不动）中学机器学习十五讲\\[2]课件汇总.pdf",
+    "crop": [
+      724,
+      208,
+      1554,
+      837
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "课件封面允许教学使用，注明未经允许不得以盈利为目的分享；这不等于取得图书商业再版许可。原图或照片的第三方权利仍需核实。 已随图保留原页图片来源署名。",
+    "dpi": 200,
+    "native_page_points": [
+      595.0,
+      334.6875
+    ],
+    "rendered_page_pixels": [
+      1653,
+      930
+    ],
+    "image_pixels": [
+      830,
+      672
+    ],
+    "sha256": "5bbfaefc4544bcbd02eff42b3a582757a77fe25e1596eba63f9f1d53729a4118",
+    "attribution_crop": [
+      132,
+      894,
+      835,
+      923
+    ],
+    "layout_note": "主图完整裁切；原页署名条另裁并附于图底，不删除署名。",
+    "source_id": "C1S10",
+    "source_file": "[2]课件汇总.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF085_道路画面中的机器感知标注.png"
+  },
+  {
+    "id": "C1REF086",
+    "title": "医疗设备的数据应用场景",
+    "page": 17,
+    "section": "1.1",
+    "anchor": "任务情境与求解方式",
+    "explanation": "照片呈现一组医疗设备与显示终端，说明数据驱动任务也可能发生在专业设备环境中。将场景转为学习任务时，仍需具体说明输入、预期输出与评价方式。",
+    "caveat": "仅为场景照片，不用于诊断教学，不据此认定设备使用了某种模型或具有某项临床能力。",
+    "file": "C1REF086_医疗设备的数据应用场景.png",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\中学机器学习十五讲\\（链接不动）中学机器学习十五讲\\[2]课件汇总.pdf",
+    "crop": [
+      793,
+      228,
+      1508,
+      628
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "课件封面允许教学使用，注明未经允许不得以盈利为目的分享；这不等于取得图书商业再版许可。原图或照片的第三方权利仍需核实。 已随图保留原页图片来源署名。",
+    "dpi": 200,
+    "native_page_points": [
+      595.0,
+      334.6875
+    ],
+    "rendered_page_pixels": [
+      1653,
+      930
+    ],
+    "image_pixels": [
+      715,
+      443
+    ],
+    "sha256": "216d480b4c4ab3a3248ec1348c3a717b5bda5f215a204f40fa391b9903184646",
+    "attribution_crop": [
+      132,
+      894,
+      579,
+      923
+    ],
+    "layout_note": "主图完整裁切；原页署名条另裁并附于图底，不删除署名。",
+    "source_id": "C1S10",
+    "source_file": "[2]课件汇总.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF086_医疗设备的数据应用场景.png"
+  },
+  {
+    "id": "C1REF087",
+    "title": "数据表中的样本与变量及索引",
+    "page": 171,
+    "section": "1.2",
+    "anchor": "一行记录与七列信息",
+    "explanation": "不同颜色的框分别标出表头、一条样本、一个变量的取值列与索引。行和列承担不同角色，索引帮助定位记录，但并不自动成为预测所需的特征。",
+    "caveat": "表中个人记录属于课件示例，不能作为真实学生数据使用；任务改变时哪些列作为输入仍需重新确定。",
+    "file": "C1REF087_数据表中的样本与变量及索引.png",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\中学机器学习十五讲\\（链接不动）中学机器学习十五讲\\[2]课件汇总.pdf",
+    "crop": [
+      564,
+      372,
+      1493,
+      891
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "课件封面允许教学使用，注明未经允许不得以盈利为目的分享；这不等于取得图书商业再版许可。原图或照片的第三方权利仍需核实。",
+    "dpi": 200,
+    "native_page_points": [
+      595.0,
+      334.6875
+    ],
+    "rendered_page_pixels": [
+      1653,
+      930
+    ],
+    "image_pixels": [
+      929,
+      519
+    ],
+    "sha256": "781f956c505a7555eac6d4829e8ab16241e5832269e3605cd83c65bb2f435459",
+    "source_id": "C1S10",
+    "source_file": "[2]课件汇总.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF087_数据表中的样本与变量及索引.png"
+  },
+  {
+    "id": "C1REF088",
+    "title": "鸢尾花的四个特征与类别标签",
+    "page": 173,
+    "section": "1.2",
+    "anchor": "特征与标签的任务角色",
+    "explanation": "蓝框标出四个测量特征，红框标出类别标签，绿色区域标出样本索引。类别标签与输入特征的区分取决于当前是否在完成品类预测任务。",
+    "caveat": "原课件标签列 Types 用数字编码品类，没有价格列；与本章七列数据结构不同，不能替换本章完整数据表。",
+    "file": "C1REF088_鸢尾花的四个特征与类别标签.png",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\中学机器学习十五讲\\（链接不动）中学机器学习十五讲\\[2]课件汇总.pdf",
+    "crop": [
+      240,
+      217,
+      1261,
+      854
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "课件封面允许教学使用，注明未经允许不得以盈利为目的分享；这不等于取得图书商业再版许可。原图或照片的第三方权利仍需核实。",
+    "dpi": 200,
+    "native_page_points": [
+      595.0,
+      334.6875
+    ],
+    "rendered_page_pixels": [
+      1653,
+      930
+    ],
+    "image_pixels": [
+      1021,
+      637
+    ],
+    "sha256": "fb74521626dd0cad8fd2dad832e6dea011093a81949019cd549f669226c6b980",
+    "figure_regions": [
+      [
+        240,
+        308,
+        1261,
+        854
+      ],
+      [
+        785,
+        215,
+        1261,
+        300
+      ]
+    ],
+    "layout_note": "同一多面板图按原相对位置合成，剔除面板之间不属于插图的课件标题与正文；不拆图计数。",
+    "source_id": "C1S10",
+    "source_file": "[2]课件汇总.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF088_鸢尾花的四个特征与类别标签.png"
+  },
+  {
+    "id": "C1REF089",
+    "title": "保留记录用于训练与测试",
+    "page": 165,
+    "section": "1.5",
+    "anchor": "为训练和评价安排不同记录",
+    "explanation": "数据被分成训练集与测试集，训练部分用于形成模型，另一部分用来观察模型处理未参与训练记录的表现。箭头突出两组记录的不同用途。",
+    "caveat": "原图“假装的新数据”指预先保留的记录，并非人工生成数据；原图只有两组，本章另留验证集，网络图标仅代表一般模型。",
+    "file": "C1REF089_保留记录用于训练与测试.png",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\中学机器学习十五讲\\（链接不动）中学机器学习十五讲\\[2]课件汇总.pdf",
+    "crop": [
+      223,
+      214,
+      1397,
+      909
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "课件封面允许教学使用，注明未经允许不得以盈利为目的分享；这不等于取得图书商业再版许可。原图或照片的第三方权利仍需核实。",
+    "dpi": 200,
+    "native_page_points": [
+      595.0,
+      334.6875
+    ],
+    "rendered_page_pixels": [
+      1653,
+      930
+    ],
+    "image_pixels": [
+      1174,
+      695
+    ],
+    "sha256": "ba4bf312a238a408c4e6a4646e9e1c6716923e9f0495608ed3f2e87519fb7fa2",
+    "source_id": "C1S10",
+    "source_file": "[2]课件汇总.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF089_保留记录用于训练与测试.png"
+  },
+  {
+    "id": "C1REF090",
+    "title": "二分类与多分类的输出区别",
+    "page": 65,
+    "section": "1.5",
+    "anchor": "分类、回归与聚类",
+    "explanation": "左图用两种点形表示二分类，右图用三种点形表示多分类，黑线示意不同类别的区分边界。两条坐标轴只表示示意特征，不是本章投篮位置，图中的边界也不是本章决策树的实测结果。",
+    "caveat": "两幅示意共同构成一张原图，完整保留；只解释类别数量，不展开 Softmax 或边界方程。",
+    "file": "C1REF090_二分类与多分类的输出区别.png",
+    "source": "D:\\AI资料\\NOAI2026备考课程\\人工智能课程讲义汇总.pdf",
+    "crop": [
+      137,
+      1361,
+      1514,
+      2026
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "本地教学资料中的原图，未发现明确开放再版授权；商业出版使用权与第三方原图授权尚未核实。",
+    "dpi": 200,
+    "native_page_points": [
+      594.9599609375,
+      841.9199829101562
+    ],
+    "rendered_page_pixels": [
+      1653,
+      2339
+    ],
+    "image_pixels": [
+      1377,
+      665
+    ],
+    "sha256": "532c85fcadbbdd323891e112c13ea87fc4b519716c2a173d485808e828fe5868",
+    "figure_number": "图1-5-1",
+    "source_id": "C1S09",
+    "source_file": "人工智能课程讲义汇总.pdf",
+    "selected": true,
+    "usage": "重绘采用",
+    "chapter_file": "1.5_投篮命中预测的完整流程/图片/图1-5-1_二分类与多分类的输出区别.svg",
+    "redrawn_file": "1.5_投篮命中预测的完整流程/图片/图1-5-1_二分类与多分类的输出区别.svg",
+    "redrawn_sha256": "cbc10f15217e7a759da7885fc1cdb0a977c09648de3ca32e78edfad9c916357a",
+    "chapter_explanation": "左图用蓝圆与橙三角表示两类样本，右图增加绿方表示第三类；紫线示意类别之间的区分边界。二分类从两个候选类别中输出一个，多分类在图中从三个候选类别中输出一个。两轴表示示意特征，图中边界不是本章决策树的实测结果。",
+    "redraw_note": "保留二分类与多分类的并列结构，重新构造教学点，每个面板每类18点，共90点；种子151014。二分类边界为两特征之和等于10；多分类分区使用第一特征等于5与左半平面第二特征等于5。边界为示意规则，未拟合投篮模型。",
+    "scope_role": "正文采用；仅用于图注明确的概念或机制说明"
+  },
+  {
+    "id": "C1REF091",
+    "title": "训练损失与分类准确率的变化",
+    "page": 47,
+    "section": "1.5",
+    "anchor": "阅读整体评价结果",
+    "explanation": "蓝线表示训练损失，红色虚线表示准确率，两者随训练过程变化。不同量反映模型表现的不同侧面，不能把它们当成同一种误差读数。",
+    "caveat": "原图横轴未命名，结合前页循环代码为训练迭代；准确率为同一训练数据上的统计，不能当作独立测试成绩，也不能把此损失等同于 MAE。",
+    "file": "C1REF091_训练损失与分类准确率的变化.png",
+    "source": "D:\\AI资料\\NOAI2026备考课程\\人工智能课程讲义汇总.pdf",
+    "crop": [
+      152,
+      147,
+      1284,
+      1010
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "本地教学资料中的原图，未发现明确开放再版授权；商业出版使用权与第三方原图授权尚未核实。",
+    "dpi": 200,
+    "native_page_points": [
+      594.9599609375,
+      841.9199829101562
+    ],
+    "rendered_page_pixels": [
+      1653,
+      2339
+    ],
+    "image_pixels": [
+      1132,
+      863
+    ],
+    "sha256": "2c42a89f5906418fd90c20c60b9c8a6b508b33deddad80c7da79d3b85a36d657",
+    "source_id": "C1S09",
+    "source_file": "人工智能课程讲义汇总.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF091_训练损失与分类准确率的变化.png"
+  },
+  {
+    "id": "C1REF092",
+    "title": "两簇与四簇的分组视角",
+    "page": 716,
+    "section": "1.3",
+    "anchor": "簇与植物类别",
+    "explanation": "图中由未标注点云引出两个簇和四个簇两种分组视角，右侧两幅图都呈现出一定结构。簇数体现分析者的任务选择，相似性分组不自动等同于唯一的真实类别。",
+    "caveat": "原图左面板与右面板点坐标和纵轴范围不完全相同，只能作概念对照，不能声称是同一批点仅改变 K 的实验，因此不推荐正文使用；三个面板和箭头作为一张原图保留。",
+    "file": "C1REF092_两簇与四簇的分组视角.png",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\中学机器学习十五讲\\（链接不动）中学机器学习十五讲\\[2]课件汇总.pdf",
+    "crop": [
+      174,
+      153,
+      1484,
+      910
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "课件封面允许教学使用，注明未经允许不得以盈利为目的分享；这不等于取得图书商业再版许可。原图或照片的第三方权利仍需核实。",
+    "dpi": 200,
+    "native_page_points": [
+      595.0,
+      334.6875
+    ],
+    "rendered_page_pixels": [
+      1653,
+      930
+    ],
+    "image_pixels": [
+      1310,
+      757
+    ],
+    "sha256": "e02638d818702c8f881332721cc7302ae2c861d00bf2e8b56ace3d9a6ae18095",
+    "figure_regions": [
+      [
+        174,
+        381,
+        746,
+        765
+      ],
+      [
+        995,
+        169,
+        1484,
+        498
+      ],
+      [
+        1220,
+        153,
+        1311,
+        171
+      ],
+      [
+        995,
+        573,
+        1484,
+        910
+      ],
+      [
+        793,
+        301,
+        952,
+        437
+      ],
+      [
+        793,
+        769,
+        952,
+        910
+      ]
+    ],
+    "layout_note": "同一多面板图按原相对位置合成，剔除面板之间不属于插图的课件标题与正文；不拆图计数。",
+    "source_id": "C1S10",
+    "source_file": "[2]课件汇总.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF092_两簇与四簇的分组视角.png"
+  },
+  {
+    "id": "C1REF093",
+    "title": "两个点簇与各自的中心",
+    "page": 719,
+    "section": "1.3",
+    "anchor": "簇与中心",
+    "explanation": "两组散点分别围绕一个圆点中心分布，中心帮助概括各组的位置。星号表示样本，较大的圆点表示中心，外侧圆环用于提示分组范围。",
+    "caveat": "横纵坐标为无名称的示意坐标，圆环不是 KMeans 的精确决策边界；不从图形反推本章真实实验结果。",
+    "file": "C1REF093_两个点簇与各自的中心.png",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\中学机器学习十五讲\\（链接不动）中学机器学习十五讲\\[2]课件汇总.pdf",
+    "crop": [
+      1008,
+      216,
+      1612,
+      693
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "课件封面允许教学使用，注明未经允许不得以盈利为目的分享；这不等于取得图书商业再版许可。原图或照片的第三方权利仍需核实。",
+    "dpi": 200,
+    "native_page_points": [
+      595.0,
+      334.6875
+    ],
+    "rendered_page_pixels": [
+      1653,
+      930
+    ],
+    "image_pixels": [
+      604,
+      477
+    ],
+    "sha256": "1656070aeaebcdebc06a9a4c8c5d760076d7ffd8d2362a714926228fe7dcf1ff",
+    "source_id": "C1S10",
+    "source_file": "[2]课件汇总.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF093_两个点簇与各自的中心.png"
+  },
+  {
+    "id": "C1REF094",
+    "title": "手写零与一的带标签样本",
+    "page": 61,
+    "section": "1.2",
+    "anchor": "特征与标签的任务角色",
+    "explanation": "十五张手写数字图像上方分别给出了零或一的标签，同一标签对应的书写形态并不完全相同。图像提供输入信息，标签告诉模型当前任务期望辨认的类别。",
+    "caveat": "仅展示零和一两个类别，不能据此称为完整十分类数据集；像素是输入，Label 标注不是像素内容。",
+    "file": "C1REF094_手写零与一的带标签样本.png",
+    "source": "D:\\AI资料\\NOAI2026备考课程\\人工智能课程讲义汇总.pdf",
+    "crop": [
+      134,
+      138,
+      1519,
+      879
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "本地教学资料中的原图，未发现明确开放再版授权；商业出版使用权与第三方原图授权尚未核实。",
+    "dpi": 200,
+    "native_page_points": [
+      594.9599609375,
+      841.9199829101562
+    ],
+    "rendered_page_pixels": [
+      1653,
+      2339
+    ],
+    "image_pixels": [
+      1385,
+      741
+    ],
+    "sha256": "7acc0610b307f0292b60d8b6197ec1d40314a4ce5aa3e127892c99cab342050f",
+    "source_id": "C1S09",
+    "source_file": "人工智能课程讲义汇总.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF094_手写零与一的带标签样本.png"
+  },
+  {
+    "id": "C1REF095",
+    "title": "多类别预测从概率到类别输出",
+    "page": 326,
+    "section": "1.5",
+    "anchor": "训练模型并生成预测",
+    "explanation": "输入通过模型后得到三个类别的概率，输出选择其中概率最大的类别。概率读数与最终类别是不同形式的结果，需要根据任务约定读取。",
+    "caveat": "此图为三类别概念示意，本章投篮任务只有两类；仅作备用，不在第一章新增多分类算法或概率公式推导。",
+    "file": "C1REF095_多类别预测从概率到类别输出.png",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\中学机器学习十五讲\\（链接不动）中学机器学习十五讲\\[2]课件汇总.pdf",
+    "crop": [
+      1121,
+      559,
+      1608,
+      755
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "课件封面允许教学使用，注明未经允许不得以盈利为目的分享；这不等于取得图书商业再版许可。原图或照片的第三方权利仍需核实。",
+    "dpi": 200,
+    "native_page_points": [
+      595.0,
+      334.6875
+    ],
+    "rendered_page_pixels": [
+      1653,
+      930
+    ],
+    "image_pixels": [
+      487,
+      196
+    ],
+    "sha256": "0d41c88a5210972eb7dc054ccff6ffd6da5f1dd23d82f5bd6e56208827afc570",
+    "source_id": "C1S10",
+    "source_file": "[2]课件汇总.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF095_多类别预测从概率到类别输出.png"
+  },
+  {
+    "id": "C1REF096",
+    "title": "围棋对弈中的局面与行动",
+    "page": 20,
+    "section": "1.1",
+    "anchor": "任务情境与求解方式",
+    "explanation": "对弈画面并列呈现选手与棋盘局面，说明智能系统也可以面对有明确规则的决策任务。若转写为学习任务，需要分别说明可见局面与希望预测或选择的行动。",
+    "caveat": "历史比赛照片仅作为任务背景；不借此介绍强化学习机制，也不把比赛结果当作本章实验数据。",
+    "file": "C1REF096_围棋对弈中的局面与行动.png",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\中学机器学习十五讲\\（链接不动）中学机器学习十五讲\\[2]课件汇总.pdf",
+    "crop": [
+      522,
+      214,
+      1514,
+      771
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "课件封面允许教学使用，注明未经允许不得以盈利为目的分享；这不等于取得图书商业再版许可。原图或照片的第三方权利仍需核实。 已随图保留原页图片来源署名。",
+    "dpi": 200,
+    "native_page_points": [
+      595.0,
+      334.6875
+    ],
+    "rendered_page_pixels": [
+      1653,
+      930
+    ],
+    "image_pixels": [
+      992,
+      605
+    ],
+    "sha256": "5f3877590ceb51d11df4eb1a1cf9a9ab4849c25d08b8f81f1c2b64e9825ff8ef",
+    "attribution_crop": [
+      164,
+      882,
+      777,
+      916
+    ],
+    "layout_note": "主图完整裁切；原页署名条另裁并附于图底，不删除署名。",
+    "source_id": "C1S10",
+    "source_file": "[2]课件汇总.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF096_围棋对弈中的局面与行动.png"
+  },
+  {
+    "id": "C1REF097",
+    "title": "图像特征与猫狗类别输出",
+    "page": 321,
+    "section": "1.2",
+    "anchor": "特征与标签的任务角色",
+    "explanation": "左侧展示不同外观的猫狗图片，右侧用数值矩阵示意图像输入，并用0、1表示猫、狗两种类别。箭头中的函数记号只表示已经学到的映射，图中的类别是概念示例，不是本章实际训练的图像模型输出。",
+    "caveat": "图中的函数符号只表示分类模型，不能据此推断使用了哪种算法；已与第一章现用北航改绘图中的照片逐张比较，未发现同图。",
+    "file": "C1REF097_图像特征与猫狗类别输出.png",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\中学机器学习十五讲\\（链接不动）中学机器学习十五讲\\[2]课件汇总.pdf",
+    "crop": [
+      207,
+      331,
+      1537,
+      843
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "课件封面允许教学使用，注明未经允许不得以盈利为目的分享；这不等于取得图书商业再版许可。原图或照片的第三方权利仍需核实。",
+    "dpi": 200,
+    "native_page_points": [
+      595.0,
+      334.6875
+    ],
+    "rendered_page_pixels": [
+      1653,
+      930
+    ],
+    "image_pixels": [
+      1330,
+      512
+    ],
+    "sha256": "991141a9f278bb360b97eb89c041ecfb668dfb311daf216900437e67e4847f1d",
+    "figure_number": "图1-2-4",
+    "source_id": "C1S10",
+    "source_file": "[2]课件汇总.pdf",
+    "selected": true,
+    "usage": "正文采用",
+    "chapter_file": "图片/C1REF097_图像特征与猫狗类别输出.png",
+    "scope_role": "正文采用；仅用于图注明确的概念或机制说明"
+  },
+  {
+    "id": "C1REF098",
+    "title": "碑文图像修复的数据与输出",
+    "page": 109,
+    "section": "1.1",
+    "anchor": "样本、模型与学习过程",
+    "explanation": "示意图将碑文图像数据、训练模型与修复结果连接起来，下方给出文字图像的例子。它展示了输出也可以是一张图像，任务说明应明确输入缺少什么以及输出需要补足什么。",
+    "caveat": "原图 Test 箭头用于展示应用输出，不是本章数值评价流程；网络图标与来源中的 GAN 不在第一章展开，效果图也非本章复现实验。",
+    "file": "C1REF098_碑文图像修复的数据与输出.png",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\中学机器学习十五讲\\（链接不动）中学机器学习十五讲\\[2]课件汇总.pdf",
+    "crop": [
+      309,
+      331,
+      1546,
+      853
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "课件封面允许教学使用，注明未经允许不得以盈利为目的分享；这不等于取得图书商业再版许可。原图或照片的第三方权利仍需核实。 已随图保留原页图片来源署名。",
+    "dpi": 200,
+    "native_page_points": [
+      595.0,
+      334.6875
+    ],
+    "rendered_page_pixels": [
+      1653,
+      930
+    ],
+    "image_pixels": [
+      1489,
+      571
+    ],
+    "sha256": "e0479dfdca703530568db37bf4bad246c1e6bd184742808571b43bc173d5b59e",
+    "attribution_crop": [
+      83,
+      862,
+      1572,
+      897
+    ],
+    "layout_note": "主图完整裁切；原页署名条另裁并附于图底，不删除署名。",
+    "source_id": "C1S10",
+    "source_file": "[2]课件汇总.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF098_碑文图像修复的数据与输出.png"
+  },
+  {
+    "id": "C1REF099",
+    "title": "学习与使用知识的过程类比",
+    "page": 116,
+    "section": "1.1",
+    "anchor": "样本、模型与学习过程",
+    "explanation": "表格并列列出人的知识学习、技能训练与解决问题，以及数据积累、模型训练与处理新数据。类比可以帮助区分学习阶段和使用阶段。",
+    "caveat": "这是理解流程的类比，并不表示机器学习与人类智能在机制或能力上等同；只作备选解释图。",
+    "file": "C1REF099_学习与使用知识的过程类比.png",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\中学机器学习十五讲\\（链接不动）中学机器学习十五讲\\[2]课件汇总.pdf",
+    "crop": [
+      187,
+      289,
+      1547,
+      828
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "课件封面允许教学使用，注明未经允许不得以盈利为目的分享；这不等于取得图书商业再版许可。原图或照片的第三方权利仍需核实。",
+    "dpi": 200,
+    "native_page_points": [
+      595.0,
+      334.6875
+    ],
+    "rendered_page_pixels": [
+      1653,
+      930
+    ],
+    "image_pixels": [
+      1360,
+      539
+    ],
+    "sha256": "3606556af700330e8be2ca17eee919704aaac605ad54ba3a52eea49042e871f5",
+    "source_id": "C1S10",
+    "source_file": "[2]课件汇总.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF099_学习与使用知识的过程类比.png"
+  },
+  {
+    "id": "C1REF100",
+    "title": "问答任务中的观察与判断",
+    "page": 34,
+    "section": "1.1",
+    "anchor": "任务说明的四个要素",
+    "explanation": "示意图将提问者与不可直接看见的回答者隔开，提问者只能利用收到的回答进行判断。它突出评价任务需要先约定观察条件和判断依据。",
+    "caveat": "这是图灵测试的历史示意，不是机器学习通用评分办法；不在本章扩展 AI 历史或把它与训练测试集混同。",
+    "file": "C1REF100_问答任务中的观察与判断.png",
+    "source": "D:\\AI资料\\机器学习原理与可信实验图书文稿\\参考资料\\中学机器学习十五讲\\（链接不动）中学机器学习十五讲\\[2]课件汇总.pdf",
+    "crop": [
+      894,
+      164,
+      1473,
+      795
+    ],
+    "crop_units": "pixels at 200 dpi, origin=top-left, [left,top,right,bottom]",
+    "rights": "课件封面允许教学使用，注明未经允许不得以盈利为目的分享；这不等于取得图书商业再版许可。原图或照片的第三方权利仍需核实。",
+    "dpi": 200,
+    "native_page_points": [
+      595.0,
+      334.6875
+    ],
+    "rendered_page_pixels": [
+      1653,
+      930
+    ],
+    "image_pixels": [
+      579,
+      631
+    ],
+    "sha256": "631edb94bfbde57c26d316df3a1a3122a96cb03a8578c4b83ff95884b5e16c63",
+    "figure_regions": [
+      [
+        1346,
+        164,
+        1473,
+        454
+      ],
+      [
+        894,
+        245,
+        1473,
+        795
+      ]
+    ],
+    "layout_note": "同一多面板图按原相对位置合成，剔除面板之间不属于插图的课件标题与正文；不拆图计数。",
+    "source_id": "C1S10",
+    "source_file": "[2]课件汇总.pdf",
+    "selected": false,
+    "usage": "备用素材",
+    "figure_number": null,
+    "chapter_file": "图片/C1REF100_问答任务中的观察与判断.png"
+  }
+]

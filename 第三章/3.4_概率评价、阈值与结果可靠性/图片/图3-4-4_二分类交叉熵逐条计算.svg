@@ -1,0 +1,518 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="489.6pt" viewBox="0 0 864 489.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-14T11:54:46.529400</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 489.6 
+L 864 489.6 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 29.808 175.17888 
+L 834.192 175.17888 
+Q 842.4 175.17888 842.4 170.67456 
+L 842.4 98.60544 
+Q 842.4 94.10112 834.192 94.10112 
+L 29.808 94.10112 
+Q 21.6 94.10112 21.6 98.60544 
+L 21.6 170.67456 
+Q 21.6 175.17888 29.808 175.17888 
+z
+" clip-path="url(#p1a4a566623)" style="fill: #2474b5; fill-opacity: 0.05098; stroke: #2474b5; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 29.808 368.86464 
+L 276.048 368.86464 
+Q 284.256 368.86464 284.256 364.36032 
+L 284.256 202.2048 
+Q 284.256 197.70048 276.048 197.70048 
+L 29.808 197.70048 
+Q 21.6 197.70048 21.6 202.2048 
+L 21.6 364.36032 
+Q 21.6 368.86464 29.808 368.86464 
+z
+" clip-path="url(#p1a4a566623)" style="fill: #2474b5; fill-opacity: 0.05098; stroke: #2474b5; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 46.224 278.77824 
+L 110.2464 278.77824 
+L 110.2464 251.75232 
+L 46.224 251.75232 
+z
+" clip-path="url(#p1a4a566623)" style="fill: #52657a; fill-opacity: 0.376471"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 110.2464 278.77824 
+L 259.632 278.77824 
+L 259.632 251.75232 
+L 110.2464 251.75232 
+z
+" clip-path="url(#p1a4a566623)" style="fill: #2e9a76"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 308.88 368.86464 
+L 555.12 368.86464 
+Q 563.328 368.86464 563.328 364.36032 
+L 563.328 202.2048 
+Q 563.328 197.70048 555.12 197.70048 
+L 308.88 197.70048 
+Q 300.672 197.70048 300.672 202.2048 
+L 300.672 364.36032 
+Q 300.672 368.86464 308.88 368.86464 
+z
+" clip-path="url(#p1a4a566623)" style="fill: #2e9a76; fill-opacity: 0.05098; stroke: #2e9a76; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 325.296 278.77824 
+L 432 278.77824 
+L 432 251.75232 
+L 325.296 251.75232 
+z
+" clip-path="url(#p1a4a566623)" style="fill: #52657a; fill-opacity: 0.376471"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 432 278.77824 
+L 538.704 278.77824 
+L 538.704 251.75232 
+L 432 251.75232 
+z
+" clip-path="url(#p1a4a566623)" style="fill: #2e9a76"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 587.952 368.86464 
+L 834.192 368.86464 
+Q 842.4 368.86464 842.4 364.36032 
+L 842.4 202.2048 
+Q 842.4 197.70048 834.192 197.70048 
+L 587.952 197.70048 
+Q 579.744 197.70048 579.744 202.2048 
+L 579.744 364.36032 
+Q 579.744 368.86464 587.952 368.86464 
+z
+" clip-path="url(#p1a4a566623)" style="fill: #e38a34; fill-opacity: 0.05098; stroke: #e38a34; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 604.368 278.77824 
+L 796.4352 278.77824 
+L 796.4352 251.75232 
+L 604.368 251.75232 
+z
+" clip-path="url(#p1a4a566623)" style="fill: #52657a; fill-opacity: 0.376471"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 796.4352 278.77824 
+L 817.776 278.77824 
+L 817.776 251.75232 
+L 796.4352 251.75232 
+z
+" clip-path="url(#p1a4a566623)" style="fill: #2e9a76"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 29.808 472.464 
+L 834.192 472.464 
+Q 842.4 472.464 842.4 467.95968 
+L 842.4 400.39488 
+Q 842.4 395.89056 834.192 395.89056 
+L 29.808 395.89056 
+Q 21.6 395.89056 21.6 400.39488 
+L 21.6 467.95968 
+Q 21.6 472.464 29.808 472.464 
+z
+" clip-path="url(#p1a4a566623)" style="fill: #2474b5; fill-opacity: 0.05098; stroke: #2474b5; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="21.6" y="41.628195" transform="rotate(-0 21.6 41.628195)">交叉熵先取真实类别的概率，再对单条损失求平均</text>
+   </g>
+   <g id="text_2">
+    <!-- $p$：模型给类别 1 的预测概率，给类别 0 的预测概率为 $1-p$；log 表示自然对数。 -->
+    <g style="fill: #52657a" transform="translate(21.6 69.077856)">
+     <text>
+      <tspan x="0" y="-0.34375" style="font-style: oblique; font-size: 11.5px; font-family: 'DejaVu Sans'; fill: #52657a">p</tspan>
+      <tspan x="300.735107" y="-0.34375" style="font-style: oblique; font-size: 11.5px; font-family: 'DejaVu Sans'; fill: #52657a">p</tspan>
+      <tspan x="7.299805" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">：</tspan>
+      <tspan x="18.799805" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">模</tspan>
+      <tspan x="30.299805" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">型</tspan>
+      <tspan x="41.799805" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">给</tspan>
+      <tspan x="53.299805" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">类</tspan>
+      <tspan x="64.799805" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">别</tspan>
+      <tspan x="76.299805" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a"> </tspan>
+      <tspan x="79.702637" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">1</tspan>
+      <tspan x="86.446533" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a"> </tspan>
+      <tspan x="89.849365" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">的</tspan>
+      <tspan x="101.349365" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">预</tspan>
+      <tspan x="112.849365" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">测</tspan>
+      <tspan x="124.349365" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">概</tspan>
+      <tspan x="135.849365" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">率</tspan>
+      <tspan x="147.349365" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">，</tspan>
+      <tspan x="158.849365" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">给</tspan>
+      <tspan x="170.349365" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">类</tspan>
+      <tspan x="181.849365" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">别</tspan>
+      <tspan x="193.349365" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a"> </tspan>
+      <tspan x="196.752197" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">0</tspan>
+      <tspan x="203.496094" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a"> </tspan>
+      <tspan x="206.898926" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">的</tspan>
+      <tspan x="218.398926" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">预</tspan>
+      <tspan x="229.898926" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">测</tspan>
+      <tspan x="241.398926" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">概</tspan>
+      <tspan x="252.898926" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">率</tspan>
+      <tspan x="264.398926" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">为</tspan>
+      <tspan x="275.898926" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a"> </tspan>
+      <tspan x="308.034912" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">；</tspan>
+      <tspan x="319.534912" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">l</tspan>
+      <tspan x="322.595215" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">o</tspan>
+      <tspan x="329.90625" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">g</tspan>
+      <tspan x="337.262207" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a"> </tspan>
+      <tspan x="340.665039" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">表</tspan>
+      <tspan x="352.165039" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">示</tspan>
+      <tspan x="363.665039" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">自</tspan>
+      <tspan x="375.165039" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">然</tspan>
+      <tspan x="386.665039" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">对</tspan>
+      <tspan x="398.165039" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">数</tspan>
+      <tspan x="409.665039" y="-0.34375" style="font-size: 11.5px; font-family: 'Microsoft YaHei'; fill: #52657a">。</tspan>
+      <tspan x="279.301758" y="-0.34375" style="font-size: 11.5px; font-family: 'DejaVu Sans'; fill: #52657a">1</tspan>
+      <tspan x="288.858887" y="-0.34375" style="font-size: 11.5px; font-family: 'DejaVu Sans'; fill: #52657a">−</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_3">
+    <!-- $\ell(y,p)=-y\log p-(1-y)\log(1-p)$ -->
+    <g style="fill: #2474b5" transform="translate(38.016 125.59579)">
+     <text>
+      <tspan x="0" y="-0.84375" style="font-style: oblique; font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">ℓ</tspan>
+      <tspan x="12.851562" y="-0.84375" style="font-style: oblique; font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">y</tspan>
+      <tspan x="30.523438" y="-0.84375" style="font-style: oblique; font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">p</tspan>
+      <tspan x="79.96875" y="-0.84375" style="font-style: oblique; font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">y</tspan>
+      <tspan x="116.425833" y="-0.84375" style="font-style: oblique; font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">p</tspan>
+      <tspan x="182.285208" y="-0.84375" style="font-style: oblique; font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">y</tspan>
+      <tspan x="258.449271" y="-0.84375" style="font-style: oblique; font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">p</tspan>
+      <tspan x="6.609375" y="-0.84375" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">(</tspan>
+      <tspan x="22.320312" y="-0.84375" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">,</tspan>
+      <tspan x="40.679688" y="-0.84375" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">)</tspan>
+      <tspan x="50.039062" y="-0.84375" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">=</tspan>
+      <tspan x="66.5625" y="-0.84375" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">−</tspan>
+      <tspan x="89.4375" y="-0.84375" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">l</tspan>
+      <tspan x="93.882812" y="-0.84375" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">o</tspan>
+      <tspan x="103.671875" y="-0.84375" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">g</tspan>
+      <tspan x="129.699271" y="-0.84375" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">−</tspan>
+      <tspan x="146.222708" y="-0.84375" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">(</tspan>
+      <tspan x="152.464896" y="-0.84375" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">1</tspan>
+      <tspan x="165.761771" y="-0.84375" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">−</tspan>
+      <tspan x="191.753958" y="-0.84375" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">)</tspan>
+      <tspan x="197.996146" y="-0.84375" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">l</tspan>
+      <tspan x="202.441458" y="-0.84375" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">o</tspan>
+      <tspan x="212.230521" y="-0.84375" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">g</tspan>
+      <tspan x="222.386771" y="-0.84375" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">(</tspan>
+      <tspan x="228.628958" y="-0.84375" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">1</tspan>
+      <tspan x="241.925833" y="-0.84375" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">−</tspan>
+      <tspan x="268.605521" y="-0.84375" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">)</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_4">
+    <!-- $y=1$ 时取 $-\log p$；$y=0$ 时取 $-\log(1-p)$。 -->
+    <g style="fill: #173a5e" transform="translate(38.016 160.681092)">
+     <text>
+      <tspan x="0" y="-0.015625" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'; fill: #173a5e">y</tspan>
+      <tspan x="90.864297" y="-0.015625" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'; fill: #173a5e">p</tspan>
+      <tspan x="110.481484" y="-0.015625" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'; fill: #173a5e">y</tspan>
+      <tspan x="226.444375" y="-0.015625" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'; fill: #173a5e">p</tspan>
+      <tspan x="9.439453" y="-0.015625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #173a5e">=</tspan>
+      <tspan x="21.832031" y="-0.015625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #173a5e">1</tspan>
+      <tspan x="60.568359" y="-0.015625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #173a5e">−</tspan>
+      <tspan x="70.623047" y="-0.015625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #173a5e">l</tspan>
+      <tspan x="73.957031" y="-0.015625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #173a5e">o</tspan>
+      <tspan x="81.298828" y="-0.015625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #173a5e">g</tspan>
+      <tspan x="119.920937" y="-0.015625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #173a5e">=</tspan>
+      <tspan x="132.313516" y="-0.015625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #173a5e">0</tspan>
+      <tspan x="171.049844" y="-0.015625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #173a5e">−</tspan>
+      <tspan x="181.104531" y="-0.015625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #173a5e">l</tspan>
+      <tspan x="184.438516" y="-0.015625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #173a5e">o</tspan>
+      <tspan x="191.780312" y="-0.015625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #173a5e">g</tspan>
+      <tspan x="199.3975" y="-0.015625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #173a5e">(</tspan>
+      <tspan x="204.079141" y="-0.015625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #173a5e">1</tspan>
+      <tspan x="214.051797" y="-0.015625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #173a5e">−</tspan>
+      <tspan x="234.061562" y="-0.015625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #173a5e">)</tspan>
+      <tspan x="29.466797" y="-0.015625" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #173a5e"> </tspan>
+      <tspan x="33.017578" y="-0.015625" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #173a5e">时</tspan>
+      <tspan x="45.017578" y="-0.015625" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #173a5e">取</tspan>
+      <tspan x="57.017578" y="-0.015625" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #173a5e"> </tspan>
+      <tspan x="98.481484" y="-0.015625" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #173a5e">；</tspan>
+      <tspan x="139.948281" y="-0.015625" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #173a5e"> </tspan>
+      <tspan x="143.499062" y="-0.015625" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #173a5e">时</tspan>
+      <tspan x="155.499062" y="-0.015625" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #173a5e">取</tspan>
+      <tspan x="167.499062" y="-0.015625" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #173a5e"> </tspan>
+      <tspan x="238.743203" y="-0.015625" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #173a5e">。</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_5">
+    <!-- 以下三条给定记录均为 $y=1$ -->
+    <g style="fill: #2474b5" transform="translate(549.242 133.801818)">
+     <text>
+      <tspan x="0" y="-0.515625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #2474b5">以</tspan>
+      <tspan x="12.5" y="-0.515625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #2474b5">下</tspan>
+      <tspan x="25" y="-0.515625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #2474b5">三</tspan>
+      <tspan x="37.5" y="-0.515625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #2474b5">条</tspan>
+      <tspan x="50" y="-0.515625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #2474b5">给</tspan>
+      <tspan x="62.5" y="-0.515625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #2474b5">定</tspan>
+      <tspan x="75" y="-0.515625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #2474b5">记</tspan>
+      <tspan x="87.5" y="-0.515625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #2474b5">录</tspan>
+      <tspan x="100" y="-0.515625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #2474b5">均</tspan>
+      <tspan x="112.5" y="-0.515625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #2474b5">为</tspan>
+      <tspan x="125" y="-0.515625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #2474b5"> </tspan>
+      <tspan x="128.723145" y="-0.515625" style="font-style: oblique; font-size: 12.5px; font-family: 'DejaVu Sans'; fill: #2474b5">y</tspan>
+      <tspan x="138.555908" y="-0.515625" style="font-size: 12.5px; font-family: 'DejaVu Sans'; fill: #2474b5">=</tspan>
+      <tspan x="151.464844" y="-0.515625" style="font-size: 12.5px; font-family: 'DejaVu Sans'; fill: #2474b5">1</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="628.992" y="162.64168" transform="rotate(-0 628.992 162.64168)">它们各自得到一组预测概率</text>
+   </g>
+   <g id="text_7">
+    <!-- 记录 1：真实类别 $y=1$ -->
+    <g style="fill: #173a5e" transform="translate(86.2405 228.392538)">
+     <text>
+      <tspan x="0" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e">记</tspan>
+      <tspan x="12.5" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e">录</tspan>
+      <tspan x="25" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e"> </tspan>
+      <tspan x="28.723145" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e">1</tspan>
+      <tspan x="36.431885" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e">：</tspan>
+      <tspan x="48.931885" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e">真</tspan>
+      <tspan x="61.431885" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e">实</tspan>
+      <tspan x="73.931885" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e">类</tspan>
+      <tspan x="86.431885" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e">别</tspan>
+      <tspan x="98.931885" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e"> </tspan>
+      <tspan x="102.655029" y="-0.5625" style="font-style: oblique; font-size: 12.5px; font-family: 'DejaVu Sans'; fill: #173a5e">y</tspan>
+      <tspan x="112.487793" y="-0.5625" style="font-size: 12.5px; font-family: 'DejaVu Sans'; fill: #173a5e">=</tspan>
+      <tspan x="125.396729" y="-0.5625" style="font-size: 12.5px; font-family: 'DejaVu Sans'; fill: #173a5e">1</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #52657a" x="46.224" y="299.815193" transform="rotate(-0 46.224 299.815193)">类别 0：0.3</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #2e9a76" x="259.632" y="299.815193" transform="rotate(-0 259.632 299.815193)">类别 1：0.7</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10.8px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="152.928" y="331.49499" transform="rotate(-0 152.928 331.49499)">取真实类别对应的概率</text>
+   </g>
+   <g id="text_11">
+    <!-- $\ell=-\log(0.7)\approx0.357$ -->
+    <g style="fill: #2474b5" transform="translate(79.638 357.009676)">
+     <text>
+      <tspan x="0" y="-0.359375" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #2474b5">ℓ</tspan>
+      <tspan x="8.510742" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2474b5">=</tspan>
+      <tspan x="22.96875" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2474b5">−</tspan>
+      <tspan x="34.699219" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2474b5">l</tspan>
+      <tspan x="38.588867" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2474b5">o</tspan>
+      <tspan x="47.154297" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2474b5">g</tspan>
+      <tspan x="56.041016" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2474b5">(</tspan>
+      <tspan x="61.50293" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2474b5">0</tspan>
+      <tspan x="70.410156" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2474b5">.</tspan>
+      <tspan x="74.860352" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2474b5">7</tspan>
+      <tspan x="83.767578" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2474b5">)</tspan>
+      <tspan x="91.957031" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2474b5">≈</tspan>
+      <tspan x="106.415039" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2474b5">0</tspan>
+      <tspan x="115.322266" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2474b5">.</tspan>
+      <tspan x="119.772461" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2474b5">3</tspan>
+      <tspan x="128.679688" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2474b5">5</tspan>
+      <tspan x="137.586914" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2474b5">7</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_12">
+    <!-- 记录 2：真实类别 $y=1$ -->
+    <g style="fill: #173a5e" transform="translate(365.3125 228.392538)">
+     <text>
+      <tspan x="0" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e">记</tspan>
+      <tspan x="12.5" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e">录</tspan>
+      <tspan x="25" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e"> </tspan>
+      <tspan x="28.723145" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e">2</tspan>
+      <tspan x="36.431885" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e">：</tspan>
+      <tspan x="48.931885" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e">真</tspan>
+      <tspan x="61.431885" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e">实</tspan>
+      <tspan x="73.931885" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e">类</tspan>
+      <tspan x="86.431885" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e">别</tspan>
+      <tspan x="98.931885" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e"> </tspan>
+      <tspan x="102.655029" y="-0.5625" style="font-style: oblique; font-size: 12.5px; font-family: 'DejaVu Sans'; fill: #173a5e">y</tspan>
+      <tspan x="112.487793" y="-0.5625" style="font-size: 12.5px; font-family: 'DejaVu Sans'; fill: #173a5e">=</tspan>
+      <tspan x="125.396729" y="-0.5625" style="font-size: 12.5px; font-family: 'DejaVu Sans'; fill: #173a5e">1</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #52657a" x="325.296" y="299.815193" transform="rotate(-0 325.296 299.815193)">类别 0：0.5</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #2e9a76" x="538.704" y="299.815193" transform="rotate(-0 538.704 299.815193)">类别 1：0.5</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10.8px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="432" y="331.49499" transform="rotate(-0 432 331.49499)">取真实类别对应的概率</text>
+   </g>
+   <g id="text_16">
+    <!-- $\ell=-\log(0.5)\approx0.693$ -->
+    <g style="fill: #2e9a76" transform="translate(358.71 357.009676)">
+     <text>
+      <tspan x="0" y="-0.359375" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #2e9a76">ℓ</tspan>
+      <tspan x="8.510742" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2e9a76">=</tspan>
+      <tspan x="22.96875" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2e9a76">−</tspan>
+      <tspan x="34.699219" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2e9a76">l</tspan>
+      <tspan x="38.588867" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2e9a76">o</tspan>
+      <tspan x="47.154297" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2e9a76">g</tspan>
+      <tspan x="56.041016" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2e9a76">(</tspan>
+      <tspan x="61.50293" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2e9a76">0</tspan>
+      <tspan x="70.410156" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2e9a76">.</tspan>
+      <tspan x="74.860352" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2e9a76">5</tspan>
+      <tspan x="83.767578" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2e9a76">)</tspan>
+      <tspan x="91.957031" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2e9a76">≈</tspan>
+      <tspan x="106.415039" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2e9a76">0</tspan>
+      <tspan x="115.322266" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2e9a76">.</tspan>
+      <tspan x="119.772461" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2e9a76">6</tspan>
+      <tspan x="128.679688" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2e9a76">9</tspan>
+      <tspan x="137.586914" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #2e9a76">3</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_17">
+    <!-- 记录 3：真实类别 $y=1$ -->
+    <g style="fill: #173a5e" transform="translate(644.3845 228.392538)">
+     <text>
+      <tspan x="0" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e">记</tspan>
+      <tspan x="12.5" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e">录</tspan>
+      <tspan x="25" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e"> </tspan>
+      <tspan x="28.723145" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e">3</tspan>
+      <tspan x="36.431885" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e">：</tspan>
+      <tspan x="48.931885" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e">真</tspan>
+      <tspan x="61.431885" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e">实</tspan>
+      <tspan x="73.931885" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e">类</tspan>
+      <tspan x="86.431885" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e">别</tspan>
+      <tspan x="98.931885" y="-0.5625" style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei'; fill: #173a5e"> </tspan>
+      <tspan x="102.655029" y="-0.5625" style="font-style: oblique; font-size: 12.5px; font-family: 'DejaVu Sans'; fill: #173a5e">y</tspan>
+      <tspan x="112.487793" y="-0.5625" style="font-size: 12.5px; font-family: 'DejaVu Sans'; fill: #173a5e">=</tspan>
+      <tspan x="125.396729" y="-0.5625" style="font-size: 12.5px; font-family: 'DejaVu Sans'; fill: #173a5e">1</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #52657a" x="604.368" y="299.815193" transform="rotate(-0 604.368 299.815193)">类别 0：0.9</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #2e9a76" x="817.776" y="299.815193" transform="rotate(-0 817.776 299.815193)">类别 1：0.1</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 10.8px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="711.072" y="331.49499" transform="rotate(-0 711.072 331.49499)">取真实类别对应的概率</text>
+   </g>
+   <g id="text_21">
+    <!-- $\ell=-\log(0.1)\approx2.303$ -->
+    <g style="fill: #e38a34" transform="translate(637.782 357.009676)">
+     <text>
+      <tspan x="0" y="-0.359375" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #e38a34">ℓ</tspan>
+      <tspan x="8.510742" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #e38a34">=</tspan>
+      <tspan x="22.96875" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #e38a34">−</tspan>
+      <tspan x="34.699219" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #e38a34">l</tspan>
+      <tspan x="38.588867" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #e38a34">o</tspan>
+      <tspan x="47.154297" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #e38a34">g</tspan>
+      <tspan x="56.041016" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #e38a34">(</tspan>
+      <tspan x="61.50293" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #e38a34">0</tspan>
+      <tspan x="70.410156" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #e38a34">.</tspan>
+      <tspan x="74.860352" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #e38a34">1</tspan>
+      <tspan x="83.767578" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #e38a34">)</tspan>
+      <tspan x="91.957031" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #e38a34">≈</tspan>
+      <tspan x="106.415039" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #e38a34">2</tspan>
+      <tspan x="115.322266" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #e38a34">.</tspan>
+      <tspan x="119.772461" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #e38a34">3</tspan>
+      <tspan x="128.679688" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #e38a34">0</tspan>
+      <tspan x="137.586914" y="-0.359375" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #e38a34">3</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_22">
+    <!-- $L=\frac{1}{n}\sum_{i=1}^{n}\ell(y_i,p_i)=\frac{-\log0.7-\log0.5-\log0.1}{3}\approx1.117$ -->
+    <g style="fill: #2474b5" transform="translate(38.016 428.617344)">
+     <text>
+      <tspan x="0" y="-0.440625" style="font-style: oblique; font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">L</tspan>
+      <tspan x="61.666406" y="-0.440625" style="font-style: oblique; font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">ℓ</tspan>
+      <tspan x="74.517969" y="-0.440625" style="font-style: oblique; font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">y</tspan>
+      <tspan x="95.739062" y="-0.440625" style="font-style: oblique; font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">p</tspan>
+      <tspan x="12.03125" y="-0.440625" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">=</tspan>
+      <tspan x="68.275781" y="-0.440625" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">(</tspan>
+      <tspan x="87.535937" y="-0.440625" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">,</tspan>
+      <tspan x="109.444531" y="-0.440625" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">)</tspan>
+      <tspan x="118.803906" y="-0.440625" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">=</tspan>
+      <tspan x="287.436437" y="-0.440625" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">≈</tspan>
+      <tspan x="303.959875" y="-0.440625" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">1</tspan>
+      <tspan x="314.139562" y="-0.440625" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">.</tspan>
+      <tspan x="319.2255" y="-0.440625" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">1</tspan>
+      <tspan x="329.405187" y="-0.440625" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">1</tspan>
+      <tspan x="339.584875" y="-0.440625" style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #2474b5">7</tspan>
+      <tspan x="29.554688" y="-5.940625" style="font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">1</tspan>
+      <tspan x="42.974219" y="15.4125" style="font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">=</tspan>
+      <tspan x="54.540625" y="15.4125" style="font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">1</tspan>
+      <tspan x="136.327344" y="-8.270313" style="font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">−</tspan>
+      <tspan x="145.711719" y="-8.270313" style="font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">l</tspan>
+      <tspan x="148.823437" y="-8.270313" style="font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">o</tspan>
+      <tspan x="155.675781" y="-8.270313" style="font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">g</tspan>
+      <tspan x="164.603552" y="-8.270313" style="font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">0</tspan>
+      <tspan x="171.729333" y="-8.270313" style="font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">.</tspan>
+      <tspan x="175.289489" y="-8.270313" style="font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">7</tspan>
+      <tspan x="184.597302" y="-8.270313" style="font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">−</tspan>
+      <tspan x="196.163708" y="-8.270313" style="font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">l</tspan>
+      <tspan x="199.275427" y="-8.270313" style="font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">o</tspan>
+      <tspan x="206.127771" y="-8.270313" style="font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">g</tspan>
+      <tspan x="206.327344" y="5.371875" style="font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">3</tspan>
+      <tspan x="215.055541" y="-8.270313" style="font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">0</tspan>
+      <tspan x="222.181323" y="-8.270313" style="font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">.</tspan>
+      <tspan x="225.741479" y="-8.270313" style="font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">5</tspan>
+      <tspan x="235.049291" y="-8.270313" style="font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">−</tspan>
+      <tspan x="246.615698" y="-8.270313" style="font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">l</tspan>
+      <tspan x="249.727416" y="-8.270313" style="font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">o</tspan>
+      <tspan x="256.57976" y="-8.270313" style="font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">g</tspan>
+      <tspan x="265.507531" y="-8.270313" style="font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">0</tspan>
+      <tspan x="272.633312" y="-8.270313" style="font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">.</tspan>
+      <tspan x="276.193468" y="-8.270313" style="font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">1</tspan>
+      <tspan x="29.554688" y="3.759375" style="font-style: oblique; font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">n</tspan>
+      <tspan x="37.680469" y="15.4125" style="font-style: oblique; font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">i</tspan>
+      <tspan x="45.680469" y="-19.721875" style="font-style: oblique; font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">n</tspan>
+      <tspan x="83.986719" y="1.959367" style="font-style: oblique; font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">i</tspan>
+      <tspan x="105.895312" y="1.959367" style="font-style: oblique; font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #2474b5">i</tspan>
+      <tspan x="42.680469" y="-0.440625" style="font-size: 16px; font-family: 'DejaVu Sans Display'; fill: #2474b5">∑</tspan>
+     </text>
+     <rect x="29.554688" y="-4.940625" width="7.125781" height="1"/>
+     <rect x="136.327344" y="-4.940625" width="146.991906" height="1"/>
+    </g>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 11.3px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: end; fill: #173a5e" x="825.984" y="458.658241" transform="rotate(-0 825.984 458.658241)">先逐条取对数，再求平均；给真实类别的概率越低，惩罚越大。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1a4a566623">
+   <rect x="21.6" y="22.032" width="820.8" height="450.432"/>
+  </clipPath>
+ </defs>
+</svg>

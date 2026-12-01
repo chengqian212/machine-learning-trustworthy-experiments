@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1008pt" height="525.6pt" viewBox="0 0 1008 525.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-20T21:56:12.345564</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 525.6 
+L 1008 525.6 
+L 1008 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 37.44 112.32 
+L 964.08 112.32 
+L 964.08 155.52 
+L 37.44 155.52 
+z
+" clip-path="url(#p28160dd3b0)" style="fill: #2474B5"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 37.44 155.52 
+L 964.08 155.52 
+L 964.08 205.2 
+L 37.44 205.2 
+z
+" clip-path="url(#p28160dd3b0)" style="fill: #f3f8fd"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 37.44 205.2 
+L 964.08 205.2 
+L 964.08 254.88 
+L 37.44 254.88 
+z
+" clip-path="url(#p28160dd3b0)" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 37.44 254.88 
+L 964.08 254.88 
+L 964.08 304.56 
+L 37.44 304.56 
+z
+" clip-path="url(#p28160dd3b0)" style="fill: #f3f8fd"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 37.44 304.56 
+L 964.08 304.56 
+L 964.08 354.24 
+L 37.44 354.24 
+z
+" clip-path="url(#p28160dd3b0)" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 37.44 354.24 
+L 964.08 354.24 
+L 964.08 403.92 
+L 37.44 403.92 
+z
+" clip-path="url(#p28160dd3b0)" style="fill: #f3f8fd"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 46.08 426.96 
+L 470.88 426.96 
+Q 479.52 426.96 479.52 435.6 
+L 479.52 487.44 
+Q 479.52 496.08 470.88 496.08 
+L 46.08 496.08 
+Q 37.44 496.08 37.44 487.44 
+L 37.44 435.6 
+Q 37.44 426.96 46.08 426.96 
+z
+" clip-path="url(#p28160dd3b0)" style="fill: #f3f8fd; stroke: #d5e3ee; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 48.96 442.08 
+L 52.56 442.08 
+L 52.56 457.92 
+L 48.96 457.92 
+z
+" clip-path="url(#p28160dd3b0)" style="fill: #2474B5"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 519.84 426.96 
+L 960.48 426.96 
+Q 969.12 426.96 969.12 435.6 
+L 969.12 487.44 
+Q 969.12 496.08 960.48 496.08 
+L 519.84 496.08 
+Q 511.2 496.08 511.2 487.44 
+L 511.2 435.6 
+Q 511.2 426.96 519.84 426.96 
+z
+" clip-path="url(#p28160dd3b0)" style="fill: #f3f8fd; stroke: #d5e3ee; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 522.72 442.08 
+L 526.32 442.08 
+L 526.32 457.92 
+L 522.72 457.92 
+z
+" clip-path="url(#p28160dd3b0)" style="fill: #2E9A76"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 33.12 77.76 
+L 974.88 77.76 
+" clip-path="url(#p28160dd3b0)" style="fill: none; stroke: #d5e3ee; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 37.44 205.2 
+L 964.08 205.2 
+" clip-path="url(#p28160dd3b0)" style="fill: none; stroke: #d5e3ee; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 37.44 254.88 
+L 964.08 254.88 
+" clip-path="url(#p28160dd3b0)" style="fill: none; stroke: #d5e3ee; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 37.44 304.56 
+L 964.08 304.56 
+" clip-path="url(#p28160dd3b0)" style="fill: none; stroke: #d5e3ee; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 37.44 354.24 
+L 964.08 354.24 
+" clip-path="url(#p28160dd3b0)" style="fill: none; stroke: #d5e3ee; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 37.44 403.92 
+L 964.08 403.92 
+" clip-path="url(#p28160dd3b0)" style="fill: none; stroke: #d5e3ee; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="33.12" y="33.418594" transform="rotate(-0 33.12 33.418594)">把实际年龄组转换为五个指示列</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12.6px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #60798e" x="33.12" y="59.629922" transform="rotate(-0 33.12 59.629922)">年龄代码是匿名类别；编码只表示属于哪一类，不表达年龄大小或距离。</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #ffffff" x="113.4" y="137.527617" transform="rotate(-0 113.4 137.527617)">真实记录 ID</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #ffffff" x="254.52" y="137.690344" transform="rotate(-0 254.52 137.690344)">原始 age_tier</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #ffffff" x="384.12" y="137.35568" transform="rotate(-0 384.12 137.35568)">CAT_00</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #ffffff" x="513" y="137.35568" transform="rotate(-0 513 137.35568)">CAT_01</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #ffffff" x="641.88" y="137.35568" transform="rotate(-0 641.88 137.35568)">CAT_02</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #ffffff" x="770.76" y="137.35568" transform="rotate(-0 770.76 137.35568)">CAT_03</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #ffffff" x="899.64" y="137.35568" transform="rotate(-0 899.64 137.35568)">CAT_04</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="113.4" y="183.879602" transform="rotate(-0 113.4 183.879602)">ID_26044</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="254.52" y="183.879602" transform="rotate(-0 254.52 183.879602)">CAT_00</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #2474B5" x="384.12" y="183.967617" transform="rotate(-0 384.12 183.967617)">1</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="513" y="183.967617" transform="rotate(-0 513 183.967617)">0</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="641.88" y="183.967617" transform="rotate(-0 641.88 183.967617)">0</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="770.76" y="183.967617" transform="rotate(-0 770.76 183.967617)">0</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="899.64" y="183.967617" transform="rotate(-0 899.64 183.967617)">0</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="113.4" y="233.559602" transform="rotate(-0 113.4 233.559602)">ID_17367</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="254.52" y="233.559602" transform="rotate(-0 254.52 233.559602)">CAT_01</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="384.12" y="233.647617" transform="rotate(-0 384.12 233.647617)">0</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #E38A34" x="513" y="233.647617" transform="rotate(-0 513 233.647617)">1</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="641.88" y="233.647617" transform="rotate(-0 641.88 233.647617)">0</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="770.76" y="233.647617" transform="rotate(-0 770.76 233.647617)">0</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="899.64" y="233.647617" transform="rotate(-0 899.64 233.647617)">0</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="113.4" y="283.239602" transform="rotate(-0 113.4 283.239602)">ID_11139</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="254.52" y="283.239602" transform="rotate(-0 254.52 283.239602)">CAT_02</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="384.12" y="283.327617" transform="rotate(-0 384.12 283.327617)">0</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="513" y="283.327617" transform="rotate(-0 513 283.327617)">0</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #2E9A76" x="641.88" y="283.327617" transform="rotate(-0 641.88 283.327617)">1</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="770.76" y="283.327617" transform="rotate(-0 770.76 283.327617)">0</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="899.64" y="283.327617" transform="rotate(-0 899.64 283.327617)">0</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="113.4" y="332.919602" transform="rotate(-0 113.4 332.919602)">ID_03007</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="254.52" y="332.919602" transform="rotate(-0 254.52 332.919602)">CAT_03</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="384.12" y="333.007617" transform="rotate(-0 384.12 333.007617)">0</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="513" y="333.007617" transform="rotate(-0 513 333.007617)">0</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="641.88" y="333.007617" transform="rotate(-0 641.88 333.007617)">0</text>
+   </g>
+   <g id="text_36">
+    <text style="font-weight: 700; font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #8662AA" x="770.76" y="333.007617" transform="rotate(-0 770.76 333.007617)">1</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="899.64" y="333.007617" transform="rotate(-0 899.64 333.007617)">0</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="113.4" y="382.599602" transform="rotate(-0 113.4 382.599602)">ID_19704</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="254.52" y="382.599602" transform="rotate(-0 254.52 382.599602)">CAT_04</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="384.12" y="382.687617" transform="rotate(-0 384.12 382.687617)">0</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="513" y="382.687617" transform="rotate(-0 513 382.687617)">0</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="641.88" y="382.687617" transform="rotate(-0 641.88 382.687617)">0</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5c" x="770.76" y="382.687617" transform="rotate(-0 770.76 382.687617)">0</text>
+   </g>
+   <g id="text_44">
+    <text style="font-weight: 700; font-size: 13.1px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #567b95" x="899.64" y="382.687617" transform="rotate(-0 899.64 382.687617)">1</text>
+   </g>
+   <g id="text_45">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2474B5" x="61.92" y="454.130859" transform="rotate(-0 61.92 454.130859)">每条记录恰有一列为 1</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 14.4px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="54.72" y="475.749" transform="rotate(-0 54.72 475.749)">例如 CAT_02 → (0, 0, 1, 0, 0)</text>
+   </g>
+   <g id="text_47">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2E9A76" x="535.68" y="454.130859" transform="rotate(-0 535.68 454.130859)">列顺序由训练时确定并沿用</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="528.48" y="475.180078" transform="rotate(-0 528.48 475.180078)">验证与预测使用同一组列；其他字段各自处理</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p28160dd3b0">
+   <rect x="0" y="0" width="1008" height="525.6"/>
+  </clipPath>
+ </defs>
+</svg>

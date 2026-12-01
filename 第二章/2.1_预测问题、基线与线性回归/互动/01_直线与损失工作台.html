@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>直线与损失工作台 · 一步一步做梯度下降</title>
+<style>
+:root{--ink:#173654;--blue:#2474b5;--orange:#d87924;--green:#25866a;--muted:#577086;--line:#d7e3ec}
+*{box-sizing:border-box}body{margin:0;background:#edf4fa;color:var(--ink);font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1200px;margin:auto;padding:26px}h1{font-size:30px;line-height:1.35;margin:8px 0 12px}h2{font-size:20px;margin:0 0 12px}p{margin:9px 0}.eyebrow{color:var(--blue);font-size:14px;font-weight:700}.lead{max-width:1000px}.panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;margin:18px 0;box-shadow:0 4px 16px #24476706}.panel>p:last-child{margin-bottom:0}.controls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}label{font-size:14px;font-weight:650;display:block}input,select,button{font:inherit;color:var(--ink);border:1px solid #a5bdce;border-radius:7px;background:white;padding:7px 10px;min-height:42px;max-width:100%}input[type=number],select{width:100%}input[type=range]{width:100%;accent-color:var(--blue);padding:0}button{cursor:pointer}button:hover:not(:disabled){background:#eaf3fc}button.primary{background:var(--blue);border-color:var(--blue);color:white}button.primary:hover:not(:disabled){background:#1b5e95;border-color:#1b5e95}summary{cursor:pointer;color:var(--blue);font-size:19px;font-weight:700}summary:focus-visible{outline:3px solid var(--orange);outline-offset:3px}.mode-control{max-width:540px;margin-bottom:16px}button:disabled{opacity:.45;cursor:not-allowed}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--orange);outline-offset:3px}.buttons{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}.small{font-size:14px;color:var(--muted)}.error{color:#a43c24;font-weight:600}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0}.stat{background:white;border:1px solid var(--line);border-top:3px solid var(--blue);border-radius:10px;padding:12px 16px}.stat span{font-size:14px;color:var(--muted)}.stat strong{font-size:27px;display:block;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.stat.loss{border-top-color:var(--orange)}.plots{display:grid;grid-template-columns:1fr 1fr;gap:18px}.plots .panel{margin:0;min-width:0}.chart{width:100%;height:auto;display:block;overflow:visible}.legend{display:flex;gap:6px 17px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:10px}.swatch{display:inline-block;width:20px;border-top:3px solid;margin:0 6px 3px 0}.explain{border-left:4px solid var(--orange);background:#fff5e8;padding:13px 16px;border-radius:0 8px 8px 0;margin:12px 0}.formula{font-size:17px;overflow-wrap:anywhere}.update-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.update-grid>div{padding:13px 16px;background:#f2f7fc;border-radius:9px;min-width:0}.tablewrap{max-height:280px;overflow:auto;border:1px solid var(--line);border-radius:8px}table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:8px 12px;border-bottom:1px solid #e2eaf0;white-space:nowrap}th{position:sticky;top:0;background:#eaf3fc;z-index:1}th:first-child,td:first-child{text-align:left}tr.selected{background:#fff0db;font-weight:700}td button{border:0;background:transparent;padding:0 6px;min-height:30px;color:var(--blue);text-decoration:underline}footer{font-size:14px;color:var(--muted);margin:22px 0}a{color:#246aaa}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:720px){main{padding:14px}h1{font-size:25px}.controls,.stats{grid-template-columns:1fr 1fr}.panel{padding:15px}.plots,.update-grid{grid-template-columns:1fr}.stat{padding:10px 12px}.stat strong{font-size:23px}.formula{font-size:15px}th,td{padding:7px 6px;font-size:13px}}
+</style>
+</head>
+<body><main>
+<div class="eyebrow">第二章 · 2.1 · 互动 01</div>
+<h1>直线与损失工作台</h1>
+<p class="lead">必做：先用“四点正文核对”模式，观察一次次更新怎样改变直线与损失；再按需切换“20 点探索”模式。每点一次“下一步”，先用当前直线计算全部误差，再同时更新斜率 a 与截距 b；三个图和下面的数值都显示同一步。</p>
+<p class="small" id="datasetNote"></p>
+<section class="panel" aria-labelledby="settingsTitle">
+<h2 id="settingsTitle">1. 设置起点，再逐步前进</h2>
+<label class="mode-control" for="sampleMode">样本模式<select id="sampleMode"><option value="book">四点正文核对 · 4 个教学点</option><option value="explore">20 点探索 · 20 个不同教学点</option></select></label>
+<div class="controls">
+<label for="a0">初始斜率 a₀<input id="a0" type="number" min="-3" max="3" step="any" value="0"></label>
+<label for="b0">初始截距 b₀ / 元<input id="b0" type="number" min="-10" max="15" step="any" value="4.5"></label>
+<label for="rate">学习率 η<input id="rate" type="number" min="0.0001" max="0.05" step="any" value="0.01"></label>
+<label for="speed">播放速度<select id="speed"><option value="1200">慢速 · 每步 1.2 秒</option><option value="650" selected>适中 · 每步 0.65 秒</option><option value="250">快速 · 每步 0.25 秒</option></select></label>
+</div>
+<div class="buttons"><button id="back">上一步</button><button id="step" class="primary">下一步</button><button id="play">自动播放</button><button id="hundred">计算 100 步</button><button id="reset">回到当前起点</button><button id="defaults">恢复默认示例</button></div>
+<p class="small">切换样本模式、改动初值或学习率会清空轨迹并重新开始。试试 η = 0.001、0.01、0.02，观察前进速度与损失是否下降。</p>
+<p id="inputError" class="error" role="alert"></p>
+</section>
+<div class="stats" aria-label="当前步骤数值">
+<div class="stat"><span>当前更新次数 r</span><strong id="statStep">0</strong></div>
+<div class="stat"><span>当前斜率 a</span><strong id="statA">0</strong></div>
+<div class="stat"><span>当前截距 b / 元</span><strong id="statB">4.5</strong></div>
+<div class="stat loss"><span>当前 MSE / 元²</span><strong id="statMse">3.25</strong></div>
+</div>
+<div class="plots">
+<section class="panel"><h2>2. 当前预测直线</h2><p id="equation" class="formula"></p><svg id="fitPlot" class="chart" role="img" aria-label="教学样本、当前预测直线及竖直误差"></svg><div class="legend"><span><i class="swatch" style="color:#2474b5"></i>当前直线</span><span><i class="swatch" style="color:#9aaebe;border-top-style:dashed"></i>上一步直线</span><span>● 样本　紫色线段：预测误差</span></div></section>
+<section class="panel"><h2>3. 在损失图上走到哪里？</h2><p class="small">L(a, b) 有两个参数。每条等高线上的 MSE 相同，橙色轨迹连接已经展示的参数位置。</p><svg id="landscapePlot" class="chart" role="img" aria-label="斜率与截距的损失等高线和梯度下降轨迹"></svg><div class="legend"><span>◎ 当前参数</span><span>橙线：迭代轨迹</span><span style="color:#25866a">◆ 当前点集的最优参数</span></div><p id="levels" class="small"></p></section>
+</div>
+<section class="panel"><h2>4. 损失怎样随更新变化？</h2><svg id="lossPlot" class="chart" role="img" aria-label="均方误差随迭代次数的曲线和当前步骤"></svg><p class="small" id="lossCaption"></p><label for="historyRange">回看已有步骤：<output id="historyLabel"></output><input id="historyRange" type="range" min="0" max="0" step="1" value="0"></label><div id="status" class="explain" role="status" aria-live="polite"></div></section>
+<details class="panel" id="calculationDetails"><summary>选读｜核对一步的梯度与更新</summary><p>先完成看图和比较损失的任务；想核对手算时，再查看下面的完整算式。</p><p class="formula">ŷᵢ = axᵢ + b　　L(a, b) = MSE = (1/n) ∑ᵢ₌₁ⁿ (ŷᵢ − yᵢ)²</p><p id="sampleCount" class="small"></p><div class="update-grid"><div><strong>① 用同一组当前参数求梯度</strong><p class="formula">gₐ = (2/n) ∑ᵢ₌₁ⁿ (ŷᵢ − yᵢ)xᵢ</p><p class="formula">gᵦ = (2/n) ∑ᵢ₌₁ⁿ (ŷᵢ − yᵢ)</p><p id="gradients"></p></div><div><strong>② 同时更新，再重新计算 MSE</strong><p id="nextA" class="formula"></p><p id="nextB" class="formula"></p><p id="nextMse"></p></div></div><p class="small">下一步预告仅帮助核对算式；点击“下一步”后才记入轨迹。最优直线为 ŷ = 0.35x + 2.05，MSE = 0.80，供比较使用。</p></details>
+<section class="panel"><h2>每一步的记录</h2><p class="small">点击步数回看对应直线和损失位置。第 0 步是初始状态；数值显示到六位小数，更新始终使用完整精度。</p><div class="tablewrap"><table><thead><tr><th>步数 r</th><th>斜率 a</th><th>截距 b</th><th>MSE / 元²</th></tr></thead><tbody id="historyBody"></tbody></table></div></section>
+<footer>所有更新均在本页离线计算。<a href="02_参数下降实验.html">继续：在 90 条训练记录上比较学习率</a> · <a href="../../阅读预览.html#section1">返回本节正文</a></footer>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const textbookPoints=[{x:1,y:2},{x:5,y:5},{x:9,y:4},{x:13,y:7}];
+const datasets={book:textbookPoints.map((p,i)=>({id:`L${i+1}`,...p})),explore:textbookPoints.flatMap((p,g)=>[-.4,-.2,0,.2,.4].map((d,j)=>({id:`L${g*5+j+1}`,x:p.x+d,y:p.y+.35*d})))};
+const optimum={a:.35,b:2.05,mse:.8};
+let mode=new URLSearchParams(location.search).get('mode')==='explore'?'explore':'book',train=[],meanX=0,varX=0;
+function applyDataset(){
+  train=datasets[mode];window.teachingSamples=train;$('sampleMode').value=mode;
+  meanX=train.reduce((sum,p)=>sum+p.x,0)/train.length;
+  varX=train.reduce((sum,p)=>sum+(p.x-meanX)**2,0)/train.length;
+  $('datasetNote').textContent=mode==='book'?'当前使用正文的 4 个教学点：(1, 2)、(5, 5)、(9, 4)、(13, 7)。这组点用于逐项核对正文算式；想观察更密的点集，可切换 20 点探索模式。':'当前使用 20 个不同的教学构造点：正文每个点附近取 5 个不同横坐标，目标值沿斜率 0.35 平移。点集变化后，梯度与 MSE 也会略变，不能与四点算式逐项混用。';
+  $('datasetNote').textContent+=' 两种点集都不是新增的鸢尾花观测；90 条真实训练记录见下一页。';
+  $('sampleCount').textContent=`本模式 n = ${train.length}，所有 ${train.length} 个点都参与均值与梯度计算。`;
+  $('fitPlot').setAttribute('aria-label',`${train.length} 个教学样本、当前预测直线及竖直误差`);
+}
+applyDataset();
+let history=[],cursor=0,playing=false,timer=null,stopReason='',valid=true,learningRate=.01;
+const LIMIT=1000;
+function fmt(v,d=4){return Math.abs(v)>=1e5?v.toExponential(3):(Math.abs(v)<.5*10**(-d)?0:v).toFixed(d);}
+function tick(v){return Math.abs(v)>=1e4?v.toExponential(1):Math.abs(v)>=100?String(Math.round(v)):String(Number(v.toFixed(2)));}
+function stateAt(a,b,step){
+  let sum=0,ga=0,gb=0;
+  for(const p of train){const e=a*p.x+b-p.y;sum+=e*e;ga+=2*e*p.x;gb+=2*e;}
+  return {step,a,b,mse:sum/train.length,ga:ga/train.length,gb:gb/train.length};
+}
+function candidate(s){return stateAt(s.a-learningRate*s.ga,s.b-learningRate*s.gb,s.step+1);}
+function pause(){playing=false;clearTimeout(timer);timer=null;}
+function readSettings(){
+  const limits={a0:[-3,3],b0:[-10,15],rate:[.0001,.05]};
+  for(const [id,[lo,hi]] of Object.entries(limits)){
+    const text=$(id).value.trim(),value=Number(text);
+    if(!text||!Number.isFinite(value)||value<lo||value>hi){
+      valid=false;$('inputError').textContent=`请填写有效设置：a₀ 在 −3～3 之间，b₀ 在 −10～15 之间，η 在 0.0001～0.05 之间。图表保留上一次有效状态。`;return false;
+    }
+  }
+  valid=true;$('inputError').textContent='';learningRate=Number($('rate').value);return true;
+}
+function reset(){pause();if(readSettings()){history=[stateAt(Number($('a0').value),Number($('b0').value),0)];cursor=0;stopReason='';}render();}
+function advance(draw=true){
+  if(!valid)return false;
+  if(cursor<history.length-1){cursor++;if(draw)render();return true;}
+  if(stopReason)return false;
+  if(cursor>=LIMIT){stopReason='已达到 1000 步的演示上限；达到上限不等于已经收敛，可回看轨迹。';pause();if(draw)render();return false;}
+  const s=history[cursor],next=candidate(s);
+  if(![next.a,next.b,next.mse,next.ga,next.gb].every(Number.isFinite)){
+    stopReason='数值超出可展示范围，已停止；请减小学习率并重新开始。';pause();if(draw)render();return false;
+  }
+  history.push(next);cursor++;
+  if(next.mse>1e8||Math.max(Math.abs(next.a),Math.abs(next.b))>1e5)stopReason='损失已明显发散，演示停止；请减小学习率并重新开始。';
+  else if(Math.hypot(next.ga,next.gb)<1e-8)stopReason='梯度已经接近零，演示停止，可回看收敛过程。';
+  else if(cursor===LIMIT)stopReason='已达到 1000 步的演示上限；达到上限不等于已经收敛，可回看轨迹。';
+  if(stopReason)pause();if(draw)render();return true;
+}
+function selectStep(value){pause();cursor=Math.max(0,Math.min(history.length-1,Math.round(value)));render();}
+function playLoop(){if(!playing)return;if(!advance()||!playing)return;timer=setTimeout(playLoop,Number($('speed').value));}
+function togglePlay(){if(playing){pause();render();return;}if(!valid||(stopReason&&cursor===history.length-1))return;playing=true;playLoop();}
+
+// SVG坐标与裁切共用同一变换，防止发散时线条越过坐标区。
+function chart(id,xMin,xMax,yMin,yMax,xLabel,yLabel,yTick=tick){
+  const svg=$(id),w=Math.max(260,Math.round(svg.getBoundingClientRect().width));
+  const h=id==='lossPlot'?260:(w<400?300:345),l=w<400?58:67,r=18,t=23,b=58;
+  const X=x=>l+(x-xMin)/(xMax-xMin)*(w-l-r),Y=y=>h-b-(y-yMin)/(yMax-yMin)*(h-t-b);
+  const a=[`<defs><clipPath id="clip-${id}"><rect x="${l}" y="${t}" width="${w-l-r}" height="${h-t-b}"/></clipPath></defs>`];
+  const n=w<400?3:5;
+  for(let i=0;i<=n;i++){
+    const x=xMin+(xMax-xMin)*i/n,y=yMin+(yMax-yMin)*i/n;
+    a.push(`<path d="M${X(x)},${t}V${h-b} M${l},${Y(y)}H${w-r}" fill="none" stroke="#e6edf3"/>`);
+    a.push(`<text x="${X(x)}" y="${h-b+22}" font-size="13" text-anchor="middle">${tick(x)}</text><text x="${l-8}" y="${Y(y)+4}" font-size="13" text-anchor="end">${yTick(y)}</text>`);
+  }
+  a.push(`<rect x="${l}" y="${t}" width="${w-l-r}" height="${h-t-b}" fill="none" stroke="#91a9ba"/><text x="${(l+w-r)/2}" y="${h-12}" text-anchor="middle" font-size="14">${xLabel}</text><text transform="translate(16,${(t+h-b)/2}) rotate(-90)" text-anchor="middle" font-size="14">${yLabel}</text><g clip-path="url(#clip-${id})">`);
+  return {a,X,Y,path(points,color='#d87924',width=2,dash=''){
+    a.push(`<polyline points="${points.map(p=>`${X(p[0])},${Y(p[1])}`).join(' ')}" fill="none" stroke="${color}" stroke-width="${width}" ${dash?`stroke-dasharray="${dash}"`:''}/>`);
+  },point(x,y,color,size=4,shape='circle'){
+    if(shape==='diamond')a.push(`<path d="M${X(x)},${Y(y)-size}l${size},${size}l${-size},${size}l${-size},${-size}Z" fill="${color}" stroke="white" stroke-width="1.5"/>`);
+    else a.push(`<circle cx="${X(x)}" cy="${Y(y)}" r="${size}" fill="${color}" stroke="white" stroke-width="1.5"/>`);
+  },finish(){a.push('</g>');svg.setAttribute('viewBox',`0 0 ${w} ${h}`);svg.innerHTML=a.join('');}};
+}
+function padded(values,minSpan){const lo=Math.min(...values),hi=Math.max(...values),span=Math.max(minSpan,hi-lo);return[(lo+hi-span)/2-span*.15,(lo+hi+span)/2+span*.15];}
+function drawFit(s,previous){
+  const ends=[s.b,s.a*14+s.b];if(previous)ends.push(previous.b,previous.a*14+previous.b);
+  const [lo,hi]=padded([0,8,...ends],8),c=chart('fitPlot',0,14,lo,hi,'输入 x','目标 / 预测值 y');
+  if(previous)c.path([[0,previous.b],[14,14*previous.a+previous.b]],'#9aaebe',2,'6 5');
+  train.forEach(p=>c.path([[p.x,p.y],[p.x,s.a*p.x+s.b]],'#9d84b5',1.5));
+  c.path([[0,s.b],[14,14*s.a+s.b]],'#2474b5',3);
+  train.forEach(p=>c.point(p.x,p.y,'#173654',5));c.finish();
+}
+function drawLandscape(s,shown){
+  const [amin,amax]=padded([optimum.a,...shown.map(p=>p.a)],.75),[bmin,bmax]=padded([optimum.b,...shown.map(p=>p.b)],4.5);
+  const c=chart('landscapePlot',amin,amax,bmin,bmax,'斜率 a','截距 b');
+  const excess=Math.max(.5,...shown.map(p=>p.mse-optimum.mse));
+  const levels=[.08,.25,.6,1.2,2.5].map(f=>optimum.mse+excess*f);
+  const colors=['#93c5b0','#a8cddb','#9abdd8','#8baecb','#7997b3'];
+  levels.forEach((v,k)=>{
+    const rad=Math.sqrt(v-optimum.mse),points=[];
+    for(let j=0;j<=240;j++){const t=2*Math.PI*j/240,da=rad/Math.sqrt(varX)*Math.cos(t);points.push([optimum.a+da,optimum.b-meanX*da+rad*Math.sin(t)]);}
+    c.path(points,colors[k],1.5);
+  });
+  c.path(shown.map(p=>[p.a,p.b]),'#d87924',2.5);
+  shown.forEach((p,i)=>{if(i%Math.max(1,Math.floor(shown.length/60))===0)c.point(p.a,p.b,'#d87924',2.4);});
+  c.point(optimum.a,optimum.b,'#25866a',7,'diamond');c.point(s.a,s.b,'#d87924',7);c.point(s.a,s.b,'#ffffff',2.5);c.finish();
+  $('levels').textContent='等高线 MSE：'+levels.map(v=>fmt(v,2)).join('、')+'。轨迹接近绿色菱形时，直线也接近最优。';
+}
+function drawLoss(s,shown){
+  const max=Math.max(...history.map(p=>p.mse),1),useLog=max>1e4;
+  const V=useLog?v=>Math.log10(Math.max(v,1e-10)):v=>v;
+  const ymin=useLog?Math.floor(Math.log10(Math.min(optimum.mse,...history.map(p=>p.mse)))):0;
+  const ymax=useLog?Math.ceil(Math.log10(max))+.15:max*1.12;
+  const tickCount=$('lossPlot').getBoundingClientRect().width<400?3:5;
+  const lastTick=Math.ceil(Math.max(10,history.length-1)/tickCount)*tickCount;
+  const c=chart('lossPlot',0,lastTick,ymin,ymax,'更新次数 r',useLog?'MSE / 元²（对数刻度）':'MSE / 元²',useLog?v=>tick(10**v):tick);
+  c.path([[0,V(optimum.mse)],[lastTick,V(optimum.mse)]],'#25866a',1.5,'5 5');
+  c.path(history.map(p=>[p.step,V(p.mse)]),'#c4d0da',1.4,'4 4');
+  c.path(shown.map(p=>[p.step,V(p.mse)]),'#d87924',2.6);
+  shown.forEach((p,i)=>{if(i%Math.max(1,Math.floor(shown.length/70))===0)c.point(p.step,V(p.mse),'#d87924',2.3);});
+  c.point(s.step,V(s.mse),'#d87924',6);c.finish();
+  $('lossCaption').textContent=`当前第 ${s.step} 步，MSE = ${fmt(s.mse,6)}。橙线与圆点：截至当前步的损失及当前位置；灰色虚线：已计算的后续步骤；绿色虚线：最小 MSE 0.80。`+(useLog?'损失跨度较大，纵轴自动使用对数刻度。':'横轴是更新次数，纵轴是该次更新后的实际 MSE。');
+}
+function render(){
+  if(!history.length)return;
+  const s=history[cursor],previous=history[cursor-1],shown=history.slice(0,cursor+1),next=candidate(s);
+  $('statStep').textContent=cursor;$('statA').textContent=fmt(s.a);$('statB').textContent=fmt(s.b);$('statMse').textContent=fmt(s.mse);
+  $('equation').textContent=`当前直线：ŷ = ${fmt(s.a)}x ${s.b<0?'−':'+'} ${fmt(Math.abs(s.b))}`;
+  $('gradients').textContent=`当前 gₐ = ${fmt(s.ga,6)}，gᵦ = ${fmt(s.gb,6)}。`;
+  $('nextA').textContent=`a′ = ${fmt(s.a,6)} − ${learningRate} × (${fmt(s.ga,6)}) = ${fmt(next.a,6)}`;
+  $('nextB').textContent=`b′ = ${fmt(s.b,6)} − ${learningRate} × (${fmt(s.gb,6)}) = ${fmt(next.b,6)}`;
+  $('nextMse').textContent=`更新后的 MSE 将为 ${fmt(next.mse,6)}；当前为 ${fmt(s.mse,6)}。`;
+  $('historyRange').max=history.length-1;$('historyRange').value=cursor;$('historyLabel').textContent=`第 ${cursor} 步 / 已计算 ${history.length-1} 步`;
+  $('back').disabled=cursor===0;$('step').disabled=!valid||Boolean(stopReason&&cursor===history.length-1);$('play').disabled=$('step').disabled;
+  $('play').textContent=playing?'暂停播放':'自动播放';$('hundred').disabled=$('step').disabled;
+  let text=cursor===0?`第 0 步尚未更新。当前 ${train.length} 个点，a = ${fmt(s.a)}、b = ${fmt(s.b)}，MSE = ${fmt(s.mse,6)}。`:`第 ${cursor} 步已完成：MSE ${s.mse<=previous.mse?'减少':'增加'} ${fmt(Math.abs(s.mse-previous.mse),6)}。`;
+  if(cursor<history.length-1)text+=' 正在回看；下一步将重放已有记录。';
+  if(cursor===history.length-1&&stopReason)text+=' '+stopReason;
+  $('status').textContent=text;
+  $('historyBody').innerHTML=history.map(p=>`<tr class="${p.step===cursor?'selected':''}" ${p.step===cursor?'aria-current="step"':''}><td><button data-step="${p.step}" aria-label="查看第 ${p.step} 步">${p.step}</button></td><td>${fmt(p.a,6)}</td><td>${fmt(p.b,6)}</td><td>${fmt(p.mse,6)}</td></tr>`).join('');
+  drawFit(s,previous);drawLandscape(s,shown);drawLoss(s,shown);
+}
+['a0','b0','rate'].forEach(id=>$(id).addEventListener('input',reset));
+$('back').onclick=()=>selectStep(cursor-1);$('step').onclick=()=>{pause();advance();};$('play').onclick=togglePlay;$('reset').onclick=reset;
+$('hundred').onclick=()=>{pause();for(let i=0;i<100;i++){if(!advance(false))break;}render();};
+$('defaults').onclick=()=>{$('a0').value=0;$('b0').value=4.5;$('rate').value=.01;mode='book';applyDataset();reset();};
+$('sampleMode').onchange=()=>{pause();if(!readSettings()){$('sampleMode').value=mode;render();return;}mode=$('sampleMode').value;applyDataset();reset();};
+$('speed').onchange=()=>{if(playing){clearTimeout(timer);timer=setTimeout(playLoop,Number($('speed').value));}};
+$('historyRange').oninput=()=>selectStep(Number($('historyRange').value));
+$('historyBody').onclick=e=>{const b=e.target.closest('button[data-step]');if(b)selectStep(Number(b.dataset.step));};
+window.addEventListener('resize',render);
+window.addEventListener('pagehide',pause);
+window.demo={getState:()=>structuredClone({mode,dataset:{train,valid:[]},history,cursor,...history[cursor],learningRate,playing,stopReason,valid}),step:()=>{pause();return advance();},reset,selectStep};
+reset();
+</script></body></html>

@@ -1,0 +1,94 @@
+{
+  "seed": 20261004,
+  "threshold": 0.5,
+  "features": [
+    "loc_x",
+    "loc_y",
+    "minutes_remaining",
+    "shot_distance"
+  ],
+  "feature_order": [
+    "loc_x",
+    "loc_y",
+    "minutes_remaining",
+    "shot_distance"
+  ],
+  "model": "DecisionTreeClassifier",
+  "parameters": {
+    "max_depth": 5,
+    "min_samples_leaf": 50,
+    "random_state": 20261004
+  },
+  "split_counts": {
+    "train": [
+      8288,
+      6712
+    ],
+    "validation": [
+      2763,
+      2237
+    ],
+    "test": [
+      2763,
+      2237
+    ]
+  },
+  "metrics": {
+    "validation": {
+      "n": 5000,
+      "accuracy": 0.6078,
+      "correct": 3039,
+      "confusion": [
+        [
+          2359,
+          404
+        ],
+        [
+          1557,
+          680
+        ]
+      ]
+    },
+    "test": {
+      "n": 5000,
+      "accuracy": 0.5982,
+      "correct": 2991,
+      "confusion": [
+        [
+          2331,
+          432
+        ],
+        [
+          1577,
+          660
+        ]
+      ]
+    }
+  },
+  "regions": [
+    {
+      "region": "loc_y ≤ 50",
+      "count": 2175,
+      "correct": 1291,
+      "errors": 884,
+      "accuracy": 0.5935632183908046,
+      "made_rate": 0.519080459770115
+    },
+    {
+      "region": "50 < loc_y ≤ 150",
+      "count": 1441,
+      "correct": 826,
+      "errors": 615,
+      "accuracy": 0.5732130464954892,
+      "made_rate": 0.41429562803608605
+    },
+    {
+      "region": "loc_y > 150",
+      "count": 1384,
+      "correct": 874,
+      "errors": 510,
+      "accuracy": 0.6315028901734104,
+      "made_rate": 0.36921965317919075
+    }
+  ]
+}

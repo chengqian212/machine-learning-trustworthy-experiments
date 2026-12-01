@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="978.192pt" height="525.888pt" viewBox="0 0 978.192 525.888" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-08T21:21:43.113500</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 525.888 
+L 978.192 525.888 
+L 978.192 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 47.679264 270.104832 
+L 313.685856 270.104832 
+Q 329.106528 270.104832 329.106528 261.921024 
+L 329.106528 133.537536 
+Q 329.106528 125.353728 313.685856 125.353728 
+L 47.679264 125.353728 
+Q 32.258592 125.353728 32.258592 133.537536 
+L 32.258592 261.921024 
+Q 32.258592 270.104832 47.679264 270.104832 
+z
+" clip-path="url(#p4dcb6a9d98)" style="fill: #f5f8fc; stroke: #2474B5; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 356.092704 270.104832 
+L 622.099296 270.104832 
+Q 637.519968 270.104832 637.519968 261.921024 
+L 637.519968 133.537536 
+Q 637.519968 125.353728 622.099296 125.353728 
+L 356.092704 125.353728 
+Q 340.672032 125.353728 340.672032 133.537536 
+L 340.672032 261.921024 
+Q 340.672032 270.104832 356.092704 270.104832 
+z
+" clip-path="url(#p4dcb6a9d98)" style="fill: #f5f8fc; stroke: #2E9A76; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 664.506144 270.104832 
+L 930.512736 270.104832 
+Q 945.933408 270.104832 945.933408 261.921024 
+L 945.933408 133.537536 
+Q 945.933408 125.353728 930.512736 125.353728 
+L 664.506144 125.353728 
+Q 649.085472 125.353728 649.085472 133.537536 
+L 649.085472 261.921024 
+Q 649.085472 270.104832 664.506144 270.104832 
+z
+" clip-path="url(#p4dcb6a9d98)" style="fill: #f5f8fc; stroke: #d9902d; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 47.679264 459.355392 
+L 313.685856 459.355392 
+Q 329.106528 459.355392 329.106528 451.171584 
+L 329.106528 322.788096 
+Q 329.106528 314.604288 313.685856 314.604288 
+L 47.679264 314.604288 
+Q 32.258592 314.604288 32.258592 322.788096 
+L 32.258592 451.171584 
+Q 32.258592 459.355392 47.679264 459.355392 
+z
+" clip-path="url(#p4dcb6a9d98)" style="fill: #f5f8fc; stroke: #8b69b1; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 356.092704 459.355392 
+L 622.099296 459.355392 
+Q 637.519968 459.355392 637.519968 451.171584 
+L 637.519968 322.788096 
+Q 637.519968 314.604288 622.099296 314.604288 
+L 356.092704 314.604288 
+Q 340.672032 314.604288 340.672032 322.788096 
+L 340.672032 451.171584 
+Q 340.672032 459.355392 356.092704 459.355392 
+z
+" clip-path="url(#p4dcb6a9d98)" style="fill: #f5f8fc; stroke: #2474B5; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 664.506144 459.355392 
+L 930.512736 459.355392 
+Q 945.933408 459.355392 945.933408 451.171584 
+L 945.933408 322.788096 
+Q 945.933408 314.604288 930.512736 314.604288 
+L 664.506144 314.604288 
+Q 649.085472 314.604288 649.085472 322.788096 
+L 649.085472 451.171584 
+Q 649.085472 459.355392 664.506144 459.355392 
+z
+" clip-path="url(#p4dcb6a9d98)" style="fill: #f5f8fc; stroke: #2E9A76; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 323.394249 197.473536 
+Q 334.407843 197.473536 343.856189 197.473536 
+" clip-path="url(#p4dcb6a9d98)" style="fill: none; stroke: #6f89a5; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 337.856189 194.473536 
+L 343.856189 197.473536 
+L 337.856189 200.473536 
+z
+" clip-path="url(#p4dcb6a9d98)" style="fill: #6f89a5; stroke: #6f89a5; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 631.807689 197.473536 
+Q 642.821283 197.473536 652.269629 197.473536 
+" clip-path="url(#p4dcb6a9d98)" style="fill: none; stroke: #6f89a5; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 646.269629 194.473536 
+L 652.269629 197.473536 
+L 646.269629 200.473536 
+z
+" clip-path="url(#p4dcb6a9d98)" style="fill: #6f89a5; stroke: #6f89a5; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 323.394249 386.724096 
+Q 334.407843 386.724096 343.856189 386.724096 
+" clip-path="url(#p4dcb6a9d98)" style="fill: none; stroke: #6f89a5; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 337.856189 383.724096 
+L 343.856189 386.724096 
+L 337.856189 389.724096 
+z
+" clip-path="url(#p4dcb6a9d98)" style="fill: #6f89a5; stroke: #6f89a5; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 631.807689 386.724096 
+Q 642.821283 386.724096 652.269629 386.724096 
+" clip-path="url(#p4dcb6a9d98)" style="fill: none; stroke: #6f89a5; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 646.269629 383.724096 
+L 652.269629 386.724096 
+L 646.269629 389.724096 
+z
+" clip-path="url(#p4dcb6a9d98)" style="fill: #6f89a5; stroke: #6f89a5; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 25px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="489.096" y="46.035674" transform="rotate(-0 489.096 46.035674)">从预测问题到模型选择</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #536b82" x="489.096" y="88.841505" transform="rotate(-0 489.096 88.841505)">同一批数据，比较不同的预测依据</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2474B5" x="69.84648" y="170.499645" transform="rotate(-0 69.84648 170.499645)">2.1 线性回归</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="69.84648" y="209.94425" transform="rotate(-0 69.84648 209.94425)">花瓣测量 → 价格</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="69.84648" y="243.166595" transform="rotate(-0 69.84648 243.166595)">关系、参数与平方损失</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2E9A76" x="378.25992" y="170.51652" transform="rotate(-0 378.25992 170.51652)">2.2 逻辑回归</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="378.25992" y="209.919875" transform="rotate(-0 378.25992 209.919875)">测量 → 属于某类的概率</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="378.25992" y="243.166595" transform="rotate(-0 378.25992 243.166595)">分数、概率与分类边界</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #d9902d" x="686.67336" y="170.147731" transform="rotate(-0 686.67336 170.147731)">2.3 KNN</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="686.67336" y="209.856906" transform="rotate(-0 686.67336 209.856906)">找相似样本 → 投票</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="686.67336" y="243.205189" transform="rotate(-0 686.67336 243.205189)">距离、尺度与邻居数量</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #8b69b1" x="69.84648" y="359.820517" transform="rotate(-0 69.84648 359.820517)">2.4 决策树</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="69.84648" y="399.107466" transform="rotate(-0 69.84648 399.107466)">逐层提问 → 到达叶节点</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="69.84648" y="432.455749" transform="rotate(-0 69.84648 432.455749)">切分、路径与复杂度</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2474B5" x="378.25992" y="359.854267" transform="rotate(-0 378.25992 359.854267)">2.5 集成模型</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="378.25992" y="399.056685" transform="rotate(-0 378.25992 399.056685)">组合多棵树 → 共同预测</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="378.25992" y="432.32778" transform="rotate(-0 378.25992 432.32778)">随机森林与逐轮提升</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2E9A76" x="686.67336" y="359.73333" transform="rotate(-0 686.67336 359.73333)">2.6 模型选择</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="686.67336" y="399.182622" transform="rotate(-0 686.67336 399.182622)">比较证据 → 选择方案</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5e" x="686.67336" y="432.390749" transform="rotate(-0 686.67336 432.390749)">预测效果、错误与开销</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #173a5e" x="489.096" y="495.67104" transform="rotate(-0 489.096 495.67104)">贯穿案例：鸢尾花价格与分类 · 投篮命中预测</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p4dcb6a9d98">
+   <rect x="7.2" y="7.2" width="963.792" height="511.488"/>
+  </clipPath>
+ </defs>
+</svg>

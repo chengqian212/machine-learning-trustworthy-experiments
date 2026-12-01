@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="936pt" height="532.8pt" viewBox="0 0 936 532.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-20T22:00:00.885055</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 532.8 
+L 936 532.8 
+L 936 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="table_1">
+    <g id="patch_2">
+     <path d="M 42.12 134.532 
+L 186.9192 134.532 
+L 186.9192 74.592 
+L 42.12 74.592 
+z
+" style="fill: #2474B5; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_1">
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #ffffff" x="114.5196" y="108.01868" transform="rotate(-0 114.5196 108.01868)">判断层次</text>
+    </g>
+    <g id="patch_3">
+     <path d="M 186.9192 134.532 
+L 553.176 134.532 
+L 553.176 74.592 
+L 186.9192 74.592 
+z
+" style="fill: #2474B5; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_2">
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #ffffff" x="370.0476" y="108.106805" transform="rotate(-0 370.0476 108.106805)">本章已有证据</text>
+    </g>
+    <g id="patch_4">
+     <path d="M 553.176 134.532 
+L 893.88 134.532 
+L 893.88 74.592 
+L 553.176 74.592 
+z
+" style="fill: #2474B5; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_3">
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #ffffff" x="723.528" y="108.054305" transform="rotate(-0 723.528 108.054305)">证据支持的行动</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 42.12 194.472 
+L 186.9192 194.472 
+L 186.9192 134.532 
+L 42.12 134.532 
+z
+" style="fill: #f3f8fd; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_4">
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="50.807952" y="168.035555" transform="rotate(-0 50.807952 168.035555)">任务含义</text>
+    </g>
+    <g id="patch_6">
+     <path d="M 186.9192 194.472 
+L 553.176 194.472 
+L 553.176 134.532 
+L 186.9192 134.532 
+z
+" style="fill: #f3f8fd; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_5">
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(208.894608 161.42243)">三种预测目标；四项原始指标</text>
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(208.894608 174.541805)">六列输出含义已经逐项核对</text>
+    </g>
+    <g id="patch_7">
+     <path d="M 553.176 194.472 
+L 893.88 194.472 
+L 893.88 134.532 
+L 553.176 134.532 
+z
+" style="fill: #f3f8fd; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(573.61824 161.41118)">若改成硬标签，先恢复概率</text>
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(573.61824 174.624305)">不能用另一指标代替任务目标</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 42.12 254.412 
+L 186.9192 254.412 
+L 186.9192 194.472 
+L 42.12 194.472 
+z
+" style="fill: #f3f8fd; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="50.807952" y="227.93993" transform="rotate(-0 50.807952 227.93993)">实现与交付</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 186.9192 254.412 
+L 553.176 254.412 
+L 553.176 194.472 
+L 186.9192 194.472 
+z
+" style="fill: #f3f8fd; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(208.894608 221.374617)">编号唯一、数值合法、按编号关联</text>
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(208.894608 234.529617)">12 954 行写出后读回一致</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 553.176 254.412 
+L 893.88 254.412 
+L 893.88 194.472 
+L 553.176 194.472 
+z
+" style="fill: #f3f8fd; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(573.61824 221.380242)">若出现错位，修复关联过程</text>
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(573.61824 234.499617)">格式错误不判定模型假设成败</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 42.12 314.352 
+L 186.9192 314.352 
+L 186.9192 254.412 
+L 42.12 254.412 
+z
+" style="fill: #f3f8fd; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #173a5c" x="50.807952" y="287.845242" transform="rotate(-0 50.807952 287.845242)">建模假设</text>
+    </g>
+    <g id="patch_12">
+     <path d="M 186.9192 314.352 
+L 553.176 314.352 
+L 553.176 254.412 
+L 186.9192 254.412 
+z
+" style="fill: #f3f8fd; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(208.894608 281.273367)">同一划分下，完整森林四项均较弱</text>
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(208.894608 294.497742)">删除态度字段后意愿误差明显增加</text>
+    </g>
+    <g id="patch_13">
+     <path d="M 553.176 314.352 
+L 893.88 314.352 
+L 893.88 254.412 
+L 553.176 254.412 
+z
+" style="fill: #f3f8fd; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_12">
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(573.61824 281.308992)">保留当前线性方案</text>
+     <text style="font-size: 12px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(573.61824 294.497742)">保留失败结果并解释字段依赖</text>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_14">
+    <path d="M 57.45168 470.4624 
+L 290.83392 470.4624 
+Q 307.86912 470.4624 307.86912 467.7984 
+L 307.86912 356.7096 
+Q 307.86912 354.0456 290.83392 354.0456 
+L 57.45168 354.0456 
+Q 40.41648 354.0456 40.41648 356.7096 
+L 40.41648 467.7984 
+Q 40.41648 470.4624 57.45168 470.4624 
+z
+" clip-path="url(#pc59e985ac2)" style="fill: #f3f8fd; stroke: #2E9A76; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 351.30888 470.4624 
+L 584.69112 470.4624 
+Q 601.72632 470.4624 601.72632 467.7984 
+L 601.72632 356.7096 
+Q 601.72632 354.0456 584.69112 354.0456 
+L 351.30888 354.0456 
+Q 334.27368 354.0456 334.27368 356.7096 
+L 334.27368 467.7984 
+Q 334.27368 470.4624 351.30888 470.4624 
+z
+" clip-path="url(#pc59e985ac2)" style="fill: #f3f8fd; stroke: #E38A34; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 645.16608 470.4624 
+L 870.03072 470.4624 
+Q 887.06592 470.4624 887.06592 467.7984 
+L 887.06592 356.7096 
+Q 887.06592 354.0456 870.03072 354.0456 
+L 645.16608 354.0456 
+Q 628.13088 354.0456 628.13088 356.7096 
+L 628.13088 467.7984 
+Q 628.13088 470.4624 645.16608 470.4624 
+z
+" clip-path="url(#pc59e985ac2)" style="fill: #f3f8fd; stroke: #8662AA; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2E9A76" x="71.9316" y="374.124469" transform="rotate(-0 71.9316 374.124469)">已经完成</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(71.9316 399.547528)">一次固定划分的受控比较</text>
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(71.9316 417.285716)">本地预测文件生成与读回</text>
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(71.9316 435.11285)">真实验证残差检查</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #E38A34" x="365.7888" y="374.185016" transform="rotate(-0 365.7888 374.185016)">尚需补充</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(365.7888 399.530458)">预先固定多次划分或轮换</text>
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(365.7888 417.37556)">每次重新拟合整个流程</text>
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(365.7888 435.11285)">比较差异是否稳定</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #8662AA" x="659.646" y="374.099078" transform="rotate(-0 659.646 374.099078)">不能据此声称</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(659.646 399.519676)">已知未知测试标签上的成绩</text>
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(659.646 417.341419)">森林在所有任务都较差</text>
+    <text style="font-size: 11.5px; font-family: 'Microsoft YaHei', sans-serif; fill: #173a5c" transform="translate(659.646 435.084999)">字段依赖就是因果作用</text>
+   </g>
+  </g>
+  <g id="text_19">
+   <text style="font-weight: 700; font-size: 19px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #2474B5" x="42.12" y="29.268125" transform="rotate(-0 42.12 29.268125)">复盘时先定位失败层次，再决定下一步</text>
+  </g>
+  <g id="text_20">
+   <text style="font-size: 11px; font-family: 'Microsoft YaHei', sans-serif; text-anchor: start; fill: #62758b" x="42.12" y="511.364402" transform="rotate(-0 42.12 511.364402)">公开反馈若被反复用于选择，也会参与开发；补充验证应在看结果之前确定方法。</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc59e985ac2">
+   <rect x="42.12" y="346.32" width="851.76" height="133.2"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,2178 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>全书附录 A—F｜机器学习原理与可信实验</title><link rel="stylesheet" href="../第一章/资源/数学排版/katex.min.css"><style>*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;color:#173a5e;background:#edf2f5;font:17px/1.9 "Microsoft YaHei","Noto Sans CJK SC",sans-serif}nav{position:sticky;top:0;z-index:3;background:#173a5e;padding:14px 20px;display:flex;gap:12px 24px;justify-content:center;flex-wrap:wrap}nav a{color:white;font-size:14px;text-decoration:none}nav a:hover{text-decoration:underline}header,main,footer{max-width:1100px;margin:auto}header{padding:40px 54px 24px}header p{margin:6px 0;color:#536d82}header .eyebrow{font-size:14px;letter-spacing:3px;color:#426b91}header h1{font-size:34px;margin:7px 0}main{background:white;border-radius:12px;box-shadow:0 6px 24px #173a5e0c;padding:22px 54px 50px}section{margin:12px 0 64px}section:last-child{margin-bottom:0}h1,h2,h3{line-height:1.45}section h1{font-size:28px;margin:28px 0 25px;padding-bottom:16px;border-bottom:2px solid #255e8e}h2{font-size:22px;margin:36px 0 16px;color:#1d5a8b}h3{font-size:18px;margin:26px 0 12px}p{margin:14px 0}a{color:#266da7;text-underline-offset:3px;overflow-wrap:anywhere}code{font:0.89em/1.65 Consolas,monospace;background:#eef3f8;padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}pre{overflow:auto;padding:16px;background:#eef3f8;border-radius:6px}pre code{padding:0}table{border-collapse:collapse;width:100%;margin:14px 0 20px;font-size:15px;line-height:1.75}th{background:#e8f0f7;color:#194f79;text-align:left}th,td{border:1px solid #d4dfe8;padding:9px 12px;vertical-align:top}td{overflow-wrap:anywhere}tbody tr:nth-child(even){background:#f8fafc}.table-scroll{overflow-x:auto}.appendix-B td:first-child{width:130px;white-space:nowrap}.appendix-B table{font-size:15px}.appendix-C p:not(:first-of-type){padding-left:2em;text-indent:-2em;font-size:15px;line-height:1.75;margin:14px 0}.appendix-C h2{column-span:all}.appendix-D .index-columns{columns:2;column-gap:42px}.appendix-D .index-columns h2,.appendix-D .index-columns h3{break-after:avoid}.appendix-D .index-columns p,.appendix-D .index-columns li{break-inside:avoid}.appendix-D ul{padding-left:0;list-style:none}.appendix-D li{margin:6px 0}.appendix-D .index-columns{font-size:15px}.index-group{break-inside:avoid-column}.appendix-D .index-columns h2{margin:18px 0 8px;font-size:20px}.appendix-D .index-columns p{margin:6px 0;line-height:1.9}.appendix-E p{line-height:2}blockquote{border-left:3px solid #78a1c2;margin:20px 0;padding:4px 20px;background:#f3f7fb}footer{padding:25px 30px 40px;font-size:14px;color:#607588;text-align:center}.katex{font-size:1.05em}.katex-display{overflow-x:auto;overflow-y:hidden;padding:8px 0}@media(max-width:700px){body{font-size:16px}nav{gap:5px 16px;padding:10px}nav a{font-size:13px}header{padding:25px 18px 16px}header h1{font-size:28px}main{padding:14px 18px 30px;border-radius:0}section h1{font-size:24px}h2{font-size:20px}th,td{padding:7px 9px}table{min-width:520px}.appendix-B table{min-width:0}.appendix-B td:first-child{width:97px}.appendix-D .index-columns{columns:1}.appendix-A .table-scroll:before{content:"← 左右滑动查看完整表格 →";display:block;color:#6a7f92;font-size:12px;padding-top:8px}.appendix-A table{min-width:650px}section{margin-bottom:44px}}@media print{nav,header,footer{display:none}body{background:white;color:black;font-size:11pt}main{padding:0;box-shadow:none;max-width:none}section{break-before:page}section:first-child{break-before:auto}a{color:inherit;text-decoration:none}tr{break-inside:avoid}.table-scroll{overflow:visible}h1,h2,h3{break-after:avoid}}</style></head><body><nav><a href="#appendix-A">A. 数据集资料</a><a href="#appendix-B">B. 图片和表格列表</a><a href="#appendix-C">C. 参考文献</a><a href="#appendix-D">D. 知识索引</a><a href="#appendix-E">E. 历史回顾</a><a href="#appendix-F">F. 数学回顾与速查</a></nav><header><p class="eyebrow">机器学习原理与可信实验</p><h1>全书附录 A—F</h1><p>数据与资料查阅 · 图表检索 · 参考文献 · 知识索引 · 历史回顾 · 数学速查</p></header><main><section class="appendix appendix-A" id="appendix-A"><h1 id="A-1">附录 A 数据集资料</h1>
+<p>本附录汇总全书正文、Notebook 和互动实验实际使用的数据。A.1—A.5 介绍五个主要数据集，A.6 说明教学构造、人工扰动和小型计算案例。同一批记录在不同章节重复使用时只介绍一次；预测结果、划分表和浏览器副本属于配套文件，不另算一个数据集。</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>编号</th>
+<th>数据</th>
+<th>性质与规模</th>
+<th>主要用途</th>
+<th>使用位置</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A.1</td>
+<td>鸢尾花测量、品类与模拟价格</td>
+<td>150 条真实测量，附加模拟价格；三类各 50 条</td>
+<td>分类、聚类、回归与评价</td>
+<td>第 1—3 章</td>
+</tr>
+<tr>
+<td>A.2</td>
+<td>手写数字 digits</td>
+<td>1797 幅 8×8 数字图像，10 类</td>
+<td>错例分析、表示、曲线、正则化与扰动实验</td>
+<td>第 4 章</td>
+</tr>
+<tr>
+<td>A.3</td>
+<td>投篮命中记录</td>
+<td>25000 条有标签投篮记录</td>
+<td>二分类、模型比较、概率与阈值评价</td>
+<td>第 1—3 章</td>
+</tr>
+<tr>
+<td>A.4</td>
+<td>UCI Thyroid Disease 的 allhypo 子集</td>
+<td>开发记录 2800 条，原测试记录 972 条</td>
+<td>低阳性比例下的分类诊断、缺失处理与错误取舍</td>
+<td>第 4 章</td>
+</tr>
+<tr>
+<td>A.5</td>
+<td>IAIO Public Health Challenge</td>
+<td>有标签记录 12934 条，无标签 Test 记录 12954 条</td>
+<td>多目标预测、对照、消融与预测交付</td>
+<td>第 5 章</td>
+</tr>
+</tbody></table></div>
+<h2 id="A-2">A.1 鸢尾花分类、聚类与模拟价格预测</h2>
+<h3 id="A-3">背景与来源</h3>
+<p>Iris 数据记录三类鸢尾花的萼片和花瓣测量，是分类与聚类教学中常用的小型数据集。本书使用 scikit-learn 内置的数值版本，并在同一批测量上增加模拟盆栽价格。测量和品类来自真实数据，价格由教学规则生成；原始 Iris 数据不含市场成交记录。<a href="https://archive.ics.uci.edu/dataset/53/iris">UCI 数据入口</a>与 <a href="https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html">scikit-learn 加载说明</a>可用于了解来源。</p>
+<p>随书保存的<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/iris_with_price.csv">完整数据表</a>有 150 行、7 列，无缺失值。原记录按种子 2026 打乱后，依次分配 <code>IR001</code> 至 <code>IR150</code>。编号只用于连接测量、标签、划分和预测，不作为模型输入。UCI 数据条目采用 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>；具体数值以随书 CSV 和<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/data_version.json">版本记录</a>为准。</p>
+<h3 id="A-4">字段与任务</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>字段</th>
+<th>含义</th>
+<th>单位或取值</th>
+<th>任务中的角色</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>sample_id</code></td>
+<td>样本编号</td>
+<td><code>IR001</code>—<code>IR150</code></td>
+<td>记录对齐</td>
+</tr>
+<tr>
+<td><code>sepal_length_cm</code></td>
+<td>萼片长</td>
+<td>厘米</td>
+<td>数值特征</td>
+</tr>
+<tr>
+<td><code>sepal_width_cm</code></td>
+<td>萼片宽</td>
+<td>厘米</td>
+<td>数值特征</td>
+</tr>
+<tr>
+<td><code>petal_length_cm</code></td>
+<td>花瓣长</td>
+<td>厘米</td>
+<td>数值特征；一元价格回归的输入</td>
+</tr>
+<tr>
+<td><code>petal_width_cm</code></td>
+<td>花瓣宽</td>
+<td>厘米</td>
+<td>数值特征</td>
+</tr>
+<tr>
+<td><code>species</code></td>
+<td>品类</td>
+<td>setosa、versicolor、virginica，各 50 条</td>
+<td>分类标签；已知品类的估价情境中可用的信息</td>
+</tr>
+<tr>
+<td><code>price_yuan</code></td>
+<td>模拟盆栽单价</td>
+<td>元/株，8.49—29.11</td>
+<td>回归目标</td>
+</tr>
+</tbody></table></div>
+<p>分类任务用四项测量预测品类；2.2 节的二分类只选 versicolor 和 virginica。聚类任务只读取四项测量，在分组方案确定后再按编号查看品类，价格不参与距离计算。价格回归入门只输入花瓣长，多元回归再比较其他测量；可取得的信息不一定都要被某个具体模型使用。</p>
+<h3 id="A-5">模拟价格的生成</h3>
+<p>三类的模拟基准价依次为 12、18、24 元。以每类花瓣长、花瓣宽的中位数为参照，分别按系数 2.8、1.5 加入测量偏移，再加入标准差为 1.2 元的高斯随机扰动。生成种子为 20261003，结果至少为 3 元并保留两位小数。这些数值是教学设定，不能据此推断花卉市场的定价机制。</p>
+<p>生成公式、参数和原文件摘要见<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E4%BB%B7%E6%A0%BC%E7%94%9F%E6%88%90%E8%AF%B4%E6%98%8E.json">价格生成说明</a>，<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E7%94%9F%E6%88%90%E4%BB%B7%E6%A0%BC%E6%95%B0%E6%8D%AE.py">生成脚本</a>可以离线重建价格列。第一至第三章沿用同一完整表，不在各章重新随机生成价格。</p>
+<h3 id="A-6">文件、划分与使用约定</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>文件</th>
+<th align="right">规模</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/iris_features.csv">iris_features.csv</a></td>
+<td align="right">150 行、5 列</td>
+<td>编号与四项测量，供无标签观察和聚类</td>
+</tr>
+<tr>
+<td><a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/iris_labels.csv">iris_labels.csv</a></td>
+<td align="right">150 行、2 列</td>
+<td>编号与品类，按编号核对</td>
+</tr>
+<tr>
+<td><a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/iris_with_price.csv">iris_with_price.csv</a></td>
+<td align="right">150 行、7 列</td>
+<td>完整教学表</td>
+</tr>
+<tr>
+<td><a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/price_plot_points.csv">price_plot_points.csv</a></td>
+<td align="right">150 行、4 列</td>
+<td>编号、品类、花瓣长和价格，供逐点核对图像</td>
+</tr>
+<tr>
+<td><a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E4%BB%B7%E6%A0%BC%E4%BB%BB%E5%8A%A1%E5%88%92%E5%88%86.csv">价格任务划分.csv</a></td>
+<td align="right">150 行、2 列</td>
+<td>训练 90、验证 30、课堂保留测试 30</td>
+</tr>
+<tr>
+<td><a href="../%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E5%88%86%E7%B1%BB%E4%BB%BB%E5%8A%A1%E5%88%92%E5%88%86.csv">分类任务划分.csv</a></td>
+<td align="right">150 行、2 列</td>
+<td>训练 90、验证 30、课堂保留测试 30</td>
+</tr>
+<tr>
+<td><a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E8%AF%BE%E5%A0%82%E4%BB%B7%E6%A0%BC%E6%8F%90%E4%BA%A4/test_features.csv">课堂价格预测输入</a></td>
+<td align="right">30 行、6 列</td>
+<td>保留记录的编号、四项测量和品类，不含价格；入门模型只取花瓣长</td>
+</tr>
+</tbody></table></div>
+<p>价格任务使用种子 20261004，分类任务使用种子 20261008。两者均按品类分层，先保留 20%，再从剩余部分保留 25% 作为验证；每个品类在训练、验证、保留测试中分别有 30、10、10 条。二分类相应为 60、20、20 条。两个任务的样本身份划分不同，不能混用划分表。</p>
+<p>KMeans 的全量标准化服务于 150 条记录的描述性聚类；监督实验的填补、编码或缩放只在当次训练部分拟合。价格预测主要使用 MAE，并在第 3 章比较 MSE、RMSE 和 R²；分类使用准确率、混淆矩阵及逐类指标。2.5 节的重复划分比较只重分 120 条开发记录，不引入新的花卉样本。</p>
+<p>这些记录已在课堂展示或参与过模型比较，因此保留测试结果应理解为既定教学流程下的检查，不能称为从未接触的新盲测证据。第 1 章的花卉泛化演示表和各章逐条预测表也都来自这些记录，不是另行采集的数据。</p>
+<h2 id="A-7">A.2 手写数字识别</h2>
+<h3 id="A-8">背景与来源</h3>
+<p>本书使用 <code>sklearn.datasets.load_digits()</code> 提供的手写数字数据，共 1797 条、10 类，每条记录是一幅 8×8 图像。其来源与 UCI 的 Optical Recognition of Handwritten Digits 数据相关，贡献者为 E. Alpaydin 与 C. Kaynak；本书实际使用的子集以 <a href="https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html">scikit-learn 的 digits 说明</a>为准，不能把 <a href="https://archive.ics.uci.edu/dataset/80/optical+recognition+of+handwritten+digits">UCI 完整数据库</a>的 5620 条规模直接套到本书实验。</p>
+<p>原表示由较高分辨率二值图像按块统计得到，8×8 网格中每个数值取 0—16，可作为灰度强度显示。UCI 条目采用 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。本书的 digits 与 28×28 的 MNIST 是不同数据集。</p>
+<h3 id="A-9">字段与文件</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>字段或文件</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>sample_id</code></td>
+<td>按原记录顺序从 1 开始的稳定编号，不作输入</td>
+</tr>
+<tr>
+<td><code>pixel_00</code>—<code>pixel_63</code></td>
+<td>64 个像素字段，按先行后列排入 8×8 网格；左上角是 <code>pixel_00</code></td>
+</tr>
+<tr>
+<td><code>label</code></td>
+<td>数字类别，整数 0—9</td>
+</tr>
+<tr>
+<td><code>role</code></td>
+<td><code>train</code>、<code>validation</code> 或 <code>test</code>，表示数据职责</td>
+</tr>
+<tr>
+<td><a href="../%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E6%89%8B%E5%86%99%E6%95%B0%E5%AD%97_%E5%BC%80%E5%8F%91.csv">手写数字_开发.csv</a></td>
+<td>1437 行、67 列，含训练 1077 条、验证 360 条</td>
+</tr>
+<tr>
+<td><a href="../%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E4%BF%9D%E7%95%99%E6%B5%8B%E8%AF%95/%E6%89%8B%E5%86%99%E6%95%B0%E5%AD%97_%E4%BF%9D%E7%95%99%E6%B5%8B%E8%AF%95.csv">手写数字_保留测试.csv</a></td>
+<td>360 行、67 列，单独保存</td>
+</tr>
+</tbody></table></div>
+<h3 id="A-10">本书用法与划分</h3>
+<p>第 4 章围绕同一数据检查错误图像、复杂度、学习曲线、输入表示和权重衰减。主要评价为准确率、混淆矩阵、逐类表现及交叉熵；不同实验的模型、优化过程和指标各有约定，不能把它们的差异全部归因于某一个参数。</p>
+<p>固定种子为 20261011，按数字类别分层，先保留 20% 的测试记录，再从剩余记录中取 25% 验证，得到 1077／360／360。第 4 章只在开发数据内进行比较，保留测试记录不参与模型选择、曲线、阈值或结果展示。缩放只使用训练统计量，具体输入和参数见<a href="../%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E4%BB%BB%E5%8A%A1%E9%85%8D%E7%BD%AE.json">任务配置</a>。</p>
+<p>4.3 节把一幅图表示为 8 个行均值和 8 个列均值，属于同一样本的特征变换。4.5 节对 360 幅验证图制作左右平移一格的副本，移出部分裁去、空位补零。这些配对副本用于检查模型对扰动的敏感性，不是新采集的独立样本；互动中手工修改的图像也不自动具有可信的真实标签。</p>
+<h2 id="A-11">A.3 投篮命中率</h2>
+<h3 id="A-12">背景与来源</h3>
+<p>本书使用本地保存的《NOAI2025 教学测试第 1 题：球星投篮命中率预测任务》材料。题目说明关联 NOAI2024 第二轮任务，可由<a href="https://www.qidianstudio.com/competitions/5135119121">原平台入口</a>查阅背景。课堂数据逐字节沿用原 <code>data_train.csv</code>：实际有 25000 行、6 列，以数据文件为准。</p>
+<p>一条样本代表一次投篮。命中为 1，共 11186 条；未命中为 0，共 13814 条。第 1 章将它用于演示建模全过程，第 2 章比较模型，第 3 章讨论分类指标、概率、阈值与代价。随书入口为<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/1.5_%E6%8A%95%E7%AF%AE%E5%91%BD%E4%B8%AD%E9%A2%84%E6%B5%8B%E7%9A%84%E5%AE%8C%E6%95%B4%E6%B5%81%E7%A8%8B/%E6%95%B0%E6%8D%AE/%E6%8A%95%E7%AF%AE%E8%AE%B0%E5%BD%95.csv">第一章投篮记录</a>、<a href="../%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E6%8A%95%E7%AF%AE%E8%AE%B0%E5%BD%95.csv">第二章副本</a>和<a href="../%E7%AC%AC%E4%B8%89%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E6%8A%95%E7%AF%AE%E8%AE%B0%E5%BD%95.csv">第三章副本</a>。</p>
+<h3 id="A-13">字段与任务</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>字段</th>
+<th>含义</th>
+<th>本书角色</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>loc_x</code>、<code>loc_y</code></td>
+<td>投篮位置的两个数值坐标</td>
+<td>输入特征</td>
+</tr>
+<tr>
+<td><code>minutes_remaining</code></td>
+<td>剩余时间数值</td>
+<td>输入特征</td>
+</tr>
+<tr>
+<td><code>shot_distance</code></td>
+<td>投篮距离数值</td>
+<td>输入特征</td>
+</tr>
+<tr>
+<td><code>shot_made_flag</code></td>
+<td>0 未命中、1 命中</td>
+<td>二分类标签</td>
+</tr>
+<tr>
+<td><code>shot_id</code></td>
+<td>原始记录编号</td>
+<td>连接划分、预测和输出，不作特征</td>
+</tr>
+</tbody></table></div>
+<p>保留原字段数值，不自行推断位置、距离的物理单位或换算规则。数据没有可核实的比赛编号与日期，因此本书的随机留出不能解释为按比赛、时间或球员分组完成的验证。出手后才可知道的标签不属于预测时的可用输入。</p>
+<h3 id="A-14">课堂划分与原赛区别</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>使用位置</th>
+<th>训练／验证／课堂测试</th>
+<th>划分方法</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>第 1 章</td>
+<td>15000／5000／5000</td>
+<td>按命中标签分层，先留出 40%，再将留出部分等分；种子 20261004</td>
+</tr>
+<tr>
+<td>第 2、3 章</td>
+<td>15000／5000／5000</td>
+<td>按标签分层，先留出 20% 测试，再从剩余记录留出 25% 验证；种子 20261004</td>
+</tr>
+</tbody></table></div>
+<p>第 2、3 章共用按 <code>shot_id</code> 保存的<a href="../%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E6%8A%95%E7%AF%AE%E4%BB%BB%E5%8A%A1%E5%88%92%E5%88%86.csv">投篮任务划分</a>。第 1 章虽然比例和种子相同，但切分顺序不同，样本身份并不完全相同；跨章分数之差不能直接解释为同一批记录上的改进。</p>
+<p>本地原材料还保存了 5697 条原题测试副本，其中包含答案列 <code>test_label</code>。该副本未进入本书课堂开发、评价或选参，答案列也不作为输入。原赛要求的小型 PyTorch 网络及模型包，与本书的 scikit-learn 课堂模型和预测 CSV 有不同约束。课堂常用准确率；第 3 章新增 ROC-AUC、对数损失与错误代价分析，属于教学延伸，不是原平台成绩。</p>
+<p>第一章的预测 CSV 分列保存 <code>shot_id,probability,prediction</code>，以免把概率与类别混淆。后续阈值练习只改变从概率到类别的判定，不改动真实标签。现有投篮来源材料没有明确公开再分发许可，引用与出版使用应保留这一来源状态。</p>
+<h2 id="A-15">A.4 低阳性比例筛查</h2>
+<h3 id="A-16">背景与来源</h3>
+<p>本书固定使用 <strong>UCI Thyroid Disease 的 allhypo 子集</strong>。原说明记载 Garavan Institute 和 J. Ross Quinlan 为资料提供者，记录涉及甲状腺功能减退类别。它用于说明少数类漏判、缺失处理、类别权重和阈值取舍；书中的罕见病筛查只是低阳性比例问题的类比，不能把该资料称为罕见病患者库。</p>
+<p>官方入口为 <a href="https://archive.ics.uci.edu/dataset/102/thyroid+disease">UCI Thyroid Disease</a>，数据 DOI 为 <a href="https://doi.org/10.24432/C5D010">10.24432/C5D010</a>，许可为 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。该目录包含多个子版本，本书规模以 <code>allhypo.data</code> 和 <code>allhypo.test</code> 为准，不能套用页面上其他子集的样本数和特征数。</p>
+<h3 id="A-17">文件、标签与规模</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>文件</th>
+<th>规模与格式</th>
+<th>本书职责</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E5%8E%9F%E5%A7%8B%E6%95%B0%E6%8D%AE/allhypo.data">allhypo.data</a></td>
+<td>2800 行；无表头，逗号分隔</td>
+<td>原始开发记录</td>
+</tr>
+<tr>
+<td><a href="../%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E5%8E%9F%E5%A7%8B%E6%95%B0%E6%8D%AE/allhypo.names">allhypo.names</a></td>
+<td>原字段及类别说明</td>
+<td>核对输入和标签</td>
+</tr>
+<tr>
+<td><a href="../%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E7%AD%9B%E6%9F%A5%E8%AE%B0%E5%BD%95_%E5%BC%80%E5%8F%91.csv">筛查记录_开发.csv</a></td>
+<td>2800 行、32 列</td>
+<td>28 个输入，另有编号、职责、原类别、二分类标签</td>
+</tr>
+<tr>
+<td><a href="../%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E4%BF%9D%E7%95%99%E6%B5%8B%E8%AF%95/allhypo.test">allhypo.test</a></td>
+<td>972 行，原始格式</td>
+<td>单独封存，未用于第 4 章比较</td>
+</tr>
+</tbody></table></div>
+<p>每条原记录的前 29 项是输入字段，最后一项包含类别及附记。整理时取末项第一个句点前的类别文字，保存在 <code>original_label</code>；<code>negative</code> 映射为 0，实际出现的三种 hypothyroid 类别合并为 1。尾部附记不作特征。</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>原类别</th>
+<th align="right">开发文件</th>
+<th align="right">原测试文件</th>
+<th align="right">合计</th>
+<th align="right">二分类标签</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>negative</td>
+<td align="right">2580</td>
+<td align="right">901</td>
+<td align="right">3481</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>compensated hypothyroid</td>
+<td align="right">154</td>
+<td align="right">40</td>
+<td align="right">194</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td>primary hypothyroid</td>
+<td align="right">64</td>
+<td align="right">31</td>
+<td align="right">95</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td>secondary hypothyroid</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">2</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td>合计</td>
+<td align="right">2800</td>
+<td align="right">972</td>
+<td align="right">3772</td>
+<td align="right">—</td>
+</tr>
+</tbody></table></div>
+<p>开发数据阳性为 220／2800，约 7.86%；两个原文件合计阳性为 291／3772，约 7.71%。两者均为特定样本中的比例，不是人群患病率。汇总原文件规模不意味着将测试记录并入开发。</p>
+<h3 id="A-18">输入字段与预处理</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>字段组</th>
+<th>整理后的列名</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>数值输入，共 6 列</td>
+<td><code>age,TSH,T3,TT4,T4U,FTI</code></td>
+</tr>
+<tr>
+<td>性别与来源，共 2 列</td>
+<td><code>sex,referral_source</code></td>
+</tr>
+<tr>
+<td>用药、询问及病史标志，共 14 列</td>
+<td><code>on_thyroxine,query_on_thyroxine,on_antithyroid_medication,sick,pregnant,thyroid_surgery,I131_treatment,query_hypothyroid,query_hyperthyroid,lithium,goitre,tumor,hypopituitary,psych</code></td>
+</tr>
+<tr>
+<td>是否测量标志，共 6 列</td>
+<td><code>TSH_measured,T3_measured,TT4_measured,T4U_measured,FTI_measured,TBG_measured</code></td>
+</tr>
+</tbody></table></div>
+<p>原字段名的空格转换为下划线，<code>?</code> 转为 CSV 空值。<code>TBG</code> 在原训练部分全部缺失，按输入规范剔除，原始文件仍保留该列；<code>TBG_measured</code> 是另一项标志。其余输入为 6 个数值列与 22 个类别列，辅助编号、职责、原类别和标签不进入模型。</p>
+<p>数值列在训练部分计算中位数、增加缺失指示并标准化；类别列用独立的 <code>missing</code> 类别填补并独热编码。填补、编码、缩放与模型在同一 Pipeline 内拟合。原记录中的 <code>age=455</code> 缺少足够依据纠正，因此保留为待核查值，不凭猜测改成某个年龄。</p>
+<h3 id="A-19">划分与评价边界</h3>
+<p>固定种子 20261011，仅对 2800 条开发记录按合并标签进行 80%／20% 分层划分。训练共 2240 条，其中阴性 2064、阳性 176；验证共 560 条，其中阴性 516、阳性 44。类别权重只改变训练处理，验证集保持原记录和原比例。</p>
+<p>主要观察阳性 Precision、Recall、F1、混淆矩阵和概率表现。现有资料没有可可靠用于患者、日期或机构分组的身份信息，重复字段也不足以确定患者身份；本书结果用于课堂诊断，不声称验证了跨患者或跨机构应用的泛化能力。阈值实验只解释错误之间的取舍，不据此制定医学诊断或筛查规则。</p>
+<h2 id="A-20">A.5 IAIO 现场赛疫苗任务</h2>
+<h3 id="A-21">背景与来源</h3>
+<p>第 5 章采用 <strong>IAIO Public Health Challenge（2026）</strong> 的题面、评分勘误、变量字典和所提供的最新版数据。数据用匿名问卷字段描述受访者，任务同时预测意愿分数与两项接种结果，并按指定年龄组检查概率排序表现。<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99/IAIO/IAIO%20Public%20Health%20Challenge.md">任务题面</a>和<a href="../%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99/IAIO/Scoring%20Clarification%20(2).pdf">评分勘误</a>给出任务背景及计分约定。</p>
+<p>题面的 Data Sharing 部分标示 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。随书数据原样复制并简化文件名，来源摘要见<a href="../%E7%AC%AC%E4%BA%94%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E6%95%B0%E6%8D%AE%E7%89%88%E6%9C%AC.json">数据版本</a>。意愿目标在字典中称为倾向指标，不能自行解释为临床量表；<code>v1</code>、<code>v2</code> 保留匿名含义，不推测具体疫苗名称。</p>
+<h3 id="A-22">文件与字段</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>文件</th>
+<th align="right">行数</th>
+<th align="right">列数</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../%E7%AC%AC%E4%BA%94%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/Train.csv">Train.csv</a></td>
+<td align="right">12934</td>
+<td align="right">39</td>
+<td><code>ID</code>、35 个输入、3 个真实目标</td>
+</tr>
+<tr>
+<td><a href="../%E7%AC%AC%E4%BA%94%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/Test.csv">Test.csv</a></td>
+<td align="right">12954</td>
+<td align="right">36</td>
+<td><code>ID</code> 与 35 个输入，不含目标真值</td>
+</tr>
+<tr>
+<td><a href="../%E7%AC%AC%E4%BA%94%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/SampleSubmission.csv">SampleSubmission.csv</a></td>
+<td align="right">12954</td>
+<td align="right">6</td>
+<td>提交列名、列序、编号顺序及年龄编码模板</td>
+</tr>
+<tr>
+<td><a href="../%E7%AC%AC%E4%BA%94%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E5%AD%97%E6%AE%B5%E5%AD%97%E5%85%B8.csv">字段字典.csv</a></td>
+<td align="right">39 个字段条目</td>
+<td align="right">分号分隔</td>
+<td>原英文变量说明</td>
+</tr>
+<tr>
+<td><a href="../%E7%AC%AC%E4%BA%94%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E5%88%92%E5%88%86.csv">划分.csv</a></td>
+<td align="right">12934</td>
+<td align="right">2</td>
+<td><code>ID</code> 与训练／验证职责</td>
+</tr>
+</tbody></table></div>
+<p>字典把编号称为 <code>respondent_id</code>，实际 CSV 使用 <code>ID</code>。本书以实际列名连接记录；编号和三个目标均不作输入。35 个输入字段如下。</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>分组</th>
+<th>字段</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>认知，2 项</td>
+<td><code>concern_level,knowledge_level</code></td>
+</tr>
+<tr>
+<td>预防行为，7 项</td>
+<td><code>prev_medication,prev_avoidance,prev_mask,prev_sanitizing,prev_distancing_gatherings,prev_distancing_external,prev_avoid_touch</code></td>
+</tr>
+<tr>
+<td>推荐与健康环境，6 项</td>
+<td><code>prof_rec_v1,prof_rec_v2,vulnerability_idx,household_infant,industry_worker,insurance_status</code></td>
+</tr>
+<tr>
+<td>对两项干预的态度，6 项</td>
+<td><code>opinion_v1_eff,opinion_v1_risk,opinion_v1_sick,opinion_v2_eff,opinion_v2_risk,opinion_v2_sick</code></td>
+</tr>
+<tr>
+<td>人口与社会类别，10 项</td>
+<td><code>age_tier,edu_level,demographic_group,gender_id,economic_status,social_status,housing_type,employment_type,region_id,residence_type</code></td>
+</tr>
+<tr>
+<td>家庭人数与行业职业，4 项</td>
+<td><code>adults_in_res,children_in_res,ind_code,occ_code</code></td>
+</tr>
+</tbody></table></div>
+<p>本章将 17 列作为数值输入，18 列作为类别输入。六项 <code>opinion_</code> 字段虽然使用 1—5 编码，但 3 表示未知，不作为态度强弱的中点；这些字段与匿名类别一起编码。年龄代码 <code>CAT_00</code>—<code>CAT_04</code> 没有提供真实年龄区间，不能根据编号推断谁更年轻。家庭人数中的 3 是封顶编码。完整处理约定见<a href="../%E7%AC%AC%E4%BA%94%E7%AB%A0/%E5%85%B1%E4%BA%AB%E6%95%B0%E6%8D%AE/%E4%BB%BB%E5%8A%A1%E9%85%8D%E7%BD%AE.json">任务配置</a>。</p>
+<p>数据包含缺失值。例如 Train 中 <code>insurance_status</code> 缺失 5773 条，<code>ind_code</code> 缺失 6272 条，<code>occ_code</code> 缺失 6325 条。数值填补和缩放、类别词表和独热编码均只在当次允许训练的记录上拟合，不能先处理全表再划分。</p>
+<h3 id="A-23">目标、评价与固定划分</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>子任务</th>
+<th>真实目标与输出</th>
+<th>评价</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>意愿回归</td>
+<td><code>willingness_score</code>，范围 0—10</td>
+<td>MAE，越小越好</td>
+</tr>
+<tr>
+<td>两项接种概率</td>
+<td><code>outcome_v1,outcome_v2</code>，真实标签为 0／1，输出正类概率</td>
+<td>分别计算 ROC-AUC</td>
+</tr>
+<tr>
+<td>指定年龄组表现</td>
+<td>真值仍为 <code>outcome_v1</code>，单独输出 <code>outcome_v1fairness</code> 概率</td>
+<td>各年龄组 AUC 的最小值</td>
+</tr>
+</tbody></table></div>
+<p>不存在第四个真实目标列。课堂基线可以复用 <code>outcome_v1</code> 的概率作为 <code>outcome_v1fairness</code>，但提交时两列必须分别输出。某组真值只有一个类别时，按题面约定记 AUC 为 0.5；其余情况下正常计算，AUC 可能低于 0.5。年龄组是指定评分分组，不自动成为交叉验证的依赖分组，也不能代表所有意义上的公平性。</p>
+<p>固定种子为 20261013，按 <code>age_tier,outcome_v1,outcome_v2</code> 的联合类别分层，训练 10347 条、验证 2587 条。所有目标、基线和消融方案共用这份编号划分。定型后再用全部 12934 条有标签记录重新拟合处理流程和模型，预测无标签 Test；本地不计算未知 Test 真值上的成绩。</p>
+<p>比赛换算先把原始指标映射为分数，两项接种分数求平均，再与意愿回归和年龄组分数三等分。较好参考边界会按赛事规则更新，随书固定边界试算只说明计分过程，不等于真实最终比赛总分。</p>
+<h3 id="A-24">提交与浏览器数据副本</h3>
+<p>提交 CSV 的六列依次为：</p>
+<p><code>ID,age_tier,willingness_score,outcome_v1,outcome_v2,outcome_v1fairness</code></p>
+<p>行数为 12954，编号顺序与模板一致；<code>CAT_00</code>—<code>CAT_04</code> 分别映射为整数 0—4。意愿值保持在 0—10，三个概率列保持在 0—1，保留连续精度，不转为类别、不额外写入索引。模板的示例预测只说明格式，不能当作测试答案。</p>
+<p>第 5 章分节互动和<a href="../%E7%AC%AC%E4%BA%94%E7%AB%A0/%E4%BA%92%E5%8A%A8/%E7%96%AB%E8%8B%97%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E5%AE%9E%E9%AA%8C%E5%8F%B0.html">疫苗机器学习实验台</a>使用上述 CSV 的浏览器副本或已保存预测。<code>null</code> 表示缺失；Test 的三个目标均无真值。浏览器与 Notebook 的求解器和训练设置可能不同，结果分别记录。手动改概率、重排记录、试算分数等操作用于计算与流程核查，不产生新的采样记录或独立评价证据。</p>
+<h2 id="A-25">A.6 教学构造、派生数据与小型计算案例</h2>
+<p>本书还有一些专门用来解释机制的数据。它们的作用是让计算过程可见，或在控制条件下比较一种变化。除明确说明来自真实记录的子表外，下表中的构造点、给定概率和期望计数均不应解释成采集得到的观测。</p>
+<h3 id="A-26">构造点集与算法机制</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>位置与材料</th>
+<th>数据或生成约定</th>
+<th>说明的知识</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1.1 节训练与新样本对照图</td>
+<td>两组各 40 个二维教学点，共用两特征之和等于 8 的固定边界；分别误判 0、5 个点</td>
+<td>同一规则在不同样本分布上的表现；不表示真实泛化误差估计</td>
+</tr>
+<tr>
+<td>1.2 节待判断位置与网格</td>
+<td>真实 Iris 测量旁增加人为位置 <code>(6.3,4.05)</code> 厘米及 49 个规则网格输入</td>
+<td>已有样本、待判断输入和预测区域的区别；网格点没有已知花名</td>
+</tr>
+<tr>
+<td>1.3 节分配与更新主例</td>
+<td>正文列出的 21 个二维教学点，示意单位，固定 K=3；其中 <code>(1,1),(2,1),(3,1)</code> 另用于均值中心比较</td>
+<td>手算距离、成员分配、中心更新和迭代目标；不属于 Iris 测量</td>
+</tr>
+<tr>
+<td>1.3 节四点聚类</td>
+<td><code>(0,0),(4,0),(0,2),(4,2)</code>，固定 K=2</td>
+<td>稳定分配不一定全局最优；上下分组平方距离和为 16，左右分组为 4</td>
+</tr>
+<tr>
+<td>1.3 节内外圆环</td>
+<td>种子 42；内环 120 点、外环 220 点</td>
+<td>非凸簇的形状；图中不是 KMeans 的拟合输出</td>
+</tr>
+<tr>
+<td>1.5 节二分类与多分类示意</td>
+<td>两个面板每类各 18 点，共 90 点；种子 151014</td>
+<td>输出类别数与边界的关系；未使用投篮模型</td>
+</tr>
+<tr>
+<td>1.4 节互动、2.1 节平方损失手算</td>
+<td>四个教学点 <code>(1,2),(5,5),(9,4),(13,7)</code> 及候选直线</td>
+<td>误差正方形与平均平方损失，和完整 Iris 回归分开</td>
+</tr>
+<tr>
+<td>2.2 节错误率与交叉熵对照</td>
+<td>四条给定的教学记录及不同概率输出</td>
+<td>类别判断相同仍可有不同交叉熵</td>
+</tr>
+<tr>
+<td>2.2 节有限最优点互动</td>
+<td><code>(x,y)=(-1,0),(1,1)</code>，截距固定为 0</td>
+<td>可分数据上交叉熵的下界与加入平方惩罚后的有限最优点</td>
+</tr>
+<tr>
+<td>2.3 节三近邻与五近邻</td>
+<td>同一教学点集，前三个近邻橙 2 蓝 1，前五个蓝 3 橙 2</td>
+<td>K 改变投票结果；不是鸢尾花的测量记录</td>
+</tr>
+<tr>
+<td>2.3 节等距近邻</td>
+<td>编号 01 为 <code>(-1,A)</code>，02 为 <code>(1,B)</code>；查询点 0，K=1</td>
+<td>等距时遍历顺序和固定编号规则的区别</td>
+</tr>
+<tr>
+<td>2.4 节 XOR</td>
+<td><code>(0,0,0),(0,1,1),(1,0,1),(1,1,0)</code>，最后一项为标签</td>
+<td>根节点零增益与后续可分结构；比较不同停止规则</td>
+</tr>
+</tbody></table></div>
+<h3 id="A-27">评价、诊断与受控扰动</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>位置与材料</th>
+<th>数据或生成约定</th>
+<th>解释边界</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3.1 节信息使用边界互动</td>
+<td>12 条构造记录</td>
+<td>演示输入选择、训练内预处理、方案选择与测试职责</td>
+</tr>
+<tr>
+<td>3.2 节误差与模型排序互动</td>
+<td>实际 30 条价格验证预测，以及另外给定的大误差计算例子</td>
+<td>实际预测与手动改动分别看待；改动后的值只用于计算练习</td>
+</tr>
+<tr>
+<td>3.3—3.4 节计数、概率与阈值练习</td>
+<td>实际投篮验证预测，另有八条给定记录、手动混淆矩阵及构造概率方案</td>
+<td>区分真实模型输出、给定算例与用户编辑结果</td>
+</tr>
+<tr>
+<td>4.1 节消息分诊</td>
+<td>IAIO 2026 笔试第 6 题给定的 3×3 计数矩阵及类别比例</td>
+<td>是题设下的统计推演，无逐条消息文本数据；详见下文</td>
+</tr>
+<tr>
+<td>4.2 节分类边界机制图</td>
+<td>人工二维点集与三种边界形状</td>
+<td>比较欠拟合与过拟合的直观关系；中间边界不代表已证实最优</td>
+</tr>
+<tr>
+<td>4.2 节多项式学习曲线图</td>
+<td>构造回归，一次与五次多项式，50 次模拟平均</td>
+<td>解释样本量与拟合能力；不是 digits 或筛查的实测结果</td>
+</tr>
+<tr>
+<td>4.2 节双月形分类互动</td>
+<td>420 条二维合成点，二分类；见下文</td>
+<td>可选的模型容量与正则化机制实验</td>
+</tr>
+<tr>
+<td>4.3 节长度／质量近邻互动</td>
+<td>人工数值记录、无标签查询点及可编辑极端值</td>
+<td>比较尺度和训练内归一化；不属于数字或筛查样本</td>
+</tr>
+<tr>
+<td>4.3、4.5 节数字派生表示</td>
+<td>真实图像的行列均值、人工编辑图及 360 条验证图的左右平移副本</td>
+<td>派生表示与扰动沿用原样本身份；人工编辑图没有自动获得真实标签</td>
+</tr>
+<tr>
+<td>4.4 节多项式正则化图</td>
+<td>同一批带噪构造观测，用 12 次多项式比较约束强度</td>
+<td>用于观察拟合形状，不和数字分类成绩合并统计</td>
+</tr>
+<tr>
+<td>4.5 节筛查比例试算</td>
+<td>按给定比例对既有分类表现重加权</td>
+<td>依赖条件识别率保持不变的假设，不是新收集的人群数据</td>
+</tr>
+<tr>
+<td>5.3 节 AUC 手算</td>
+<td>来自真实验证预测的四条记录及可编辑副本</td>
+<td>检查正负样本排序；四条记录的结果不代表全体验证成绩，编辑概率不代表重新训练模型</td>
+</tr>
+<tr>
+<td>第 5 章预测核查与评分试算</td>
+<td>已保存的 2587 条验证预测、12954 条最终预测及其操作副本</td>
+<td>核查对齐、范围、指标和提交；不新增目标真值</td>
+</tr>
+</tbody></table></div>
+<p><strong>消息分诊案例。</strong> 题设的训练计数矩阵为 <code>[[200,30,20],[30,270,50],[10,30,360]]</code>，行是真实 U／S／N，列是预测 U／S／N。部署类别比例改为 0.05／0.15／0.80，并假设各真实类别被分到各预测列的比例保持不变。按 14000 条消息折算，得到的是期望计数；紧急类精确率为 <code>560/(560+180+280)</code>，约 54.90%。案例改编自 IAIO 2026 笔试试题，逐项计算见 4.1 节，不能把 14000 当作新采集的样本量。</p>
+<p><strong>双月形合成数据。</strong> 4.2 节选做互动使用 <code>make_moons(n_samples=420, noise=0.23, random_state=20261018)</code>，按类别分层划为训练 240 条、验证 180 条。标准化只在训练部分拟合。不同架构和正则化强度共用这批点；每种配置的多次初始化按训练目标选择，不用验证标签挑初始化。<a href="../%E7%AC%AC%E5%9B%9B%E7%AB%A0/4.2_%E6%AC%A0%E6%8B%9F%E5%90%88%E3%80%81%E8%BF%87%E6%8B%9F%E5%90%88%E4%B8%8E%E4%B8%A4%E7%B1%BB%E6%9B%B2%E7%BA%BF/%E5%AE%9E%E9%AA%8C/MLP%E8%BE%B9%E7%95%8C%E5%A4%8D%E7%AE%97.py">复算源码</a>保留生成方法和训练约定。该互动没有额外的独立测试集。</p>
+<p>其余 sigmoid、交叉熵、信息熵、二次损失等曲线直接按正文函数计算；坐标网格用于绘制函数或决策区域，不是另一份观测数据。真实照片用于介绍对象和场景，也不等于训练样本中的图像字段。各节结果文件记录模型对已有数据的处理与预测，使用时应同时保留样本编号、数据职责和对应配置。</p>
+</section>
+<section class="appendix appendix-B" id="appendix-B"><h1 id="B-1">附录 B 图片和表格列表</h1>
+<p>本附录收录五章正文中的插图、拓展阅读图、表格及算法框。图名由正文图注和图片标题简写，沿用现有编号；组合图按一个编号列出。正文未编号的室外篮球架照片以“附图 2-1”作为本附录检索号。</p>
+<h2 id="B-2">B.1 图片列表</h2>
+<h3 id="B-3">第 1 章</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>编号</th>
+<th>图名</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>图 1-0-1</td>
+<td>第一章结构与核心内容思维导图</td>
+</tr>
+<tr>
+<td>图 1-1-1</td>
+<td>花园中的鸢尾花种植区</td>
+</tr>
+<tr>
+<td>图 1-1-2</td>
+<td>三个问题所需证据不同：规则、历史记录与相似性约定</td>
+</tr>
+<tr>
+<td>图 1-1-3</td>
+<td>规则方法与学习方法的流程对照</td>
+</tr>
+<tr>
+<td>图 1-1-4</td>
+<td>猫狗图片与标签经过学习形成识别模型</td>
+</tr>
+<tr>
+<td>图 1-1-5</td>
+<td>训练数据形成模型，固定模型处理新样本并接受评价</td>
+</tr>
+<tr>
+<td>图 1-1-6</td>
+<td>盆栽售前估价时间线，区分已知信息与未来成交结果</td>
+</tr>
+<tr>
+<td>图 1-1-7</td>
+<td>苗圃中的盆栽</td>
+</tr>
+<tr>
+<td>图 1-1-8</td>
+<td>任务说明卡的四个部分：对象输入、输出、使用时刻与成功标准</td>
+</tr>
+<tr>
+<td>图 1-1-9</td>
+<td>已有经验与新情形之间的适用边界</td>
+</tr>
+<tr>
+<td>图 1-1-10</td>
+<td>训练与新样本的分布差异</td>
+</tr>
+<tr>
+<td>图 1-2-1</td>
+<td>三种鸢尾花的真实照片拼图</td>
+</tr>
+<tr>
+<td>图 1-2-2</td>
+<td>统一 Iris 表的真实前五行</td>
+</tr>
+<tr>
+<td>图 1-2-3</td>
+<td>同一列在不同任务中的角色</td>
+</tr>
+<tr>
+<td>图 1-2-4</td>
+<td>图像特征与猫狗类别输出</td>
+</tr>
+<tr>
+<td>图 1-2-5</td>
+<td>有标签花卉与待判断的新位置</td>
+</tr>
+<tr>
+<td>图 1-2-6</td>
+<td>真实 Iris 四维测量经过 KMeans 后形成三个簇的前后对照</td>
+</tr>
+<tr>
+<td>图 1-2-7</td>
+<td>同批 150 条记录的测量与价格散点图</td>
+</tr>
+<tr>
+<td>图 1-3-1</td>
+<td>初始化后交替进行样本分配与均值更新</td>
+</tr>
+<tr>
+<td>图 1-3-2</td>
+<td>21 个教学点的一轮分配与中心更新</td>
+</tr>
+<tr>
+<td>图 1-3-3</td>
+<td>三中心最近区域及样本 E 到三个中心的距离平方</td>
+</tr>
+<tr>
+<td>图 1-3-4</td>
+<td>KMeans 目标值变化与稳定分组</td>
+</tr>
+<tr>
+<td>图 1-3-5</td>
+<td>固定三个成员时，均值中心使距离平方和最小</td>
+</tr>
+<tr>
+<td>图 1-3-6</td>
+<td>同一数据的两种稳定分配</td>
+</tr>
+<tr>
+<td>图 1-3-7</td>
+<td>鸢尾花聚类的投影与簇大小</td>
+</tr>
+<tr>
+<td>图 1-3-8</td>
+<td>相同四维标准化输入下两次单次初始化的结果</td>
+</tr>
+<tr>
+<td>图 1-3-9</td>
+<td>KMeans 分组与同一批记录的花名对照</td>
+</tr>
+<tr>
+<td>图 1-3-10</td>
+<td>相同花瓣坐标的两条记录在萼片投影中位置不同</td>
+</tr>
+<tr>
+<td>图 1-3-11</td>
+<td>内外圆环的形状分组</td>
+</tr>
+<tr>
+<td>图 1-3-12</td>
+<td>同一遥感图像在不同 K 下的像素分组示意</td>
+</tr>
+<tr>
+<td>图 1-4-1</td>
+<td>记录划分和训练预测评价中的数据流向</td>
+</tr>
+<tr>
+<td>图 1-4-2</td>
+<td>直线模型如何从 4 厘米读取价格预测</td>
+</tr>
+<tr>
+<td>图 1-4-3</td>
+<td>单条记录的绝对误差与 30 条验证记录的平均绝对误差</td>
+</tr>
+<tr>
+<td>图 1-4-4</td>
+<td>线性回归在三个品类上的误差方向和平均绝对误差</td>
+</tr>
+<tr>
+<td>图 1-4-5</td>
+<td>按样本编号把输入经固定直线模型转为预测结果</td>
+</tr>
+<tr>
+<td>图 1-5-1</td>
+<td>二分类与多分类的输出区别</td>
+</tr>
+<tr>
+<td>图 1-5-2</td>
+<td>训练记录中的投篮位置与实际命中标签</td>
+</tr>
+<tr>
+<td>图 1-5-3</td>
+<td>投篮任务从输入到评价解释的七步流程</td>
+</tr>
+<tr>
+<td>图 1-5-4</td>
+<td>三个集合的样本数、标签组成与职责</td>
+</tr>
+<tr>
+<td>图 1-5-5</td>
+<td>四项输入经同一棵决策树得到预测</td>
+</tr>
+<tr>
+<td>图 1-5-6</td>
+<td>固定测试顺序前八条记录的概率、类别和真实结果</td>
+</tr>
+<tr>
+<td>图 1-5-7</td>
+<td>测试集混淆矩阵和总体准确率</td>
+</tr>
+<tr>
+<td>图 1-5-8</td>
+<td>三个预定坐标带中的准确率和错误数量</td>
+</tr>
+<tr>
+<td>拓展图 1-1</td>
+<td>IBM 704 计算机的工作场景（1957 年）</td>
+</tr>
+<tr>
+<td>拓展图 1-2</td>
+<td>罗纳德·费希尔（1953 年）</td>
+</tr>
+<tr>
+<td>拓展图 1-3</td>
+<td>脉冲编码调制中的量化（1948 年）</td>
+</tr>
+<tr>
+<td>拓展图 1-4</td>
+<td>高斯肖像（1840 年）</td>
+</tr>
+</tbody></table></div>
+<h3 id="B-4">第 2 章</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>编号</th>
+<th>图名</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>图 2-0-1</td>
+<td>第二章学习路线</td>
+</tr>
+<tr>
+<td>图 2-0-2</td>
+<td>第二章思维导图</td>
+</tr>
+<tr>
+<td>图 2-1-1</td>
+<td>价格任务的前五条记录与字段角色</td>
+</tr>
+<tr>
+<td>图 2-1-2</td>
+<td>相同训练记录上的均值基线与线性预测</td>
+</tr>
+<tr>
+<td>图 2-1-3</td>
+<td>在同一坐标系中观察斜率、截距与预测变化</td>
+</tr>
+<tr>
+<td>图 2-1-4</td>
+<td>预测误差的方向与平方惩罚</td>
+</tr>
+<tr>
+<td>图 2-1-5</td>
+<td>常数模型的四个误差正方形</td>
+</tr>
+<tr>
+<td>图 2-1-6</td>
+<td>线性模型的四个误差正方形</td>
+</tr>
+<tr>
+<td>图 2-1-7</td>
+<td>参数位置与同一次迭代中的损失变化</td>
+</tr>
+<tr>
+<td>图 2-1-8</td>
+<td>基线与线性模型的验证比较</td>
+</tr>
+<tr>
+<td>图 2-1-9</td>
+<td>生物神经元的树突、细胞体与轴突</td>
+</tr>
+<tr>
+<td>图 2-1-10</td>
+<td>四项鸢尾花测量经过加权求和得到价格预测</td>
+</tr>
+<tr>
+<td>图 2-1-11</td>
+<td>同一组鸢尾花价格记录上的直线与平面</td>
+</tr>
+<tr>
+<td>图 2-2-1</td>
+<td>二分类训练数据的分布</td>
+</tr>
+<tr>
+<td>图 2-2-2</td>
+<td>同一参数切片上的错误率与交叉熵</td>
+</tr>
+<tr>
+<td>图 2-2-3</td>
+<td>罗森布拉特团队的早期感知机装置</td>
+</tr>
+<tr>
+<td>图 2-2-4</td>
+<td>早期感知机的感知、联结与响应结构</td>
+</tr>
+<tr>
+<td>图 2-2-5</td>
+<td>从线性分数到平滑概率</td>
+</tr>
+<tr>
+<td>图 2-2-6</td>
+<td>交叉熵对两种标签的惩罚</td>
+</tr>
+<tr>
+<td>图 2-2-7</td>
+<td>可分数据的交叉熵与正则化后的最优参数</td>
+</tr>
+<tr>
+<td>图 2-2-8</td>
+<td>四项特征形成预测的过程</td>
+</tr>
+<tr>
+<td>图 2-2-9</td>
+<td>阈值与二维决策边界</td>
+</tr>
+<tr>
+<td>图 2-2-10</td>
+<td>验证概率与阈值变化</td>
+</tr>
+<tr>
+<td>图 2-3-1</td>
+<td>鸢尾花近邻选择与类别投票</td>
+</tr>
+<tr>
+<td>图 2-3-2</td>
+<td>欧氏距离与曼哈顿距离的几何对照</td>
+</tr>
+<tr>
+<td>图 2-3-3</td>
+<td>同一查询样本在不同尺度方案中的近邻</td>
+</tr>
+<tr>
+<td>图 2-3-4</td>
+<td>三近邻与五近邻的投票对照</td>
+</tr>
+<tr>
+<td>图 2-3-5</td>
+<td>K 值改变时的鸢尾花分类边界</td>
+</tr>
+<tr>
+<td>图 2-3-6</td>
+<td>不同 K 值的训练与验证结果</td>
+</tr>
+<tr>
+<td>图 2-3-7</td>
+<td>等距近邻在两种并列规则和遍历顺序下的预测</td>
+</tr>
+<tr>
+<td>图 2-3-8</td>
+<td>训练样本数量与查询工作量</td>
+</tr>
+<tr>
+<td>图 2-3-9</td>
+<td>从训练尺度到验证预测的完整流程</td>
+</tr>
+<tr>
+<td>图 2-4-1</td>
+<td>用信息增益训练的鸢尾花分类树</td>
+</tr>
+<tr>
+<td>图 2-4-2</td>
+<td>根节点的阈值与两组类别计数</td>
+</tr>
+<tr>
+<td>图 2-4-3</td>
+<td>二分类的信息熵曲线和类别比例示例</td>
+</tr>
+<tr>
+<td>图 2-4-4</td>
+<td>根节点切分的信息增益计算</td>
+</tr>
+<tr>
+<td>图 2-4-5</td>
+<td>XOR 样本的零增益根划分与允许继续分裂的对照树</td>
+</tr>
+<tr>
+<td>图 2-4-6</td>
+<td>深度不同的信息熵分类树形成不同区域</td>
+</tr>
+<tr>
+<td>图 2-4-7</td>
+<td>一条实际鸢尾花记录的预测路径</td>
+</tr>
+<tr>
+<td>图 2-4-8</td>
+<td>信息熵决策树的深度与验证表现</td>
+</tr>
+<tr>
+<td>图 2-5-1</td>
+<td>随机森林的抽样、特征候选与多树训练</td>
+</tr>
+<tr>
+<td>图 2-5-2</td>
+<td>随机森林的单树概率与多树平均</td>
+</tr>
+<tr>
+<td>图 2-5-3</td>
+<td>鸢尾花价格初始预测与前三轮改进</td>
+</tr>
+<tr>
+<td>图 2-5-4</td>
+<td>实际样本的价格残差与第一轮更新</td>
+</tr>
+<tr>
+<td>图 2-5-5</td>
+<td>价格回归训练与验证逐轮损失</td>
+</tr>
+<tr>
+<td>图 2-5-6</td>
+<td>随机森林和梯度提升的训练及预测结构</td>
+</tr>
+<tr>
+<td>图 2-5-7</td>
+<td>鸢尾花三种树模型的验证结果和训练开销</td>
+</tr>
+<tr>
+<td>图 2-6-1</td>
+<td>投篮任务的训练预测与结果核对</td>
+</tr>
+<tr>
+<td>图 2-6-2</td>
+<td>六种候选模型对应的学习假设</td>
+</tr>
+<tr>
+<td>图 2-6-3</td>
+<td>投篮任务中 KNN 与决策树的训练及验证准确率</td>
+</tr>
+<tr>
+<td>图 2-6-4</td>
+<td>六个候选模型的投篮验证准确率</td>
+</tr>
+<tr>
+<td>图 2-6-5</td>
+<td>验证效果与预测时间的比较</td>
+</tr>
+<tr>
+<td>图 2-6-6</td>
+<td>各模型两种错误的数量比较</td>
+</tr>
+<tr>
+<td>图 2-6-7</td>
+<td>随机森林对验证记录的预测与核对</td>
+</tr>
+<tr>
+<td>图 2-6-8</td>
+<td>课堂小赛的预测提交与核对流程</td>
+</tr>
+<tr>
+<td>拓展图 2-1</td>
+<td>奥古斯丁·路易·柯西</td>
+</tr>
+<tr>
+<td>拓展图 2-2</td>
+<td>皮埃尔·弗朗索瓦·韦尔许尔斯特</td>
+</tr>
+<tr>
+<td>拓展图 2-3</td>
+<td>彼得·哈特（2005 年）</td>
+</tr>
+<tr>
+<td>拓展图 2-4</td>
+<td>CART 与 ID3—C4.5 的发展脉络</td>
+</tr>
+<tr>
+<td>拓展图 2-5</td>
+<td>唐纳德·杰曼（1983 年）</td>
+</tr>
+<tr>
+<td>附图 2-1</td>
+<td>室外篮球架</td>
+</tr>
+</tbody></table></div>
+<h3 id="B-5">第 3 章</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>编号</th>
+<th>图名</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>图 3-0-1</td>
+<td>鸢尾花与投篮：两类评价任务</td>
+</tr>
+<tr>
+<td>图 3-0-2</td>
+<td>本章评价路线</td>
+</tr>
+<tr>
+<td>图 3-0-3</td>
+<td>本章思维导图</td>
+</tr>
+<tr>
+<td>图 3-1-1</td>
+<td>同分布假设与训练、验证、测试的职责</td>
+</tr>
+<tr>
+<td>图 3-1-2</td>
+<td>类别覆盖与散点分布</td>
+</tr>
+<tr>
+<td>图 3-1-3</td>
+<td>实际记录与划分</td>
+</tr>
+<tr>
+<td>图 3-1-4</td>
+<td>训练内拟合与验证选择</td>
+</tr>
+<tr>
+<td>图 3-1-5</td>
+<td>预处理越界对照</td>
+</tr>
+<tr>
+<td>图 3-1-6</td>
+<td>可信比较检查表</td>
+</tr>
+<tr>
+<td>图 3-2-1</td>
+<td>回归模型与验证预测</td>
+</tr>
+<tr>
+<td>图 3-2-2</td>
+<td>验证记录的逐条误差</td>
+</tr>
+<tr>
+<td>图 3-2-3</td>
+<td>误差方向与平均绝对误差</td>
+</tr>
+<tr>
+<td>图 3-2-4</td>
+<td>平方误差的几何意义与逐项计算</td>
+</tr>
+<tr>
+<td>图 3-2-5</td>
+<td>给定误差的模型排序</td>
+</tr>
+<tr>
+<td>图 3-2-6</td>
+<td>R 平方的均值参照</td>
+</tr>
+<tr>
+<td>图 3-2-7</td>
+<td>价格与品类误差分析</td>
+</tr>
+<tr>
+<td>图 3-3-1</td>
+<td>混淆矩阵中的真实类别与预测类别</td>
+</tr>
+<tr>
+<td>图 3-3-2</td>
+<td>投篮验证集的混淆矩阵与行和核对</td>
+</tr>
+<tr>
+<td>图 3-3-3</td>
+<td>不同类别比例下全部预测负类的计数练习</td>
+</tr>
+<tr>
+<td>图 3-3-4</td>
+<td>精确率与召回率的分母对比</td>
+</tr>
+<tr>
+<td>图 3-3-5</td>
+<td>鸢尾花三分类混淆矩阵与小样本计数影响</td>
+</tr>
+<tr>
+<td>图 3-3-6</td>
+<td>同一混淆矩阵在两种给定错误代价下的贡献</td>
+</tr>
+<tr>
+<td>图 3-3-7</td>
+<td>混淆矩阵与四项分类指标</td>
+</tr>
+<tr>
+<td>图 3-3-8</td>
+<td>投篮逻辑回归的交叉熵、准确率与 F1 随训练轮次变化</td>
+</tr>
+<tr>
+<td>图 3-3-9</td>
+<td>分类阈值与 Precision、Recall、F1、Accuracy</td>
+</tr>
+<tr>
+<td>图 3-4-1</td>
+<td>投篮验证记录的命中概率分布</td>
+</tr>
+<tr>
+<td>图 3-4-2</td>
+<td>投篮前八条验证记录的概率排序与 ROC 面积</td>
+</tr>
+<tr>
+<td>图 3-4-3</td>
+<td>投篮验证概率的 ROC 曲线</td>
+</tr>
+<tr>
+<td>图 3-4-4</td>
+<td>三条记录的交叉熵计算</td>
+</tr>
+<tr>
+<td>图 3-4-5</td>
+<td>两种真实标签下的单条对数损失曲线</td>
+</tr>
+<tr>
+<td>图 3-4-6</td>
+<td>固定模型的验证阈值与错误代价比较</td>
+</tr>
+<tr>
+<td>图 3-4-7</td>
+<td>验证选阈值、冻结方案与最终测试</td>
+</tr>
+<tr>
+<td>图 3-4-8</td>
+<td>五折交叉验证的数据轮换</td>
+</tr>
+<tr>
+<td>拓展图 3-1</td>
+<td>交叉验证的早期研究脉络</td>
+</tr>
+<tr>
+<td>拓展图 3-2</td>
+<td>雷达操作员读取回波（1945 年）</td>
+</tr>
+<tr>
+<td>拓展图 3-3</td>
+<td>美国气象局报告中的气旋轨迹图（1895 年）</td>
+</tr>
+</tbody></table></div>
+<h3 id="B-6">第 4 章</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>编号</th>
+<th>图名</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>图 4-0-1</td>
+<td>从真实数字样本和筛查记录出发提出诊断问题</td>
+</tr>
+<tr>
+<td>图 4-0-2</td>
+<td>从观察证据到选择改进方向</td>
+</tr>
+<tr>
+<td>图 4-0-3</td>
+<td>模型问题诊断与改进方向思维导图</td>
+</tr>
+<tr>
+<td>图 4-1-1</td>
+<td>两个任务开发数据前五条记录的表格预览</td>
+</tr>
+<tr>
+<td>图 4-1-2</td>
+<td>数字训练记录及像素结构</td>
+</tr>
+<tr>
+<td>图 4-1-3</td>
+<td>实际数字错例拼图</td>
+</tr>
+<tr>
+<td>图 4-1-4</td>
+<td>数字验证集混淆矩阵</td>
+</tr>
+<tr>
+<td>图 4-1-5</td>
+<td>各数字类别的召回率和样本数</td>
+</tr>
+<tr>
+<td>图 4-1-6</td>
+<td>多数类对照与逻辑回归筛查结果</td>
+</tr>
+<tr>
+<td>图 4-1-7</td>
+<td>训练、验证与最终测试的数据职责</td>
+</tr>
+<tr>
+<td>图 4-1-8</td>
+<td>由错误事实到候选原因和核查实验的流程</td>
+</tr>
+<tr>
+<td>图 4-2-1</td>
+<td>同一批点上的三类分类边界</td>
+</tr>
+<tr>
+<td>图 4-2-2</td>
+<td>数字线性分类器的实际训练进程</td>
+</tr>
+<tr>
+<td>图 4-2-3</td>
+<td>树深实验的输入、控制量与输出</td>
+</tr>
+<tr>
+<td>图 4-2-4</td>
+<td>实际树深验证曲线</td>
+</tr>
+<tr>
+<td>图 4-2-5</td>
+<td>固定验证图像在不同树深下的预测</td>
+</tr>
+<tr>
+<td>图 4-2-6</td>
+<td>嵌套训练子集与固定验证记录</td>
+</tr>
+<tr>
+<td>图 4-2-7</td>
+<td>数字任务实际学习曲线</td>
+</tr>
+<tr>
+<td>图 4-2-8</td>
+<td>简单与灵活模型的学习曲线机制对照</td>
+</tr>
+<tr>
+<td>图 4-2-9</td>
+<td>模型复杂度与误差的机制关系</td>
+</tr>
+<tr>
+<td>图 4-2-10</td>
+<td>从曲线证据到核查实验</td>
+</tr>
+<tr>
+<td>图 4-3-1</td>
+<td>同一数字的像素图与行列平均灰度</td>
+</tr>
+<tr>
+<td>图 4-3-2</td>
+<td>像素与行列均值表示的训练验证对照</td>
+</tr>
+<tr>
+<td>图 4-3-3</td>
+<td>训练部分的各字段缺失数量</td>
+</tr>
+<tr>
+<td>图 4-3-4</td>
+<td>数值、类别与异常记录的不同处理</td>
+</tr>
+<tr>
+<td>图 4-3-5</td>
+<td>年龄字段完整范围和局部放大</td>
+</tr>
+<tr>
+<td>图 4-3-6</td>
+<td>像素扰动、缺失记录与可疑录入的不同核查方式</td>
+</tr>
+<tr>
+<td>图 4-3-7</td>
+<td>训练部分拟合和验证部分应用的完整流程</td>
+</tr>
+<tr>
+<td>图 4-4-1</td>
+<td>训练参数、超参数与衰减更新</td>
+</tr>
+<tr>
+<td>图 4-4-2</td>
+<td>同一多项式在不同衰减强度下的拟合</td>
+</tr>
+<tr>
+<td>图 4-4-3</td>
+<td>平方惩罚改变训练目标的等高线</td>
+</tr>
+<tr>
+<td>图 4-4-4</td>
+<td>数字分类系数与整体幅度的实际对照</td>
+</tr>
+<tr>
+<td>图 4-4-5</td>
+<td>数字分类中两种约束的实际训练损失</td>
+</tr>
+<tr>
+<td>图 4-4-6</td>
+<td>权重衰减的训练与验证比较</td>
+</tr>
+<tr>
+<td>图 4-4-7</td>
+<td>相同色标下的数字分类系数</td>
+</tr>
+<tr>
+<td>图 4-4-8</td>
+<td>不同类别权重下的混淆矩阵</td>
+</tr>
+<tr>
+<td>图 4-4-9</td>
+<td>权重与阈值组合对应的误报漏报取舍</td>
+</tr>
+<tr>
+<td>图 4-5-1</td>
+<td>观察证据到设计实验的诊断链</td>
+</tr>
+<tr>
+<td>图 4-5-2</td>
+<td>相同数字在原图和人工平移后的预测</td>
+</tr>
+<tr>
+<td>图 4-5-3</td>
+<td>人工平移前后的整体与逐类表现</td>
+</tr>
+<tr>
+<td>图 4-5-4</td>
+<td>原始图像和人工右移图像的位置统计分布</td>
+</tr>
+<tr>
+<td>图 4-5-5</td>
+<td>不同课堂假设比例下的精确率情境计算</td>
+</tr>
+<tr>
+<td>图 4-5-6</td>
+<td>不同候选原因对应的最小实验</td>
+</tr>
+<tr>
+<td>拓展图 4-1</td>
+<td>尼泰什·查瓦拉（2016 年）</td>
+</tr>
+<tr>
+<td>拓展图 4-3</td>
+<td>卡尔·皮尔逊肖像</td>
+</tr>
+<tr>
+<td>拓展图 4-4</td>
+<td>安德烈·吉洪诺夫（1975 年）</td>
+</tr>
+</tbody></table></div>
+<h3 id="B-7">第 5 章</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>编号</th>
+<th>图名</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>图 5-0-1</td>
+<td>疫苗接种用品</td>
+</tr>
+<tr>
+<td>图 5-0-2</td>
+<td>问卷填写情境</td>
+</tr>
+<tr>
+<td>图 5-0-3</td>
+<td>第五章四节内容与证据流程</td>
+</tr>
+<tr>
+<td>图 5-0-4</td>
+<td>第五章结构与核心内容思维导图</td>
+</tr>
+<tr>
+<td>图 5-1-1</td>
+<td>问卷真实数据前五条记录与字段角色</td>
+</tr>
+<tr>
+<td>图 5-1-2</td>
+<td>三个预测目标与四项评价指标</td>
+</tr>
+<tr>
+<td>图 5-1-3</td>
+<td>疫苗线性基线的 ROC 曲线与阈值检查</td>
+</tr>
+<tr>
+<td>图 5-1-4</td>
+<td>疫苗任务的固定划分与训练内预处理</td>
+</tr>
+<tr>
+<td>图 5-1-5</td>
+<td>固定训练部分的意愿分数分布与两种接种标签比例</td>
+</tr>
+<tr>
+<td>图 5-1-6</td>
+<td>固定训练部分缺失最多的八个输入字段及完整记录数量</td>
+</tr>
+<tr>
+<td>图 5-1-7</td>
+<td>匿名年龄组的独热编码</td>
+</tr>
+<tr>
+<td>图 5-1-8</td>
+<td>朴素参照与线性模型的四项验证指标</td>
+</tr>
+<tr>
+<td>图 5-1-9</td>
+<td>各年龄组验证 AUC 以及样本覆盖</td>
+</tr>
+<tr>
+<td>图 5-1-10</td>
+<td>可复现实验的记录链</td>
+</tr>
+<tr>
+<td>图 5-2-1</td>
+<td>疫苗模型对照的条件与四项实测指标</td>
+</tr>
+<tr>
+<td>图 5-2-2</td>
+<td>固定训练部分按专业推荐回答分组的两种疫苗实际接种比例</td>
+</tr>
+<tr>
+<td>图 5-2-3</td>
+<td>态度与推荐两组字段的四格消融及重新训练路径</td>
+</tr>
+<tr>
+<td>图 5-2-4</td>
+<td>四个森林版本在四项指标上的消融结果</td>
+</tr>
+<tr>
+<td>图 5-2-5</td>
+<td>四格消融的年龄组 AUC 及各组样本量</td>
+</tr>
+<tr>
+<td>图 5-2-6</td>
+<td>本章模型对照与消融的证据决策记录</td>
+</tr>
+<tr>
+<td>图 5-3-1</td>
+<td>AI 建模建议的核查与取舍</td>
+</tr>
+<tr>
+<td>图 5-3-2</td>
+<td>疫苗建模请求与实验假设卡</td>
+</tr>
+<tr>
+<td>图 5-3-3</td>
+<td>目标、信息流、指标和文件四层核查</td>
+</tr>
+<tr>
+<td>图 5-3-4</td>
+<td>四条真实疫苗记录的概率排序与阈值核查</td>
+</tr>
+<tr>
+<td>图 5-4-1</td>
+<td>定型时并列检查四项指标与证据条件</td>
+</tr>
+<tr>
+<td>图 5-4-2</td>
+<td>开发阶段与最终拟合的数据职责及实际预测</td>
+</tr>
+<tr>
+<td>图 5-4-3</td>
+<td>实际六列表格以及按编号恢复顺序</td>
+</tr>
+<tr>
+<td>图 5-4-4</td>
+<td>真实测试预测分布和文件读回检查</td>
+</tr>
+<tr>
+<td>图 5-4-5</td>
+<td>本章验证结果在固定参照下的换算过程</td>
+</tr>
+<tr>
+<td>图 5-4-6</td>
+<td>真实验证意愿残差与年龄组分布</td>
+</tr>
+<tr>
+<td>图 5-4-7</td>
+<td>从失败层次到下一步证据的复盘</td>
+</tr>
+<tr>
+<td>拓展图 5-1</td>
+<td>布拉德利·埃弗龙（2007 年）</td>
+</tr>
+<tr>
+<td>拓展图 5-2</td>
+<td>洛桑草地试验的样本对照（1905 年）</td>
+</tr>
+<tr>
+<td>拓展图 5-3</td>
+<td>Ladder 排行榜反馈机制</td>
+</tr>
+</tbody></table></div>
+<h2 id="B-8">B.2 表格列表</h2>
+<p>已有表号照录。正文中尚未编号的表格使用本附录的检索号“附表 n-m”：n 为章号，m 为该章未编号表格的出现顺序。该检索号仅用于本表，不代表原文已有表号。数据表以图片形式呈现时，按原有图号收在 B.1。</p>
+<h3 id="B-9">第 1 章</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>编号</th>
+<th>表名</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>附表 1-1</td>
+<td>第 1 章学习任务与能力目标</td>
+</tr>
+<tr>
+<td>附表 1-2</td>
+<td>鸢尾花价格预测与分组的任务说明</td>
+</tr>
+<tr>
+<td>附表 1-3</td>
+<td>分类、回归与聚类的输入和输出</td>
+</tr>
+<tr>
+<td>附表 1-4</td>
+<td>散点图的观察顺序</td>
+</tr>
+<tr>
+<td>附表 1-5</td>
+<td>KMeans 手算的 21 个教学点</td>
+</tr>
+<tr>
+<td>附表 1-6</td>
+<td>KMeans 算法符号说明</td>
+</tr>
+<tr>
+<td>附表 1-7</td>
+<td>鸢尾花各簇的样本数与测量均值</td>
+</tr>
+<tr>
+<td>附表 1-8</td>
+<td>鸢尾花价格回归的任务约定</td>
+</tr>
+<tr>
+<td>附表 1-9</td>
+<td>训练、预测与评价的阶段职责</td>
+</tr>
+<tr>
+<td>附表 1-10</td>
+<td>投篮数据字段及其用途</td>
+</tr>
+<tr>
+<td>附表 1-11</td>
+<td>第 1 章核心能力与学习成果</td>
+</tr>
+</tbody></table></div>
+<h3 id="B-10">第 2 章</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>编号</th>
+<th>表名</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>附表 2-1</td>
+<td>第 2 章学习任务与能力目标</td>
+</tr>
+<tr>
+<td>附表 2-2</td>
+<td>均值基线与线性回归的误差比较</td>
+</tr>
+<tr>
+<td>附表 2-3</td>
+<td>不同 K 值的训练与验证正确率</td>
+</tr>
+<tr>
+<td>附表 2-4</td>
+<td>评价一次切分与评价整棵树的证据</td>
+</tr>
+<tr>
+<td>附表 2-5</td>
+<td>树深、叶节点数与分类正确率</td>
+</tr>
+<tr>
+<td>附表 2-6</td>
+<td>从鸢尾花分类迁移到投篮分类的核查项</td>
+</tr>
+</tbody></table></div>
+<h3 id="B-11">第 3 章</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>编号</th>
+<th>表名</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>附表 3-1</td>
+<td>第 3 章学习任务与能力目标</td>
+</tr>
+<tr>
+<td>附表 3-2</td>
+<td>同分布假设与评价情境</td>
+</tr>
+<tr>
+<td>附表 3-3</td>
+<td>鸢尾花价格回归的四项验证指标</td>
+</tr>
+<tr>
+<td>附表 3-4</td>
+<td>分类阈值与精确率、召回率</td>
+</tr>
+<tr>
+<td>附表 3-5</td>
+<td>投篮分类评价量及其含义</td>
+</tr>
+<tr>
+<td>附表 3-6</td>
+<td>四条记录上准确率与交叉熵的比较</td>
+</tr>
+<tr>
+<td>附表 3-7</td>
+<td>冻结阈值后的验证与测试结果</td>
+</tr>
+</tbody></table></div>
+<h3 id="B-12">第 4 章</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>编号</th>
+<th>表名</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>附表 4-1</td>
+<td>第 4 章学习任务与能力目标</td>
+</tr>
+<tr>
+<td>附表 4-2</td>
+<td>消息分诊的三分类混淆矩阵</td>
+</tr>
+<tr>
+<td>附表 4-3</td>
+<td>消息分诊的证据与待核查原因</td>
+</tr>
+<tr>
+<td>附表 4-4</td>
+<td>验证曲线、学习曲线与训练进程的区别</td>
+</tr>
+<tr>
+<td>附表 4-5</td>
+<td>权重衰减强度与数字分类结果</td>
+</tr>
+</tbody></table></div>
+<h3 id="B-13">第 5 章</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>编号</th>
+<th>表名</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>附表 5-1</td>
+<td>第 5 章学习环节与核心问题</td>
+</tr>
+<tr>
+<td>附表 5-2</td>
+<td>疫苗任务的输出、评价指标与改善方向</td>
+</tr>
+<tr>
+<td>表 5-2-1</td>
+<td>四格消融实验伪代码</td>
+</tr>
+<tr>
+<td>附表 5-3</td>
+<td>将建模建议转化为可检验问题</td>
+</tr>
+<tr>
+<td>附表 5-4</td>
+<td>用于 AUC 手算核查的四条疫苗记录</td>
+</tr>
+<tr>
+<td>附表 5-5</td>
+<td>预测文件的结构、数值与语义检查</td>
+</tr>
+</tbody></table></div>
+<h2 id="B-14">B.3 算法框列表</h2>
+<p>算法框沿用正文独立编号，便于查找伪代码。</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>编号</th>
+<th>算法名</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>算法 1-1</td>
+<td>KMeans 的基本迭代</td>
+</tr>
+<tr>
+<td>算法 2-1</td>
+<td>线性回归的批量梯度下降</td>
+</tr>
+<tr>
+<td>算法 2-2</td>
+<td>逻辑回归的批量梯度下降</td>
+</tr>
+<tr>
+<td>算法 2-3</td>
+<td>KNN 的训练集准备</td>
+</tr>
+<tr>
+<td>算法 2-4</td>
+<td>KNN 的近邻查询与分类</td>
+</tr>
+<tr>
+<td>算法 2-5</td>
+<td>按信息增益建立决策树</td>
+</tr>
+<tr>
+<td>算法 2-6</td>
+<td>随机森林的训练</td>
+</tr>
+<tr>
+<td>算法 2-7</td>
+<td>随机森林的概率汇总与预测</td>
+</tr>
+</tbody></table></div>
+<h2 id="B-15">B.4 数学速查附图</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>编号</th>
+<th>图名</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>附图 F-1</td>
+<td>第一章教学点 E 与初始中心的距离平方</td>
+</tr>
+<tr>
+<td>附图 F-2</td>
+<td>从旧参数出发的一次同时更新</td>
+</tr>
+</tbody></table></div>
+</section>
+<section class="appendix appendix-C" id="appendix-C"><h1 id="C-1">附录 C 参考文献</h1>
+<p>本表收录正文、拓展阅读与附录所用的公开出版物、研究论文及比赛试题。同一著作或论文只列一次；同一赛题的题面、评分说明与勘误合并著录。中文文献按作者姓氏拼音排列，外文文献按第一作者姓氏或机构名称排列。文献采用作者—年份制；[M] 表示专著，[J] 表示期刊论文，[C] 表示会议论文，[R] 表示研究报告，[A] 表示预印本，[Z] 表示比赛试题等其他文献，/OL 表示在线版本。数据文件的背景与获取方式见附录 A。</p>
+<h2 id="C-2">中文文献</h2>
+<p><a id="ref-jiang-2024"></a></p>
+<p>姜伟生, 2024. 机器学习：全彩图解 + 微课 + Python 编程[M]. 北京：清华大学出版社. ISBN: 9787302666769. <a href="https://www.tup.com.cn/bookscenter/book_09668801.html">出版信息</a>.</p>
+<p><a id="ref-noai-2024"></a></p>
+<p>NOAI 赛事组委会, 2024. 球星投篮命中率预测任务：第二轮试题第 1 题[Z/OL]. 2025 年教学测试复用版. <a href="https://www.qidianstudio.com/competitions/5135119121">比赛题面</a>.</p>
+<p><a id="ref-yao-2022"></a></p>
+<p>姚期智, 主编, 2022. 人工智能[M]. 北京：清华大学出版社. ISBN: 9787302612797.</p>
+<h2 id="C-3">外文文献</h2>
+<p><a id="ref-amit-1997"></a></p>
+<p>AMIT Y, GEMAN D, 1997. Shape quantization and recognition with randomized trees[J/OL]. Neural Computation, 9(7): 1545–1588. DOI: <a href="https://doi.org/10.1162/neco.1997.9.7.1545">10.1162/neco.1997.9.7.1545</a>.</p>
+<p><a id="ref-arthur-2007"></a></p>
+<p>ARTHUR D, VASSILVITSKII S, 2007. k-means++: the advantages of careful seeding[C/OL]//Proceedings of the Eighteenth Annual ACM-SIAM Symposium on Discrete Algorithms. Philadelphia: SIAM: 1027–1035. <a href="https://theory.stanford.edu/~sergei/papers/kMeansPP-soda.pdf">论文全文</a>.</p>
+<p><a id="ref-bentley-1975"></a></p>
+<p>BENTLEY J L, 1975. Multidimensional binary search trees used for associative searching[J/OL]. Communications of the ACM, 18(9): 509–517. DOI: <a href="https://doi.org/10.1145/361002.361007">10.1145/361002.361007</a>.</p>
+<p><a id="ref-berkson-1944"></a></p>
+<p>BERKSON J, 1944. Application of the logistic function to bio-assay[J/OL]. Journal of the American Statistical Association, 39(227): 357–365. DOI: <a href="https://doi.org/10.1080/01621459.1944.10500699">10.1080/01621459.1944.10500699</a>.</p>
+<p><a id="ref-blum-2015"></a></p>
+<p>BLUM A, HARDT M, 2015. The Ladder: a reliable leaderboard for machine learning competitions[C/OL]//Proceedings of the 32nd International Conference on Machine Learning. PMLR, 37: 1006–1014. <a href="https://proceedings.mlr.press/v37/blum15.html">论文与出版信息</a>.</p>
+<p><a id="ref-bottou-2010"></a></p>
+<p>BOTTOU L, 2010. Large-scale machine learning with stochastic gradient descent[C/OL]//Proceedings of COMPSTAT&#39;2010. Heidelberg: Physica-Verlag: 177–186. <a href="https://leon.bottou.org/publications/pdf/compstat-2010.pdf">论文全文</a>.</p>
+<p><a id="ref-bottou-2018"></a></p>
+<p>BOTTOU L, CURTIS F E, NOCEDAL J, 2018. Optimization methods for large-scale machine learning[J/OL]. SIAM Review, 60(2): 223–311. DOI: <a href="https://doi.org/10.1137/16M1080173">10.1137/16M1080173</a>.</p>
+<p><a id="ref-breiman-1984"></a></p>
+<p>BREIMAN L, FRIEDMAN J H, OLSHEN R A, et al., 1984. Classification and regression trees[M]. Belmont, CA: Wadsworth International Group.</p>
+<p><a id="ref-breiman-1996"></a></p>
+<p>BREIMAN L, 1996. Bagging predictors[J/OL]. Machine Learning, 24(2): 123–140. DOI: <a href="https://doi.org/10.1007/BF00058655">10.1007/BF00058655</a>.</p>
+<p><a id="ref-breiman-2001"></a></p>
+<p>BREIMAN L, 2001. Random forests[J/OL]. Machine Learning, 45(1): 5–32. DOI: <a href="https://doi.org/10.1023/A:1010933404324">10.1023/A:1010933404324</a>.</p>
+<p><a id="ref-brier-1950"></a></p>
+<p>BRIER G W, 1950. Verification of forecasts expressed in terms of probability[J/OL]. Monthly Weather Review, 78(1): 1–3. DOI: <a href="https://doi.org/10.1175/1520-0493%281950%29078%3C0001%3AVOFEIT%3E2.0.CO%3B2">10.1175/1520-0493(1950)078&lt;0001:VOFEIT&gt;2.0.CO;2</a>.</p>
+<p><a id="ref-cauchy-1847"></a></p>
+<p>CAUCHY A L, 1847. Méthode générale pour la résolution des systèmes d&#39;équations simultanées[J/OL]. Comptes rendus hebdomadaires des séances de l&#39;Académie des sciences, 25: 536–538. <a href="https://cs.uwaterloo.ca/~y328yu/classics/cauchy-fr.pdf">原文扫描</a>.</p>
+<p><a id="ref-chawla-2002"></a></p>
+<p>CHAWLA N V, BOWYER K W, HALL L O, et al., 2002. SMOTE: synthetic minority over-sampling technique[J/OL]. Journal of Artificial Intelligence Research, 16: 321–357. DOI: <a href="https://doi.org/10.1613/jair.953">10.1613/jair.953</a>.</p>
+<p><a id="ref-cover-1967"></a></p>
+<p>COVER T M, HART P E, 1967. Nearest neighbor pattern classification[J/OL]. IEEE Transactions on Information Theory, 13(1): 21–27. DOI: <a href="https://doi.org/10.1109/TIT.1967.1053964">10.1109/TIT.1967.1053964</a>.</p>
+<p><a id="ref-cox-1958"></a></p>
+<p>COX D R, 1958. The regression analysis of binary sequences[J/OL]. Journal of the Royal Statistical Society: Series B (Methodological), 20(2): 215–232. DOI: <a href="https://doi.org/10.1111/j.2517-6161.1958.tb00292.x">10.1111/j.2517-6161.1958.tb00292.x</a>.</p>
+<p><a id="ref-efron-1979"></a></p>
+<p>EFRON B, 1979. Bootstrap methods: another look at the jackknife[J/OL]. The Annals of Statistics, 7(1): 1–26. DOI: <a href="https://doi.org/10.1214/aos/1176344552">10.1214/aos/1176344552</a>.</p>
+<p><a id="ref-efron-1987"></a></p>
+<p>EFRON B, 1987. Better bootstrap confidence intervals[J/OL]. Journal of the American Statistical Association, 82(397): 171–185. DOI: <a href="https://doi.org/10.1080/01621459.1987.10478410">10.1080/01621459.1987.10478410</a>.</p>
+<p><a id="ref-efron-2014"></a></p>
+<p>EFRON B, 2014. Estimation and accuracy after model selection[J/OL]. Journal of the American Statistical Association, 109(507): 991–1007. DOI: <a href="https://doi.org/10.1080/01621459.2013.823775">10.1080/01621459.2013.823775</a>.</p>
+<p><a id="ref-fawcett-2006"></a></p>
+<p>FAWCETT T, 2006. An introduction to ROC analysis[J/OL]. Pattern Recognition Letters, 27(8): 861–874. DOI: <a href="https://doi.org/10.1016/j.patrec.2005.10.010">10.1016/j.patrec.2005.10.010</a>.</p>
+<p><a id="ref-fisher-1926"></a></p>
+<p>FISHER R A, 1926. The arrangement of field experiments[J/OL]. Journal of the Ministry of Agriculture of Great Britain, 33: 503–513. <a href="https://digital.library.adelaide.edu.au/items/218bf1e2-9ed8-418e-a2b8-f8c41aadda46/full">作者论文档案</a>.</p>
+<p><a id="ref-fisher-1932"></a></p>
+<p>FISHER R A, 1932. Principles of plot experimentation in relation to the statistical interpretation of the results[C/OL]//The technique of field experiments. Harpenden: Rothamsted Experimental Station: 11–13. <a href="https://www.era.rothamsted.ac.uk/eradoc/article/Conf13-10-12">原始会议报告</a>.</p>
+<p><a id="ref-fisher-1936"></a></p>
+<p>FISHER R A, 1936. The use of multiple measurements in taxonomic problems[J/OL]. Annals of Eugenics, 7(2): 179–188. DOI: <a href="https://doi.org/10.1111/j.1469-1809.1936.tb02137.x">10.1111/j.1469-1809.1936.tb02137.x</a>.</p>
+<p><a id="ref-fix-1951"></a></p>
+<p>FIX E, HODGES J L, 1951. Discriminatory analysis: nonparametric discrimination—consistency properties[R/OL]. Project 21-49-004, Report 4. Randolph Field, TX: USAF School of Aviation Medicine. <a href="https://cs.nyu.edu/home/people/in_memoriam/roweis/csc2515-2006/readings/fix_hodges_51.pdf">原始报告</a>.</p>
+<p><a id="ref-freund-1997"></a></p>
+<p>FREUND Y, SCHAPIRE R E, 1997. A decision-theoretic generalization of on-line learning and an application to boosting[J/OL]. Journal of Computer and System Sciences, 55(1): 119–139. DOI: <a href="https://doi.org/10.1006/jcss.1997.1504">10.1006/jcss.1997.1504</a>.</p>
+<p><a id="ref-friedman-2001"></a></p>
+<p>FRIEDMAN J H, 2001. Greedy function approximation: a gradient boosting machine[J/OL]. The Annals of Statistics, 29(5): 1189–1232. DOI: <a href="https://doi.org/10.1214/aos/1013203451">10.1214/aos/1013203451</a>.</p>
+<p><a id="ref-gauss-1809"></a></p>
+<p>GAUSS C F, 1809. Theoria motus corporum coelestium in sectionibus conicis solem ambientium[M/OL]. Hamburg: Friedrich Perthes und I. H. Besser. <a href="https://www.e-rara.ch/zut/content/titleinfo/142787?lang=en">原著与馆藏记录</a>.</p>
+<p><a id="ref-geisser-1975"></a></p>
+<p>GEISSER S, 1975. The predictive sample reuse method with applications[J/OL]. Journal of the American Statistical Association, 70(350): 320–328. DOI: <a href="https://doi.org/10.1080/01621459.1975.10479865">10.1080/01621459.1975.10479865</a>.</p>
+<p><a id="ref-han-2005"></a></p>
+<p>HAN H, WANG W Y, MAO B H, 2005. Borderline-SMOTE: a new over-sampling method in imbalanced data sets learning[C/OL]//Advances in Intelligent Computing. Berlin: Springer: 878–887. DOI: <a href="https://doi.org/10.1007/11538059_91">10.1007/11538059_91</a>.</p>
+<p><a id="ref-hanley-1982"></a></p>
+<p>HANLEY J A, MCNEIL B J, 1982. The meaning and use of the area under a receiver operating characteristic (ROC) curve[J/OL]. Radiology, 143(1): 29–36. DOI: <a href="https://doi.org/10.1148/radiology.143.1.7063747">10.1148/radiology.143.1.7063747</a>.</p>
+<p><a id="ref-hardt-2017"></a></p>
+<p>HARDT M, 2017. Climbing a shaky ladder: better adaptive risk estimation[A/OL]. arXiv: 1706.02733. <a href="https://arxiv.org/abs/1706.02733">论文全文与版本记录</a>.</p>
+<p><a id="ref-ho-1998"></a></p>
+<p>HO T K, 1998. The random subspace method for constructing decision forests[J/OL]. IEEE Transactions on Pattern Analysis and Machine Intelligence, 20(8): 832–844. DOI: <a href="https://doi.org/10.1109/34.709601">10.1109/34.709601</a>.</p>
+<p><a id="ref-hoerl-1970"></a></p>
+<p>HOERL A E, KENNARD R W, 1970. Ridge regression: biased estimation for nonorthogonal problems[J/OL]. Technometrics, 12(1): 55–67. DOI: <a href="https://doi.org/10.1080/00401706.1970.10488634">10.1080/00401706.1970.10488634</a>.</p>
+<p><a id="ref-hotelling-1933"></a></p>
+<p>HOTELLING H, 1933. Analysis of a complex of statistical variables into principal components[J/OL]. Journal of Educational Psychology, 24(6): 417–441. DOI: <a href="https://doi.org/10.1037/h0071325">10.1037/h0071325</a>.</p>
+<p><a id="ref-iaio-2026a"></a></p>
+<p>INTERNATIONAL ARTIFICIAL INTELLIGENCE OLYMPIAD, 2026a. AI Olympiad, February 2026: questions with marking[Z]. Scientific Round. 第 6 题，11–14 页.</p>
+<p><a id="ref-iaio-2026b"></a></p>
+<p>INTERNATIONAL ARTIFICIAL INTELLIGENCE OLYMPIAD, 2026b. IAIO Public Health Challenge[Z]. Practical Round. 含题面、FAQ 与 Scoring Clarification；题面版本：2026-02-26.</p>
+<p><a id="ref-legendre-1805"></a></p>
+<p>LEGENDRE A M, 1805. Nouvelles méthodes pour la détermination des orbites des comètes[M/OL]. Paris: Firmin Didot. <a href="https://catalogue.bnf.fr/ark:/12148/cb30775990h">法国国家图书馆书目</a>.</p>
+<p><a id="ref-lloyd-1982"></a></p>
+<p>LLOYD S P, 1982. Least squares quantization in PCM[J/OL]. IEEE Transactions on Information Theory, 28(2): 129–137. DOI: <a href="https://doi.org/10.1109/TIT.1982.1056489">10.1109/TIT.1982.1056489</a>.</p>
+<p><a id="ref-loshchilov-2019"></a></p>
+<p>LOSHCHILOV I, HUTTER F, 2019. Decoupled weight decay regularization[C/OL]//International Conference on Learning Representations. <a href="https://arxiv.org/abs/1711.05101">论文与版本记录</a>.</p>
+<p><a id="ref-macqueen-1967"></a></p>
+<p>MACQUEEN J, 1967. Some methods for classification and analysis of multivariate observations[C/OL]//Proceedings of the Fifth Berkeley Symposium on Mathematical Statistics and Probability. Vol. 1. Berkeley: University of California Press: 281–297. <a href="https://projecteuclid.org/euclid.bsmsp/1200512992">论文全文</a>.</p>
+<p><a id="ref-murphy-1973"></a></p>
+<p>MURPHY A H, 1973. A new vector partition of the probability score[J/OL]. Journal of Applied Meteorology, 12(4): 595–600. DOI: <a href="https://doi.org/10.1175/1520-0450%281973%29012%3C0595%3AANVPOT%3E2.0.CO%3B2">10.1175/1520-0450(1973)012&lt;0595:ANVPOT&gt;2.0.CO;2</a>.</p>
+<p><a id="ref-pearson-1901"></a></p>
+<p>PEARSON K, 1901. On lines and planes of closest fit to systems of points in space[J/OL]. The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science, 2(11): 559–572. DOI: <a href="https://doi.org/10.1080/14786440109462720">10.1080/14786440109462720</a>.</p>
+<p><a id="ref-pedregosa-2011"></a></p>
+<p>PEDREGOSA F, VAROQUAUX G, GRAMFORT A, et al., 2011. Scikit-learn: machine learning in Python[J/OL]. Journal of Machine Learning Research, 12: 2825–2830. <a href="https://jmlr.org/papers/v12/pedregosa11a.html">论文与出版信息</a>.</p>
+<p><a id="ref-peterson-1954"></a></p>
+<p>PETERSON W W, BIRDSALL T G, FOX W C, 1954. The theory of signal detectability[J/OL]. Transactions of the IRE Professional Group on Information Theory, 4(4): 171–212. DOI: <a href="https://doi.org/10.1109/TIT.1954.1057460">10.1109/TIT.1954.1057460</a>.</p>
+<p><a id="ref-quinlan-1986"></a></p>
+<p>QUINLAN J R, 1986. Induction of decision trees[J/OL]. Machine Learning, 1(1): 81–106. DOI: <a href="https://doi.org/10.1007/BF00116251">10.1007/BF00116251</a>.</p>
+<p><a id="ref-quinlan-1993"></a></p>
+<p>QUINLAN J R, 1993. C4.5: programs for machine learning[M]. San Mateo, CA: Morgan Kaufmann.</p>
+<p><a id="ref-robbins-1951"></a></p>
+<p>ROBBINS H, MONRO S, 1951. A stochastic approximation method[J/OL]. The Annals of Mathematical Statistics, 22(3): 400–407. DOI: <a href="https://doi.org/10.1214/aoms/1177729586">10.1214/aoms/1177729586</a>.</p>
+<p><a id="ref-rosenblatt-1958"></a></p>
+<p>ROSENBLATT F, 1958. The perceptron: a probabilistic model for information storage and organization in the brain[J/OL]. Psychological Review, 65(6): 386–408. DOI: <a href="https://doi.org/10.1037/h0042519">10.1037/h0042519</a>.</p>
+<p><a id="ref-rumelhart-1986"></a></p>
+<p>RUMELHART D E, HINTON G E, WILLIAMS R J, 1986. Learning representations by back-propagating errors[J/OL]. Nature, 323: 533–536. DOI: <a href="https://doi.org/10.1038/323533a0">10.1038/323533a0</a>.</p>
+<p><a id="ref-samuel-1959"></a></p>
+<p>SAMUEL A L, 1959. Some studies in machine learning using the game of checkers[J/OL]. IBM Journal of Research and Development, 3(3): 210–229. DOI: <a href="https://doi.org/10.1147/rd.33.0210">10.1147/rd.33.0210</a>.</p>
+<p><a id="ref-schapire-1990"></a></p>
+<p>SCHAPIRE R E, 1990. The strength of weak learnability[J/OL]. Machine Learning, 5(2): 197–227. DOI: <a href="https://doi.org/10.1007/BF00116037">10.1007/BF00116037</a>.</p>
+<p><a id="ref-scholkopf-1998"></a></p>
+<p>SCHÖLKOPF B, SMOLA A, MÜLLER K R, 1998. Nonlinear component analysis as a kernel eigenvalue problem[J/OL]. Neural Computation, 10(5): 1299–1319. DOI: <a href="https://doi.org/10.1162/089976698300017467">10.1162/089976698300017467</a>.</p>
+<p><a id="ref-soudry-2018"></a></p>
+<p>SOUDRY D, HOFFER E, NACSON M S, et al., 2018. The implicit bias of gradient descent on separable data[J/OL]. Journal of Machine Learning Research, 19(70): 1–57. <a href="https://jmlr.org/papers/v19/18-188.html">论文与出版信息</a>.</p>
+<p><a id="ref-stone-1974"></a></p>
+<p>STONE M, 1974. Cross-validatory choice and assessment of statistical predictions[J/OL]. Journal of the Royal Statistical Society: Series B (Methodological), 36(2): 111–133. DOI: <a href="https://doi.org/10.1111/j.2517-6161.1974.tb00994.x">10.1111/j.2517-6161.1974.tb00994.x</a>.</p>
+<p><a id="ref-sutton-1988"></a></p>
+<p>SUTTON R S, 1988. Learning to predict by the methods of temporal differences[J/OL]. Machine Learning, 3(1): 9–44. DOI: <a href="https://doi.org/10.1007/BF00115009">10.1007/BF00115009</a>.</p>
+<p><a id="ref-tikhonov-1963"></a></p>
+<p>TIKHONOV A N, 1963. On the solution of ill-posed problems and the method of regularization[J/OL]. Doklady Akademii Nauk SSSR, 151(3): 501–504. 俄文原文，英文题名. <a href="https://www.mathnet.ru/eng/dan28329">原文与出版信息</a>.</p>
+<p><a id="ref-verhulst-1845"></a></p>
+<p>VERHULST P F, 1845. Recherches mathématiques sur la loi d&#39;accroissement de la population[J/OL]. Nouveaux mémoires de l&#39;Académie royale des sciences et belles-lettres de Bruxelles, 18: 1–40. DOI: <a href="https://doi.org/10.3406/marb.1845.3438">10.3406/marb.1845.3438</a>.</p>
+<p><a id="ref-zhang-2024"></a></p>
+<p>ZHANG A, LIPTON Z C, LI M, et al., 2024. Dive into deep learning[M/OL]. Cambridge: Cambridge University Press. DOI: <a href="https://doi.org/10.1017/9781009389426">10.1017/9781009389426</a>. 配套<a href="https://zh.d2l.ai/">中文版与可运行教材</a>.</p>
+</section>
+<section class="appendix appendix-D" id="appendix-D"><h1 id="D-1">附录 D 知识索引</h1>
+<p>本索引收录各章知识总结的全部主题。组合主题按概念分列，重复词条合并；中文按拼音、英文按字母顺序排列，括号内列常用英文名称或缩写。</p>
+<p>词条后的数字为其在教学正文中首次出现的节号，点击可跳转至该节；正文图表和拓展阅读计入，章前导读、节首学习目标、章末总结和配套入口不计入。知识卡采用概括名称时，定位到正文中的明确同义表述。为便于对照正文与配套材料，本索引使用节号定位。</p>
+<div class="index-columns"><div class="index-group"><h2 id="D-2">B</h2>
+<p>标签（Label），<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section1">1.1</a>  </p>
+</div><div class="index-group"><h2 id="D-3">C</h2>
+<p>测试集（Test set），<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section4">1.4</a><br>重拟合（Refitting），<a href="../%E7%AC%AC%E4%BA%94%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section4">5.4</a><br>处理流程（Pipeline），<a href="../%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section3">4.3</a><br>错误样本分析，<a href="../%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section1">4.1</a>  </p>
+</div><div class="index-group"><h2 id="D-4">D</h2>
+<p>定型，<a href="../%E7%AC%AC%E4%BA%94%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section1">5.1</a><br>对数损失（Log loss），<a href="../%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section2">2.2</a>  </p>
+</div><div class="index-group"><h2 id="D-5">F</h2>
+<p>F1（F1 score），<a href="../%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section4">2.4</a><br>分布差异（Distribution shift），<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section1">1.1</a><br>分类（Classification），<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section1">1.1</a><br>分类阈值（Classification threshold），<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section5">1.5</a><br>分组评价，<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section4">1.4</a><br>复杂度（Complexity），<a href="../%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section4">2.4</a><br>辅助建议核查，<a href="../%E7%AC%AC%E4%BA%94%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section2">5.2</a>  </p>
+</div><div class="index-group"><h2 id="D-6">G</h2>
+<p>过拟合（Overfitting），<a href="../%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section2">4.2</a>  </p>
+</div><div class="index-group"><h2 id="D-7">H</h2>
+<p>回归（Regression），<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section1">1.1</a><br>混淆矩阵（Confusion matrix），<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section5">1.5</a>  </p>
+</div><div class="index-group"><h2 id="D-8">J</h2>
+<p>监督学习（Supervised learning），<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section2">1.2</a><br>交叉熵损失（Cross-entropy loss），<a href="../%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section2">2.2</a><br>精确率（Precision），<a href="../%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section6">2.6</a><br>基线（Baseline），<a href="../%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section1">2.1</a><br>决策边界（Decision boundary），<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section1">1.1</a><br>决策树（Decision tree），<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section5">1.5</a><br>决定系数（R²），<a href="../%E7%AC%AC%E4%B8%89%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section2">3.2</a><br>聚类（Clustering），<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section2">1.2</a><br>距离（Distance），<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section3">1.3</a><br>均方根误差（RMSE），<a href="../%E7%AC%AC%E4%B8%89%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section2">3.2</a><br>均方误差（MSE），<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section3">1.3</a>  </p>
+</div><div class="index-group"><h2 id="D-9">K</h2>
+<p>可复现基线，<a href="../%E7%AC%AC%E4%BA%94%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section1">5.1</a><br>KMeans（K-means clustering），<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section2">1.2</a><br>KNN（K 近邻算法），<a href="../%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section3">2.3</a><br>控制变量，<a href="../%E7%AC%AC%E4%BA%94%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section2">5.2</a>  </p>
+</div><div class="index-group"><h2 id="D-10">L</h2>
+<p>类别不均衡（Class imbalance），<a href="../%E7%AC%AC%E4%B8%89%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section3">3.3</a><br>类别权重（Class weight），<a href="../%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section1">4.1</a><br>逻辑回归（Logistic regression），<a href="../%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section2">2.2</a>  </p>
+</div><div class="index-group"><h2 id="D-11">M</h2>
+<p>模型（Model），<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section1">1.1</a><br>模型选择（Model selection），<a href="../%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section1">2.1</a>  </p>
+</div><div class="index-group"><h2 id="D-12">N</h2>
+<p>拟合（Fitting），<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section4">1.4</a>  </p>
+</div><div class="index-group"><h2 id="D-13">P</h2>
+<p>平方损失（Squared loss），<a href="../%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section1">2.1</a><br>评价指标（Evaluation metric），<a href="../%E7%AC%AC%E4%B8%89%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section2">3.2</a><br>平均绝对误差（MAE），<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section4">1.4</a>  </p>
+</div><div class="index-group"><h2 id="D-14">Q</h2>
+<p>欠拟合（Underfitting），<a href="../%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section2">4.2</a><br>权重衰减（Weight decay），<a href="../%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section2">4.2</a>  </p>
+</div><div class="index-group"><h2 id="D-15">R</h2>
+<p>任务与适用条件，<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section1">1.1</a><br>ROC-AUC（ROC 曲线下面积），<a href="../%E7%AC%AC%E4%B8%89%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section3">3.3</a>  </p>
+</div><div class="index-group"><h2 id="D-16">S</h2>
+<p>实验假设，<a href="../%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section1">2.1</a><br>数据泄漏（Data leakage），<a href="../%E7%AC%AC%E4%B8%89%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section1">3.1</a><br>数据质量（Data quality），<a href="../%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section3">4.3</a><br>随机森林（Random forest），<a href="../%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section5">2.5</a><br>损失函数（Loss function），<a href="../%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section1">2.1</a>  </p>
+</div><div class="index-group"><h2 id="D-17">T</h2>
+<p>特征（Feature），<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section1">1.1</a><br>特征表示（Feature representation），<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section3">1.3</a><br>梯度提升（Gradient boosting），<a href="../%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section5">2.5</a><br>推理（Inference），<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section1">1.1</a>  </p>
+</div><div class="index-group"><h2 id="D-18">W</h2>
+<p>无监督学习（Unsupervised learning），<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section2">1.2</a>  </p>
+</div><div class="index-group"><h2 id="D-19">X</h2>
+<p>线性回归（Linear regression），<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section2">1.2</a><br>消融实验（Ablation study），<a href="../%E7%AC%AC%E4%BA%94%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section2">5.2</a><br>信息熵（Entropy），<a href="../%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section4">2.4</a><br>信息增益（Information gain），<a href="../%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section4">2.4</a><br>学习曲线（Learning curve），<a href="../%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section2">4.2</a><br>训练（Training），<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section1">1.1</a><br>训练集（Training set），<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section4">1.4</a><br>训练内预处理，<a href="../%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section2">2.2</a>  </p>
+</div><div class="index-group"><h2 id="D-20">Y</h2>
+<p>样本（Sample），<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section1">1.1</a><br>验证集（Validation set），<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section4">1.4</a><br>验证曲线（Validation curve），<a href="../%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section2">4.2</a><br>预测交付，<a href="../%E7%AC%AC%E4%BA%94%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section3">5.3</a>  </p>
+</div><div class="index-group"><h2 id="D-21">Z</h2>
+<p>召回率（Recall），<a href="../%E7%AC%AC%E4%BA%8C%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section4">2.4</a><br>准确率（Accuracy），<a href="../%E7%AC%AC%E4%B8%80%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section3">1.3</a><br>最小区分实验，<a href="../%E7%AC%AC%E5%9B%9B%E7%AB%A0/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#section5">4.5</a>  </p>
+</div></div></section>
+<section class="appendix appendix-E" id="appendix-E"><h1 id="E-1">附录 E 历史回顾</h1>
+<p>本书中的方法来自统计学、数值计算、模式识别和计算机科学。它们有的起源于天文观测，有的用于通信、植物分类或农业试验，后来逐渐汇入机器学习。下面按方法之间的联系回顾主要脉络。文中年份原则上采用代表文献的发表年份；一种思想往往经历多人的长期发展，不能把一篇论文的发表年都当作它的诞生年。</p>
+<h2 id="E-2">E.1 从观测误差到线性回归</h2>
+<p>19 世纪初，天文学家需要从带有误差的观测中估计天体轨道。勒让德在 1805 年公开发表最小二乘法，高斯在 1809 年的著作中作出重要论述。这一方法用残差平方和衡量拟合偏差，把多条不完全一致的观测转化为一个可求解的参数估计问题。今天的线性回归仍然沿用这一基本思想，只是输入可以是花瓣长度、问卷特征或更高维的数据。<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-legendre-1805">Legendre（1805）</a>、<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-gauss-1809">Gauss（1809）</a>是这段历史的重要原始文献。</p>
+<h2 id="E-3">E.2 从求解方程到迭代训练</h2>
+<p>柯西在 1847 年讨论了沿函数下降方向逐步求解的方法。1951 年，罗宾斯和蒙罗提出随机逼近方法，研究怎样利用带随机波动的观测逐步逼近目标。随着样本量增加，这条思路发展为机器学习中常见的随机梯度与小批量训练：每次计算可以少一些，但要管理步长和更新中的波动。本书先用完整数据计算梯度，是为了把更新过程看清楚；<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-bottou-2018">Bottou 等（2018）</a>进一步讨论了大规模学习中的计算取舍。早期依据见 <a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-cauchy-1847">Cauchy（1847）</a>与 <a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-robbins-1951">Robbins 和 Monro（1951）</a>。</p>
+<h2 id="E-4">E.3 从经验改进到机器学习</h2>
+<p>1959 年，塞缪尔发表利用西洋跳棋研究机器学习的论文，介绍程序如何积累经验、调整局面评价，从而改善后续选择。这个例子说明，学习的对象不一定是一张固定的分类表，也可以是支持决策的评价规则。后来，萨顿在 1988 年系统研究时间差分学习，连接前后时刻的预测与经验反馈。它们对应第 1 章关于学习方式的拓展认识；本书的主要实验仍采用监督学习与无监督学习。<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-samuel-1959">Samuel（1959）</a>、<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-sutton-1988">Sutton（1988）</a>。</p>
+<h2 id="E-5">E.4 分类方法的两条路线</h2>
+<p>一条路线是建立明确的统计关系。费希尔在 1936 年利用鸢尾花测量研究线性判别，展示多个特征怎样共同帮助区分类别。逻辑回归则连接线性得分与事件概率：韦尔许尔斯特在 19 世纪研究过人口增长中的逻辑斯蒂曲线，伯克森在 1944 年把逻辑函数用于生物测定，考克斯在 1958 年研究二值序列的回归分析。曲线、概率模型和参数估计逐渐结合，形成今天熟悉的二分类工具。<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-fisher-1936">Fisher（1936）</a>、<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-verhulst-1845">Verhulst（1845）</a>、<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-berkson-1944">Berkson（1944）</a>、<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-cox-1958">Cox（1958）</a>。</p>
+<p>感知机也从加权求和出发，却采用阈值输出与误分类纠错规则。罗森布拉特在 1958 年发表代表论文，并把可学习连接的设想推进到实际装置。它说明，类别判断可以通过调整参数学习；其历史模型比本书采用的单个阈值单元复杂，不能把整台早期设备等同于今天的一条公式。<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-rosenblatt-1958">Rosenblatt（1958）</a>。</p>
+<p>另一条路线直接利用相似样本。菲克斯和霍奇斯在 1951 年研究非参数判别；科弗和哈特在 1967 年分析最近邻规则的大样本错误率，为这种直观方法提供理论依据。1975 年，本特利提出 k-d 树，为多维检索提供数据结构。KNN 的发展因此同时涉及统计保证与计算效率，而距离怎样定义、特征尺度是否合适，仍需结合任务决定。<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-fix-1951">Fix 和 Hodges（1951）</a>、<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-cover-1967">Cover 和 Hart（1967）</a>、<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-bentley-1975">Bentley（1975）</a>。</p>
+<h2 id="E-6">E.5 用少量中心表示数据</h2>
+<p>KMeans 的历史与信号量化和数据分组相连。劳埃德在 1957 年形成的研究稿提出交替改进量化区间与代表值的方法，论文于 1982 年正式发表。麦昆在 1967 年讨论多元观测分类，使用 k-means 名称。2007 年，阿瑟和瓦西尔维茨基提出 KMeans++，改进初始中心的选择。它们对应本书中的三个问题：中心怎样更新、目标值怎样下降，以及初始化为何影响结果；更好的初始化并不意味着每次都能找到全局最优。<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-lloyd-1982">Lloyd（1982）</a>、<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-macqueen-1967">MacQueen（1967）</a>、<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-arthur-2007">Arthur 和 Vassilvitskii（2007）</a>。</p>
+<h2 id="E-7">E.6 从一棵决策树到多模型组合</h2>
+<p>决策树把复杂判断拆成连续的条件划分。1984 年，布雷曼等人的 CART 专著系统整理了分类树、回归树与剪枝方法。昆兰在 1986 年的论文中系统介绍 ID3，随后在 1993 年出版 C4.5 专著，进一步处理连续属性、缺失值与剪枝。这里的出版年份代表系统总结，早期研究已在此前开展。划分规则容易阅读，并不意味着逐步贪心建树能够找到所有树中最好的那一棵。<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-breiman-1984">Breiman 等（1984）</a>、<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-quinlan-1986">Quinlan（1986）</a>、<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-quinlan-1993">Quinlan（1993）</a>。</p>
+<p>1996 年，布雷曼发表 Bagging，通过重抽样训练多个预测器，再汇总结果。随机特征的研究也在发展，如阿米特与杰曼的随机树、Ho 的随机子空间方法。布雷曼于 2001 年系统论述随机森林，把多树组合与随机化联系起来。森林的价值在于让有差异的树互相补充，不能仅用树的数量解释效果。<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-breiman-1996">Breiman（1996）</a>、<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-breiman-2001">Breiman（2001）</a>、<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-amit-1997">Amit 和 Geman（1997）</a>、<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-ho-1998">Ho（1998）</a>。</p>
+<p>Boosting 则让后续模型回应前面尚未解决的困难。沙皮雷在 1990 年证明了特定学习框架中弱学习可提升为强学习；弗罗因德和沙皮雷进一步提出 AdaBoost，相关期刊论文发表于 1997 年。弗里德曼在 2001 年的梯度提升论文中把逐步加模型与损失函数的下降方向联系起来。本书用平方损失下拟合残差来解释这一机制，分类任务则需要使用与分类损失相适应的更新。<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-schapire-1990">Schapire（1990）</a>、<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-freund-1997">Freund 和 Schapire（1997）</a>、<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-friedman-2001">Friedman（2001）</a>。</p>
+<h2 id="E-8">E.7 表示、约束与少数类学习</h2>
+<p>主成分分析的早期工作包括皮尔逊在 1901 年对点群拟合直线和平面的研究，以及霍特林在 1933 年对主成分的统计表述。它关注如何用较少的方向概括数据；核 PCA 后来将这种思路扩展到非线性表示。<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-pearson-1901">Pearson（1901）</a>、<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-hotelling-1933">Hotelling（1933）</a>、<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-scholkopf-1998">Schölkopf 等（1998）</a>。</p>
+<p>正则化关注解的稳定性。吉洪诺夫在 1963 年研究不适定问题的正则化；赫尔与肯纳德在 1970 年系统论述岭回归，说明适当引入偏差可以改善估计。第 4 章的平方惩罚与权重衰减承接了这一思路。模型也可以变得更复杂：1986 年，鲁梅尔哈特等人阐述用反向传播学习内部表示，第 4 章选做互动中的 MLP 就属于多层网络。本书仅借它观察模型容量，训练原理留待后续学习。<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-tikhonov-1963">Tikhonov（1963）</a>、<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-hoerl-1970">Hoerl 和 Kennard（1970）</a>、<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-rumelhart-1986">Rumelhart 等（1986）</a>。</p>
+<p>2002 年，查瓦拉等人发表 SMOTE，在少数类近邻之间生成合成样本；2005 年的 Borderline-SMOTE 将注意力转向分类边界附近。这些方法提醒我们，改进学习机会也可能改变数据分布，合成样本不能当作独立采集的新证据。<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-chawla-2002">Chawla 等（2002）</a>、<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-han-2005">Han 等（2005）</a>。</p>
+<h2 id="E-9">E.8 评价与可信实验的发展</h2>
+<p>评价方法与模型同样有历史。1950 年，布里尔研究概率预报评分；1954 年，彼得森等人系统讨论信号可检测性，推动了误报与漏报的定量权衡；汉利与麦克尼尔在 1982 年解释 ROC 曲线下面积的含义。它们逐渐进入机器学习，帮助区分判对类别、排好顺序和报准概率这几种不同能力。<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-brier-1950">Brier（1950）</a>、<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-peterson-1954">Peterson 等（1954）</a>、<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-hanley-1982">Hanley 和 McNeil（1982）</a>。</p>
+<p>可信比较也不是竞赛时代才出现的要求。费希尔在 1920 年代研究田间试验的随机化、重复与误差估计；斯通在 1974 年、盖瑟在 1975 年分别推进了交叉验证与预测样本复用的研究。埃弗龙于 1979 年提出自助法，用重抽样估计统计结果的波动。到 2015 年，布卢姆与哈特提出 Ladder，研究反复获取排行榜反馈所带来的过拟合问题。从田间试验到模型竞赛，方法不断变化，核心要求始终包括：明确比较条件，保留独立检验的机会，并说明结论依赖哪些数据。<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-fisher-1926">Fisher（1926）</a>、<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-stone-1974">Stone（1974）</a>、<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-geisser-1975">Geisser（1975）</a>、<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-efron-1979">Efron（1979）</a>、<a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/%E9%99%84%E5%BD%95C_%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.md#ref-blum-2015">Blum 和 Hardt（2015）</a>。</p>
+</section>
+<section class="appendix appendix-F" id="appendix-F"><h1 id="F-1">附录 F 数学回顾与速查</h1>
+<p>这份速查表承接系列第一册，供读到公式时随手回查。标为<strong>必读</strong>的部分重在会代入、会比较、会解释；标为<strong>选读</strong>的部分帮助核对变化率和更新公式，不要求先学完才能继续正文。各页沿用书中的教学点与计算案例，不把小例子的结果当作完整数据集的成绩。</p>
+<h2 id="F-2">F.1 距离、求和与平均</h2>
+<p><strong>必读｜先把符号读成操作</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>记号</th>
+<th>可以怎样读</th>
+<th>在书中做什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span>、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi></mrow><annotation encoding="application/x-tex">i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6595em;"></span><span class="mord mathnormal">i</span></span></span></span></td>
+<td>一共有多少条、第几条</td>
+<td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">x_i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> 是第 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi></mrow><annotation encoding="application/x-tex">i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6595em;"></span><span class="mord mathnormal">i</span></span></span></span> 条输入，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">y_i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> 是它的真实标签</td>
+</tr>
+<tr>
+<td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover accent="true"><mi>y</mi><mo>^</mo></mover><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\hat y_i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord accent"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1944em;"><span class="mord">^</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1944em;"><span></span></span></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td>第 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi></mrow><annotation encoding="application/x-tex">i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6595em;"></span><span class="mord mathnormal">i</span></span></span></span> 条的预测值</td>
+<td>上面的小帽子表示预测，不是另一个真实答案</td>
+</tr>
+<tr>
+<td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></msubsup><msub><mi>u</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\sum_{i=1}^{n}u_i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.104em;vertical-align:-0.2997em;"></span><span class="mop"><span class="mop op-symbol small-op" style="position:relative;top:0em;">∑</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8043em;"><span style="top:-2.4003em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span><span class="mrel mtight">=</span><span class="mord mtight">1</span></span></span></span><span style="top:-3.2029em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2997em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">u</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td>把第 1 条到第 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 条的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi></mrow><annotation encoding="application/x-tex">u</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">u</span></span></span></span> 加起来</td>
+<td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∑</mo><msub><mi>u</mi><mi>i</mi></msub><mo>=</mo><msub><mi>u</mi><mn>1</mn></msub><mo>+</mo><mo>⋯</mo><mo>+</mo><msub><mi>u</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">\sum u_i=u_1+\cdots+u_n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop op-symbol small-op" style="position:relative;top:0em;">∑</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">u</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">u</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="minner">⋯</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">u</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>，加完再除以 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 得到平均</td>
+</tr>
+<tr>
+<td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">∣</mo><mi>r</mi><mo stretchy="false">∣</mo></mrow><annotation encoding="application/x-tex">\lvert r\rvert</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">∣</span><span class="mord mathnormal" style="margin-right:0.02778em;">r</span><span class="mclose">∣</span></span></span></span>、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>r</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">r^2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.02778em;">r</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></td>
+<td>绝对值、平方</td>
+<td>如 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">∣</mo><mo>−</mo><mn>2</mn><mo stretchy="false">∣</mo><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\lvert-2\rvert=2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">∣</span><span class="mord">−</span><span class="mord">2</span><span class="mclose">∣</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span>，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mo>−</mo><mn>2</mn><msup><mo stretchy="false">)</mo><mn>2</mn></msup><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">(-2)^2=4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0641em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">−</span><span class="mord">2</span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span>；都能避免正负误差抵消</td>
+</tr>
+<tr>
+<td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi></mrow><annotation encoding="application/x-tex">K</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">K</span></span></span></span>、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>μ</mi><mi>j</mi></msub></mrow><annotation encoding="application/x-tex">\mu_j</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7167em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal">μ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.05724em;">j</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td>指定的簇数、第 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>j</mi></mrow><annotation encoding="application/x-tex">j</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.854em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.05724em;">j</span></span></span></span> 个中心</td>
+<td>与第一章 KMeans 的分配、更新对应</td>
+</tr>
+</tbody></table></div>
+<p>第一章的教学点 E 为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mn>2</mn><mo separator="true">,</mo><mn>3</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(2,3)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">3</span><span class="mclose">)</span></span></span></span>，一个初始中心为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mn>1</mn><mo separator="true">,</mo><mn>2</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(1,2)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">1</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mclose">)</span></span></span></span>。横向相差 1，纵向相差 1，根据勾股关系，距离平方为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>1</mn><mn>2</mn></msup><mo>+</mo><msup><mn>1</mn><mn>2</mn></msup><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">1^2+1^2=2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8974em;vertical-align:-0.0833em;"></span><span class="mord"><span class="mord">1</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">1</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span>，距离为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.04em;vertical-align:-0.1328em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9072em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;">2</span></span><span style="top:-2.8672em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1328em;"><span></span></span></span></span></span></span></span></span>。只比较谁更近时，可以直接比较非负的距离平方，省去开平方。</p>
+<p><img src="%E5%9B%BE%E7%89%87/%E9%99%84%E5%9B%BEF-1_%E8%B7%9D%E7%A6%BB%E5%B9%B3%E6%96%B9.svg" alt="教学点 E 到一个初始中心的横向和纵向差"></p>
+<p><em>附图 F-1 第一章点 E 与初始中心的距离。两个坐标都参与计算，不能只看横向差。</em></p>
+<p>更多特征时，对每一列的差先平方，再加起来。写成 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">∥</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><msub><mi>μ</mi><mi>j</mi></msub><msubsup><mo stretchy="false">∥</mo><mn>2</mn><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">\lVert x_i-\mu_j\rVert_2^2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">∥</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1.1002em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal">μ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.05724em;">j</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mclose"><span class="mclose">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-2.4519em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2481em;"><span></span></span></span></span></span></span></span></span></span> 的量就是这项距离平方；两条竖线围住的是一整条特征记录，不是对一个数取绝对值。不同特征的尺度会改变距离，因此缩放规则也属于建模约定。</p>
+<p><strong>必读｜普通平均与加权平均</strong></p>
+<p>第三章用 1、2、3 三个绝对误差说明 MAE：<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>3</mn><mo stretchy="false">)</mo><mi mathvariant="normal">/</mi><mn>3</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">(1+2+3)/3=2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">3</span><span class="mclose">)</span><span class="mord">/3</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span>。第二章的树则把 90 条记录分成 30 条和 60 条：前组熵为 0，后组熵为 1，加权后的熵为</p>
+<p><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mfrac><mn>30</mn><mn>90</mn></mfrac><mo>×</mo><mn>0</mn><mo>+</mo><mfrac><mn>60</mn><mn>90</mn></mfrac><mo>×</mo><mn>1</mn><mo>=</mo><mfrac><mn>2</mn><mn>3</mn></mfrac><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">
+\frac{30}{90}\times0+\frac{60}{90}\times1=\frac23.
+</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">90</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">30</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">90</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">60</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">3</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mord">.</span></span></span></span></span></p>
+<p>不能直接算 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mn>0</mn><mo>+</mo><mn>1</mn><mo stretchy="false">)</mo><mi mathvariant="normal">/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">(0+1)/2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">1</span><span class="mclose">)</span><span class="mord">/2</span></span></span></span>：两组人数不同，后组影响了更多记录。这里的权重是各组人数占总人数的比例，权重之和为 1。</p>
+<p>回到正文：1.3 节的距离与均值、2.4 节的加权熵、3.2 节的平均误差。</p>
+<div class="math-page-break"></div>
+
+<h2 id="F-3">F.2 概率、指数与对数</h2>
+<p><strong>必读｜分清概率、分数和标签</strong></p>
+<p>二分类标签 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi></mrow><annotation encoding="application/x-tex">y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span></span></span></span> 为 0 或 1；模型给类别 1 的概率记为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi></mrow><annotation encoding="application/x-tex">p</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span></span></span></span>，给类别 0 的概率便是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">1-p</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span></span></span></span>。概率描述倾向，不是承诺。按阈值 0.5 作判断时，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>≥</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">p\ge0.5</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8304em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0.5</span></span></span></span> 判为 1，但 0.51 和 0.99 表达的确信程度不同。</p>
+<p>第二章先算可以取任意实数的分数 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi></mrow><annotation encoding="application/x-tex">z</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.04398em;">z</span></span></span></span>，再用固定规则 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>1</mn><mi mathvariant="normal">/</mi><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><msup><mi>e</mi><mrow><mo>−</mo><mi>z</mi></mrow></msup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">p=1/(1+e^{-z})</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">1/</span><span class="mopen">(</span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1.0213em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal">e</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7713em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mathnormal mtight" style="margin-right:0.04398em;">z</span></span></span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span> 转成概率。这里 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>≈</mo><mn>2.718</mn></mrow><annotation encoding="application/x-tex">e\approx2.718</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4831em;"></span><span class="mord mathnormal">e</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2.718</span></span></span></span>，第一次阅读可以先用图或下表检查方向，不必手算小数次幂。</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>分数 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi></mrow><annotation encoding="application/x-tex">z</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.04398em;">z</span></span></span></span></th>
+<th align="right">−2</th>
+<th align="right">0</th>
+<th align="right">2</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>sigmoid 输出 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi></mrow><annotation encoding="application/x-tex">p</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span></span></span></span>（约）</td>
+<td align="right">0.12</td>
+<td align="right">0.50</td>
+<td align="right">0.88</td>
+</tr>
+</tbody></table></div>
+<p><strong>必读｜对数是在反问指数</strong></p>
+<p><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mn>3</mn></msup><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">2^3=8</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">3</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">8</span></span></span></span> 表示把 2 连乘三次；<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi>log</mi><mo>⁡</mo></mrow><mn>2</mn></msub><mn>8</mn><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">\log_2 8=3</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9386em;vertical-align:-0.2441em;"></span><span class="mop"><span class="mop">lo<span style="margin-right:0.01389em;">g</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.207em;"><span style="top:-2.4559em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2441em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">8</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">3</span></span></span></span> 则反问 2 的几次方是 8。本书交叉熵中的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>log</mi><mo>⁡</mo></mrow><annotation encoding="application/x-tex">\log</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mop">lo<span style="margin-right:0.01389em;">g</span></span></span></span></span> 使用自然底数 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi></mrow><annotation encoding="application/x-tex">e</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">e</span></span></span></span>，信息熵中的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi>log</mi><mo>⁡</mo></mrow><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">\log_2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9386em;vertical-align:-0.2441em;"></span><span class="mop"><span class="mop">lo<span style="margin-right:0.01389em;">g</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.207em;"><span style="top:-2.4559em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2441em;"><span></span></span></span></span></span></span></span></span></span> 使用底数 2。计算时可以使用计算器；先看清底数，再比较结果。</p>
+<p>交叉熵先读出模型分给<strong>真实类别</strong>的概率，再取负对数。若真实类别为 1，读 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi></mrow><annotation encoding="application/x-tex">p</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span></span></span></span>；若为 0，读 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">1-p</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span></span></span></span>。第二章的数值例子为：</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>分给真实类别的概率</th>
+<th align="right">0.9</th>
+<th align="right">0.6</th>
+<th align="right">0.1</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>单条损失（约）</td>
+<td align="right">0.105</td>
+<td align="right">0.511</td>
+<td align="right">2.303</td>
+</tr>
+</tbody></table></div>
+<p>给真实类别的概率越小，惩罚越重。对一批记录计算时，先逐条取负对数，再把损失平均；不能先平均概率再取负对数。损失不是错误率，也不能读成百分比。</p>
+<p>信息熵则看一个节点的类别组成。两类各半时，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msub><mrow><mi>log</mi><mo>⁡</mo></mrow><mn>2</mn></msub><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msub><mrow><mi>log</mi><mo>⁡</mo></mrow><mn>2</mn></msub><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-\tfrac12\log_2\tfrac12-\tfrac12\log_2\tfrac12=1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord">−</span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop"><span class="mop">lo<span style="margin-right:0.01389em;">g</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.207em;"><span style="top:-2.4559em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2441em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop"><span class="mop">lo<span style="margin-right:0.01389em;">g</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.207em;"><span style="top:-2.4559em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2441em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> bit；只有一种类别时为 0。没有出现的类别按贡献 0 处理。如果把节点类别比例作为每条记录的预测，并把交叉熵的底数也取为 2，其平均值才等于这里的信息熵。</p>
+<blockquote>
+<p><strong>选读｜对数的计算边界</strong></p>
+<p>分给真实类别的概率趋近 0 时，负对数趋向正无穷；零没有有限的对数。直接读取概率表时通常作很小的截断，训练工具也可从分数使用稳定公式计算。换对数底会按一个正的固定倍数缩放损失，比较时必须保持口径一致。</p>
+</blockquote>
+<p>回到正文：2.2 节的概率与交叉熵、2.4 节的信息熵、3.4 节的对数损失。</p>
+<div class="math-page-break"></div>
+
+<h2 id="F-4">F.3 变化率、梯度与一次参数更新</h2>
+<p><strong>必读｜先看一次调整改变了什么</strong></p>
+<p>直线 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover accent="true"><mi>y</mi><mo>^</mo></mover><mo>=</mo><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">\hat y=ax+b</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord accent"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1944em;"><span class="mord">^</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1944em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">a</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">b</span></span></span></span> 中，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">a</span></span></span></span> 控制倾斜，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi></mrow><annotation encoding="application/x-tex">b</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">b</span></span></span></span> 控制截距。训练会调整它们；预测时把它们固定，只换输入。学习率 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>η</mi></mrow><annotation encoding="application/x-tex">\eta</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">η</span></span></span></span> 控制一步走多远，不能把一次更新当作重新收集了一批样本。</p>
+<p><img src="%E5%9B%BE%E7%89%87/%E9%99%84%E5%9B%BEF-2_%E4%B8%80%E6%AC%A1%E6%9B%B4%E6%96%B0.svg" alt="从旧参数出发计算误差和变化率，再同时更新为新参数"></p>
+<p><em>附图 F-2 同一次更新中的误差和变化率都从旧参数计算。两个参数一起更新后，再进入下一轮。</em></p>
+<p>第二章四点练习为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mn>1</mn><mo separator="true">,</mo><mn>2</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(1,2)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">1</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mclose">)</span></span></span></span>、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mn>5</mn><mo separator="true">,</mo><mn>5</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(5,5)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">5</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">5</span><span class="mclose">)</span></span></span></span>、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mn>9</mn><mo separator="true">,</mo><mn>4</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(9,4)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">9</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">4</span><span class="mclose">)</span></span></span></span>、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mn>13</mn><mo separator="true">,</mo><mn>7</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(13,7)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">13</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">7</span><span class="mclose">)</span></span></span></span>，使用示意单位。从 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>0</mn><mo separator="true">,</mo><mi>b</mi><mo>=</mo><mn>4.5</mn></mrow><annotation encoding="application/x-tex">a=0,b=4.5</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">a</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">b</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4.5</span></span></span></span> 出发，四条预测都是 4.5，预测减真实值的误差为 2.5、−0.5、0.5、−2.5，所以 MSE 为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mn>6.25</mn><mo>+</mo><mn>0.25</mn><mo>+</mo><mn>0.25</mn><mo>+</mo><mn>6.25</mn><mo stretchy="false">)</mo><mi mathvariant="normal">/</mi><mn>4</mn><mo>=</mo><mn>3.25</mn></mrow><annotation encoding="application/x-tex">(6.25+0.25+0.25+6.25)/4=3.25</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">6.25</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">0.25</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">0.25</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">6.25</span><span class="mclose">)</span><span class="mord">/4</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">3.25</span></span></span></span>。</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>这一步用到的量</th>
+<th align="right">数值</th>
+<th>怎样读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>斜率对应的变化率 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>g</mi><mi>a</mi></msub></mrow><annotation encoding="application/x-tex">g_a</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">g</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">a</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td align="right">−14</td>
+<td>小幅增大斜率，有利于降低当前 MSE</td>
+</tr>
+<tr>
+<td>截距对应的变化率 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>g</mi><mi>b</mi></msub></mrow><annotation encoding="application/x-tex">g_b</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">g</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">b</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td align="right">0</td>
+<td>这一起点的正负误差恰好抵消</td>
+</tr>
+<tr>
+<td>学习率 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>η</mi></mrow><annotation encoding="application/x-tex">\eta</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">η</span></span></span></span></td>
+<td align="right">0.01</td>
+<td>控制调整幅度</td>
+</tr>
+<tr>
+<td>更新结果</td>
+<td align="right"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>0.14</mn><mo separator="true">,</mo><mi>b</mi><mo>=</mo><mn>4.5</mn></mrow><annotation encoding="application/x-tex">a=0.14,b=4.5</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">a</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">0.14</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">b</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4.5</span></span></span></span></td>
+<td>MSE 变为 2.6424；下一轮重新计算变化率</td>
+</tr>
+</tbody></table></div>
+<blockquote>
+<p><strong>选读｜怎样读偏导数和梯度</strong></p>
+<p>固定其他参数，考察损失对一个参数的局部变化率，叫作偏导数。把各参数的偏导数排成一组，就是梯度。它不是一整步的误差差值；它的正负帮助决定小幅调整的方向。</p>
+<p>沿用第二章的 MSE 定义，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>g</mi><mi>a</mi></msub><mo>=</mo><mfrac><mn>2</mn><mi>n</mi></mfrac><msub><mo>∑</mo><mi>i</mi></msub><mo stretchy="false">(</mo><mi>a</mi><msub><mi>x</mi><mi>i</mi></msub><mo>+</mo><mi>b</mi><mo>−</mo><msub><mi>y</mi><mi>i</mi></msub><mo stretchy="false">)</mo><msub><mi>x</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">g_a=\frac2n\sum_i(ax_i+b-y_i)x_i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">g</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">a</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop"><span class="mop op-symbol small-op" style="position:relative;top:0em;">∑</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.162em;"><span style="top:-2.4003em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2997em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal">a</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7778em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">b</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>g</mi><mi>b</mi></msub><mo>=</mo><mfrac><mn>2</mn><mi>n</mi></mfrac><msub><mo>∑</mo><mi>i</mi></msub><mo stretchy="false">(</mo><mi>a</mi><msub><mi>x</mi><mi>i</mi></msub><mo>+</mo><mi>b</mi><mo>−</mo><msub><mi>y</mi><mi>i</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">g_b=\frac2n\sum_i(ax_i+b-y_i)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">g</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">b</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop"><span class="mop op-symbol small-op" style="position:relative;top:0em;">∑</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.162em;"><span style="top:-2.4003em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2997em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal">a</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7778em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">b</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span>。用同一组旧参数得到它们后，更新为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>−</mo><mi>η</mi><msub><mi>g</mi><mi>a</mi></msub></mrow><annotation encoding="application/x-tex">a-\eta g_a</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">a</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">η</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">g</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">a</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> 和 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>−</mo><mi>η</mi><msub><mi>g</mi><mi>b</mi></msub></mrow><annotation encoding="application/x-tex">b-\eta g_b</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7778em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">b</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">η</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">g</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">b</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>。本例 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>−</mo><mn>0.01</mn><mo>×</mo><mo stretchy="false">(</mo><mo>−</mo><mn>14</mn><mo stretchy="false">)</mo><mo>=</mo><mn>0.14</mn></mrow><annotation encoding="application/x-tex">0-0.01\times(-14)=0.14</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">0.01</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">−</span><span class="mord">14</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0.14</span></span></span></span>。学习率过大仍可能使损失上升。</p>
+</blockquote>
+<p><strong>必读｜系数回拉与验证判断</strong></p>
+<p>第四章普通无动量 SGD 的例子中，系数 2 先乘 0.95 变为 1.90，再叠加数据误差带来的 −0.04 调整，得到 1.86。平方惩罚使较大的系数付出更多代价，但不保证每一步、每个系数都变小。正则化强度 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi></mrow><annotation encoding="application/x-tex">\lambda</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">λ</span></span></span></span> 是否合适，要在固定条件下看验证结果。</p>
+<p>训练损失下降只说明更贴近训练记录。更新很小、训练停止、验证更好，是需要分别检查的事情；不必先掌握凸优化，才能作出这些实验判断。</p>
+<p>回到正文：2.1—2.2 节的参数更新、4.4 节的权重衰减与验证对照。</p>
+</section></main><footer><a href="https://github.com/chengqian212/machine-learning-trustworthy-experiments/blob/main/%E9%99%84%E5%BD%95/README.md">附录导航与 Markdown 源文件</a></footer></body></html>

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MSE 与误差正方形 · 第一章 1.4</title>
+<style>
+:root{--ink:#173a5e;--blue:#215d98;--purple:#8662aa;--orange:#db8b31;--grid:#e2eaf2;--muted:#52677c;--line:#d6e1eb;--soft:#f5f8fc}*{box-sizing:border-box}body{margin:0;background:var(--soft);color:var(--ink);font:16px/1.7 "Microsoft YaHei",system-ui,sans-serif}main{max-width:1120px;margin:auto;padding:27px 24px 38px}h1{font-size:30px;line-height:1.4;color:var(--blue);margin:6px 0 12px}h2{font-size:20px;line-height:1.5;margin:0 0 12px}p{margin:9px 0}.eyebrow{font-size:14px;color:var(--purple);font-weight:700}.panel{background:white;border:1px solid var(--line);border-radius:14px;padding:22px;margin-top:20px}.guide{background:#eaf3ff;border-left:5px solid var(--blue);padding:15px 18px;border-radius:9px;margin:20px 0}.guide strong{color:var(--blue)}.muted,.hint{color:var(--muted);font-size:14px}.control-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.field>label{display:block;font-weight:700;margin-bottom:6px}.input-pair{display:grid;grid-template-columns:minmax(0,1fr) 96px;gap:14px;align-items:center}input,button,select{font:inherit;color:var(--ink);border:1px solid #a7bbcd;border-radius:7px;background:white;max-width:100%}input[type=number]{padding:7px 8px;width:96px}input[type=range]{width:100%;padding:0;accent-color:var(--purple);cursor:pointer}button,select{padding:8px 12px}button{cursor:pointer;font-weight:700;background:#edf5ff}button.primary{background:var(--blue);color:white;border-color:var(--blue)}button[aria-pressed=true]{background:#eee7f7;border:2px solid var(--purple);padding:7px 11px}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--purple);outline-offset:3px}.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:17px}.error{color:#a13931;font-size:14px;margin:10px 0 0}.error:empty{display:none}.metrics{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:14px;margin-top:20px}.metric{background:#edf5ff;border-top:3px solid var(--blue);padding:13px 15px;border-radius:5px}.metric.result{background:#f1ecfa;border-color:var(--purple)}.metric .label{font-size:14px}.value{display:block;font-size:25px;font-weight:700;line-height:1.5;font-variant-numeric:tabular-nums}.metric:first-child .value{font-size:23px}.plot-panel{padding-bottom:16px}.legend{display:flex;flex-wrap:wrap;gap:7px 18px;font-size:14px;margin:0 0 8px}.legend span{display:flex;align-items:center;gap:6px}.key{display:inline-block;width:17px;height:17px;flex:none}.key.point{background:var(--ink);border-radius:50%;width:10px;height:10px}.key.hollow{border:2px solid var(--purple);border-radius:50%;width:11px;height:11px}.key.line{height:0;border-top:3px solid var(--purple)}.key.residual{height:16px;width:0;border-left:4px solid var(--orange)}.key.square{border:2px solid var(--purple);background:#eee5f5}svg{width:100%;display:block;touch-action:manipulation}#chart text{font-family:"Microsoft YaHei",system-ui,sans-serif}#chart .clickable{cursor:pointer}.formula{font-size:20px;line-height:1.8;background:#f1ecfa;border-left:4px solid var(--purple);padding:14px 17px;margin:18px 0 0;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.formula small{display:block;font-size:14px;color:var(--muted)}.selection{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-bottom:14px}.selection label{font-weight:700}.selection select{min-width:170px}.mode-note{margin-top:6px}.table-wrap{width:100%;max-height:390px;overflow:auto}thead{position:sticky;top:0;background:white;z-index:1}table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px;font-variant-numeric:tabular-nums}th,td{padding:10px 6px;border-bottom:1px solid var(--line);text-align:right;overflow-wrap:anywhere}th:first-child,td:first-child{text-align:left;width:16%}th{color:var(--muted);font-weight:600}tr.active{background:#f1ecfa}tr.active td:first-child{border-left:3px solid var(--purple)}.row-button{padding:3px 9px;background:transparent;border:1px solid transparent;font-size:15px;min-width:34px}tr.active .row-button{border-color:var(--purple);color:#684594}.response{border-left:4px solid var(--orange);padding:12px 15px;background:#fff5e8;margin-top:15px}.response strong{color:#965707}footer{border-top:1px solid var(--line);padding-top:14px;margin-top:25px;font-size:14px}a{color:var(--blue)}.try{background:#eaf3ff;padding:13px 16px;border-radius:8px;margin-top:14px}.state{font-size:14px;color:var(--muted);margin-top:11px}
+@media(max-width:700px){main{padding:18px 14px 28px}h1{font-size:26px}.panel{padding:17px 13px}.control-grid{grid-template-columns:1fr;gap:16px}.metrics{grid-template-columns:1fr 1fr;gap:10px}.metric:first-child{grid-column:1/-1}.metric{padding:11px 12px}.value{font-size:23px}.metric:first-child .value{font-size:22px}.legend{gap:5px 12px;font-size:13px}.formula{font-size:18px;padding:12px}.selection{gap:8px}.selection label{width:100%}.selection select{flex:1;min-width:140px}.selection button{padding:7px 10px}table{font-size:13px}th,td{padding:10px 3px}.row-button{font-size:14px;padding:4px 6px}.response{font-size:15px;padding:11px 12px}}
+</style>
+</head>
+<body><main>
+<div class="eyebrow">第一章 · 1.4 · 线性回归</div>
+<h1>MSE 与误差正方形</h1>
+<p>在同一个 x–y 平面里移动预测直线，把每条竖直误差画成正方形的边，再观察 24 个正方形的面积之和。</p>
+<div class="guide"><strong>本页任务：</strong>先比较“均值基线”和“线性拟合”，再调整斜率与截距。观察误差边长、平方面积和 MSE 怎样一起变化。</div>
+<section class="panel" aria-labelledby="control-title">
+<h2 id="control-title">1. 调整预测直线 ŷ = ax + b</h2>
+<div class="control-grid">
+<div class="field"><label for="slope">斜率 a</label><div class="input-pair"><input id="slope" type="range" min="-1" max="1" step="0.01" value="0" aria-label="斜率 a 滑条"><input id="slope-value" type="number" min="-1" max="1" step="any" value="0" aria-label="斜率 a 数值"></div><div class="hint">范围 −1～1；a = 0 时，预测直线水平。</div></div>
+<div class="field"><label for="intercept">截距 b</label><div class="input-pair"><input id="intercept" type="range" min="-5" max="10" step="0.01" value="4.5" aria-label="截距 b 滑条"><input id="intercept-value" type="number" min="-5" max="10" step="any" value="4.5" aria-label="截距 b 数值"></div><div class="hint">范围 −5～10；调整 b 会平移预测直线。</div></div>
+</div>
+<div class="toolbar"><button id="baseline" class="primary">均值基线</button><button id="fitted">线性拟合</button><button id="reset">重置</button></div>
+<p class="hint">滑条每次调整 0.01；数值框可输入更精细参数。</p><p id="invalid" class="error" role="alert"></p>
+<div class="metrics" aria-live="polite"><div class="metric"><span class="label">当前预测直线</span><span id="equation" class="value"></span></div><div class="metric"><span class="label">平方误差之和 SSE</span><span id="sse" class="value"></span></div><div class="metric result"><span class="label">均方误差 MSE = SSE ÷ 24</span><span id="mse" class="value"></span></div></div>
+<p id="comparison" class="state"></p>
+</section>
+<section class="panel plot-panel" aria-labelledby="plot-title">
+<h2 id="plot-title">2. 竖直误差的平方，就是正方形面积</h2>
+<div class="legend"><span><i class="key point"></i>真实点 (x, y)</span><span><i class="key hollow"></i>预测点 (x, ŷ)</span><span><i class="key line"></i>当前预测直线</span><span><i class="key residual"></i>误差边长 |ŷ − y|</span><span><i class="key square"></i>面积 (ŷ − y)²</span></div>
+<svg id="chart" role="img" aria-label="24 个教学点、当前预测直线、竖直误差及误差正方形"></svg>
+<p id="axis-note" class="hint"></p>
+<p class="hint">横纵轴使用相同的显示尺度，所以图中区域确实是正方形。正方形向右延展只用于表示面积，<strong>不代表新的 x 观测</strong>；即使区域重叠，也分别计算 24 个正方形的面积。</p>
+<div class="toolbar" role="group" aria-label="平方区域显示方式"><button id="show-all" aria-pressed="true">显示全部正方形</button><button id="show-selected" aria-pressed="false">只显示选中正方形</button></div>
+<p id="mode-note" class="hint mode-note"></p>
+<div id="formula" class="formula" aria-live="polite"></div>
+</section>
+<section class="panel" aria-labelledby="detail-title">
+<h2 id="detail-title">3. 对照每条样本，再求平均</h2>
+<div class="selection"><label for="sample-select">高亮样本</label><select id="sample-select"></select><button id="previous" aria-label="上一条样本">上一条</button><button id="next" aria-label="下一条样本">下一条</button></div>
+<div class="table-wrap"><table><thead><tr><th scope="col">样本</th><th scope="col">输入 x</th><th scope="col">真实 y</th><th scope="col">预测 ŷ</th><th scope="col">误差²</th></tr></thead><tbody id="records"></tbody></table></div>
+<p class="hint">点击样本编号或图中的点也可切换高亮。24 条记录始终参与 MSE；高亮与显示方式只改变观察对象。</p>
+<div id="sample-explanation" class="response" aria-live="polite"></div>
+</section>
+<section class="panel"><h2>从面积理解损失</h2><p>误差可以为正，也可以为负；正方形边长取绝对值，面积始终非负。MSE 把 24 个面积相加后除以 24，表示这组样本的平均平方误差。</p><p>线性拟合预设是这 24 个点的最小二乘直线。<span id="fit-comparison"></span><strong>总损失变小，不要求每一条样本都更准。</strong></p><div class="try"><strong>试一试：</strong>先只显示一条样本的正方形，再在两个预设间切换。寻找平方误差变大的记录，解释为什么整组 MSE 仍能下降。</div><p class="hint">这里使用 24 个不同的教学构造点：在一条直线附近加上固定扰动，便于看清误差面积；它们不是鸢尾花价格的实测记录。若 y 带有单位，MSE 的单位是该单位的平方。</p></section>
+<footer><a href="../../阅读预览.html#section4">返回本节正文</a> · <a href="01_梯度下降逐步演示.html">继续观察梯度下降</a><p>预测值 ŷᵢ = axᵢ + b；误差 eᵢ = ŷᵢ − yᵢ；MSE = (e₁² + e₂² + … + e₂₄²) ÷ 24。</p></footer>
+</main>
+<script>
+'use strict';
+const DATA=[{"x":0.5,"y":1.375},{"x":1.0,"y":2.95},{"x":1.5,"y":2.625},{"x":2.0,"y":2.3},{"x":2.5,"y":3.775},{"x":3.0,"y":2.85},{"x":3.5,"y":3.525},{"x":4.0,"y":2.3},{"x":4.5,"y":4.275},{"x":5.0,"y":3.65},{"x":5.5,"y":4.325},{"x":6.0,"y":3.6},{"x":6.5,"y":3.475},{"x":7.0,"y":5.05},{"x":7.5,"y":4.725},{"x":8.0,"y":4.4},{"x":8.5,"y":5.875},{"x":9.0,"y":4.95},{"x":9.5,"y":5.625},{"x":10.0,"y":4.4},{"x":10.5,"y":6.375},{"x":11.0,"y":5.75},{"x":11.5,"y":6.425},{"x":12.0,"y":5.7}];
+const N=DATA.length,MEAN=DATA.reduce((s,r)=>s+r.y,0)/N,XMEAN=DATA.reduce((s,r)=>s+r.x,0)/N;
+const FIT_A=DATA.reduce((s,r)=>s+(r.x-XMEAN)*(r.y-MEAN),0)/DATA.reduce((s,r)=>s+(r.x-XMEAN)**2,0),FIT_B=MEAN-FIT_A*XMEAN;
+const BASE_MSE=DATA.reduce((s,r)=>s+(r.y-MEAN)**2,0)/N,FIT_MSE=DATA.reduce((s,r)=>s+(FIT_A*r.x+FIT_B-r.y)**2,0)/N;
+
+const $=id=>document.getElementById(id),C={ink:'#173a5e',purple:'#8662aa',orange:'#db8b31',grid:'#e2eaf2',muted:'#52677c'};
+const state={a:0,b:MEAN,selected:0,mode:'selected'};let lastGeometry=null;
+const number=v=>{const n=Math.abs(v)<1e-10?0:v;return Number(n.toFixed(4)).toString()};
+const num6=v=>Number((Math.abs(v)<1e-10?0:v).toFixed(6)).toString();
+const symbol=i=>'P'+String(i+1).padStart(2,'0');
+const element=(tag,attrs={},text)=>{const e=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const[k,v]of Object.entries(attrs))e.setAttribute(k,v);if(text!==undefined)e.textContent=text;return e};
+const rows=()=>DATA.map((d,i)=>{const yhat=state.a*d.x+state.b,error=yhat-d.y;return{index:i,x:d.x,y:d.y,yhat,error,squaredError:error*error,square:{x:d.x,y:Math.min(d.y,yhat),side:Math.abs(error)}}});
+const snapshot=()=>{const r=rows(),sse=r.reduce((v,d)=>v+d.squaredError,0);return{...state,n:N,rows:r.map((d,i)=>({...d,square:{...d.square,...(lastGeometry?.squares[i]||{}),visible:state.mode==='all'||i===state.selected}})),sse,mse:sse/N,geometry:lastGeometry,validationMessage:$('invalid').textContent}};
+function validation(){const failures=[];for(const[name,id,min,max]of [['斜率 a','slope-value',-1,1],['截距 b','intercept-value',-5,10]]){const e=$(id),v=Number(e.value),valid=e.value.trim()!==''&&Number.isFinite(v)&&v>=min&&v<=max;e.setAttribute('aria-invalid',String(!valid));if(!valid)failures.push(`${name}需为 ${min}～${max} 之间的数值`)}$('invalid').textContent=failures.length?failures.join('；')+'。图形与结果仍使用最近有效的参数，修正后即时更新。':'';return failures.length===0}
+function syncParameters(){ $('slope').value=state.a;$('slope-value').value=state.a;$('intercept').value=state.b;$('intercept-value').value=state.b;validation() }
+function choose(index){state.selected=(index+N)%N;$('sample-select').value=state.selected;render()}
+function mode(value){state.mode=value;render()}
+function preset(a,b,reset=false){state.a=a;state.b=b;if(reset){state.selected=0;state.mode='selected';$('sample-select').value='0'}syncParameters();render()}
+function tickStep(span,pixels){const target=Math.max(2,Math.floor(pixels/65)),raw=span/target,power=10**Math.floor(Math.log10(raw));for(const m of[1,2,5,10])if(m*power>=raw)return m*power;return 10*power}
+function ticks(min,max,pixels){const step=tickStep(max-min,pixels),values=[];for(let k=Math.ceil(min/step);k*step<=max+1e-8;k++)values.push(k*step);return values}
+function plot(r){
+ const svg=$('chart'),W=Math.max(240,Math.round(svg.getBoundingClientRect().width)),mobile=W<540,L=mobile?44:55,R=mobile?14:24,T=28,B=52,H=mobile?Math.round(W*.72+45):Math.min(620,Math.round(W*.58+50)),PW=W-L-R,PH=H-T-B;
+ svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.setAttribute('height',H);svg.replaceChildren();
+ let xmin=0,xmax=Math.max(16,...r.map(d=>d.x+d.square.side+.5)),ymin=Math.min(0,...r.map(d=>Math.min(d.y,d.yhat)-.6)),ymax=Math.max(9,...r.map(d=>Math.max(d.y,d.yhat)+.6));
+ const scale=Math.min(PW/(xmax-xmin),PH/(ymax-ymin));xmax=xmin+PW/scale;const extraY=PH/scale-(ymax-ymin);ymin-=extraY/2;ymax+=extraY/2;
+ const X=x=>L+(x-xmin)*scale,Y=y=>T+(ymax-y)*scale;
+ const defs=element('defs'),clip=element('clipPath',{id:'plot-clip'});clip.append(element('rect',{x:L,y:T,width:PW,height:PH}));defs.append(clip);svg.append(defs);
+ svg.append(element('rect',{x:L,y:T,width:PW,height:PH,fill:'#fff',stroke:'#d6e1eb'}));
+ const xTicks=ticks(xmin,xmax,PW),yTicks=ticks(ymin,ymax,PH);
+ for(const v of xTicks){svg.append(element('line',{x1:X(v),x2:X(v),y1:T,y2:T+PH,stroke:C.grid}),element('text',{x:X(v),y:T+PH+20,'text-anchor':'middle',fill:C.muted,'font-size':12},number(v)))}
+ for(const v of yTicks){svg.append(element('line',{x1:L,x2:L+PW,y1:Y(v),y2:Y(v),stroke:C.grid}),element('text',{x:L-8,y:Y(v)+4,'text-anchor':'end',fill:C.muted,'font-size':12},number(v)))}
+ const squareGroup=element('g'),pointsGroup=element('g'),squares=[];
+ for(const d of r){const sel=d.index===state.selected,side=d.square.side*scale,square={pixelX:X(d.square.x),pixelY:Y(d.square.y+d.square.side),width:side,height:side};squares.push(square);if(state.mode==='all'||sel){const box=element('rect',{...{x:square.pixelX,y:square.pixelY,width:side,height:side},fill:C.purple,'fill-opacity':sel?.23:.1,stroke:C.purple,'stroke-opacity':sel?1:.6,'stroke-width':sel?2.5:1.5,'data-sample':d.index,class:'clickable'});box.append(element('title',{},`样本${d.index+1}：边长 ${number(d.square.side)}，面积 ${number(d.squaredError)}`));box.addEventListener('click',()=>choose(d.index));squareGroup.append(box)}}
+ svg.append(squareGroup);
+ const lineGroup=element('g',{'clip-path':'url(#plot-clip)'});lineGroup.append(element('line',{x1:X(xmin),y1:Y(state.a*xmin+state.b),x2:X(xmax),y2:Y(state.a*xmax+state.b),stroke:C.purple,'stroke-width':3}));svg.append(lineGroup);
+ for(const d of r){const sel=d.index===state.selected,x=X(d.x),yp=Y(d.yhat),yt=Y(d.y);pointsGroup.append(element('line',{x1:x,x2:x,y1:yp,y2:yt,stroke:C.orange,'stroke-width':sel?5:3,'stroke-linecap':'round'}));for(const[cy,fill,stroke]of[[yp,'white',C.purple],[yt,C.ink,C.ink]]){const hit=element('circle',{cx:x,cy,r:sel?6:4.5,fill,stroke,'stroke-width':2,'data-point':d.index,class:'clickable'});hit.addEventListener('click',()=>choose(d.index));pointsGroup.append(hit)}if(sel)pointsGroup.append(element('circle',{cx:x,cy:yt,r:10,fill:'none',stroke:C.purple,'stroke-width':1.5}));if(sel)pointsGroup.append(element('text',{x:x+9,y:yt+(d.y>=d.yhat?-10:19),fill:sel?C.purple:C.ink,'font-weight':sel?700:500,'font-size':14},symbol(d.index)))}
+ svg.append(pointsGroup,element('text',{x:L+PW/2,y:H-8,'text-anchor':'middle',fill:C.ink,'font-size':13},'输入 x（教学示例）'),element('text',{x:L,y:17,fill:C.ink,'font-size':13},'数值 y'));
+ lastGeometry={width:W,height:H,plot:{left:L,top:T,width:PW,height:PH},bounds:{xmin,xmax,ymin,ymax},scaleX:scale,scaleY:scale,squares};
+ $('axis-note').textContent=`坐标范围自动调整，以完整显示 24 个正方形；横纵轴始终同尺度。缩放只改变显示大小，不改变面积数值，请结合下方数值比较误差。`;
+}
+function render(){
+ const r=rows(),sse=r.reduce((v,d)=>v+d.squaredError,0),mse=sse/N,d=r[state.selected];
+ $('equation').textContent=`ŷ = ${number(state.a)}x ${state.b<0?'−':'+'} ${number(Math.abs(state.b))}`;$('sse').textContent=number(sse);$('mse').textContent=number(mse);
+ const delta=mse-BASE_MSE;$('comparison').textContent=Math.abs(delta)<1e-9?`当前 MSE 与均值基线相同：${number(BASE_MSE)}。`:`相比均值基线 MSE = ${number(BASE_MSE)}，当前${delta<0?'减少':'增加'} ${number(Math.abs(delta))}。所有结果始终使用同一组 24 条记录。`;
+ $('show-all').setAttribute('aria-pressed',state.mode==='all');$('show-selected').setAttribute('aria-pressed',state.mode==='selected');
+ $('mode-note').textContent=state.mode==='all'?'当前显示 24 个正方形，选中样本用加深区域与外圈标出。':'当前只显示选中样本的正方形；其余真实点、预测点和竖直误差仍可见。MSE 仍使用全部 24 条记录。';
+ $('formula').replaceChildren();const mathLine=document.createElement('div');mathLine.textContent=`MSE = (${r.slice(0,3).map(v=>number(v.squaredError)).join(' + ')+' + … + '+number(r.at(-1).squaredError)}) ÷ 24 = ${number(mse)}`;const foot=document.createElement('small');foot.textContent='24 个正方形的面积之和 ÷ 24；显示值最多保留 4 位小数，计算使用完整精度。';$('formula').append(mathLine,foot);
+ $('records').replaceChildren();for(const row of r){const tr=document.createElement('tr');tr.dataset.sample=row.index;if(row.index===state.selected)tr.className='active';const td=document.createElement('td'),button=document.createElement('button');button.type='button';button.className='row-button';button.textContent=symbol(row.index);button.setAttribute('aria-label',`高亮第${row.index+1}条样本`);button.setAttribute('aria-pressed',row.index===state.selected);button.addEventListener('click',()=>choose(row.index));td.append(button);tr.append(td);for(const v of[row.x,row.y,row.yhat,row.squaredError]){const cell=document.createElement('td');cell.textContent=number(v);tr.append(cell)}$('records').append(tr)}
+ $('sample-explanation').textContent=`样本${symbol(d.index)}：误差 e = ŷ − y = ${number(d.yhat)} − ${number(d.y)} = ${number(d.error)}；正方形边长 |e| = ${number(d.square.side)}，面积 e² = ${number(d.squaredError)}。${Math.abs(d.error)<1e-10?'误差为 0，正方形面积也为 0，真实点与预测点重合。':''}`;
+ plot(r);
+}
+for(const[id,input,prop,min,max]of[['slope','slope-value','a',-1,1],['intercept','intercept-value','b',-5,10]]){ $(id).addEventListener('input',()=>{state[prop]=Number($(id).value);$(input).value=state[prop];validation();render()});$(input).addEventListener('input',()=>{const raw=$(input).value,v=Number(raw);if(raw.trim()!==''&&Number.isFinite(v)&&v>=min&&v<=max){state[prop]=v;$(id).value=v;render()}validation()}) }
+$('baseline').addEventListener('click',()=>preset(0,MEAN));$('fitted').addEventListener('click',()=>preset(FIT_A,FIT_B));$('reset').addEventListener('click',()=>preset(0,MEAN,true));$('sample-select').addEventListener('change',()=>choose(Number($('sample-select').value)));$('previous').addEventListener('click',()=>choose(state.selected-1));$('next').addEventListener('click',()=>choose(state.selected+1));$('show-all').addEventListener('click',()=>mode('all'));$('show-selected').addEventListener('click',()=>mode('selected'));window.addEventListener('resize',()=>plot(rows()));
+window.demo={snapshot,setParameters(a,b){if(!Number.isFinite(a)||!Number.isFinite(b)||a < -1||a>1||b < -5||b>10)throw new RangeError('参数超出范围');preset(a,b)},select:choose,setMode(value){if(value!=='all'&&value!=='selected')throw new RangeError('未知模式');mode(value)}};
+$('sample-select').innerHTML=DATA.map((r,i)=>`<option value="${i}">${symbol(i)} (${r.x}, ${r.y})</option>`).join('');
+$('baseline').textContent=`均值基线：a = 0，b = ${number(MEAN)}`;
+$('fitted').textContent=`线性拟合：a = ${number(FIT_A)}，b = ${number(FIT_B)}`;
+const worse=DATA.map((r,i)=>(FIT_A*r.x+FIT_B-r.y)**2>(MEAN-r.y)**2+1e-9?symbol(i):null).filter(Boolean);
+$('fit-comparison').textContent=`相比均值基线，MSE 从 ${number(BASE_MSE)} 降到 ${number(FIT_MSE)}；${worse.length?'但 '+worse.join('、')+' 的平方误差增大了。':'可以逐条比较平方误差的变化。'}`;
+syncParameters();render();
+</script></body></html>

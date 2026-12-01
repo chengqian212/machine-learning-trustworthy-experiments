@@ -1,0 +1,16 @@
+{
+  "selected_version": "L1_linear",
+  "fit_records": 12934,
+  "prediction_records": 12954,
+  "validation_used_for_selection_only": true,
+  "test_score": null,
+  "seed": 20261013,
+  "columns": [
+    "ID",
+    "age_tier",
+    "willingness_score",
+    "outcome_v1",
+    "outcome_v2",
+    "outcome_v1fairness"
+  ]
+}

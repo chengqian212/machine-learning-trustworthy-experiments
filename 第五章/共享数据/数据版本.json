@@ -1,0 +1,44 @@
+{
+  "prepared_on": "2026-10-13",
+  "python": "3.12.3",
+  "numpy": "2.5.3",
+  "pandas": "3.0.6",
+  "sklearn": "1.9.1",
+  "rows": {
+    "Train": 12934,
+    "Test": 12954,
+    "SampleSubmission": 12954
+  },
+  "files": [
+    {
+      "file": "SampleSubmission.csv",
+      "bytes": 547816,
+      "sha256": "84c5ec79f7ca65963758f35b03152461f80d0ef94832c4a174d58f3c79c733ed"
+    },
+    {
+      "file": "Test.csv",
+      "bytes": 2321514,
+      "sha256": "ce0ad66517d760b6473acdc766bbbc4280677c64702f496a7db6bba103d0556c"
+    },
+    {
+      "file": "Train.csv",
+      "bytes": 2604759,
+      "sha256": "82d91f99ba166bec81467e912b8b7cc263b03effcbec2d1adaa224cec8087b5c"
+    },
+    {
+      "file": "任务配置.json",
+      "bytes": 5007,
+      "sha256": "6212e9c6a2a0abe88dc5f47a9895727e9ade88c1a163bec77d07bbb4709489d8"
+    },
+    {
+      "file": "划分.csv",
+      "bytes": 219888,
+      "sha256": "bb42d86a111430e9ba80344a7ae2ae1a94926ee0d78c560cbd68d01c4716f696"
+    },
+    {
+      "file": "字段字典.csv",
+      "bytes": 3386,
+      "sha256": "61798ab5928959cd3dd7fff2f10227e2fd2b37d71d60bec5a55aaa001c74156b"
+    }
+  ]
+}

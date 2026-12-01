@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="650" viewBox="0 0 1080 650" role="img" aria-label="Ladder 阶梯算法怎样限制排行榜反馈">
+<style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#263e53}.title{font-size:32px;font-weight:700;fill:#174d82}.head{font-size:28px;font-weight:700}.body{font-size:24px}.small{font-size:22px}.blue{fill:#2474b5}.orange{fill:#b65b10}</style>
+<rect width="1080" height="650" rx="12" fill="#fff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10" fill="#6e8da6"/></marker></defs>
+<text x="40" y="55" class="title" text-anchor="start">2015 · Blum 与 Hardt：让榜单按阶梯更新</text>
+<text x="40" y="94" class="body" text-anchor="start">每次提交都被评价，但微小变化不必每次公开</text>
+<rect x="40" y="123" width="630" height="365" rx="10" fill="#f2f7fc" stroke="#d3e2ef" stroke-width="2"/>
+<text x="70" y="162" class="small" text-anchor="start">公开的最好成绩（误差越低越好）</text>
+<path d="M95 192 V430 H623" fill="none" stroke="#6e8da6" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="618" y="467" class="small" text-anchor="end">提交顺序</text>
+<path d="M110 235 H280 V305 H450 V370 H610" fill="none" stroke="#2474b5" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="110" cy="235" r="7" fill="#2474b5"/>
+<circle cx="280" cy="305" r="7" fill="#2474b5"/>
+<circle cx="450" cy="370" r="7" fill="#2474b5"/>
+<text x="141" y="216" class="small blue" text-anchor="start">保持不变</text>
+<text x="315" y="284" class="small blue" text-anchor="start">保持不变</text>
+<text x="475" y="347" class="small blue" text-anchor="start">再次更新</text>
+<rect x="705" y="123" width="335" height="157" rx="10" fill="#fff6eb" stroke="#efd7bc" stroke-width="2"/>
+<text x="730" y="163" class="head orange" text-anchor="start">① 改善达到门槛</text>
+<text x="730" y="207" class="body" text-anchor="start">才更新公开成绩</text>
+<text x="730" y="246" class="small" text-anchor="start">小幅起伏不即时反馈</text>
+<rect x="705" y="307" width="335" height="181" rx="10" fill="#eef5ef" stroke="#ccdece" stroke-width="2"/>
+<text x="730" y="348" class="head" text-anchor="start">② 控制公布精度</text>
+<text x="730" y="392" class="body" text-anchor="start">减少通过连续分数</text>
+<text x="730" y="431" class="body" text-anchor="start">追逐测试样本噪声</text>
+<rect x="40" y="520" width="1000" height="86" rx="10" fill="#f2f7fc" stroke="#d3e2ef" stroke-width="2"/>
+<text x="64" y="556" class="small" text-anchor="start">后续研究：Hardt（2017）引入随机化，进一步研究反馈与误差的平衡。</text>
+<text x="64" y="590" class="small" text-anchor="start">机制示意，无数值刻度；不是比赛实测曲线，也不表示可以无限次试验。</text>
+</svg>

@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>概率与阈值工作台 · 二维特征</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,"Microsoft YaHei",sans-serif;color:#173654;background:#edf4fa;line-height:1.65}main{max-width:1200px;margin:auto;padding:24px}h1{font-size:28px;line-height:1.35;margin:8px 0 14px}h2{font-size:20px;margin:0 0 12px}h3{font-size:17px;margin:12px 0 8px}p{margin:8px 0 12px}.tag{font-size:14px;color:#326da6;font-weight:700}.lead{max-width:1050px}.panel{background:white;border:1px solid #d8e5ef;border-radius:15px;padding:20px;margin:16px 0;box-shadow:0 4px 15px #24476707}.layout{display:grid;grid-template-columns:minmax(270px,.72fr) minmax(0,1.8fr);gap:18px;align-items:start}.layout>.panel{margin:0}.controls label{display:block;margin:12px 0 5px;font-weight:650}.controls .check{display:flex;align-items:center;gap:8px;font-weight:400;font-size:14px}input[type=range]{width:100%;accent-color:#2474b5;min-height:32px}input[type=checkbox]{width:17px;height:17px;accent-color:#2474b5}button,select{font:inherit;max-width:100%;border:1px solid #a9bfd0;border-radius:8px;padding:7px 10px;background:#fff;color:#173654}select{width:100%;font-size:14px}button{cursor:pointer;margin:4px 4px 4px 0;font-size:14px}button.primary{background:#2474b5;color:white;border-color:#2474b5}button:focus-visible,select:focus-visible,input:focus-visible,[data-id]:focus-visible{outline:3px solid #e38a34;outline-offset:3px}.preset-row{display:flex;flex-wrap:wrap}.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:16px}.stat{background:#eef6ff;border-radius:10px;padding:10px;font-size:13px}.stat strong{font-size:22px;display:block;color:#2a6397}.note{font-size:13px;color:#516e84}.hint{background:#fff4e3;border-left:4px solid #e38a34;padding:11px 14px;margin:12px 0;overflow-wrap:anywhere}.small{font-size:14px}.legend{font-size:13px;color:#38546b;display:flex;flex-wrap:wrap;gap:4px 16px}.legend .zero{color:#af641e}.legend .one{color:#217d60}.legend .boundary{color:#654b9b}.legend .wrong{color:#b83c47}.chart{display:block;width:100%;height:auto;overflow:visible}.color-key{display:flex;align-items:center;gap:10px;font-size:13px;margin:10px 0 4px}.color-scale{flex:1;max-width:270px}.ramp{height:10px;background:linear-gradient(90deg,#f8d4ae,#f9fbfc,#b7e0d0);border:1px solid #cedbe6;border-radius:4px}.ramp-labels{display:flex;justify-content:space-between}.details{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(280px,1fr);gap:22px}.tablewrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{border-bottom:1px solid #dce6ef;padding:9px 7px;text-align:left;white-space:nowrap}th{background:#eef6ff}.equation{background:#f1f6fb;border-radius:9px;padding:11px 14px;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}.values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.values .stat strong{font-size:20px}.prob-meter{margin:12px 2px 0;display:block;width:100%;height:90px}.status{font-size:14px;min-height:2em;margin-bottom:0}a{color:#246aaa}footer{margin:20px 0;color:#60788e;font-size:14px}svg text{font-family:inherit;fill:#173654}svg [data-id]{cursor:pointer}svg [data-id]:focus .sample-mark{stroke:#173654;stroke-width:3}@media(max-width:760px){main{padding:12px}h1{font-size:24px}.layout,.details{grid-template-columns:1fr}.panel{padding:14px}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.stat strong{font-size:20px}.stats .stat{padding:8px}.color-key{flex-wrap:wrap}.legend{gap:4px 12px}.values .stat strong{font-size:18px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body><main>
+<div class="tag">第二章 · 2.2 · 互动实验</div>
+<h1>概率与阈值工作台</h1>
+<p class="lead">用花瓣长度、花瓣宽度两项特征预测鸢尾花类别。在二维平面中选中一个样本，再拖动分类阈值，观察决策边界和类别判断怎样变化：<strong>模型给出的概率保持不变，最终判断可能改变。</strong></p>
+<div class="layout">
+<section class="panel controls">
+<h2>1. 选择样本与阈值</h2>
+<label for="sample">验证样本（也可点击图中的实心点）</label>
+<select id="sample"></select>
+<label for="threshold">分类阈值 t：<output id="tv">0.50</output></label>
+<input id="threshold" type="range" min="0" max="1" step="0.01" value="0.5" aria-describedby="thresholdRule">
+<p id="thresholdRule" class="small">当 p ≥ t 时判为 virginica（1）；否则判为 versicolor（0）。</p>
+<div class="preset-row"><button data-threshold="0.1">t = 0.10</button><button data-threshold="0.5">t = 0.50</button><button data-threshold="0.9">t = 0.90</button><button id="reset" class="primary">重置</button></div>
+<label class="check"><input id="showTrain" type="checkbox">显示 60 条训练记录（空心点）</label>
+<div class="stats">
+<div class="stat">验证判断正确<strong id="correct"></strong></div>
+<div class="stat">判为类别 1<strong id="positive"></strong></div>
+<div class="stat">验证交叉熵<strong id="loss"></strong></div>
+</div>
+<p class="note">统计只使用 20 条验证记录。交叉熵取阈值之前的概率，因此不随阈值变化。</p>
+<div id="sampleInfo" class="hint small" aria-live="polite"></div>
+</section>
+<section class="panel">
+<h2>2. 在二维特征平面中移动边界</h2>
+<p class="small" id="boundaryInfo"></p>
+<svg id="plot" class="chart" role="group" aria-label="二维特征平面：花瓣长度和花瓣宽度，样本真实类别、预测概率背景与分类边界"></svg>
+<div class="legend"><span class="zero">▲ 真实类别 0：versicolor</span><span class="one">■ 真实类别 1：virginica</span><span class="boundary">━ 当前边界 p = t</span><span>◎ 选中样本</span><span class="wrong">× 判断错误</span></div>
+<div class="color-key"><span>背景：预测为类别 1 的概率 p</span><div class="color-scale"><div class="ramp"></div><div class="ramp-labels"><span>0</span><span>0.5</span><span>1</span></div></div></div>
+<p id="regionInfo" class="status"></p>
+<p class="note">点的位置是原始测量值，颜色和形状表示真实类别；背景概率由固定的二维模型计算。验证样本重合时，可通过左侧下拉框分别选择。</p>
+</section>
+</div>
+<section class="panel">
+<h2>3. 从两项特征算出概率，再作判断</h2>
+<div class="details">
+<div>
+<p class="small">先用训练集的均值与标准差处理测量值，得到正文中的输入 x₁、x₂，再计算 z = a₁x₁ + a₂x₂ + b。</p>
+<div id="features" class="tablewrap"></div>
+<p id="scoreFormula" class="equation small"></p>
+<p class="note" id="modelInfo"></p>
+</div>
+<div>
+<div class="values"><div class="stat">线性分数 z<strong id="scoreValue"></strong></div><div class="stat">预测概率 p<strong id="probValue"></strong></div><div class="stat">当前判断<strong id="labelValue"></strong></div></div>
+<svg id="probMeter" class="prob-meter" role="img" aria-label="所选样本的概率与当前阈值"></svg>
+<p id="probFormula" class="equation small"></p>
+<p id="explain" class="hint small" aria-live="polite"></p>
+</div>
+</div>
+<p class="small">试一试：先选择 IR021，将阈值从 0.10 调到 0.50；再比较 0.50 与 0.90。观察同一个点是否移动、它的概率是否改变，以及边界两侧的判断如何变化。阈值经过没有样本概率的区间时，判断正确数可以保持不变。</p>
+</section>
+<footer>本页使用 Notebook 中另行训练的花瓣长、宽二维模型，参数固定；它与正文四特征主模型的概率和指标不同。计算在页面内离线完成。<a href="../../阅读预览.html#section2">返回本节正文</a> · <a href="02_交叉熵实验.html">交叉熵实验</a></footer>
+</main>
+<script>
+'use strict';
+const DATA = {"train": [{"sample_id": "IR001", "petal_length_cm": 5.8, "petal_width_cm": 1.8, "species": "virginica", "target": 1}, {"sample_id": "IR002", "petal_length_cm": 6.1, "petal_width_cm": 2.5, "species": "virginica", "target": 1}, {"sample_id": "IR004", "petal_length_cm": 5.5, "petal_width_cm": 1.8, "species": "virginica", "target": 1}, {"sample_id": "IR005", "petal_length_cm": 5.7, "petal_width_cm": 2.1, "species": "virginica", "target": 1}, {"sample_id": "IR007", "petal_length_cm": 4.5, "petal_width_cm": 1.3, "species": "versicolor", "target": 0}, {"sample_id": "IR008", "petal_length_cm": 5.4, "petal_width_cm": 2.3, "species": "virginica", "target": 1}, {"sample_id": "IR010", "petal_length_cm": 4.4, "petal_width_cm": 1.3, "species": "versicolor", "target": 0}, {"sample_id": "IR013", "petal_length_cm": 4.6, "petal_width_cm": 1.5, "species": "versicolor", "target": 0}, {"sample_id": "IR014", "petal_length_cm": 4.0, "petal_width_cm": 1.3, "species": "versicolor", "target": 0}, {"sample_id": "IR015", "petal_length_cm": 3.0, "petal_width_cm": 1.1, "species": "versicolor", "target": 0}, {"sample_id": "IR022", "petal_length_cm": 4.0, "petal_width_cm": 1.0, "species": "versicolor", "target": 0}, {"sample_id": "IR023", "petal_length_cm": 4.5, "petal_width_cm": 1.5, "species": "versicolor", "target": 0}, {"sample_id": "IR029", "petal_length_cm": 4.5, "petal_width_cm": 1.5, "species": "versicolor", "target": 0}, {"sample_id": "IR032", "petal_length_cm": 6.7, "petal_width_cm": 2.0, "species": "virginica", "target": 1}, {"sample_id": "IR033", "petal_length_cm": 4.5, "petal_width_cm": 1.7, "species": "virginica", "target": 1}, {"sample_id": "IR034", "petal_length_cm": 6.1, "petal_width_cm": 1.9, "species": "virginica", "target": 1}, {"sample_id": "IR036", "petal_length_cm": 5.0, "petal_width_cm": 1.7, "species": "versicolor", "target": 0}, {"sample_id": "IR037", "petal_length_cm": 4.8, "petal_width_cm": 1.8, "species": "virginica", "target": 1}, {"sample_id": "IR044", "petal_length_cm": 5.8, "petal_width_cm": 1.6, "species": "virginica", "target": 1}, {"sample_id": "IR045", "petal_length_cm": 4.8, "petal_width_cm": 1.8, "species": "versicolor", "target": 0}, {"sample_id": "IR048", "petal_length_cm": 6.3, "petal_width_cm": 1.8, "species": "virginica", "target": 1}, {"sample_id": "IR049", "petal_length_cm": 4.7, "petal_width_cm": 1.4, "species": "versicolor", "target": 0}, {"sample_id": "IR050", "petal_length_cm": 4.7, "petal_width_cm": 1.5, "species": "versicolor", "target": 0}, {"sample_id": "IR052", "petal_length_cm": 4.5, "petal_width_cm": 1.5, "species": "versicolor", "target": 0}, {"sample_id": "IR053", "petal_length_cm": 5.6, "petal_width_cm": 1.4, "species": "virginica", "target": 1}, {"sample_id": "IR054", "petal_length_cm": 5.7, "petal_width_cm": 2.5, "species": "virginica", "target": 1}, {"sample_id": "IR061", "petal_length_cm": 6.1, "petal_width_cm": 2.3, "species": "virginica", "target": 1}, {"sample_id": "IR062", "petal_length_cm": 5.1, "petal_width_cm": 2.0, "species": "virginica", "target": 1}, {"sample_id": "IR067", "petal_length_cm": 4.5, "petal_width_cm": 1.6, "species": "versicolor", "target": 0}, {"sample_id": "IR069", "petal_length_cm": 4.6, "petal_width_cm": 1.3, "species": "versicolor", "target": 0}, {"sample_id": "IR072", "petal_length_cm": 4.3, "petal_width_cm": 1.3, "species": "versicolor", "target": 0}, {"sample_id": "IR073", "petal_length_cm": 4.2, "petal_width_cm": 1.3, "species": "versicolor", "target": 0}, {"sample_id": "IR076", "petal_length_cm": 6.7, "petal_width_cm": 2.2, "species": "virginica", "target": 1}, {"sample_id": "IR081", "petal_length_cm": 5.1, "petal_width_cm": 1.6, "species": "versicolor", "target": 0}, {"sample_id": "IR083", "petal_length_cm": 4.7, "petal_width_cm": 1.2, "species": "versicolor", "target": 0}, {"sample_id": "IR089", "petal_length_cm": 4.9, "petal_width_cm": 2.0, "species": "virginica", "target": 1}, {"sample_id": "IR091", "petal_length_cm": 5.7, "petal_width_cm": 2.3, "species": "virginica", "target": 1}, {"sample_id": "IR092", "petal_length_cm": 3.9, "petal_width_cm": 1.1, "species": "versicolor", "target": 0}, {"sample_id": "IR099", "petal_length_cm": 4.4, "petal_width_cm": 1.4, "species": "versicolor", "target": 0}, {"sample_id": "IR108", "petal_length_cm": 5.5, "petal_width_cm": 2.1, "species": "virginica", "target": 1}, {"sample_id": "IR109", "petal_length_cm": 6.6, "petal_width_cm": 2.1, "species": "virginica", "target": 1}, {"sample_id": "IR110", "petal_length_cm": 5.1, "petal_width_cm": 1.5, "species": "virginica", "target": 1}, {"sample_id": "IR113", "petal_length_cm": 4.1, "petal_width_cm": 1.3, "species": "versicolor", "target": 0}, {"sample_id": "IR115", "petal_length_cm": 3.9, "petal_width_cm": 1.4, "species": "versicolor", "target": 0}, {"sample_id": "IR117", "petal_length_cm": 4.9, "petal_width_cm": 1.8, "species": "virginica", "target": 1}, {"sample_id": "IR119", "petal_length_cm": 5.2, "petal_width_cm": 2.0, "species": "virginica", "target": 1}, {"sample_id": "IR120", "petal_length_cm": 5.1, "petal_width_cm": 1.8, "species": "virginica", "target": 1}, {"sample_id": "IR121", "petal_length_cm": 5.2, "petal_width_cm": 2.3, "species": "virginica", "target": 1}, {"sample_id": "IR122", "petal_length_cm": 4.7, "petal_width_cm": 1.6, "species": "versicolor", "target": 0}, {"sample_id": "IR123", "petal_length_cm": 6.9, "petal_width_cm": 2.3, "species": "virginica", "target": 1}, {"sample_id": "IR124", "petal_length_cm": 4.4, "petal_width_cm": 1.4, "species": "versicolor", "target": 0}, {"sample_id": "IR125", "petal_length_cm": 4.4, "petal_width_cm": 1.2, "species": "versicolor", "target": 0}, {"sample_id": "IR127", "petal_length_cm": 5.1, "petal_width_cm": 2.3, "species": "virginica", "target": 1}, {"sample_id": "IR131", "petal_length_cm": 4.5, "petal_width_cm": 1.5, "species": "versicolor", "target": 0}, {"sample_id": "IR134", "petal_length_cm": 4.0, "petal_width_cm": 1.3, "species": "versicolor", "target": 0}, {"sample_id": "IR138", "petal_length_cm": 5.0, "petal_width_cm": 2.0, "species": "virginica", "target": 1}, {"sample_id": "IR143", "petal_length_cm": 5.9, "petal_width_cm": 2.3, "species": "virginica", "target": 1}, {"sample_id": "IR144", "petal_length_cm": 4.0, "petal_width_cm": 1.2, "species": "versicolor", "target": 0}, {"sample_id": "IR147", "petal_length_cm": 4.2, "petal_width_cm": 1.2, "species": "versicolor", "target": 0}, {"sample_id": "IR148", "petal_length_cm": 5.3, "petal_width_cm": 2.3, "species": "virginica", "target": 1}], "valid": [{"sample_id": "IR011", "petal_length_cm": 3.8, "petal_width_cm": 1.1, "species": "versicolor", "target": 0}, {"sample_id": "IR012", "petal_length_cm": 5.1, "petal_width_cm": 1.9, "species": "virginica", "target": 1}, {"sample_id": "IR017", "petal_length_cm": 4.0, "petal_width_cm": 1.3, "species": "versicolor", "target": 0}, {"sample_id": "IR021", "petal_length_cm": 4.5, "petal_width_cm": 1.5, "species": "versicolor", "target": 0}, {"sample_id": "IR026", "petal_length_cm": 3.7, "petal_width_cm": 1.0, "species": "versicolor", "target": 0}, {"sample_id": "IR038", "petal_length_cm": 5.1, "petal_width_cm": 1.9, "species": "virginica", "target": 1}, {"sample_id": "IR051", "petal_length_cm": 5.0, "petal_width_cm": 1.9, "species": "virginica", "target": 1}, {"sample_id": "IR064", "petal_length_cm": 5.6, "petal_width_cm": 2.4, "species": "virginica", "target": 1}, {"sample_id": "IR070", "petal_length_cm": 6.4, "petal_width_cm": 2.0, "species": "virginica", "target": 1}, {"sample_id": "IR071", "petal_length_cm": 4.1, "petal_width_cm": 1.0, "species": "versicolor", "target": 0}, {"sample_id": "IR074", "petal_length_cm": 3.3, "petal_width_cm": 1.0, "species": "versicolor", "target": 0}, {"sample_id": "IR082", "petal_length_cm": 6.0, "petal_width_cm": 1.8, "species": "virginica", "target": 1}, {"sample_id": "IR086", "petal_length_cm": 5.6, "petal_width_cm": 2.2, "species": "virginica", "target": 1}, {"sample_id": "IR090", "petal_length_cm": 3.9, "petal_width_cm": 1.2, "species": "versicolor", "target": 0}, {"sample_id": "IR098", "petal_length_cm": 3.6, "petal_width_cm": 1.3, "species": "versicolor", "target": 0}, {"sample_id": "IR102", "petal_length_cm": 6.0, "petal_width_cm": 2.5, "species": "virginica", "target": 1}, {"sample_id": "IR129", "petal_length_cm": 5.4, "petal_width_cm": 2.1, "species": "virginica", "target": 1}, {"sample_id": "IR135", "petal_length_cm": 4.3, "petal_width_cm": 1.3, "species": "versicolor", "target": 0}, {"sample_id": "IR141", "petal_length_cm": 3.5, "petal_width_cm": 1.0, "species": "versicolor", "target": 0}, {"sample_id": "IR149", "petal_length_cm": 5.6, "petal_width_cm": 1.8, "species": "virginica", "target": 1}], "model": {"mean": [4.989999999999999, 1.7016666666666669], "scale": [0.8065771300171277, 0.4022816868259796], "coef": [1.8314094603340512, 1.8157450775436306], "intercept": 0.2796949836866533}};
+const $ = id => document.getElementById(id);
+const fmt = (x,n=3) => Number(x).toFixed(n).replace(/^-0\.(0+)$/, '0.$1');
+const colors = {zero:'#d17a27',one:'#268767',line:'#7053a2',select:'#173654',wrong:'#b83c47'};
+const model=DATA.model, fields=['petal_length_cm','petal_width_cm'];
+const rawCoef=model.coef.map((a,j)=>a/model.scale[j]);
+const rawIntercept=model.intercept-rawCoef.reduce((s,a,j)=>s+a*model.mean[j],0);
+function sigmoid(z){return z>=0?1/(1+Math.exp(-z)):Math.exp(z)/(1+Math.exp(z));}
+function predict(row){
+  const input=fields.map((f,j)=>(row[f]-model.mean[j])/model.scale[j]);
+  const contributions=input.map((x,j)=>x*model.coef[j]);
+  const z=contributions.reduce((a,b)=>a+b,model.intercept);
+  return {...row,input,contributions,z,p:sigmoid(z)};
+}
+const train=DATA.train.map(predict),valid=DATA.valid.map(predict);
+const sorted=[...valid].sort((a,b)=>a.p-b.p);
+// Stable binary cross-entropy from the linear score, evaluated only on validation records.
+const logLoss=valid.reduce((s,r)=>s+Math.max(r.z,0)-r.z*r.target+Math.log1p(Math.exp(-Math.abs(r.z))),0)/valid.length;
+const domain={xmin:2.7,xmax:7.1,ymin:.75,ymax:2.65};
+let current;
+$('sample').innerHTML=sorted.map(r=>`<option value="${r.sample_id}">${r.sample_id} · ${r.species} · p=${fmt(r.p)}</option>`).join('');
+function selected(){return valid.find(r=>r.sample_id===$('sample').value)||valid[0];}
+function setSample(id){if(valid.some(r=>r.sample_id===id)){$('sample').value=id;render();}}
+function thresholdState(t){
+  return {threshold:t,positive:valid.filter(r=>r.p>=t).length,correct:valid.filter(r=>Number(r.p>=t)===r.target).length,logLoss};
+}
+function backgroundColor(p){
+  const left=[248,212,174],middle=[249,251,252],right=[183,224,208];
+  const a=p<.5?left:middle,b=p<.5?middle:right,u=p<.5?p*2:(p-.5)*2;
+  return `rgb(${a.map((v,i)=>Math.round(v+(b[i]-v)*u)).join(',')})`;
+}
+function mark(x,y,target,size,fill,stroke,extra=''){
+  return target===1?`<rect class="sample-mark" x="${x-size}" y="${y-size}" width="${2*size}" height="${2*size}" rx=".7" fill="${fill}" stroke="${stroke}" ${extra}/>`:
+    `<path class="sample-mark" d="M${x} ${y-size*1.18} L${x-size*1.12} ${y+size*.85} L${x+size*1.12} ${y+size*.85} Z" fill="${fill}" stroke="${stroke}" ${extra}/>`;
+}
+// Clip a linear decision boundary against the four sides of the feature viewport.
+function boundaryPoints(t){
+  if(t<=0||t>=1)return [];
+  const zt=Math.log(t/(1-t)),d=domain,pts=[];
+  const add=(x,y)=>{if(x>=d.xmin-1e-9&&x<=d.xmax+1e-9&&y>=d.ymin-1e-9&&y<=d.ymax+1e-9&&!pts.some(p=>Math.hypot(p[0]-x,p[1]-y)<1e-9))pts.push([x,y]);};
+  if(Math.abs(rawCoef[1])>1e-12)for(const x of[d.xmin,d.xmax])add(x,(zt-rawIntercept-rawCoef[0]*x)/rawCoef[1]);
+  if(Math.abs(rawCoef[0])>1e-12)for(const y of[d.ymin,d.ymax])add((zt-rawIntercept-rawCoef[1]*y)/rawCoef[0],y);
+  return pts.slice(0,2);
+}
+function drawPlane(t,row){
+  const svg=$('plot'),W=Math.max(280,Math.round(svg.getBoundingClientRect().width)),H=W<430?350:420;
+  const L=53,R=17,T=17,B=58,d=domain,pw=W-L-R,ph=H-T-B;
+  const X=x=>L+(x-d.xmin)/(d.xmax-d.xmin)*pw,Y=y=>H-B-(y-d.ymin)/(d.ymax-d.ymin)*ph;
+  // The score is linear in screen coordinates. Interpolate probability colors along
+  // its gradient, so the background stays smooth and fixed when only t changes.
+  const zmin=rawCoef[0]*d.xmin+rawCoef[1]*d.ymin+rawIntercept;
+  const span=rawCoef[0]*(d.xmax-d.xmin)+rawCoef[1]*(d.ymax-d.ymin);
+  const gx=rawCoef[0]*(d.xmax-d.xmin)/pw,gy=-rawCoef[1]*(d.ymax-d.ymin)/ph;
+  const factor=span/(gx*gx+gy*gy);
+  const stops=Array.from({length:129},(_,i)=>`<stop offset="${i/128}" stop-color="${backgroundColor(sigmoid(zmin+span*i/128))}"/>`).join('');
+  const out=[`<defs><clipPath id="planeClip"><rect x="${L}" y="${T}" width="${pw}" height="${ph}"/></clipPath><linearGradient id="probabilityGradient" gradientUnits="userSpaceOnUse" x1="${L}" y1="${H-B}" x2="${L+factor*gx}" y2="${H-B+factor*gy}">${stops}</linearGradient></defs><rect id="probabilityBackground" x="${L}" y="${T}" width="${pw}" height="${ph}" fill="url(#probabilityGradient)"/>`];
+  const ticks=W<430?4:5;
+  for(let i=0;i<=ticks;i++){
+    const x=d.xmin+(d.xmax-d.xmin)*i/ticks,y=d.ymin+(d.ymax-d.ymin)*i/ticks;
+    out.push(`<path d="M${X(x)} ${T} V${H-B} M${L} ${Y(y)} H${W-R}" fill="none" stroke="#fff" stroke-opacity=".75"/><text x="${X(x)}" y="${H-B+22}" text-anchor="middle" font-size="12">${fmt(x,1)}</text><text x="${L-9}" y="${Y(y)+4}" text-anchor="end" font-size="12">${fmt(y,2)}</text>`);
+  }
+  out.push(`<rect x="${L}" y="${T}" width="${pw}" height="${ph}" fill="none" stroke="#a5bccb"/>`);
+  out.push('<g clip-path="url(#planeClip)">');
+  if($('showTrain').checked)for(const r of train){const c=r.target?colors.one:colors.zero;out.push(`<g class="training-point">${mark(X(r.petal_length_cm),Y(r.petal_width_cm),r.target,3.6,'none',c,'stroke-width="1.1" opacity=".52"')}</g>`);}
+  const edge=boundaryPoints(t);
+  if(edge.length===2)out.push(`<line id="decisionBoundary" x1="${X(edge[0][0])}" y1="${Y(edge[0][1])}" x2="${X(edge[1][0])}" y2="${Y(edge[1][1])}" stroke="${colors.line}" stroke-width="2.6"/>`);
+  // Draw the selected record last so it remains identifiable when two records overlap.
+  const ordered=[...valid.filter(r=>r.sample_id!==row.sample_id),row];
+  for(const r of ordered){
+    const x=X(r.petal_length_cm),y=Y(r.petal_width_cm),c=r.target?colors.one:colors.zero,chosen=r.sample_id===row.sample_id,wrong=Number(r.p>=t)!==r.target;
+    out.push(`<g data-id="${r.sample_id}" role="button" tabindex="0" aria-label="选择 ${r.sample_id}，花瓣长 ${r.petal_length_cm} 厘米，宽 ${r.petal_width_cm} 厘米，真实类别 ${r.target}，概率 ${fmt(r.p,4)}"><title>${r.sample_id} · ${r.species}；p = ${fmt(r.p,6)}</title><circle cx="${x}" cy="${y}" r="11" fill="transparent"/>`);
+    if(chosen)out.push(`<circle id="selectedRing" cx="${x}" cy="${y}" r="11" fill="white" fill-opacity=".6" stroke="${colors.select}" stroke-width="2"/>`);
+    out.push(mark(x,y,r.target,5.4,c,'white','stroke-width="1.3"'));
+    if(wrong)out.push(`<path class="error-mark" d="M${x+6} ${y-13} l7 7 m0 -7 l-7 7" stroke="${colors.wrong}" stroke-width="2"/>`);
+    out.push('</g>');
+  }
+  out.push('</g>');
+  out.push(`<text x="${L+pw/2}" y="${H-9}" text-anchor="middle" font-size="14">花瓣长度 / cm</text><text transform="translate(15 ${T+ph/2}) rotate(-90)" text-anchor="middle" font-size="14">花瓣宽度 / cm</text>`);
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=out.join('');
+  if(t===0||t===1){
+    $('boundaryInfo').textContent=`t = ${fmt(t,2)}：所有有限分数的概率都在 0 与 1 之间，因此没有有限位置的 p = t 边界。`;
+    $('regionInfo').textContent=t===0?'当前全部判为类别 1（virginica）。':'当前全部判为类别 0（versicolor）。';
+  }else{
+    $('boundaryInfo').textContent=`当前边界：p = ${fmt(t,2)}，对应 z = ln(t / (1 − t)) ≈ ${fmt(Math.log(t/(1-t)))}。`;
+    $('regionInfo').textContent=edge.length===2?'边界的右上侧 p ≥ t，判为类别 1；左下侧 p < t，判为类别 0。提高阈值时，类别 1 的区域缩小。':'当前边界在显示范围之外；可降低或提高阈值，观察它重新进入平面。';
+  }
+}
+function drawMeter(p,t){
+  const svg=$('probMeter'),W=Math.max(250,Math.round(svg.getBoundingClientRect().width)),L=18,R=20,X=x=>L+x*(W-L-R);
+  svg.setAttribute('viewBox',`0 0 ${W} 90`);
+  svg.innerHTML=`<line x1="${L}" y1="42" x2="${W-R}" y2="42" stroke="#d6e4ef" stroke-width="9" stroke-linecap="round"/><line id="thresholdMarker" x1="${X(t)}" y1="29" x2="${X(t)}" y2="57" stroke="${colors.line}" stroke-width="2"/><circle id="probabilityMarker" cx="${X(p)}" cy="42" r="6" fill="#2474b5" stroke="white" stroke-width="1.5"/><text x="${X(p)}" y="18" text-anchor="${p<.16?'start':p>.84?'end':'middle'}" font-size="13">p = ${fmt(p,4)}</text><text x="${X(t)}" y="78" text-anchor="${t<.16?'start':t>.84?'end':'middle'}" font-size="13">t = ${fmt(t,2)}</text><text x="${L}" y="59" font-size="11">0</text><text x="${W-R}" y="59" text-anchor="end" font-size="11">1</text>`;
+}
+function render(){
+  const t=Number($('threshold').value),row=selected(),stats=thresholdState(t),label=Number(row.p>=t);
+  $('tv').textContent=fmt(t,2);$('correct').textContent=`${stats.correct} / ${valid.length}`;$('positive').textContent=`${stats.positive} / ${valid.length}`;$('loss').textContent=fmt(logLoss,4);
+  $('sampleInfo').textContent=`${row.sample_id}：花瓣长 ${fmt(row.petal_length_cm,1)} cm、宽 ${fmt(row.petal_width_cm,1)} cm；真实类别为 ${row.species}（${row.target}）。`;
+  $('features').innerHTML='<table><thead><tr><th>输入特征</th><th>测量 / cm</th><th>处理后 xⱼ</th><th>贡献 aⱼxⱼ</th></tr></thead><tbody>'+fields.map((f,j)=>`<tr><td>${j?'花瓣宽度':'花瓣长度'}</td><td>${fmt(row[f],1)}</td><td>${fmt(row.input[j])}</td><td>${fmt(row.contributions[j])}</td></tr>`).join('')+`<tr><td>截距 b</td><td>—</td><td>—</td><td>${fmt(model.intercept)}</td></tr></tbody></table>`;
+  $('scoreFormula').textContent=`z = (${fmt(row.contributions[0],4)}) + (${fmt(row.contributions[1],4)}) + ${fmt(model.intercept,4)} ≈ ${fmt(row.z,4)}`;
+  $('modelInfo').textContent=`训练均值：${fmt(model.mean[0],3)}、${fmt(model.mean[1],3)} cm；标准差：${fmt(model.scale[0],3)}、${fmt(model.scale[1],3)} cm。xⱼ =（测量值 − 均值）/ 标准差；a₁ = ${fmt(model.coef[0],4)}，a₂ = ${fmt(model.coef[1],4)}。`;
+  $('scoreValue').textContent=fmt(row.z,3);$('probValue').textContent=fmt(row.p,4);$('labelValue').textContent=label;
+  $('probFormula').textContent=`p = 1 / (1 + exp(−z)) ≈ ${fmt(row.p,6)}；另一类别概率 1 − p ≈ ${fmt(1-row.p,6)}。`;
+  $('explain').textContent=`${fmt(row.p,6)} ${label?'≥':'<'} ${fmt(t,2)}，所以判为 ${label?'virginica':'versicolor'}（${label}），本次判断${label===row.target?'正确':'错误'}。改变阈值不会改变这条记录的分数 ${fmt(row.z,4)} 和概率，也不会改变背景概率。`;
+  drawPlane(t,row);drawMeter(row.p,t);
+  current={...stats,sample:row.sample_id,z:row.z,p:row.p,label,showTrain:$('showTrain').checked,point:[row.petal_length_cm,row.petal_width_cm],boundary:boundaryPoints(t)};
+  window.state={...current};
+}
+$('sample').onchange=render;$('threshold').oninput=render;$('showTrain').onchange=render;
+document.querySelectorAll('[data-threshold]').forEach(button=>button.onclick=()=>{$('threshold').value=button.dataset.threshold;render();});
+$('plot').onclick=e=>{const node=e.target.closest('[data-id]');if(node)setSample(node.dataset.id);};
+$('plot').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){const node=e.target.closest('[data-id]');if(node){e.preventDefault();const id=node.dataset.id;setSample(id);$('plot').querySelector(`[data-id="${id}"]`).focus();}}};
+function reset(){$('threshold').value=.5;$('sample').value='IR021';$('showTrain').checked=false;render();}
+$('reset').onclick=reset;window.addEventListener('resize',render);
+window.demo={getState:()=>structuredClone({...current,model,train,valid,rawCoef,rawIntercept,domain}),setSample,reset};
+reset();
+</script></body></html>

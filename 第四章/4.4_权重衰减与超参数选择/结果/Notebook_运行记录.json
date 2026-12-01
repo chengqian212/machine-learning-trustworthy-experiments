@@ -1,0 +1,42 @@
+{
+  "verified_date": "2026-11-13",
+  "notebook": "../实验/正则化与错误取舍.ipynb",
+  "seed": 20261011,
+  "environment": {
+    "python": "3.12.3",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "torch": "2.7.1+cpu"
+  },
+  "method": "干净内核顺序执行，保存全部真实输出；另在独立内核跳过 optional-math-check 单元执行，输出数值完全一致。",
+  "input_sha256": {
+    "任务配置.json": "5d910b66e35ec187dfa1e689b8ac1d3ce40ee60f6c7ef83691aa97cf344dd4cd",
+    "手写数字_开发.csv": "d307d4363398ce5b8ea666edd3c978bb2528a6dee0b7aac2907beb9685f2a667",
+    "筛查记录_开发.csv": "952bc3ab70b907c4dec4d9baa91a6260809af5c894584c23500f37b64f6e200b"
+  },
+  "outputs": {
+    "Notebook_权重衰减训练过程.csv": {
+      "sha256": "776592d277d4bdf883aa3868a5fdec29e826ec76e11eac7d42f4e09c2751f4d9",
+      "bytes": 2378
+    },
+    "Notebook_权重衰减逐样本预测.csv": {
+      "sha256": "035fd91526af66824201c78acc24390fce0cf7f224d723c4b0efab6ee81e1f9a",
+      "bytes": 31070
+    },
+    "Notebook_权重阈值.csv": {
+      "sha256": "c4d398b3cba83322c8efd5b205c5748253556eacffbc04b601ab14b16a7c5e35",
+      "bytes": 864
+    },
+    "Notebook_正则化.csv": {
+      "sha256": "3ba08a2177bfed33ce2466af8fee1519a17db0c55525fd31ebfeaf18f4a91aaf",
+      "bytes": 743
+    },
+    "Notebook_验证概率.csv": {
+      "sha256": "e670e502fd788a732a3d7fb3eecfd0c74b8c14f71b93e10c2b4413bed52fb5ac",
+      "bytes": 38715
+    }
+  },
+  "previous_result_comparison": "五份 Notebook_ CSV 的列、行、文本及数值完全一致，最大绝对数值差 0；本轮只重写结果序列化字节。"
+}

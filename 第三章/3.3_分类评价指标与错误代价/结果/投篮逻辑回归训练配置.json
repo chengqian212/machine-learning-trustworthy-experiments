@@ -1,0 +1,40 @@
+{
+  "features": [
+    "loc_x",
+    "loc_y",
+    "minutes_remaining",
+    "shot_distance"
+  ],
+  "epochs": 200,
+  "learning_rate": 0.1,
+  "threshold": 0.5,
+  "initial_weights": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "initial_intercept": 0.0,
+  "method": "full_batch_gradient_descent",
+  "regularization": null,
+  "std_ddof": 0,
+  "training_mean": [
+    7.3848666666666665,
+    91.56673333333333,
+    4.8528,
+    13.455266666666667
+  ],
+  "training_std": [
+    109.57030898460687,
+    88.55502440100291,
+    3.4497631068427483,
+    9.402347167714145
+  ],
+  "train_n": 15000,
+  "validation_n": 5000,
+  "test_evaluated": false,
+  "inputs": {
+    "投篮记录.csv": "b7ca4656d798e393127abbec2ff982cc2c294d0ec3488c4829f481637099b044",
+    "投篮任务划分.csv": "03dc9bf6ac48ace36ad5abedc0789c2c2ea3b265203990d0fe33f6a94434febb"
+  }
+}

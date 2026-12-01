@@ -1,0 +1,2983 @@
+[
+  {
+    "id": "REF001",
+    "file": "REF001_散点与边际分布.png",
+    "figure_number": null,
+    "section": "2.1",
+    "title": "散点与边际分布",
+    "source_id": "SRC01",
+    "source_file": "Book7_Ch02_回归分析__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch02_回归分析__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 5,
+    "crop": [
+      92,
+      68,
+      511,
+      263
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      1163,
+      542
+    ],
+    "sha256": "04649b9dbae6431b8d1b6ae47de32c13806ca10de0188feb988a66b474f57e3a",
+    "explanation": "两幅图分别用散点和密度表示两项日收益率之间的关系，边缘曲线或柱形展示各变量的分布。密集区域沿左下到右上的方向延伸，提示可进一步检验正向预测关系。",
+    "caveat": "横轴为S&P 500日收益率，纵轴为AAPL日收益率；不是鸢尾花价格数据，不从相关形态推断因果。",
+    "original_figure": "图2",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF002",
+    "file": "REF002_散点上的回归直线.png",
+    "figure_number": null,
+    "section": "2.1",
+    "title": "散点上的回归直线",
+    "source_id": "SRC01",
+    "source_file": "Book7_Ch02_回归分析__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch02_回归分析__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 5,
+    "crop": [
+      146,
+      310,
+      451,
+      602
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      847,
+      811
+    ],
+    "sha256": "1e101b99aec844c00952f8efd147eefd8da517f5941007c7c9a33e212d97b8df",
+    "explanation": "回归直线穿过散点主要分布的方向，但没有经过每一个观测点。直线概括平均变化趋势，散点到线的偏离仍需通过误差来衡量。",
+    "caveat": "原图横纵轴为两种日对数收益率；浅蓝带属于原图拟合不确定性显示，不是本章验证误差带。",
+    "original_figure": "图3",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF003",
+    "file": "REF003_用分段直线贴近弯曲趋势.png",
+    "figure_number": null,
+    "section": "2.1",
+    "title": "用分段直线贴近弯曲趋势",
+    "source_id": "SRC02",
+    "source_file": "Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 9,
+    "crop": [
+      174,
+      345,
+      435,
+      550
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      725,
+      570
+    ],
+    "sha256": "1f1c8e14e249deb157de7791637820117c60514244a063d5caf4aa33cc8a1d46",
+    "explanation": "蓝色散点显示随输入变化的弯曲趋势，两段红色直线分别描述不同输入区间的关系。这个例子提示我们检查整体直线的适用范围，而不是把所有关系都压成一条斜率固定的线。",
+    "caveat": "原图是一元分段函数拟合示意，不是本章Iris数据；仅凭拟合曲线不能判断其验证误差一定优于单直线。",
+    "original_figure": "图12",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF004",
+    "file": "REF004_均值预测与直线预测的差别.png",
+    "figure_number": null,
+    "section": "2.1",
+    "title": "均值预测与直线预测的差别",
+    "source_id": "SRC01",
+    "source_file": "Book7_Ch02_回归分析__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch02_回归分析__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 8,
+    "crop": [
+      135,
+      488,
+      454,
+      656
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      886,
+      466
+    ],
+    "sha256": "0d7fee2952d0d713d57114248ba021d338d87aab03c09db632802dfed693a989",
+    "explanation": "图中把同一观测值、回归直线给出的预测值和样本均值放在一张坐标图里比较。蓝色观测点与预测位置之间的竖直差距，是回归模型仍未解释的预测误差。",
+    "caveat": "图为原资料的分解示意，横轴x纵轴y为一般变量；不把总离差或回归离差误称为单样本预测误差。",
+    "original_figure": "图7",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF005",
+    "file": "REF005_均值基线的平方偏差.png",
+    "figure_number": null,
+    "section": "2.1",
+    "title": "均值基线的平方偏差",
+    "source_id": "SRC01",
+    "source_file": "Book7_Ch02_回归分析__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch02_回归分析__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 10,
+    "crop": [
+      144,
+      109,
+      498,
+      349
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      983,
+      666
+    ],
+    "sha256": "c7cd1dbc71f1f13bbb6fd2397b8093fb6108c4de159b268eb7e377fecbb07be6",
+    "explanation": "每个正方形的边长是样本与水平均值线的竖直差距，面积表示平方偏差。图中SST表示总面积，除以记录数后才得到这个常数模型的均方误差。",
+    "caveat": "图示为总离差平方和SST；本章MSE还需要除以样本数n，不能把SST直接当作平均误差。",
+    "original_figure": "图8",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF006",
+    "file": "REF006_残差平方和的面积图解.png",
+    "figure_number": null,
+    "section": "2.1",
+    "title": "残差平方和的面积图解",
+    "source_id": "SRC01",
+    "source_file": "Book7_Ch02_回归分析__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch02_回归分析__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 13,
+    "crop": [
+      145,
+      366,
+      457,
+      570
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      866,
+      566
+    ],
+    "sha256": "89217d1b9ae2e451c53a9cc71d1877d972157fe64179efcfbf3f0a39f610da46",
+    "explanation": "把参照位置改为拟合直线，每个正方形便表示一条记录的预测误差平方。图中SSE表示总面积；与前图比较时，关注模型改变后留下的偏差，再除以记录数求平均。",
+    "caveat": "原图标为残差平方和SSE；正文的预测MSE=SSE/n，不沿用统计推断中除以剩余自由度的约定。",
+    "original_figure": "图10",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF007",
+    "file": "REF007_多特征线性模型的信息流.png",
+    "figure_number": null,
+    "section": "2.1",
+    "title": "多特征线性模型的信息流",
+    "source_id": "SRC02",
+    "source_file": "Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 3,
+    "crop": [
+      147,
+      218,
+      485,
+      465
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      939,
+      686
+    ],
+    "sha256": "3dc214f20945fdbbfa7bea619af8b2ec7aa9660f361799df73de175ede7114df",
+    "explanation": "各项输入分别乘以自己的权重，再与截距相加，得到线性预测。真实值与预测值之间的差距构成误差，用于检查当前参数是否合适。",
+    "caveat": "这是一般多元线性模型的数据关系示意；图中x1等不是本章某条鸢尾花记录的具体数值。",
+    "original_figure": "图1",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF008",
+    "file": "REF008_直线与不同的数据形态.png",
+    "figure_number": null,
+    "section": "2.1",
+    "title": "直线与不同的数据形态",
+    "source_id": "SRC02",
+    "source_file": "Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 4,
+    "crop": [
+      64,
+      391,
+      546,
+      537
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      1339,
+      406
+    ],
+    "sha256": "20629e93b1b4acf290dda96ec7def544b6fc0d553fd04d311be95a87c01dca94",
+    "explanation": "三组点分别呈弯曲趋势、散布明显的线性趋势和0/1标签结构，直线在它们面前遇到的问题并不相同。建模时先观察输出类型和数据关系，再判断是否继续使用数值直线预测。",
+    "caveat": "原图中间组仍可能适合线性回归，散布不等于线性回归失效；这里解释为三种需检查的关系，不照搬原图标题的绝对判断。",
+    "original_figure": "图3",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF009",
+    "file": "REF009_不同样本更新的参数轨迹.png",
+    "figure_number": null,
+    "section": "2.1",
+    "title": "不同样本更新的参数轨迹",
+    "source_id": "SRC03",
+    "source_file": "人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/姚期智《人工智能》第3-6章Markdown/人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "page": 89,
+    "crop": [
+      166,
+      398,
+      420,
+      641
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      706,
+      675
+    ],
+    "sha256": "1a0b0c7766fdcde4fcb3937f2910464b90949acc567f7527cf103b87342ecca7",
+    "explanation": "等高线表示不同参数位置的损失，图中两种更新方式向低损失区域移动的路径并不相同。使用全部样本的更新较平滑，使用较少样本估计方向时可能出现更多来回摆动。",
+    "caveat": "图为原书梯度下降与随机梯度下降的示意；不等同于本章90条价格训练记录的实际轨迹。",
+    "original_figure": "图4.3",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF010",
+    "file": "REF010_直线解释的数值变化.png",
+    "figure_number": null,
+    "section": "2.1",
+    "title": "直线解释的数值变化",
+    "source_id": "SRC01",
+    "source_file": "Book7_Ch02_回归分析__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch02_回归分析__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 12,
+    "crop": [
+      147,
+      66,
+      456,
+      260
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      859,
+      539
+    ],
+    "sha256": "7ab5aa796a3a4a80dbec09d7749cf58be4205713e401f48df1b8dd0f6cbb9eb8",
+    "explanation": "方形边长表示回归预测相对于均值的变化，展示直线比常数预测多解释了哪一部分差异。它与观测点到直线的残差具有不同含义，读图时要先辨认比较的是哪两个位置。",
+    "caveat": "原图变量不是价格，建议最终标题用“直线解释的数值变化”；图示为SSR，不是验证预测误差。",
+    "original_figure": "图9",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF011",
+    "file": "REF011_三次特征形成线性组合.png",
+    "figure_number": null,
+    "section": "2.1",
+    "title": "三次特征形成线性组合",
+    "source_id": "SRC02",
+    "source_file": "Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 7,
+    "crop": [
+      140,
+      314,
+      480,
+      488
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      944,
+      484
+    ],
+    "sha256": "465b7b435adb023e2c39ce18f39e929320bc4c788b58ded93af08edf0dd04265",
+    "explanation": "同一个输入先形成一次、二次和三次特征，再通过加权求和得到预测。这个例子说明，输入表示改变后，相加的模型也能形成弯曲的输入输出关系。",
+    "caveat": "只作输入扩展的选读示意；本章实际价格模型仍采用测量值，不声称已经加入多项式特征。",
+    "original_figure": "图8",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF012",
+    "file": "REF012_弯曲关系的拟合结果.png",
+    "figure_number": null,
+    "section": "2.1",
+    "title": "弯曲关系的拟合结果",
+    "source_id": "SRC02",
+    "source_file": "Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 8,
+    "crop": [
+      163,
+      63,
+      478,
+      258
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      875,
+      542
+    ],
+    "sha256": "21ec15c7f016a9aaeeb722afb85d61131b41b2d82491a9adae7ea4bc0ec224eb",
+    "explanation": "蓝色观测点沿弯曲趋势分布，红色三次模型顺着主要趋势给出连续预测。形状更灵活的模型能贴近这种关系，但是否更好仍要用未参与拟合的记录检查。",
+    "caveat": "原图是一元三次多项式回归案例；不把原图红线或散点当成本章线性价格实验的结果。",
+    "original_figure": "图9",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF013",
+    "file": "REF013_近邻回归形成的阶梯预测.png",
+    "figure_number": null,
+    "section": "2.3",
+    "title": "近邻回归形成的阶梯预测",
+    "source_id": "SRC02",
+    "source_file": "Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 10,
+    "crop": [
+      172,
+      60,
+      474,
+      260
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      839,
+      555
+    ],
+    "sha256": "ad932845dea63fc2a5a32128f22a7584bfecc8e6f380e5235eeb8c615b062ec6",
+    "explanation": "红色阶梯线由附近观测值形成局部预测，显示另一种建立数值预测的方式。它和整体直线使用不同的关系假设，可以帮助比较全局规律与局部相似性。",
+    "caveat": "原图为最邻近回归示意，不是线性模型或本章主价格模型；可作为下一节距离方法的过渡阅读。",
+    "original_figure": "图13",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF014",
+    "file": "REF014_不同次幂提供不同曲线形状.png",
+    "figure_number": null,
+    "section": "2.1",
+    "title": "不同次幂提供不同曲线形状",
+    "source_id": "SRC02",
+    "source_file": "Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 10,
+    "crop": [
+      66,
+      428,
+      545,
+      522
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      1331,
+      261
+    ],
+    "sha256": "56f5b9e8980ef8023d710c24ca62c314253aa419b2a2fd9343c39dcd59184aba",
+    "explanation": "一次到五次函数呈现不同的弯曲形状，说明同一输入可以生成多种新的表示。把不同表示组合起来能够增加模型的表达能力，但不保证验证效果同步改善。",
+    "caveat": "五个子图的纵横坐标均为一般函数坐标，没有价格单位；这是特征表示的选读图。",
+    "original_figure": "图14",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF015",
+    "file": "REF015_特征扩展后的数据列.png",
+    "figure_number": null,
+    "section": "2.1",
+    "title": "特征扩展后的数据列",
+    "source_id": "SRC02",
+    "source_file": "Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 11,
+    "crop": [
+      145,
+      412,
+      451,
+      742
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      850,
+      917
+    ],
+    "sha256": "7e9de98f5c0a7ffb6d765e9561ca8c242d42d36b503ea4495ad0b9986d457b88",
+    "explanation": "一列原始输入经过次幂扩展后形成多列特征，行数保持不变，列数随阶数增加。模型仍为每条记录输出一个数值，因此扩展的是输入表示而不是样本数量。",
+    "caveat": "原图n表示记录数，常数列1用于截距；这不是本章实际CSV已经存在的字段。",
+    "original_figure": "图16",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF016",
+    "file": "REF016_一至四次模型的拟合对照.png",
+    "figure_number": null,
+    "section": "2.6",
+    "title": "一至四次模型的拟合对照",
+    "source_id": "SRC02",
+    "source_file": "Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 12,
+    "crop": [
+      70,
+      402,
+      509,
+      603
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      1220,
+      558
+    ],
+    "sha256": "db6dfb49215f01573361ebe6125c567ae612f9efa8958aaa50f0b73d96c06ed0",
+    "explanation": "同一组观测点分别由一次到四次模型拟合，增加复杂度能改变对曲线形状的描述。比较时应同时查看保留样本上的预测，而不能只看红线是否紧贴训练点。",
+    "caveat": "四个面板为同一参考案例的不同模型，不是本章四特征模型；阶数与特征数量不是同一个概念。",
+    "original_figure": "图18",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF017",
+    "file": "REF017_高次模型的边缘摆动.png",
+    "figure_number": null,
+    "section": "2.6",
+    "title": "高次模型的边缘摆动",
+    "source_id": "SRC02",
+    "source_file": "Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 13,
+    "crop": [
+      70,
+      70,
+      509,
+      268
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      1220,
+      550
+    ],
+    "sha256": "306b427b506303ef042b90f6a17245838a930b250a037e5bdeb26870aff78208",
+    "explanation": "在同一组观测上使用十二至十五次模型，红色曲线在区间边缘出现明显弯折和摆动。训练曲线更灵活不代表预测更可靠，尤其要检查样本稀少处的表现。",
+    "caveat": "原图只显示拟合形态，不能仅凭这幅图宣称某个具体模型的验证误差数值；作复杂度风险的直观提醒。",
+    "original_figure": "图19",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF018",
+    "file": "REF018_从直线到平面的线性模型.png",
+    "figure_number": null,
+    "section": "2.1",
+    "title": "从直线到平面的线性模型",
+    "source_id": "SRC04",
+    "source_file": "04_线性回归.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/动手学机器学习（上海交大）/博宇AI机器学习讲义（第1-8章）/04_线性回归.pdf",
+    "page": 1,
+    "crop": [
+      43,
+      440,
+      552,
+      639
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      1414,
+      553
+    ],
+    "sha256": "9581e2de166ef128669462d6a949cb773ce6652fa62c6e333c4d77b936b6b8ee",
+    "explanation": "左图用一条直线表达一个输入与数值输出的关系，右图用平面表达两个输入与数值输出的关系。这是模型形状的示意，右图的两项输入不能当作四特征模型的完整表示。",
+    "caveat": "左右面板是一般模型示意，坐标x或x1、x2并非本章已拟合的具体测量组合。",
+    "original_figure": "图4-1",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF019",
+    "file": "REF019_平方损失的抛物线形状.png",
+    "figure_number": null,
+    "section": "2.1",
+    "title": "平方损失的抛物线形状",
+    "source_id": "SRC04",
+    "source_file": "04_线性回归.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/动手学机器学习（上海交大）/博宇AI机器学习讲义（第1-8章）/04_线性回归.pdf",
+    "page": 2,
+    "crop": [
+      169,
+      242,
+      428,
+      429
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      720,
+      520
+    ],
+    "sha256": "a99a6789f38a828d3efa07aa3b3cc687b48c5ab29b4ee92823552c1ab922c1ca",
+    "explanation": "曲线左右对称，表示同样大小的高估与低估受到同样的惩罚。这里纵轴取单条记录平方误差的一半，用于观察曲线形状，不能与本章MSE直接比较数值。",
+    "caveat": "原图纵轴采用带1/2系数的单样本平方损失，而本章MSE不加1/2；两者最优参数不因这一正比例系数改变。",
+    "original_figure": "图4-2",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF020",
+    "file": "REF020_不同起点的损失下降.png",
+    "figure_number": null,
+    "section": "2.1",
+    "title": "不同起点的损失下降",
+    "source_id": "SRC04",
+    "source_file": "04_线性回归.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/动手学机器学习（上海交大）/博宇AI机器学习讲义（第1-8章）/04_线性回归.pdf",
+    "page": 7,
+    "crop": [
+      143,
+      142,
+      452,
+      365
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      859,
+      620
+    ],
+    "sha256": "5edbfd5c80cc5eb643831ebb141c33dfb9746609401f08e9884a466b399d8ef4",
+    "explanation": "等高线和颜色表示参数空间中的损失，不同起点的绿色路径向同一低处靠近。它展示了选择参数时寻找较小损失的过程，而不是数据样本在特征平面中移动。",
+    "caveat": "图示为二维MSE优化示例，参数轴与本章花瓣长度/价格轴不同；不能读成价格散点的运动。",
+    "original_figure": "图4-3",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF021",
+    "file": "REF021_训练与保留数据的损失曲线.png",
+    "figure_number": null,
+    "section": "2.1",
+    "title": "训练与保留数据的损失曲线",
+    "source_id": "SRC04",
+    "source_file": "04_线性回归.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/动手学机器学习（上海交大）/博宇AI机器学习讲义（第1-8章）/04_线性回归.pdf",
+    "page": 10,
+    "crop": [
+      42,
+      429,
+      473,
+      759
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      1197,
+      916
+    ],
+    "sha256": "97fc12fb846afc80b93e3883be5db25d441fce87ee0fff51b63939f7eb045831",
+    "explanation": "这个独立例子的横轴是训练轮数，纵轴为均方根误差（RMSE），蓝线与红色虚线分别表示训练集和测试集。两条曲线提示我们分别检查已参与学习的记录与保留记录，图中数值不代表本章鸢尾花实验。",
+    "caveat": "原图纵轴为RMSE、图例写train loss/test loss，案例为原资料住房数据；不能作为本章MSE或30条验证记录的实测曲线。",
+    "original_figure": "未编号训练曲线",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF022",
+    "file": "REF022_不同学习率的下降速度.png",
+    "figure_number": null,
+    "section": "2.1",
+    "title": "不同学习率的下降速度",
+    "source_id": "SRC04",
+    "source_file": "04_线性回归.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/动手学机器学习（上海交大）/博宇AI机器学习讲义（第1-8章）/04_线性回归.pdf",
+    "page": 11,
+    "crop": [
+      42,
+      385,
+      473,
+      715
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      1197,
+      917
+    ],
+    "sha256": "c7ece2f26719a6aedf2b87ce2040d38a8c959097e111ce862052507223d287e1",
+    "explanation": "横轴Epoch表示遍历训练数据的轮数，纵轴RMSE表示均方根误差，三条曲线比较不同学习率下的变化。这个例子中较小步长下降较慢，但选择学习率还要检查更新是否稳定。",
+    "caveat": "横轴Epoch表示遍历训练数据的轮数；纵轴RMSE为原资料训练结果，不与本章更新次数轨迹直接逐点对应。",
+    "original_figure": "未编号学习率比较图",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF023",
+    "file": "REF023_过大学习率导致损失增长.png",
+    "figure_number": null,
+    "section": "2.1",
+    "title": "过大学习率导致损失增长",
+    "source_id": "SRC04",
+    "source_file": "04_线性回归.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/动手学机器学习（上海交大）/博宇AI机器学习讲义（第1-8章）/04_线性回归.pdf",
+    "page": 12,
+    "crop": [
+      42,
+      233,
+      520,
+      591
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      1327,
+      995
+    ],
+    "sha256": "dffbbc05c8b32bb4e7824575a2be8300ec0e8b55791d47f1b160a3b1fdb65bda",
+    "explanation": "横轴为训练轮数，纵轴log(MSE)是均方误差的对数，曲线持续上升表示误差在扩大。这个例子说明步长过大可能造成不稳定，反复更新并不保证损失下降。",
+    "caveat": "纵轴明确是log(MSE)，不是MSE本身；曲线取自原资料lr=1.5示例，不是本章互动页0.4的结果。",
+    "original_figure": "未编号发散曲线",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF024",
+    "file": "REF024_用直线概括散点趋势.png",
+    "figure_number": null,
+    "section": "2.1",
+    "title": "用直线概括散点趋势",
+    "source_id": "SRC03",
+    "source_file": "人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/姚期智《人工智能》第3-6章Markdown/人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "page": 85,
+    "crop": [
+      157,
+      61,
+      411,
+      252
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      706,
+      531
+    ],
+    "sha256": "9c0f7d0a7eda43a695a823f587afa28a4ac4757a08ced97f5ca6c859a9d9394a",
+    "explanation": "散点围绕一条向上倾斜的直线分布，拟合线表达输入增大时输出通常增大的趋势。线上的预测值与真实散点仍有差距，不能把每个点都当成恰好满足直线关系。",
+    "caveat": "原图坐标未给业务单位，是一般线性回归示意；不指定为鸢尾花价格或真实住房测量。",
+    "original_figure": "图4.1",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF025",
+    "file": "REF025_二分类标签的数据形态.png",
+    "figure_number": null,
+    "section": "2.2",
+    "title": "二分类标签的数据形态",
+    "source_id": "SRC02",
+    "source_file": "Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 15,
+    "crop": [
+      204,
+      219,
+      407,
+      352
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      564,
+      370
+    ],
+    "sha256": "4d52da6b6f3fa5f1a1d9f8acba57afb99888a879806e1f1cf09158e2fe8a4025",
+    "explanation": "观测点的标签只取0和1，但同一段输入范围内可能同时出现两类。分类模型需要根据输入变化表达属于不同类别的倾向，而不是只画一条经过所有点的直线。",
+    "caveat": "横轴为一般输入，红色0与蓝色1是原图编码；不沿用本章橙色versicolor和绿色virginica的颜色含义。",
+    "original_figure": "图23",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF026",
+    "file": "REF026_从直线到阶跃与平滑概率.png",
+    "figure_number": null,
+    "section": "2.2",
+    "title": "从直线到阶跃与平滑概率",
+    "source_id": "SRC02",
+    "source_file": "Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 15,
+    "crop": [
+      63,
+      394,
+      501,
+      506
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      1217,
+      312
+    ],
+    "sha256": "32cfa84e5d755602ad12c68e51555dd589da066ff9ed477cc31efe925b70d48a",
+    "explanation": "三幅图对照直线、直接跳到类别的规则和平滑概率曲线，红、蓝点表示0和1标签。平滑曲线保留不同程度的类别倾向，最终输出类别时仍需要阈值。",
+    "caveat": "图中三种函数用于解释机制，未给出训练集评价；不能仅从曲线外形断言分类效果优劣。",
+    "original_figure": "图24",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF027",
+    "file": "REF027_权重改变概率曲线的方向与陡峭程度.png",
+    "figure_number": null,
+    "section": "2.2",
+    "title": "权重改变概率曲线的方向与陡峭程度",
+    "source_id": "SRC02",
+    "source_file": "Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 16,
+    "crop": [
+      72,
+      140,
+      505,
+      303
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      1203,
+      453
+    ],
+    "sha256": "d4f665b70cd1f071ec53b72b4b0bfc3303786a087d249485d0276a405ac0fea6",
+    "explanation": "改变输入权重会使S形曲线上升或下降，并改变从低概率过渡到高概率的速度。绝对值较大的权重在相同输入区间内通常产生更陡的变化，而不是把输出变成无限大的概率。",
+    "caveat": "左右两组曲线分别展示正负权重；参数符号沿用原图b1，与本节一般线性分数的权重同义。",
+    "original_figure": "图25",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF028",
+    "file": "REF028_截距移动概率过渡区间.png",
+    "figure_number": null,
+    "section": "2.2",
+    "title": "截距移动概率过渡区间",
+    "source_id": "SRC02",
+    "source_file": "Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 16,
+    "crop": [
+      180,
+      515,
+      420,
+      665
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      667,
+      416
+    ],
+    "sha256": "4c258d8185194b2a03187784d383ddcfafe3352e67d81d2ed5155d12bcf57ca7",
+    "explanation": "固定输入权重而改变截距，会使S形曲线在输入方向上平移。不同截距对应不同的概率过渡位置，说明截距也参与决定哪些输入更支持目标类别。",
+    "caveat": "原图固定非零b1并改变b0；原图相邻正文写b1=0与曲线不符，未截取该错误文字。这里改变参数而非仅改变分类阈值。",
+    "original_figure": "图26",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF029",
+    "file": "REF029_多项测量经过分数再得到概率.png",
+    "figure_number": null,
+    "section": "2.2",
+    "title": "多项测量经过分数再得到概率",
+    "source_id": "SRC02",
+    "source_file": "Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 18,
+    "crop": [
+      149,
+      63,
+      485,
+      316
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      933,
+      703
+    ],
+    "sha256": "30fa3fe69db501310baea9ba572dd268094be8db7f54d2bdecbd8c66b3755d9b",
+    "explanation": "多项输入先加权求和形成线性分数，再经过S形映射输出概率。图中的真实标签与预测输出用于比较，帮助把参数计算和标签反馈区分开。",
+    "caveat": "流程图使用一般变量，不能把图中输出差简单等同于本章交叉熵；四特征实际参数见本节验证实验。",
+    "original_figure": "图28",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF030",
+    "file": "REF030_两类概率互为补足.png",
+    "figure_number": null,
+    "section": "2.2",
+    "title": "两类概率互为补足",
+    "source_id": "SRC02",
+    "source_file": "Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 19,
+    "crop": [
+      145,
+      65,
+      449,
+      213
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      844,
+      411
+    ],
+    "sha256": "41f473b5e06d67d542b6b2c56e61a33d8afb10a36b9e119fe1c873b232b713ce",
+    "explanation": "红蓝两条曲线分别表示两个类别的预测概率，同一个输入处的两者相加为1。它们在0.5处相遇，给出了默认阈值下两类判断相接的位置。",
+    "caveat": "原图横轴x是一般输入，颜色表示0/1概率；本章p始终指virginica的概率，不能混淆颜色与植物类别。",
+    "original_figure": "图29",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF031",
+    "file": "REF031_用条形和圆饼读取两类概率.png",
+    "figure_number": null,
+    "section": "2.2",
+    "title": "用条形和圆饼读取两类概率",
+    "source_id": "SRC02",
+    "source_file": "Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch04_非线性回归__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 19,
+    "crop": [
+      144,
+      350,
+      449,
+      506
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      847,
+      434
+    ],
+    "sha256": "9c934e95377018580ce63bcca145e6996358184865983f0ccd5398ac1f0df720",
+    "explanation": "每根堆叠条形表示同一输入下两类概率的总量为1，上方圆饼提供对应的比例直觉。概率随输入渐变，而采用0.5阈值后的类别判断会在分界处切换。",
+    "caveat": "这些柱形是模型概率，不是样本频数或真实标签；不存在“概率条形越高样本越多”的解释。",
+    "original_figure": "图30",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF032",
+    "file": "REF032_存在重叠的二维二分类数据.png",
+    "figure_number": null,
+    "section": "2.2",
+    "title": "存在重叠的二维二分类数据",
+    "source_id": "SRC05",
+    "source_file": "06_逻辑斯谛回归.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/动手学机器学习（上海交大）/博宇AI机器学习讲义（第1-8章）/06_逻辑斯谛回归.pdf",
+    "page": 11,
+    "crop": [
+      42,
+      45,
+      488,
+      375
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      1239,
+      917
+    ],
+    "sha256": "332856ec2f8ddf2702b5c568989c8a1745c606e17a97a13a4e83e1c9e4078f5f",
+    "explanation": "两类点在二维空间呈现总体分布差异，但局部区域仍然交错。分类模型需要概括这种规律，同时保留对不确定区域的谨慎判断。",
+    "caveat": "原图是二维教学数据，不是Iris；x1、x2没有厘米单位，红蓝颜色仅表示原案例标签。",
+    "original_figure": "未编号二维样本图",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF033",
+    "file": "REF033_逻辑回归参数的损失地形.png",
+    "figure_number": null,
+    "section": "2.2",
+    "title": "逻辑回归参数的损失地形",
+    "source_id": "SRC05",
+    "source_file": "06_逻辑斯谛回归.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/动手学机器学习（上海交大）/博宇AI机器学习讲义（第1-8章）/06_逻辑斯谛回归.pdf",
+    "page": 4,
+    "crop": [
+      143,
+      464,
+      452,
+      687
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      859,
+      619
+    ],
+    "sha256": "9fcac871d40bf3d66da5892d7be634ec6ad11a930644892c00a6d38559c89dd2",
+    "explanation": "等高线展示不同参数组合对应的损失，绿色路径表示从不同起点向较低损失位置更新。模型训练改变的是这组参数，分类阈值则在输出概率之后参与判断。",
+    "caveat": "原图为固定截距的两个权重切片，包含正则约束；它不是特征平面，也不是本章四特征损失的完整图形。",
+    "original_figure": "图6-2",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF034",
+    "file": "REF034_二维输入上的概率曲面.png",
+    "figure_number": null,
+    "section": "2.2",
+    "title": "二维输入上的概率曲面",
+    "source_id": "SRC05",
+    "source_file": "06_逻辑斯谛回归.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/动手学机器学习（上海交大）/博宇AI机器学习讲义（第1-8章）/06_逻辑斯谛回归.pdf",
+    "page": 14,
+    "crop": [
+      68,
+      534,
+      528,
+      735
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      1278,
+      559
+    ],
+    "sha256": "b235bace377487897be3e9ca29485acc862de741fb7766fdadc4d6a65f178007",
+    "explanation": "两条水平轴表示两项输入，竖直轴表示目标类别的预测概率，右侧颜色也表示概率大小。这是二维模型的独立示例，帮助连接连续概率与分类边界，不是四特征主模型的完整投影。",
+    "caveat": "这是原资料二维模型的预测概率，不是本章四特征模型投影；右图曲面高度与颜色共同表示概率。",
+    "original_figure": "图6-6",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF035",
+    "file": "REF035_线性分数与逻辑概率共同读图.png",
+    "figure_number": null,
+    "section": "2.2",
+    "title": "线性分数与逻辑概率共同读图",
+    "source_id": "SRC03",
+    "source_file": "人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/姚期智《人工智能》第3-6章Markdown/人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "page": 94,
+    "crop": [
+      88,
+      59,
+      527,
+      228
+    ],
+    "crop_unit": "PDF point（1/72英寸），左上角原点，[left, top, right, bottom]",
+    "pixels": [
+      1220,
+      469
+    ],
+    "sha256": "9ac26347a42bc5916ac52bfbe126f1479814a5d237cd9465de725bc6589ecabe",
+    "explanation": "图中同时显示0/1样本、线性分数和逻辑回归曲线，便于观察分数怎样被转换为概率范围内的输出。靠近两端的概率趋于平缓，但标签仍然只有0与1两种取值。",
+    "caveat": "横轴只标一般特征，没有温度或长度单位；图中线性分数不是预测类别，也不是本章Iris的实测曲线。",
+    "original_figure": "图4.6",
+    "rights": "本地参考资料摘图；未核实开放出版许可，公开出版使用需由权利方授权。",
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF036",
+    "file": "REF036_近邻投票的完整过程.png",
+    "figure_number": null,
+    "section": "2.3",
+    "title": "近邻投票的完整过程",
+    "source_id": "SRC06",
+    "source_file": "Book7_Ch08_最近邻分类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch08_最近邻分类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 3,
+    "crop": [
+      85.7143,
+      303.5714,
+      508.5714,
+      511.4286
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      1175,
+      578
+    ],
+    "sha256": "54f70043e8c507e9a416cc3195ee86d25fba6d3cf2ef28027b4b692590389ddc",
+    "explanation": "先确定附近的已知样本，再把各样本的类别汇总成票数。图中蓝色类别得到三票、红色类别得到两票，因此按多数票选择蓝色类别。",
+    "caveat": "原图为机制示意，邻域中的图标不是本章的鸢尾花实测记录。",
+    "original_figure": "图1",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF037",
+    "file": "REF037_特征矩阵与分类散点.png",
+    "figure_number": null,
+    "section": "2.3",
+    "title": "特征矩阵与分类散点",
+    "source_id": "SRC06",
+    "source_file": "Book7_Ch08_最近邻分类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch08_最近邻分类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 4,
+    "crop": [
+      89.2857,
+      417.8571,
+      514.2857,
+      655.7143
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      1181,
+      660
+    ],
+    "sha256": "c7dfcc19885d10db8f31f8356f7919e0b3d2bdd6db688419482b73d0c9c66f3f",
+    "explanation": "特征表的一行记录取出两个数值后，便成为散点图上的一个位置，标签用颜色区分。右图带问号的位置表示待分类样本，需要从已知标签的点中寻找邻居。",
+    "caveat": "二维散点只显示两项特征，不能据此推断完整四维空间中的近邻次序。",
+    "original_figure": "图2",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF038",
+    "file": "REF038_四个邻居与等权投票.png",
+    "figure_number": null,
+    "section": "2.3",
+    "title": "四个邻居与等权投票",
+    "source_id": "SRC06",
+    "source_file": "Book7_Ch08_最近邻分类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch08_最近邻分类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 5,
+    "crop": [
+      152.8571,
+      292.8571,
+      439.2857,
+      510.7143
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      795,
+      606
+    ],
+    "sha256": "2c85e5bd318cb1337525fcd3cf7751ef2e049ec90a87ff8cd408c615d0cf9a1c",
+    "explanation": "连接查询点和四个邻居的线段表示需要比较的距离。等权投票时，进入近邻集合的每个样本都贡献一票。",
+    "caveat": "图中仅表示局部邻域，连线不是决策边界；该例取四个邻居。",
+    "original_figure": "图3",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF039",
+    "file": "REF039_类别中心改变距离参照.png",
+    "figure_number": null,
+    "section": "2.3",
+    "title": "类别中心改变距离参照",
+    "source_id": "SRC06",
+    "source_file": "Book7_Ch08_最近邻分类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch08_最近邻分类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 14,
+    "crop": [
+      170.0,
+      68.5714,
+      447.1429,
+      328.5714
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      770,
+      723
+    ],
+    "sha256": "4a7dab65517df40dcfe451054727ee83ce1ed33b73a13bbfa00dbeca73691718",
+    "explanation": "图中的距离参照是各类别的中心，而KNN寻找的是一条条真实近邻记录。只保留中心会丢失类别内部的局部分布信息，因此这种压缩可能改变新样本的判断。",
+    "caveat": "本图展示最近质心分类，不是KNN；压缩为三个中心改变了算法，不能认作等价加速或沿用本章K值验证分数。",
+    "original_figure": "图11",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF040",
+    "file": "REF040_邻居数量与类别占比.png",
+    "figure_number": null,
+    "section": "2.3",
+    "title": "邻居数量与类别占比",
+    "source_id": "SRC06",
+    "source_file": "Book7_Ch08_最近邻分类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch08_最近邻分类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 8,
+    "crop": [
+      102.8571,
+      344.2857,
+      510.7143,
+      753.5714
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      1133,
+      1137
+    ],
+    "sha256": "6cf4a47e05e6cf0b84e071d606536a62721ec9c74d3209231cb85e4d32a5bbba",
+    "explanation": "四幅小图分别选取4、8、12和16个邻居，并列出近邻中各类别的比例。扩大邻域会改变参与投票的样本以及不同类别的票数占比。",
+    "caveat": "类别占比来自指定查询点的局部近邻，不能当作全数据集的类别频率。",
+    "original_figure": "图5",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF041",
+    "file": "REF041_不同K值的分类边界对照.png",
+    "figure_number": null,
+    "section": "2.3",
+    "title": "不同K值的分类边界对照",
+    "source_id": "SRC06",
+    "source_file": "Book7_Ch08_最近邻分类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch08_最近邻分类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 9,
+    "crop": [
+      85.7143,
+      248.5714,
+      521.4286,
+      626.4286
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      1210,
+      1050
+    ],
+    "sha256": "5a90dddd856b99a9587cc7bad22b562aff3b792542ca9004494bbd31c8230477",
+    "explanation": "四幅小图在相同的萼片特征平面上比较4、8、12和16近邻的分类区域。K值改变后，局部孤立区域和边界细节也会变化。",
+    "caveat": "坐标分别为萼片长和萼片宽；图中边界只用于观察机制，不能代替独立验证分数。",
+    "original_figure": "图6",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF042",
+    "file": "REF042_距离加权的投票示意.png",
+    "figure_number": null,
+    "section": "2.3",
+    "title": "距离加权的投票示意",
+    "source_id": "SRC06",
+    "source_file": "Book7_Ch08_最近邻分类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch08_最近邻分类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 11,
+    "crop": [
+      155.0,
+      71.4286,
+      437.8571,
+      293.5714
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      785,
+      617
+    ],
+    "sha256": "cd0163c280cde939eafa411b0a040fbea96dc63fe9d21d059ba9e8892483fafd",
+    "explanation": "各邻居与查询点之间的连线粗细表示投票权重。距离加权使较近样本拥有更大的影响力，这是多数投票的一种扩展。",
+    "caveat": "图中线宽表示权重而不是距离大小；本章主要实验仍使用等权投票。",
+    "original_figure": "图8",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF043",
+    "file": "REF043_距离加权的分类区域.png",
+    "figure_number": null,
+    "section": "2.3",
+    "title": "距离加权的分类区域",
+    "source_id": "SRC06",
+    "source_file": "Book7_Ch08_最近邻分类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch08_最近邻分类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 12,
+    "crop": [
+      114.2857,
+      71.4286,
+      492.8571,
+      350.7143
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      1052,
+      776
+    ],
+    "sha256": "7d322da96324f2160e17db0f40b60d44b463b549cb411fc9b5f3cd4253f68942",
+    "explanation": "在萼片特征平面中，距离加权的50近邻模型给出三类预测区域。较大的近邻集合与按距离分配权重共同决定了图中的边界。",
+    "caveat": "原图标明K=50和distance权重；不可把变化全部归因于K，更不是本章候选K实验的成绩。",
+    "original_figure": "图9",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF044",
+    "file": "REF044_近邻平均值用于连续预测.png",
+    "figure_number": null,
+    "section": "2.3",
+    "title": "近邻平均值用于连续预测",
+    "source_id": "SRC06",
+    "source_file": "Book7_Ch08_最近邻分类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch08_最近邻分类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 16,
+    "crop": [
+      135.7143,
+      165.7143,
+      464.2857,
+      357.1429
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      913,
+      532
+    ],
+    "sha256": "125742ccfb972f925b22fd42a1113cf13e44ea8a9482a1856b2289d6601c9ad1",
+    "explanation": "查询输入附近的三个样本输出分别为5、3和4，取平均得到预测值4。选择邻居的步骤与近邻分类相通，而汇总输出的方式由投票改为求平均。",
+    "caveat": "这是近邻回归的机制扩展，图中连续输出不是本章价格数据。",
+    "original_figure": "图13",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF045",
+    "file": "REF045_等权与距离加权回归对照.png",
+    "figure_number": null,
+    "section": "2.3",
+    "title": "等权与距离加权回归对照",
+    "source_id": "SRC06",
+    "source_file": "Book7_Ch08_最近邻分类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch08_最近邻分类__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 17,
+    "crop": [
+      70.0,
+      70.0,
+      506.4286,
+      262.8571
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      1213,
+      536
+    ],
+    "sha256": "823d300f12d39ab1d617233edf21a277ce332754ccf06fd51d52c33a1c05a2ea",
+    "explanation": "左右两图分别展示等权平均与距离加权的近邻回归曲线。横轴为萼片长，纵轴为萼片宽，曲线展示汇总方法对连续预测形状的影响。",
+    "caveat": "该图预测萼片宽而非价格，不能与本章价格回归结果直接比较；保留原图英文图例。",
+    "original_figure": "图14",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF046",
+    "file": "REF046_三近邻与五近邻的投票范围.png",
+    "figure_number": null,
+    "section": "2.3",
+    "title": "三近邻与五近邻的投票范围",
+    "source_id": "SRC07",
+    "source_file": "03_k近邻算法.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/动手学机器学习（上海交大）/博宇AI机器学习讲义（第1-8章）/03_k近邻算法.pdf",
+    "page": 1,
+    "crop": [
+      192.1429,
+      502.1429,
+      405.7143,
+      672.1429
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      593,
+      472
+    ],
+    "sha256": "892bdb296b302ec1d4fb04cde215784c3e737b19d8e3c04d36aa6e1a9d8282bc",
+    "explanation": "绿色叉号是待分类样本，实线圈内的三个邻居中方形占多数，扩大到虚线圈的五个邻居后圆形占多数。改变K既改变参与投票的范围，也可能改变最终类别。",
+    "caveat": "圆圈仅为示意，图上没有数值坐标，不能读取真实距离或还原训练记录。",
+    "original_figure": "图3-1",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "原位图备用；构图参考重绘用于图 2-3-4",
+    "scope_role": "参考重绘来源（原位图未直接采用）",
+    "redrawn_figure_number": "图 2-3-4",
+    "redrawn_body_file": "2.3_KNN算法与距离度量/图片/图2-3-4_三近邻与五近邻.svg",
+    "redrawn_sha256": "8182d498123572268954e4ce456089272ccae9ab0b3a4ec3b5a10d1c4fbb1a55"
+  },
+  {
+    "id": "REF047",
+    "file": "REF047_手写数字的像素输入.png",
+    "figure_number": null,
+    "section": "2.6",
+    "title": "手写数字的像素输入",
+    "source_id": "SRC07",
+    "source_file": "03_k近邻算法.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/动手学机器学习（上海交大）/博宇AI机器学习讲义（第1-8章）/03_k近邻算法.pdf",
+    "page": 3,
+    "crop": [
+      141.4286,
+      285.0,
+      455.0,
+      592.1429
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      871,
+      853
+    ],
+    "sha256": "9383e2d05e45adc3bb7ae6df58c65f9f0abdd4ba2737985e066aa18c297337d9",
+    "explanation": "横纵坐标表示像素的列、行位置，黑白区域表示不同的明暗数值，图中可辨认出数字7。图像可以转成按固定顺序排列的数值输入，标签则说明整幅图属于哪个数字类别。",
+    "caveat": "坐标是像素位置，不是鸢尾花的长度或宽度；本图仅用于说明输入形式的迁移。",
+    "original_figure": "手写数字7示例图",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF048",
+    "file": "REF048_两类二维样本的分布.png",
+    "figure_number": null,
+    "section": "2.3",
+    "title": "两类二维样本的分布",
+    "source_id": "SRC07",
+    "source_file": "03_k近邻算法.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/动手学机器学习（上海交大）/博宇AI机器学习讲义（第1-8章）/03_k近邻算法.pdf",
+    "page": 6,
+    "crop": [
+      64.2857,
+      50.0,
+      535.7143,
+      398.5714
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      1309,
+      968
+    ],
+    "sha256": "8056410d0c59992b64c2b09db253c1811ed39f982e90c47d6bd825c0c188d41c",
+    "explanation": "蓝色圆点和红色叉号表示二维平面中的两类样本。两类主要分布在不同位置，同时在相邻区域存在交叠，给局部分类带来困难。",
+    "caveat": "这是一组演示二维数据；横纵坐标分别为其两个数值特征，没有物理单位。",
+    "original_figure": "二维分类数据图",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF049",
+    "file": "REF049_不同邻居数的二维分类区域.png",
+    "figure_number": null,
+    "section": "2.3",
+    "title": "不同邻居数的二维分类区域",
+    "source_id": "SRC07",
+    "source_file": "03_k近邻算法.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/动手学机器学习（上海交大）/博宇AI机器学习讲义（第1-8章）/03_k近邻算法.pdf",
+    "page": 7,
+    "crop": [
+      45.0,
+      255.7143,
+      552.8571,
+      401.4286
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      1411,
+      405
+    ],
+    "sha256": "13d5c8f5d5ed44a71c8928247fe3029fdb44d82e2fb2d6e84b4a78684ba87a1d",
+    "explanation": "三幅图在同一组二维样本上依次展示K为1、3和10时的预测区域。较小的K更容易形成围绕个别样本的小块区域，而扩大邻域会改变局部边界。",
+    "caveat": "所有小图使用同一坐标范围；此处观察边界形状，不依据训练点被覆盖的情况确定最优K。",
+    "original_figure": "K=1、3、10分类边界比较图",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF050",
+    "file": "REF050_邻域变化改变二分类投票.png",
+    "figure_number": null,
+    "section": "2.3",
+    "title": "邻域变化改变二分类投票",
+    "source_id": "SRC08",
+    "source_file": "KNN.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/AI基础课/KNN.pdf",
+    "page": 17,
+    "crop": [
+      64.2857,
+      145.7143,
+      807.1429,
+      507.8571
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      2063,
+      1006
+    ],
+    "sha256": "ee95a17f55e81cf96ff71038df11d01b562ee0dfdc650e95f30a695ec99ce899",
+    "explanation": "同一个查询样本在3近邻中接近红色多数，在5近邻中则接近蓝色多数。例图用不同大小的邻域说明，扩大投票范围可能改变最终类别。",
+    "caveat": "原图使用肿瘤大小和年龄作教学示意，没有刻度、真实诊断数据或诊断效力；绿色边框为查询点。",
+    "original_figure": "K值选择示意图",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "原位图备用；构图参考重绘用于图 2-3-4",
+    "scope_role": "参考重绘来源（原位图未直接采用）",
+    "redrawn_figure_number": "图 2-3-4",
+    "redrawn_body_file": "2.3_KNN算法与距离度量/图片/图2-3-4_三近邻与五近邻.svg",
+    "redrawn_sha256": "8182d498123572268954e4ce456089272ccae9ab0b3a4ec3b5a10d1c4fbb1a55"
+  },
+  {
+    "id": "REF051",
+    "file": "REF051_分层判断中的条件次序.png",
+    "figure_number": null,
+    "section": "2.4",
+    "title": "分层判断中的条件次序",
+    "source_id": "SRC09",
+    "source_file": "第二次课 决策树和随机森林.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/AI基础课/第二次课 决策树和随机森林.pdf",
+    "page": 20,
+    "crop": [
+      503.5714,
+      145.0,
+      892.8571,
+      422.1429
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      1081,
+      770
+    ],
+    "sha256": "0c6d5936e2e724ad7796d84621444d797e079f1dbb897f06e190e516fb7dd3ad",
+    "explanation": "图中的分层结构先判断是否符合口味，再根据分支检查更具体的条件。一次预测只沿其中一条路径进行，因此不需要对所有条件逐一提问。",
+    "caveat": "这是人工组织的条件示意；图中主要、次要等词表示示例中的判断顺序，不是从数据计算得到的特征重要性。",
+    "original_figure": "分层判断次序示意图",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF052",
+    "file": "REF052_根节点内部节点与叶节点.png",
+    "figure_number": null,
+    "section": "2.4",
+    "title": "根节点内部节点与叶节点",
+    "source_id": "SRC10",
+    "source_file": "Book7_Ch13_决策树__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch13_决策树__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 3,
+    "crop": [
+      137.1429,
+      407.1429,
+      464.2857,
+      580.0
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      909,
+      480
+    ],
+    "sha256": "03e3d4a5a5717a9bb4ffefd47d934a7769408254b40a332ec93e2ec2e8a74bac",
+    "explanation": "最上方是根节点，中途继续分支的是内部节点，绿色叶片表示不再分支的叶节点。右侧的层次帮助观察路径长度，不同叶节点可以位于不同深度。",
+    "caveat": "这是一棵结构示意树，右侧深度标记从根节点下方开始计数；叶形图标不表示真实植物类别。",
+    "original_figure": "图1",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF053",
+    "file": "REF053_第一条阈值规则与平面划分.png",
+    "figure_number": null,
+    "section": "2.4",
+    "title": "第一条阈值规则与平面划分",
+    "source_id": "SRC10",
+    "source_file": "Book7_Ch13_决策树__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch13_决策树__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 4,
+    "crop": [
+      126.4286,
+      68.5714,
+      485.0,
+      232.8571
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      996,
+      457
+    ],
+    "sha256": "d73ca6439f4cf67671aecaa3e75b3643c4eea4f23fd66132d961be3ad405d430",
+    "explanation": "树的第一次判断沿第一个特征设置阈值，右侧平面因此被一条竖直线分开。树上的两个分支与平面中的两个区域一一对应。",
+    "caveat": "x1、x2是一般二维特征；图中条件边界的开闭应以节点比较符号为准。",
+    "original_figure": "图2",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF054",
+    "file": "REF054_局部分支产生第二次切分.png",
+    "figure_number": null,
+    "section": "2.4",
+    "title": "局部分支产生第二次切分",
+    "source_id": "SRC10",
+    "source_file": "Book7_Ch13_决策树__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch13_决策树__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 4,
+    "crop": [
+      107.1429,
+      342.8571,
+      489.2857,
+      485.7143
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      1061,
+      397
+    ],
+    "sha256": "d68cd837161ce562adb1128e36566dca38a547a53450944d2bade3664d86c780",
+    "explanation": "图中x₁、x₂表示两项特征，a、b表示对应的切分阈值。第二个条件只切分当前分支中的区域，因此平面上的横线没有贯穿另一侧。",
+    "caveat": "这是前一个结构的继续生长，局部横线不是贯穿全部样本空间的全局规则。",
+    "original_figure": "图3",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF055",
+    "file": "REF055_类别混合程度与熵曲线.png",
+    "figure_number": null,
+    "section": "2.4",
+    "title": "类别混合程度与熵曲线",
+    "source_id": "SRC10",
+    "source_file": "Book7_Ch13_决策树__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch13_决策树__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 6,
+    "crop": [
+      157.8571,
+      145.7143,
+      437.1429,
+      435.7143
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      776,
+      805
+    ],
+    "sha256": "4bea8c9303872110dbfd29ac631215d0cc28f149b8e3a8fd97ec9c35c45730bf",
+    "explanation": "横轴表示某一类别所占比例，曲线在两类各占一半时达到最高位置。两端的样本更接近单一类别，中部的样本则混合得更均匀。",
+    "caveat": "该图仅讨论二分类的类别组成；熵是辅助理解不纯度的扩展概念，本节不要求推导其公式。",
+    "original_figure": "图4",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF056",
+    "file": "REF056_一次切分前后的样本组成.png",
+    "figure_number": null,
+    "section": "2.4",
+    "title": "一次切分前后的样本组成",
+    "source_id": "SRC10",
+    "source_file": "Book7_Ch13_决策树__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch13_决策树__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 8,
+    "crop": [
+      96.4286,
+      68.5714,
+      500.0,
+      315.0
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      1121,
+      685
+    ],
+    "sha256": "7012e3fcee047ea015e76bb7cc3a2eab77887d4a0e9277ec9ed6cce334442265",
+    "explanation": "父节点中的两类样本按条件分到两个子节点。判断切分是否有用，需要比较分组前后的类别混合程度，并考虑两组样本各占多少。",
+    "caveat": "图示为二分类样本组成，不是当前鸢尾花三分类树的具体节点统计。",
+    "original_figure": "图5",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF057",
+    "file": "REF057_两种不纯度的变化趋势.png",
+    "figure_number": null,
+    "section": "2.4",
+    "title": "两种不纯度的变化趋势",
+    "source_id": "SRC10",
+    "source_file": "Book7_Ch13_决策树__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch13_决策树__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 9,
+    "crop": [
+      114.2857,
+      180.0,
+      483.5714,
+      376.4286
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      1026,
+      546
+    ],
+    "sha256": "ca175f17fc83670b40ee4fadf77a80aa885acfa09c29f7cc45ccf84f1d514b78",
+    "explanation": "图中曲线比较二分类时基尼不纯度与熵随类别比例变化的趋势。两种度量都在单一类别时最低、在两类均衡时最高，但数值刻度并不相同。",
+    "caveat": "右图把Gini乘以2用于形状比较；缩放后的曲线不能直接当成原始Gini数值。",
+    "original_figure": "图6",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF058",
+    "file": "REF058_两个叶节点的分类区域与树.png",
+    "figure_number": null,
+    "section": "2.4",
+    "title": "两个叶节点的分类区域与树",
+    "source_id": "SRC10",
+    "source_file": "Book7_Ch13_决策树__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch13_决策树__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 10,
+    "crop": [
+      87.1429,
+      67.1429,
+      512.1429,
+      269.2857
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      1181,
+      561
+    ],
+    "sha256": "3a3bf64f7e4c8406dcbd454fb903cd6835e260e389ea6ea9feb08ef8e45a3e3e",
+    "explanation": "左侧在萼片长、宽平面上显示分区，右侧用一个条件把150条记录分到两个叶节点。两种画法表达同一个二维模型；节点上的样本数与前面四特征实验的训练数分别记录。",
+    "caveat": "原图模型使用150条样本和萼片二维特征，树的样本数不对应本章90条训练记录。",
+    "original_figure": "图7",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF059",
+    "file": "REF059_三个叶节点的分类区域与树.png",
+    "figure_number": null,
+    "section": "2.4",
+    "title": "三个叶节点的分类区域与树",
+    "source_id": "SRC10",
+    "source_file": "Book7_Ch13_决策树__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch13_决策树__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 11,
+    "crop": [
+      85.7143,
+      69.2857,
+      506.4286,
+      293.5714
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      1169,
+      623
+    ],
+    "sha256": "572de908936bf8ac8facf2512d453ee4d96613ccb1ecc23c1da9d3376d07b920",
+    "explanation": "在同样的150条记录与萼片二维输入上，三个叶节点允许模型进一步细分一个区域。树中增加的分支，可以与平面中新增的分类区域逐一对应。",
+    "caveat": "叶节点上限为3，使用原图150条样本及萼片二维特征；不同图的颜色以各自图例为准。",
+    "original_figure": "图8",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF060",
+    "file": "REF060_四个叶节点的分类区域与树.png",
+    "figure_number": null,
+    "section": "2.4",
+    "title": "四个叶节点的分类区域与树",
+    "source_id": "SRC10",
+    "source_file": "Book7_Ch13_决策树__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch13_决策树__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 11,
+    "crop": [
+      71.4286,
+      460.0,
+      496.4286,
+      660.7143
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      1181,
+      557
+    ],
+    "sha256": "ff19e849b28267703c7d2bd4335237c9828e2660f15cdb0d984604a2abfb282e",
+    "explanation": "把叶节点上限增加到4后，同一组萼片二维记录被分到更多矩形区域。这里比较的是叶节点数量，不能把它直接读成树的最大深度。",
+    "caveat": "叶节点数与树深不是同一个概念；原图使用萼片二维特征及150条样本。",
+    "original_figure": "图9",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF061",
+    "file": "REF061_五个叶节点的分类区域与树.png",
+    "figure_number": null,
+    "section": "2.4",
+    "title": "五个叶节点的分类区域与树",
+    "source_id": "SRC10",
+    "source_file": "Book7_Ch13_决策树__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch13_决策树__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 12,
+    "crop": [
+      72.1429,
+      134.2857,
+      492.8571,
+      380.7143
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      1169,
+      685
+    ],
+    "sha256": "5ed9a7c8a14be1a64fc1534785e8118b72f083bd4676b6ab863fc39a6b17cdcf",
+    "explanation": "允许五个叶节点后，同一萼片二维例子中出现更局部的分类规则。分区变细只表明模型表达能力增加，是否改善新记录预测还需要另作检验。",
+    "caveat": "该图只说明模型容量变化，不能由区域更细直接推断验证性能更好；原图为萼片二维模型。",
+    "original_figure": "图10",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF062",
+    "file": "REF062_深度为三的二维分类区域.png",
+    "figure_number": null,
+    "section": "2.4",
+    "title": "深度为三的二维分类区域",
+    "source_id": "SRC10",
+    "source_file": "Book7_Ch13_决策树__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch13_决策树__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 14,
+    "crop": [
+      186.4286,
+      68.5714,
+      413.5714,
+      247.8571
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      631,
+      498
+    ],
+    "sha256": "cb84cb196d324d779161b884132e93a1883a79f37d25423e0cb6f76538e143b7",
+    "explanation": "这个独立模型用150条记录的萼片长、宽学习最大深度为3的树，形成多块矩形分类区域。区域内的颜色代表预测类别，样本标记的颜色代表真实类别，二者应按图例对照。",
+    "caveat": "坐标为萼片长和萼片宽，原图使用150条样本；散点红、蓝、灰依次表示setosa、versicolor、virginica。",
+    "original_figure": "图14",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF063",
+    "file": "REF063_深度为三的完整规则树.png",
+    "figure_number": null,
+    "section": "2.4",
+    "title": "深度为三的完整规则树",
+    "source_id": "SRC10",
+    "source_file": "Book7_Ch13_决策树__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "source_library_location": "其他资料/鸢尾花书/Book7_Visualizations-for-Machine-Learning-main/Book7_Ch13_决策树__机器学习__鸢尾花书__从加减乘除到机器学习.pdf",
+    "page": 14,
+    "crop": [
+      76.4286,
+      291.4286,
+      497.1429,
+      522.8571
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      1169,
+      642
+    ],
+    "sha256": "53243e9983962ddcc4535f92d9b50ce6fc815cb0960bf1cd482ba77e2a0443e6",
+    "explanation": "树中的条件、样本数和类别组成对应前一幅二维分区图，根节点包含150条记录。沿一条路径依次读出阈值条件，就能解释该叶节点在萼片平面上所占的区域。",
+    "caveat": "本图与REF062来自同一模型但为独立原图，原书按根节点深度为0计数；150条样本不等于本章训练集。",
+    "original_figure": "图15",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF064",
+    "file": "REF064_邮件分类的条件路径.png",
+    "figure_number": null,
+    "section": "2.4",
+    "title": "邮件分类的条件路径",
+    "source_id": "SRC03",
+    "source_file": "人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/姚期智《人工智能》第3-6章Markdown/人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "page": 105,
+    "crop": [
+      350.7143,
+      60.7143,
+      520.7143,
+      209.2857
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      472,
+      412
+    ],
+    "sha256": "7bac9090782ce9bc1cd373c6d5853d5f3ae581fcc7a14db31cb369ec0934b4cb",
+    "explanation": "邮件的发件地址及是否含有特定内容被组织为依次判断的条件。沿满足输入条件的分支走到叶节点，就得到一项邮件类别判断。",
+    "caveat": "示意规则说明树的预测方式，不代表可以直接部署的邮件过滤系统。",
+    "original_figure": "图5.1",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF065",
+    "file": "REF065_连续数值输出的规则树.png",
+    "figure_number": null,
+    "section": "2.4",
+    "title": "连续数值输出的规则树",
+    "source_id": "SRC03",
+    "source_file": "人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/姚期智《人工智能》第3-6章Markdown/人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "page": 106,
+    "crop": [
+      71.4286,
+      190.7143,
+      241.4286,
+      340.0
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      473,
+      414
+    ],
+    "sha256": "c0bc231fdeb40c6b7d74f1af0947e8539febb946da03042b2aa720828a2a0c96",
+    "explanation": "树首先判断内存，再在一个分支中检查屏幕材质。各叶节点直接给出一个数值，说明树形规则也能够组织连续输出的预测任务。",
+    "caveat": "此处只阅读图中的规则及数值输出，不引用原书前表与叶节点的拟合关系；不作为本章价格模型的实测结果。",
+    "original_figure": "图5.2",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF066",
+    "file": "REF066_树形规则平面区域与分段曲面.png",
+    "figure_number": null,
+    "section": "2.4",
+    "title": "树形规则平面区域与分段曲面",
+    "source_id": "SRC03",
+    "source_file": "人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/姚期智《人工智能》第3-6章Markdown/人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "page": 106,
+    "crop": [
+      70.0,
+      420.7143,
+      540.0,
+      582.1429
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      1306,
+      448
+    ],
+    "sha256": "62604a337d61b0659df662bcf072ca1c98265bb3a340194a550b59f625c87490",
+    "explanation": "左侧树形条件把中间的二维输入平面切成四个区域。右侧曲面在每个区域内保持同一个输出值，说明叶节点的输出如何组成整体预测函数。",
+    "caveat": "这是回归树的机制扩展；x1、x2为一般连续特征，纵向输出不是类别概率。",
+    "original_figure": "图5.3",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF067",
+    "file": "REF067_按层生长与按叶生长.png",
+    "figure_number": null,
+    "section": "2.4",
+    "title": "按层生长与按叶生长",
+    "source_id": "SRC03",
+    "source_file": "人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/姚期智《人工智能》第3-6章Markdown/人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "page": 109,
+    "crop": [
+      84.2857,
+      645.0,
+      489.2857,
+      717.1429
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      1125,
+      200
+    ],
+    "sha256": "0be6b5204217e2dfe69961ec3dc46bf76f5fbda16c367ea668434dc03883cb62",
+    "explanation": "左侧序列按层次推进节点的生长，右侧序列每次选择一个叶节点继续切分。两种组织方式产生不同的树形，说明控制树的规模还需要区分生长策略。",
+    "caveat": "这是生长次序的扩展示意，不要求据图推导训练算法，也不表示本章使用了两种训练策略。",
+    "original_figure": "图5.4",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF068",
+    "file": "REF068_限制树高与不限制树高.png",
+    "figure_number": null,
+    "section": "2.4",
+    "title": "限制树高与不限制树高",
+    "source_id": "SRC09",
+    "source_file": "第二次课 决策树和随机森林.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/AI基础课/第二次课 决策树和随机森林.pdf",
+    "page": 16,
+    "crop": [
+      70.7143,
+      127.1429,
+      835.7143,
+      494.2857
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      2125,
+      1020
+    ],
+    "sha256": "76de81f2b00be2b7b19ffe38a616303649082ad31c3c0de5481b9c87c08a5441",
+    "explanation": "左树限制树高为2，右树继续生长后出现更多分支和更长路径，读图时只需比较整体结构。这个例子使用147条训练记录；规则是否改善预测，由本章固定划分的实验另作检验。",
+    "caveat": "原图使用147条训练样本，图内配色与本章统一配色不同；不限制树高不保证新样本预测更好。",
+    "original_figure": "不同参数构建的树对比图",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF069",
+    "file": "REF069_日常选择的多层规则树.png",
+    "figure_number": null,
+    "section": "2.4",
+    "title": "日常选择的多层规则树",
+    "source_id": "SRC09",
+    "source_file": "第二次课 决策树和随机森林.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/AI基础课/第二次课 决策树和随机森林.pdf",
+    "page": 4,
+    "crop": [
+      118.5714,
+      88.5714,
+      873.5714,
+      517.1429
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      2098,
+      1191
+    ],
+    "sha256": "4823c64f808042f343c197faa1505410216989708a9b1775d4fd93810bfd2ee9",
+    "explanation": "点菜过程依次依据菜品种类、冷热、既往体验或口味作出判断。不同路径可以经历不同数量的条件检查，最终落在点或不点的结果上。",
+    "caveat": "这是一棵人工组织的生活规则示意树，用来读懂节点和路径，不是经过数据训练的模型。",
+    "original_figure": "点菜规则树",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF070",
+    "file": "REF070_沿红色路径完成一次分类.png",
+    "figure_number": null,
+    "section": "2.4",
+    "title": "沿红色路径完成一次分类",
+    "source_id": "SRC09",
+    "source_file": "第二次课 决策树和随机森林.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/AI基础课/第二次课 决策树和随机森林.pdf",
+    "page": 12,
+    "crop": [
+      338.5714,
+      13.5714,
+      958.5714,
+      527.8571
+    ],
+    "crop_unit": "PDF points (1/72 inch), top-left origin; [left, top, right, bottom]",
+    "pixels": [
+      1723,
+      1428
+    ],
+    "sha256": "485ee10d89ae46028abc01a060491faff0644bd30830e3d94f634a6da2509adb",
+    "explanation": "新样本的四项测量依次为5.5、2.6、4.4、1.2厘米，红色路径经过条件判断到达B叶节点，输出多数类别versicolor。树中计数对应147条训练记录，它用于解释预测路径，与本章固定划分训练的树分别阅读。",
+    "caveat": "原例输入依次为萼片长5.5、萼片宽2.6、花瓣长4.4、花瓣宽1.2厘米；树使用147条原图训练样本，非本章固定划分模型。",
+    "original_figure": "决策路径示例图",
+    "extraction": "完整原图块按矩形裁切，200 dpi栅格化；未重画、未改动图中数据、标注或已有署名。",
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF071",
+    "file": "REF071_抽样后分别训练与组合.png",
+    "figure_number": null,
+    "section": "2.5",
+    "title": "抽样后分别训练与组合",
+    "source_id": "SRC03",
+    "source_file": "人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/姚期智《人工智能》第3-6章Markdown/人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "page": 117,
+    "crop": [
+      281,
+      1286,
+      1340,
+      1838
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      1059,
+      552
+    ],
+    "sha256": "30137560adba4379ecde6f4197ded59c8ab508333b60dd12fa1871696fb6226c",
+    "explanation": "训练数据经多次抽样得到多个子样本，每个子样本分别训练基础模型。新记录的预测需要综合这些模型的输出，而不是只使用最后训练的模型。",
+    "caveat": "该图描述一般Bagging流程；分类可以按不同组合规则汇总，本章随机森林实验具体采用类别概率平均。",
+    "extra_crops": [],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF072",
+    "file": "REF072_随机子样本与多棵树.png",
+    "figure_number": null,
+    "section": "2.5",
+    "title": "随机子样本与多棵树",
+    "source_id": "SRC11",
+    "source_file": "7-集成学习.pptx",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/动手学机器学习（上海交大）/动手学机器学习配套PPT/7-集成学习.pptx",
+    "page": 6,
+    "crop": [
+      110,
+      630,
+      1806,
+      1416
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      1696,
+      786
+    ],
+    "sha256": "9a8b48cfff8107cdcffa8536637ca08dddb58cd93b83b8a75a6b503ad571ef4c",
+    "explanation": "同一训练集抽出不同子样本，可以训练出结构不同的树，图中的天气符号只是类别示意。组合效果取决于各树的判断是否有信息、是否避免完全相同的错误。",
+    "caveat": "保留图下原Image credit；图中天气图标仅表示类别输出，不是本章投篮记录。",
+    "rendered_pdf_page": 6,
+    "extra_crops": [],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF073",
+    "file": "REF073_两棵树形成不同预测.png",
+    "figure_number": null,
+    "section": "2.5",
+    "title": "两棵树形成不同预测",
+    "source_id": "SRC03",
+    "source_file": "人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/姚期智《人工智能》第3-6章Markdown/人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "page": 119,
+    "crop": [
+      959,
+      1389,
+      1512,
+      1747
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      553,
+      358
+    ],
+    "sha256": "621fa0db678dd14e7d5b56720e58530d3becb47248fd12e727a9ced69e583b7f",
+    "explanation": "两棵树选择了不同特征作为条件，同一组对象因此可能进入不同的叶子。回归叶子给出数值预测，森林可以进一步平均这些输出。",
+    "caveat": "这是五部手机的教学小例，单位与数值沿原图；不与鸢尾花或投篮实验混算。",
+    "extra_crops": [],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF074",
+    "file": "REF074_分类输出与回归输出.png",
+    "figure_number": null,
+    "section": "2.5",
+    "title": "分类输出与回归输出",
+    "source_id": "SRC12",
+    "source_file": "梯度提升模型.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/AI基础课/梯度提升模型.pdf",
+    "page": 4,
+    "crop": [
+      680,
+      156,
+      1197,
+      635
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      517,
+      479
+    ],
+    "sha256": "14cc6f3aacdc7d4fca8474b7d480f508ef57a1e0f039fd617461be873ed58cdc",
+    "explanation": "森林的组合思路既能用于类别判断，也能用于数值预测，汇总方式取决于输出类型。更换任务后需要按新的标签重新训练，图中“同一套”指方法思路相通，不是直接复用一组已经训练好的分类树。",
+    "caveat": "图中的类别、价格及温度只是输出类型示例，不是本章实测结果。",
+    "extra_crops": [],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF075",
+    "file": "REF075_三棵回归树的均值输出.png",
+    "figure_number": null,
+    "section": "2.5",
+    "title": "三棵回归树的均值输出",
+    "source_id": "SRC12",
+    "source_file": "梯度提升模型.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/AI基础课/梯度提升模型.pdf",
+    "page": 9,
+    "crop": [
+      617,
+      142,
+      1216,
+      364
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      599,
+      222
+    ],
+    "sha256": "e999b5527672d733ff0f65b44b218352ed4aaa0790d166ca07cbb342916f6768",
+    "explanation": "三棵回归树对同一对象给出了不同数值，最终结果取它们的平均。这个计算保留了各树输出的大小，不需要先把数值转换成类别。",
+    "caveat": "原图为独立数值小例；数值尺度不表示本章鸢尾花价格。",
+    "extra_crops": [],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF076",
+    "file": "REF076_回归树的分段预测.png",
+    "figure_number": null,
+    "section": "2.5",
+    "title": "回归树的分段预测",
+    "source_id": "SRC12",
+    "source_file": "梯度提升模型.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/AI基础课/梯度提升模型.pdf",
+    "page": 8,
+    "crop": [
+      529,
+      188,
+      1203,
+      606
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      674,
+      418
+    ],
+    "sha256": "8fb9f1e4828a21463691c1e1129c43e54fd70e8293146b0c9d1d675ce39c73ce",
+    "explanation": "同一叶子中的记录获得相同输出，所以一棵回归树给出分段水平的预测。多棵浅树的输出相加，可以在不同位置逐步增加修正。",
+    "caveat": "图是函数关系示意，坐标x和预测值不是本章数据字段；虚线不表示实际测量证据。",
+    "extra_crops": [],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF077",
+    "file": "REF077_按学习情况调整后续训练.png",
+    "figure_number": null,
+    "section": "2.5",
+    "title": "按学习情况调整后续训练",
+    "source_id": "SRC03",
+    "source_file": "人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/姚期智《人工智能》第3-6章Markdown/人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "page": 118,
+    "crop": [
+      314,
+      164,
+      1398,
+      734
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      1084,
+      570
+    ],
+    "sha256": "5160564f352bd6de411915705d8580ad4e720ca47666376677a82055cf71b992",
+    "explanation": "图中后一个基础模型的训练条件受到前面学习结果的影响，形成有先后依赖的组合。这里通过调整样本权重展示这种联系，价格回归中的残差修正是另一种具体实现。",
+    "caveat": "原图体现重加权的Boosting流程，不把它等同于本章GBDT的残差拟合步骤；各轮也不保证每条记录都得到改善。",
+    "extra_crops": [],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF078",
+    "file": "REF078_基础预测与逐项修正相加.png",
+    "figure_number": null,
+    "section": "2.5",
+    "title": "基础预测与逐项修正相加",
+    "source_id": "SRC12",
+    "source_file": "梯度提升模型.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/AI基础课/梯度提升模型.pdf",
+    "page": 11,
+    "crop": [
+      44,
+      177,
+      1216,
+      437
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      1172,
+      260
+    ],
+    "sha256": "a89d8754beb18d0f55de317699b793d44443096eef55298a5cb863f2d970f79d",
+    "explanation": "最终模型由初始预测与各轮修正共同组成，不能只取最后一棵树。图中的系数控制每轮修正的幅度，正如本节价格实验中的学习率。",
+    "caveat": "只解释符号F0为初始预测、eta为学习率、h为小树输出，不展开高阶梯度推导。",
+    "extra_crops": [],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF079",
+    "file": "REF079_梯度提升训练闭环.png",
+    "figure_number": null,
+    "section": "2.5",
+    "title": "梯度提升训练闭环",
+    "source_id": "SRC12",
+    "source_file": "梯度提升模型.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/AI基础课/梯度提升模型.pdf",
+    "page": 12,
+    "crop": [
+      44,
+      200,
+      1217,
+      432
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      1173,
+      232
+    ],
+    "sha256": "95407cc7a3dedcf65e56332154f2181954d0c67c2695e91fbc695ac7a3039623",
+    "explanation": "F表示累计预测，h表示新树给出的修正，η表示学习率。平方损失回归按“计算残差—训练小树—更新预测”的路径重复进行，图中的回箭头表示进入下一轮。",
+    "caveat": "图同时标注负梯度；本章只以平方损失残差解释，分类机制不能当作普通价格残差直接套用。",
+    "extra_crops": [],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF080",
+    "file": "REF080_均值初始预测的四样本柱图.png",
+    "figure_number": null,
+    "section": "2.5",
+    "title": "均值初始预测的四样本柱图",
+    "source_id": "SRC12",
+    "source_file": "梯度提升模型.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/AI基础课/梯度提升模型.pdf",
+    "page": 13,
+    "crop": [
+      658,
+      156,
+      1194,
+      566
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      536,
+      410
+    ],
+    "sha256": "3a38d4855980728edf0b9348406451147dc8bff2576c950e366a9c4ae34faca2",
+    "explanation": "在这个四对象的独立数值算例中，初始模型都预测6，因此对前两项偏低、对后两项偏高。柱形之间的差距显示需要修正的方向，数值不对应本章鸢尾花记录。",
+    "caveat": "四点为教学数值小例，不是Iris四条真实记录。",
+    "extra_crops": [],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF081",
+    "file": "REF081_有正有负的残差柱图.png",
+    "figure_number": null,
+    "section": "2.5",
+    "title": "有正有负的残差柱图",
+    "source_id": "SRC12",
+    "source_file": "梯度提升模型.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/AI基础课/梯度提升模型.pdf",
+    "page": 14,
+    "crop": [
+      653,
+      130,
+      1200,
+      467
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      547,
+      337
+    ],
+    "sha256": "67dcd746c8d1948bd713c9f207c10f12d461f53f50bf7394bf7b9be032c9d43d",
+    "explanation": "四条记录的实际值为10、8、4、2，初始预测都为6，相减后得到4、2、−2、−4的残差。正残差要求向上修正，负残差要求向下修正。",
+    "caveat": "与REF080构成前后两步，不是相同图重复裁切；适用平方损失回归解释。",
+    "extra_crops": [],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF082",
+    "file": "REF082_半步修正的数值表.png",
+    "figure_number": null,
+    "section": "2.5",
+    "title": "半步修正的数值表",
+    "source_id": "SRC12",
+    "source_file": "梯度提升模型.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/AI基础课/梯度提升模型.pdf",
+    "page": 15,
+    "crop": [
+      47,
+      333,
+      617,
+      603
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      570,
+      270
+    ],
+    "sha256": "e0dda78ce1c0cf07860fd3946c8ef1ff0968904dbd8290ec2dce9b864ef790f3",
+    "explanation": "旧预测加上一半修正后，四个输出分别变为8、7、5、4，表中F₀、h₁、F₁依次表示旧预测、小树修正和新预测。这里假设小树恰好给出各条残差，实际浅树常需概括同一叶子中的多条记录。",
+    "caveat": "原图假设小树恰好输出所列残差；实际浅树通常不能逐条精确拟合残差。",
+    "extra_crops": [],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF083",
+    "file": "REF083_浅回归树逐轮构建.png",
+    "figure_number": null,
+    "section": "2.5",
+    "title": "浅回归树逐轮构建",
+    "source_id": "SRC03",
+    "source_file": "人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/姚期智《人工智能》第3-6章Markdown/人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "page": 122,
+    "crop": [
+      129,
+      243,
+      1583,
+      603
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      1454,
+      360
+    ],
+    "sha256": "5efdc2b31419e0486c108bf8954c9a02c8734b28791ea46d12f7c2999d6843e0",
+    "explanation": "图中先把一棵小树建立起来，再对其输出作缩减并进入下一轮。后续树的数值与前树不同，反映它学习的是当前模型留下的修正任务。",
+    "caveat": "手机教学小例与价格实验的初始化不同，数值保持原图，不作为本章Iris运行结果。",
+    "extra_crops": [],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF084",
+    "file": "REF084_类别概率的平均汇总.png",
+    "figure_number": null,
+    "section": "2.5",
+    "title": "类别概率的平均汇总",
+    "source_id": "SRC11",
+    "source_file": "7-集成学习.pptx",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/动手学机器学习（上海交大）/动手学机器学习配套PPT/7-集成学习.pptx",
+    "page": 72,
+    "crop": [
+      714,
+      597,
+      1830,
+      1014
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      1116,
+      417
+    ],
+    "sha256": "0867d2726af4114cd86235c140ec9323c9ebcef7f4f0e656c68583aefde8998b",
+    "explanation": "同一对象分别进入三棵树，每个叶子给出三个类别的比例，按同一类别顺序逐项平均后得到0.5、0.3、0.2。三个平均概率相加为1，最终类别再由这组概率确定。",
+    "caveat": "裁取原图中完整的单个森林输入、树输出和平均部分，不引入该页其他区域的级联森林结构；这是三类别小例。",
+    "rendered_pdf_page": 71,
+    "extra_crops": [],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF085",
+    "file": "REF085_第二棵树的候选特征切分表.png",
+    "figure_number": null,
+    "section": "2.5",
+    "title": "第二棵树的候选特征切分表",
+    "source_id": "SRC03",
+    "source_file": "人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/姚期智《人工智能》第3-6章Markdown/人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "page": 119,
+    "crop": [
+      91,
+      1801,
+      1520,
+      2157
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      1429,
+      356
+    ],
+    "sha256": "4340ebb4447a218e0056a4286a1507506e65a405f7797738f9d66b363a4bf5c1",
+    "explanation": "换一组训练记录与候选特征后，第二棵树面对的切分比较也发生变化。这里观察候选条件如何改变，只需把gain读作比较切分效果的分数，不要求展开表中的计算。",
+    "caveat": "该表对应第二棵森林树，与REF084数据子集及候选条件不同。",
+    "extra_crops": [],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF086",
+    "file": "REF086_分段函数与等价的树形规则.png",
+    "figure_number": null,
+    "section": "2.5",
+    "title": "分段函数与等价的树形规则",
+    "source_id": "SRC13",
+    "source_file": "1. Gradient Boosting Decision Tree（决策树）.pdf",
+    "source_library_location": "202408清华AI营资料/08_05_class/1. Gradient Boosting Decision Tree（决策树）.pdf",
+    "page": 11,
+    "crop": [
+      261,
+      813,
+      2467,
+      1434
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      2206,
+      621
+    ],
+    "sha256": "355a25ae5e9a939c3f8087dd43de831dd3926bfd8840bb381cd4084f134a8548",
+    "explanation": "左侧把预测画成时间坐标中的几段水平线，右侧用条件规则表达同样的分段关系。每棵小树都可以产生这样的分段数值，逐轮相加后形成更丰富的预测。",
+    "caveat": "这是独立兴趣变化小例，纵轴是兴趣分数而非概率，时间阈值保留原图；不对人物事件作因果推断。",
+    "extra_crops": [],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF087",
+    "file": "REF087_逐轮修正的收益与风险.png",
+    "figure_number": null,
+    "section": "2.5",
+    "title": "逐轮修正的收益与风险",
+    "source_id": "SRC12",
+    "source_file": "梯度提升模型.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/AI基础课/梯度提升模型.pdf",
+    "page": 21,
+    "crop": [
+      50,
+      217,
+      1211,
+      452
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      1161,
+      235
+    ],
+    "sha256": "b173b19c83ee4aa16abbdb4c59bfd2cd9b9b7fdbf335cbe5ec2d9f04faa56ef2",
+    "explanation": "逐轮修正可以增加模型表达能力，也可能把训练样本中的细节继续吸收。树的复杂度、轮数和修正幅度应与验证结果一起检查。",
+    "caveat": "原表是常见机制的概括；“降低损失方向”不保证任意参数下每轮训练损失都下降，更不保证每轮验证表现改善。",
+    "extra_crops": [],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF088",
+    "file": "REF088_缩减前后的下一轮残差.png",
+    "figure_number": null,
+    "section": "2.5",
+    "title": "缩减前后的下一轮残差",
+    "source_id": "SRC03",
+    "source_file": "人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/姚期智《人工智能》第3-6章Markdown/人工智能（姚期智）（清华大学出版社 2022）.pdf",
+    "page": 123,
+    "crop": [
+      93,
+      1036,
+      1513,
+      1291
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      1420,
+      255
+    ],
+    "sha256": "718381c146cc564c200048a45ec87f86cc4a1d924d3ef8581052ed69d52e75ec",
+    "explanation": "这个独立算例采用0.1的缩减系数，当前采用的预测量改变后，留给下一轮的残差也随之改变。每行都按实际值减去当前预测核对，不与本章采用0.5学习率的价格实验混算。",
+    "caveat": "此例使用0.1缩减，本章鸢尾花实验使用0.5，不能混用数值。",
+    "extra_crops": [],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF089",
+    "file": "REF089_后轮学习依赖前轮结果.png",
+    "figure_number": null,
+    "section": "2.5",
+    "title": "后轮学习依赖前轮结果",
+    "source_id": "SRC11",
+    "source_file": "7-集成学习.pptx",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/动手学机器学习（上海交大）/动手学机器学习配套PPT/7-集成学习.pptx",
+    "page": 58,
+    "crop": [
+      1066,
+      570,
+      1882,
+      993
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      816,
+      423
+    ],
+    "sha256": "a2cfef34326262fab3b3b30b6def98c266826436c295f46c9e583ff17300329c",
+    "explanation": "图中后轮训练关注前轮更难正确判断的记录，体现学习器之间的先后依赖。它展示提升方法的一种实现，不能据此把本节的梯度提升直接理解为重复抽样。",
+    "caveat": "原图为调整样本关注程度的提升流程，用于比较串行依赖与森林的独立训练；不把它等同于GBDT直接重采样，也不展开深度学习。",
+    "rendered_pdf_page": 57,
+    "extra_crops": [],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF090",
+    "file": "REF090_两棵树的叶子分数相加.png",
+    "figure_number": null,
+    "section": "2.5",
+    "title": "两棵树的叶子分数相加",
+    "source_id": "SRC13",
+    "source_file": "1. Gradient Boosting Decision Tree（决策树）.pdf",
+    "source_library_location": "202408清华AI营资料/08_05_class/1. Gradient Boosting Decision Tree（决策树）.pdf",
+    "page": 9,
+    "crop": [
+      701,
+      417,
+      2619,
+      1386
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      1918,
+      969
+    ],
+    "sha256": "d4967d64521a2ed88aa4d4c2dd64032dd5086d0e81d9ef9e1b72f3ee3ac38dda",
+    "explanation": "一个对象分别经过两棵树，所到叶子上的分数共同组成最终分数。相加的是模型分数，这些数值可以为负，也不必位于0到1之间。",
+    "caveat": "图中分数不是命中概率；若用于分类，还需要相应的概率转换与判断规则。",
+    "extra_crops": [],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF091",
+    "file": "REF091_三种集成的独立误差比较.png",
+    "figure_number": null,
+    "section": "2.6",
+    "title": "三种集成的独立误差比较",
+    "source_id": "SRC11",
+    "source_file": "7-集成学习.pptx",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/动手学机器学习（上海交大）/动手学机器学习配套PPT/7-集成学习.pptx",
+    "page": 9,
+    "crop": [
+      444,
+      285,
+      1574,
+      1350
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      1130,
+      1135
+    ],
+    "sha256": "bb83043c6ca5fc7300177aacb1971f5f524ec89b1d563f3b7608a11ed1c4ee6f",
+    "explanation": "这是独立分类例子的误差比较，横轴是树的数量，纵轴Test Error表示测试错误率，越低越好。曲线用于观察方法随树数的变化，不是本章投篮验证准确率，也不用于本章选参。",
+    "caveat": "这是独立示例的Test Error，不是本章投篮验证准确率；纵轴误差越小越好，原图测试数据不用于本章选参。",
+    "rendered_pdf_page": 9,
+    "extra_crops": [
+      {
+        "page": 9,
+        "crop": [
+          116,
+          1376,
+          950,
+          1428
+        ],
+        "page_pixels": [
+          2000,
+          1500
+        ],
+        "role": "保留原图署名"
+      }
+    ],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF092",
+    "file": "REF092_不同候选模型的误差分布.png",
+    "figure_number": null,
+    "section": "2.6",
+    "title": "不同候选模型的误差分布",
+    "source_id": "SRC11",
+    "source_file": "7-集成学习.pptx",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/动手学机器学习（上海交大）/动手学机器学习配套PPT/7-集成学习.pptx",
+    "page": 10,
+    "crop": [
+      390,
+      248,
+      1568,
+      1095
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      1178,
+      909
+    ],
+    "sha256": "fcd69ca23aa8d3b3b3892a4bb233b6905b6e2c45a204bf3d3248abad20142468",
+    "explanation": "箱体概括不同候选方法在多次实验中的误差分布，既可看整体水平，也可看波动。RF-m中的m表示每次切分考虑的候选特征数，这幅图只作比较方式的例子，不为本章任务预设算法排名。",
+    "caveat": "图中RF-m表示每次切分的候选特征数；箱线图与Bayes Error只作读图扩展，不要求推导，不能据图给投篮算法固定排名。",
+    "rendered_pdf_page": 10,
+    "extra_crops": [
+      {
+        "page": 10,
+        "crop": [
+          116,
+          1388,
+          950,
+          1432
+        ],
+        "page_pixels": [
+          2000,
+          1500
+        ],
+        "role": "保留原图署名"
+      }
+    ],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF093",
+    "file": "REF093_基础树复杂度与组合效果.png",
+    "figure_number": null,
+    "section": "2.6",
+    "title": "基础树复杂度与组合效果",
+    "source_id": "SRC11",
+    "source_file": "7-集成学习.pptx",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/动手学机器学习（上海交大）/动手学机器学习配套PPT/7-集成学习.pptx",
+    "page": 32,
+    "crop": [
+      84,
+      333,
+      1924,
+      1269
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      1840,
+      936
+    ],
+    "sha256": "872b8bc013bea1a89ebcc03758ee883fef4978a4f02b68e92d328d343b43c908",
+    "explanation": "这个AdaBoost示例左右采用不同复杂度的基础树，用来观察组合方法对基础模型的依赖。图中结果并非本章梯度提升的实验曲线，阅读时只比较单个模型复杂度、模型数量与预测效果之间的联系。",
+    "caveat": "原图为AdaBoost独立对照，并非本章GradientBoostingClassifier运行结果；只借此读出组合机制与基础模型的关系，不新增算法推导。",
+    "rendered_pdf_page": 32,
+    "extra_crops": [],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF094",
+    "file": "REF094_训练下降与验证回升.png",
+    "figure_number": null,
+    "section": "2.6",
+    "title": "训练下降与验证回升",
+    "source_id": "SRC12",
+    "source_file": "梯度提升模型.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/AI基础课/梯度提升模型.pdf",
+    "page": 23,
+    "crop": [
+      71,
+      182,
+      750,
+      592
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      679,
+      410
+    ],
+    "sha256": "e9bfca8caffd297d682ef2129c55cab45737e415aea49b860240dd14f66adc72",
+    "explanation": "横轴表示提升轮数，纵轴RMSE表示均方根误差，数值越小越好，示意图中训练误差下降而验证误差后来回升。图中的50轮只是这个趋势示意的转折位置，不能当作本章实验的最优轮数。",
+    "caveat": "这是教学示意曲线，纵轴为RMSE，不是本章实际MSE或准确率；不以该图的50轮作为本章参数选择。",
+    "extra_crops": [],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF095",
+    "file": "REF095_拟合效果与规则复杂度.png",
+    "figure_number": null,
+    "section": "2.6",
+    "title": "拟合效果与规则复杂度",
+    "source_id": "SRC13",
+    "source_file": "1. Gradient Boosting Decision Tree（决策树）.pdf",
+    "source_library_location": "202408清华AI营资料/08_05_class/1. Gradient Boosting Decision Tree（决策树）.pdf",
+    "page": 13,
+    "crop": [
+      296,
+      822,
+      2294,
+      1456
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      1998,
+      634
+    ],
+    "sha256": "aa6cf600b66b56b5bc64ca06e3bf1acfcdb3fa5e5ab0cdaf83da420652491e7b",
+    "explanation": "过多切分可以追随样本细节，切分太少或位置不当又可能错过主要变化。候选模型的假设需要同时考虑能否表达规律，以及是否引入不必要的复杂度。",
+    "caveat": "图为单变量教学示意而非投篮记录；保留四面板整体，避免把相同例子拆成重复小图。",
+    "extra_crops": [],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF096",
+    "file": "REF096_成员差异与共同错误.png",
+    "figure_number": null,
+    "section": "2.6",
+    "title": "成员差异与共同错误",
+    "source_id": "SRC11",
+    "source_file": "7-集成学习.pptx",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/动手学机器学习（上海交大）/动手学机器学习配套PPT/7-集成学习.pptx",
+    "page": 67,
+    "crop": [
+      120,
+      400,
+      1900,
+      1432
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      1780,
+      1032
+    ],
+    "sha256": "86e3fb2d847a857f8f7f364aede392470e82b2bd64820d833eb3a802aa887c5c",
+    "explanation": "这个三样本算例说明，多数投票有机会纠正成员在不同位置上的错误，但差异本身不保证组合有效。这里比较的是类别投票，本章森林实验实际采用类别概率平均，两种汇总规则应分别理解。",
+    "caveat": "这是三样本多数投票的理想小例，66.6%为原图近似写法；本章森林实际使用概率平均。",
+    "rendered_pdf_page": 66,
+    "extra_crops": [],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF097",
+    "file": "REF097_按特征排序与阈值分组.png",
+    "figure_number": null,
+    "section": "2.6",
+    "title": "按特征排序与阈值分组",
+    "source_id": "SRC11",
+    "source_file": "7-集成学习.pptx",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/动手学机器学习（上海交大）/动手学机器学习配套PPT/7-集成学习.pptx",
+    "page": 47,
+    "crop": [
+      450,
+      532,
+      1582,
+      960
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      1132,
+      428
+    ],
+    "sha256": "1b8f8760a2f4704dba822b7cdb7008fef66009eb8bf96ed65e4826e93abaa6e7",
+    "explanation": "图中先按特征整理记录，再比较阈值两侧的分组，提示树训练需要处理哪些候选条件。g、h是该例内部统计量的记号，本节只观察整理与比较步骤，实际耗时仍需测量。",
+    "caveat": "仅观察排序与阈值分组；原图g、h为提升算法内部统计记号，本章不展开其公式推导，该图也不直接测量运行时间。",
+    "rendered_pdf_page": 46,
+    "extra_crops": [],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF098",
+    "file": "REF098_随机森林与提升树的比较表.png",
+    "figure_number": null,
+    "section": "2.6",
+    "title": "随机森林与提升树的比较表",
+    "source_id": "SRC12",
+    "source_file": "梯度提升模型.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/AI基础课/梯度提升模型.pdf",
+    "page": 19,
+    "crop": [
+      55,
+      213,
+      1182,
+      593
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      1127,
+      380
+    ],
+    "sha256": "9ae624cda93efe3066ed9db362f8538a27aa5859ec753ed8d3a2ee353ff22138",
+    "explanation": "森林各树可分别训练，梯度提升的后轮依赖前轮结果；表中速度快慢是特定条件下的概括，不能替代实测。表中的分类投票是简化表述，本章森林通过各树类别概率平均形成输出。",
+    "caveat": "表中训练速度与降偏差/降方差是常见直觉而非普遍定理；本章不据此认定某方法总是更快或总能改善。",
+    "extra_crops": [],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF099",
+    "file": "REF099_分类与回归的规则迁移.png",
+    "figure_number": null,
+    "section": "2.6",
+    "title": "分类与回归的规则迁移",
+    "source_id": "SRC12",
+    "source_file": "梯度提升模型.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/AI基础课/梯度提升模型.pdf",
+    "page": 5,
+    "crop": [
+      54,
+      182,
+      1217,
+      433
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      1163,
+      251
+    ],
+    "sha256": "321fa6bc994e853c9b1ed19b270282e1c4613f85e410c5808bf582642e601ac2",
+    "explanation": "从分类迁移到回归时，条件划分的思路相通，但叶子输出、训练目标和汇总方式需要重新确定。表中分类以多数投票作简化说明，本章森林实际平均类别概率，两者并不总会给出相同结果。",
+    "caveat": "原表使用多数类别投票的简化分类描述；本章sklearn森林使用各树类别概率平均，二者不必完全等价。",
+    "extra_crops": [],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  },
+  {
+    "id": "REF100",
+    "file": "REF100_回归叶子的数值预测.png",
+    "figure_number": null,
+    "section": "2.6",
+    "title": "回归叶子的数值预测",
+    "source_id": "SRC12",
+    "source_file": "梯度提升模型.pdf",
+    "source_library_location": "机器学习原理与可信实验图书文稿/参考资料/AI基础课/梯度提升模型.pdf",
+    "page": 6,
+    "crop": [
+      629,
+      214,
+      1217,
+      563
+    ],
+    "crop_unit": "pixels; 200 dpi rendered source page; origin top-left",
+    "pixels": [
+      588,
+      349
+    ],
+    "sha256": "cb46262cabf07801af2edec86b67d57e65dfee3bb07cc6df2338f1326a5de67f",
+    "explanation": "输入沿条件逐层进入叶子，回归树随后输出该叶子保存的数值。任务输出改变后，需要重新解释叶子内容，不能把所有树都当作类别判断器。",
+    "caveat": "原图是面积与均值的独立示意，未给出单位；不添加房价单位，也不把数值当作鸢尾花实验。",
+    "extra_crops": [],
+    "dpi": 200,
+    "selected": false,
+    "usage": "备用素材"
+  }
+]

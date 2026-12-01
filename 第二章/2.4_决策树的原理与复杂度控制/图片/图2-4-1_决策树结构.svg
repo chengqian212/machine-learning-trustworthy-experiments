@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="692.64pt" height="367.10575pt" viewBox="0 0 692.64 367.10575" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-14T10:25:20.254313</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 367.10575 
+L 692.64 367.10575 
+L 692.64 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 14.4px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #243e58" x="346.32" y="23.57775" transform="rotate(-0 346.32 23.57775)">用信息增益选择切分：四项特征，最大深度2</text>
+   </g>
+   <g id="patch_2">
+    <path d="M 317.173847 273.174923 
+Q 364.001726 236.342026 411.708375 198.817926 
+" style="fill: none; stroke: #243e58; stroke-linecap: round"/>
+    <path d="M 321.992339 272.183892 
+L 317.173847 273.174923 
+L 319.272118 268.725511 
+" style="fill: none; stroke: #243e58; stroke-linecap: round"/>
+   </g>
+   <g id="text_2">
+    <g id="patch_3">
+     <path d="M 227.545703 330.232125 
+L 331.174297 330.232125 
+Q 334.474297 330.232125 334.474297 326.932125 
+L 334.474297 278.903375 
+Q 334.474297 275.603375 331.174297 275.603375 
+L 227.545703 275.603375 
+Q 224.245703 275.603375 224.245703 278.903375 
+L 224.245703 326.932125 
+Q 224.245703 330.232125 227.545703 330.232125 
+z
+" style="fill: #faecd8; stroke: #7393ad; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #243e58" transform="translate(244.525234 288.128014)">信息熵 = 0.22</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #243e58" transform="translate(249.074766 300.143795)">样本数 = 28</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #243e58" transform="translate(227.545703 312.202545)">各类计数 = [0, 27, 1]</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #243e58" transform="translate(235.587734 324.120357)">预测 = versicolor</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 509.378109 273.168596 
+Q 462.554187 236.338812 414.851494 198.817823 
+" style="fill: none; stroke: #243e58; stroke-linecap: round"/>
+    <path d="M 507.279839 268.719185 
+L 509.378109 273.168596 
+L 504.559618 272.177566 
+" style="fill: none; stroke: #243e58; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <g id="patch_5">
+     <path d="M 495.385703 330.237389 
+L 599.014297 330.237389 
+Q 602.314297 330.237389 602.314297 326.937389 
+L 602.314297 278.898111 
+Q 602.314297 275.598111 599.014297 275.598111 
+L 495.385703 275.598111 
+Q 492.085703 275.598111 492.085703 278.898111 
+L 492.085703 326.937389 
+Q 492.085703 330.237389 495.385703 330.237389 
+z
+" style="fill: #deeee9; stroke: #7393ad; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #243e58" transform="translate(512.365234 288.12275)">信息熵 = 0.45</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #243e58" transform="translate(516.914766 300.138531)">样本数 = 32</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #243e58" transform="translate(495.385703 312.197281)">各类计数 = [0, 3, 29]</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #243e58" transform="translate(506.860078 324.115094)">预测 = virginica</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 183.253847 167.838923 
+Q 230.081726 131.006026 277.788375 93.481926 
+" style="fill: none; stroke: #243e58; stroke-linecap: round"/>
+    <path d="M 188.072339 166.847892 
+L 183.253847 167.838923 
+L 185.352118 163.389511 
+" style="fill: none; stroke: #243e58; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <g id="patch_7">
+     <path d="M 93.625703 224.896125 
+L 197.254297 224.896125 
+Q 200.554297 224.896125 200.554297 221.596125 
+L 200.554297 173.567375 
+Q 200.554297 170.267375 197.254297 170.267375 
+L 93.625703 170.267375 
+Q 90.325703 170.267375 90.325703 173.567375 
+L 90.325703 221.596125 
+Q 90.325703 224.896125 93.625703 224.896125 
+z
+" style="fill: #deebf7; stroke: #7393ad; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #243e58" transform="translate(113.830469 182.792014)">信息熵 = 0.0</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #243e58" transform="translate(115.154766 194.807795)">样本数 = 30</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #243e58" transform="translate(93.625703 206.866545)">各类计数 = [30, 0, 0]</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #243e58" transform="translate(110.351719 218.784357)">预测 = setosa</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; text-anchor: end; fill: #243e58" x="212.4" y="144.91375" transform="rotate(-0 212.4 144.91375)">是  </text>
+   </g>
+   <g id="patch_8">
+    <path d="M 367.77533 161.789636 
+Q 324.793224 127.981668 280.932348 93.482495 
+" style="fill: none; stroke: #243e58; stroke-linecap: round"/>
+    <path d="M 365.67706 157.340225 
+L 367.77533 161.789636 
+L 362.956839 160.798605 
+" style="fill: none; stroke: #243e58; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <g id="patch_9">
+     <path d="M 355.349531 230.946984 
+L 471.210469 230.946984 
+Q 474.510469 230.946984 474.510469 227.646984 
+L 474.510469 167.516516 
+Q 474.510469 164.216516 471.210469 164.216516 
+L 355.349531 164.216516 
+Q 352.049531 164.216516 352.049531 167.516516 
+L 352.049531 227.646984 
+Q 352.049531 230.946984 355.349531 230.946984 
+z
+" style="fill: #edf4fa; stroke: #7393ad; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #243e58" transform="translate(355.349531 176.806467)">花瓣长度 / cm &lt;= 4.75</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #243e58" transform="translate(381.670469 188.842873)">信息熵 = 1.0</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #243e58" transform="translate(382.994766 200.858654)">样本数 = 60</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #243e58" transform="translate(358.240469 212.917404)">各类计数 = [0, 30, 30]</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #243e58" transform="translate(369.507734 224.835217)">预测 = versicolor</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #243e58" x="346.32" y="144.91375" transform="rotate(-0 346.32 144.91375)">  否</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 279.36 92.24575 
+Q 279.36 92.24575 279.36 92.24575 
+" style="fill: none; stroke: #243e58; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <g id="patch_11">
+     <path d="M 221.095234 125.610984 
+L 337.624766 125.610984 
+Q 340.924766 125.610984 340.924766 122.310984 
+L 340.924766 62.180516 
+Q 340.924766 58.880516 337.624766 58.880516 
+L 221.095234 58.880516 
+Q 217.795234 58.880516 217.795234 62.180516 
+L 217.795234 122.310984 
+Q 217.795234 125.610984 221.095234 125.610984 
+z
+" style="fill: #edf4fa; stroke: #7393ad; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #243e58" transform="translate(221.429531 71.470467)">花瓣长度 / cm &lt;= 2.45</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #243e58" transform="translate(244.525234 83.506873)">信息熵 = 1.58</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #243e58" transform="translate(249.074766 95.522654)">样本数 = 90</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #243e58" transform="translate(221.095234 107.581404)">各类计数 = [30, 30, 30]</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #243e58" transform="translate(244.271719 119.499217)">预测 = setosa</text>
+   </g>
+  </g>
+ </g>
+</svg>

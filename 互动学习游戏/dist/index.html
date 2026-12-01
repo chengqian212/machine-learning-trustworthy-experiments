@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#152c38"><meta name="description" content="走进温室、修复识别站、调查满分档案。逐幕推进的机器学习解谜游戏。">
+<title>知行岛 · 温室谜案</title><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
+<script defer src="engines.js"></script><script defer src="app.js"></script></head>
+<body><main id="game" class="game-shell" aria-label="知行岛机器学习解谜游戏">
+<header class="hud"><a class="wordmark" href="#" id="brand"><span>✦</span><b>知行岛</b><small>温室谜案</small></a><div id="journey" class="journey" aria-label="旅程进度"></div><div class="xp-wallet" aria-label="探索奖励"><span>✦</span><b id="xp-count">0</b><small>探索点</small></div><button id="pause" class="hud-button" aria-label="打开暂停菜单">Ⅱ <span>菜单</span></button></header>
+<section id="scene" class="scene" aria-label="当前游戏场景"></section><section id="dialogue" class="dialogue" aria-label="当前任务与操作提示" aria-live="polite"></section></main>
+<dialog id="pause-dialog" class="pause-dialog"><h2>休息一下？</h2><p>岛上的线索和进度已经自动保存。</p><div id="pause-actions"></div><button id="close-pause" class="button primary">继续冒险 →</button></dialog>
+<div id="feedback-fx" class="feedback-fx" aria-live="polite" aria-atomic="true"></div><div id="announcement" role="status" class="sr-only" aria-live="assertive"></div><noscript>请启用 JavaScript 后开始游戏。数据与计算都在本机运行。</noscript></body></html>

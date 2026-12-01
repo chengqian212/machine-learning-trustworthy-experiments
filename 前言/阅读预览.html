@@ -1,0 +1,56 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>前言｜机器学习原理与可信实验</title><style>*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{margin:0;color:#173a5e;background:#edf2f5;font:18px/1.9 "Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+nav{position:sticky;top:0;z-index:3;background:#173a5e;padding:12px 20px;display:flex;gap:10px 20px;justify-content:center;flex-wrap:wrap}
+nav a{color:#fff;font-size:14px;text-decoration:none}
+nav a:hover,nav a:focus-visible{text-decoration:underline}
+article{max-width:1100px;background:#fff;margin:0 auto;padding:42px 65px;overflow-wrap:break-word}
+h1{font-size:36px;line-height:1.45}
+h2{font-size:30px;margin:65px 0 26px;padding-top:18px;border-top:5px solid #2474B5;line-height:1.5}
+h3{font-size:23px;line-height:1.5;margin-top:36px}
+p{margin:20px 0}
+img,svg,video{max-width:100%;height:auto}
+img{display:block;margin:24px auto 8px}
+img[src$=".jpg"]{max-height:510px;object-fit:contain}
+blockquote{margin:28px 0;padding:5px 22px;background:#eef5ff;border-left:5px solid #2474B5}
+em{font-size:15px;color:#52657A;font-style:normal}
+a{color:#2474B5;overflow-wrap:anywhere}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:24px 0;display:block;overflow-x:auto}
+th,td{padding:12px 14px;border:1px solid #d5e2e7;text-align:left}
+th{background:#e9f1fc}
+pre{background:#f0f4f6;padding:18px;overflow:auto;border-radius:8px;font-size:15px;line-height:1.6}
+code{background:#edf2f5;padding:1px 3px;font-size:.88em;overflow-wrap:anywhere}
+pre code{padding:0;overflow-wrap:normal}
+hr{border:0;border-top:1px solid #d7e3e8;margin:46px 0}
+li{margin:10px 0}
+.photo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.photo-grid img{margin:0;max-width:100%}
+figure{margin:0;min-width:0}
+figcaption{font-size:14px;color:#52657A}
+.gallery figure{margin:25px 0 50px;padding-bottom:20px;border-bottom:1px solid #d5e2e7}
+.gallery img{max-height:670px;object-fit:contain}
+.gallery .tools{font-size:14px}
+.katex-display{overflow-x:auto;overflow-y:hidden;padding:8px 0}
+.knowledge-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.knowledge-card{min-width:0;background:#eaf3ff;border:1px solid #c6dcf4;border-top:4px solid #2474B5;border-radius:10px;padding:20px 23px;break-inside:avoid}
+.knowledge-card h3{margin:0 0 12px;font-size:21px;color:#174d82}
+.knowledge-card p{font-size:17px;line-height:1.8;margin:10px 0 0}
+@media(max-width:700px){body{font-size:16px}article{padding:22px}h1{font-size:27px}h2{font-size:24px}h3{font-size:21px}nav{gap:8px;position:static}nav a{font-size:12px}.photo-grid,.knowledge-grid{grid-template-columns:1fr}article div[style*="grid-template-columns"]{grid-template-columns:1fr!important}th,td{padding:9px 10px}.knowledge-card{padding:17px}}
+@media print{nav{display:none}body{background:#fff}article{max-width:none;padding:0}h2{break-before:page}img{max-height:65vh;object-fit:contain}h1,h2,h3{break-after:avoid}table,blockquote,.knowledge-card{break-inside:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+
+article blockquote.math-reading{background:#f5f8fc;border-left:4px solid #7c94b2;font-style:normal;break-inside:auto}article blockquote.math-reading>p:first-child{color:#345574;break-after:avoid}article blockquote.math-reading img{max-width:100%}
+
+ article{max-width:1040px}article h1{border-bottom:2px solid #2474b5;padding-bottom:16px}nav a{margin:0 12px}@media print{article h1{padding-bottom:3mm;border-bottom:1mm solid #2474b5}article li{margin:3mm 0}article{width:174mm}}</style></head><body><nav><a href="../第一章/阅读预览.html">开始阅读第 1 章</a><a href="../附录/阅读预览.html#appendix-F">数学回顾与速查</a></nav><article><h1>前言</h1>
+<p>同样一份测量记录，可以用来给花分组，也可以用来预测花的类别；同一个模型，训练时成绩很好，遇到新样本却可能频频出错。机器学习的有趣之处，就藏在这些需要追问的地方：模型究竟学到了什么？眼前的分数可信吗？下一次实验该改变什么？本书邀请你带着这些问题，亲手建立模型，再用证据检验自己的判断。</p>
+<p>本书是机器学习三册系列教材的<strong>第二册</strong>，面向已学习第一册、具备基础数学知识和 Python 能力的学生。第一册准备了向量与矩阵、导数与梯度、概率以及程序设计等基础；本册在此基础上学习传统机器学习的建模与实验方法。更系统的神经网络与深度学习内容安排在第三册。</p>
+<p>因此，本册对数学基础以<strong>回顾和速查</strong>为主。遇到求和、距离、对数或参数更新的写法，可以翻到<a href="../%E9%99%84%E5%BD%95/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html#appendix-F">附录 F 数学回顾与速查</a>，结合正文中的小例子找回含义；如果某项基础仍不熟悉，再回到第一册相应内容复习。关键概念进入正文时，会先用图、具体数值或简短解释说明它为什么有用，帮助你把已有知识用到新的问题中。</p>
+<p>阅读时，请按下面的要求把握深浅。</p>
+<ul>
+<li><strong>必读：理解含义，并能用来作判断。</strong> 正文中的任务、核心概念、图表解释和主实验构成学习主线，未标为选读的这些内容均应阅读。对必要公式，要能说清符号指什么，按例子完成代入或简单计算，并解释结果对模型和实验意味着什么。</li>
+<li><strong>选读：按兴趣或计算需要深入。</strong> 标为“选读”的框提供较完整的梯度计算、算法写法、推导或成立条件，第一遍可以跳过，再接着阅读后面的正文。需要核对计算或理解方法边界时，再回来细读；不把独立推导这些公式作为完成主实验的前提。</li>
+<li><strong>实践：先完成必做，再尝试选做。</strong> 先运行主实验，观察结果并说明自己的判断。明确标为选做的手算、扩展实验与互动入口，可在主任务完成后尝试。“拓展阅读”介绍人物、历史与相关故事，也可按兴趣阅读。</li>
+</ul>
+<p>全书沿着一条实验路线展开：第 1 章把生活问题转成学习任务；第 2 章理解模型如何建立预测；第 3 章检查评价是否可信；第 4 章从错例与曲线寻找改进线索；第 5 章用疫苗问卷任务完成对照实验、预测交付和复盘。各章开头会提示第一遍应抓住什么，附录则供你随时查阅。</p>
+<p>不妨准备一本实验记录本。运行程序前，写下自己的预测；看到结果后，记下支持或改变判断的证据；决定下一步时，只改动一个想检验的因素。你会逐渐发现，学会机器学习，也是在练习怎样提出一个清楚的问题，并让证据帮助自己回答它。</p>
+</article></body></html>

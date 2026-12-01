@@ -1,0 +1,38 @@
+[
+  {
+    "file": "鸢尾花实景.jpg",
+    "title": "Iris versicolor FWS.jpg",
+    "author": "U.S. Fish and Wildlife Service；原页面未标明个人作者",
+    "license": "Public domain (US federal government work)",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-FWS",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Iris_versicolor_FWS.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Iris_versicolor_FWS.jpg",
+    "pixels": [
+      1280,
+      1024
+    ],
+    "path": "照片素材/鸢尾花实景.jpg",
+    "sha256": "7d6a360897b89ad904a31a60a556981692ed1de1f071959e2870915daa3e0276",
+    "download_date": "2026-10-09",
+    "modification": "原图不改变像素，阅读器等比展示。",
+    "purpose": "任务对象的实景示意，不对应数据表中的特定记录或采样场地。"
+  },
+  {
+    "file": "投篮实景.jpg",
+    "title": "Free throw, basketball game, Romania.jpg",
+    "author": "Shootyourshot1525",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Free_throw,_basketball_game,_Romania.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Free_throw%2C_basketball_game%2C_Romania.jpg",
+    "pixels": [
+      750,
+      490
+    ],
+    "path": "照片素材/投篮实景.jpg",
+    "sha256": "a5bd08391b5cefe38b8d2f48f1773d7a529b28c7b9c8a8bffd4e564445b16e81",
+    "download_date": "2026-10-09",
+    "modification": "原图不改变像素，阅读器等比展示。",
+    "purpose": "任务对象的实景示意，不对应数据表中的特定记录或采样场地。"
+  }
+]

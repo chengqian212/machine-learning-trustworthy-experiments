@@ -1,0 +1,1910 @@
+[
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 0,
+    "url": "../附录/阅读预览.html#appendix-F",
+    "target": "附录\\阅读预览.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 5,
+    "url": "1.1_机器学习任务的定义/图片/02_规则与学习.svg",
+    "target": "第一章\\1.1_机器学习任务的定义\\图片\\02_规则与学习.svg",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 5,
+    "url": "1.1_机器学习任务的定义/图片/07_猫狗识别的学习过程.svg",
+    "target": "第一章\\1.1_机器学习任务的定义\\图片\\07_猫狗识别的学习过程.svg",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 5,
+    "url": "1.1_机器学习任务的定义/图片/08_训练过程与测试过程.svg",
+    "target": "第一章\\1.1_机器学习任务的定义\\图片\\08_训练过程与测试过程.svg",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 7,
+    "url": "图片/拓展阅读/IBM704_NACA_1957.jpg",
+    "target": "第一章\\图片\\拓展阅读\\IBM704_NACA_1957.jpg",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 8,
+    "url": "1.1_机器学习任务的定义/图片/03_预测时刻.svg",
+    "target": "第一章\\1.1_机器学习任务的定义\\图片\\03_预测时刻.svg",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 12,
+    "url": "1.1_机器学习任务的定义/互动/01_任务判断工作台.html",
+    "target": "第一章\\1.1_机器学习任务的定义\\互动\\01_任务判断工作台.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 12,
+    "url": "1.1_机器学习任务的定义/互动/02_预测时刻与输入检查.html",
+    "target": "第一章\\1.1_机器学习任务的定义\\互动\\02_预测时刻与输入检查.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 12,
+    "url": "1.1_机器学习任务的定义/实验/01_任务说明与经验范围.ipynb",
+    "target": "第一章\\1.1_机器学习任务的定义\\实验\\01_任务说明与经验范围.ipynb",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 12,
+    "url": "1.1_机器学习任务的定义/README.md",
+    "target": "第一章\\1.1_机器学习任务的定义\\README.md",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 25,
+    "url": "1.2_鸢尾花数据与学习任务类型/互动/01_列角色分类.html",
+    "target": "第一章\\1.2_鸢尾花数据与学习任务类型\\互动\\01_列角色分类.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 25,
+    "url": "1.2_鸢尾花数据与学习任务类型/互动/02_表格与散点联动.html",
+    "target": "第一章\\1.2_鸢尾花数据与学习任务类型\\互动\\02_表格与散点联动.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 25,
+    "url": "1.2_鸢尾花数据与学习任务类型/实验/01_鸢尾花数据与任务类型.ipynb",
+    "target": "第一章\\1.2_鸢尾花数据与学习任务类型\\实验\\01_鸢尾花数据与任务类型.ipynb",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 25,
+    "url": "1.2_鸢尾花数据与学习任务类型/README.md",
+    "target": "第一章\\1.2_鸢尾花数据与学习任务类型\\README.md",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 31,
+    "url": "1.3_KMeans聚类的基本原理/图片/11_均值中心与距离平方和.svg",
+    "target": "第一章\\1.3_KMeans聚类的基本原理\\图片\\11_均值中心与距离平方和.svg",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 32,
+    "url": "1.3_KMeans聚类的基本原理/算法/KMeans.tex",
+    "target": "第一章\\1.3_KMeans聚类的基本原理\\算法\\KMeans.tex",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 33,
+    "url": "1.3_KMeans聚类的基本原理/互动/03_稳定分配与全局最优.html",
+    "target": "第一章\\1.3_KMeans聚类的基本原理\\互动\\03_稳定分配与全局最优.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 42,
+    "url": "1.3_KMeans聚类的基本原理/互动/01_分配与更新.html",
+    "target": "第一章\\1.3_KMeans聚类的基本原理\\互动\\01_分配与更新.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 42,
+    "url": "1.3_KMeans聚类的基本原理/互动/02_初始化与结果解释.html",
+    "target": "第一章\\1.3_KMeans聚类的基本原理\\互动\\02_初始化与结果解释.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 42,
+    "url": "1.3_KMeans聚类的基本原理/互动/03_稳定分配与全局最优.html",
+    "target": "第一章\\1.3_KMeans聚类的基本原理\\互动\\03_稳定分配与全局最优.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 42,
+    "url": "1.3_KMeans聚类的基本原理/实验/01_KMeans原理与鸢尾花实验.ipynb",
+    "target": "第一章\\1.3_KMeans聚类的基本原理\\实验\\01_KMeans原理与鸢尾花实验.ipynb",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 42,
+    "url": "1.3_KMeans聚类的基本原理/README.md",
+    "target": "第一章\\1.3_KMeans聚类的基本原理\\README.md",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 54,
+    "url": "1.4_鸢尾花价格预测与线性回归/互动/01_梯度下降逐步演示.html",
+    "target": "第一章\\1.4_鸢尾花价格预测与线性回归\\互动\\01_梯度下降逐步演示.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 54,
+    "url": "1.4_鸢尾花价格预测与线性回归/互动/02_MSE与误差正方形.html",
+    "target": "第一章\\1.4_鸢尾花价格预测与线性回归\\互动\\02_MSE与误差正方形.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 54,
+    "url": "1.4_鸢尾花价格预测与线性回归/实验/01_价格线性回归.ipynb",
+    "target": "第一章\\1.4_鸢尾花价格预测与线性回归\\实验\\01_价格线性回归.ipynb",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 54,
+    "url": "1.4_鸢尾花价格预测与线性回归/README.md",
+    "target": "第一章\\1.4_鸢尾花价格预测与线性回归\\README.md",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 63,
+    "url": "1.5_投篮命中预测的完整流程/图片/05_预测与实际结果.svg",
+    "target": "第一章\\1.5_投篮命中预测的完整流程\\图片\\05_预测与实际结果.svg",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 66,
+    "url": "1.5_投篮命中预测的完整流程/互动/01_完整流程体验.html",
+    "target": "第一章\\1.5_投篮命中预测的完整流程\\互动\\01_完整流程体验.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 66,
+    "url": "1.5_投篮命中预测的完整流程/互动/02_预测与评价观察.html",
+    "target": "第一章\\1.5_投篮命中预测的完整流程\\互动\\02_预测与评价观察.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 66,
+    "url": "1.5_投篮命中预测的完整流程/实验/01_投篮命中预测的完整流程.ipynb",
+    "target": "第一章\\1.5_投篮命中预测的完整流程\\实验\\01_投篮命中预测的完整流程.ipynb",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 66,
+    "url": "1.5_投篮命中预测的完整流程/README.md",
+    "target": "第一章\\1.5_投篮命中预测的完整流程\\README.md",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 81,
+    "url": "README.md",
+    "target": "第一章\\README.md",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 81,
+    "url": "附录_数据集说明.md",
+    "target": "第一章\\附录_数据集说明.md",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 1 章 机器学习任务与建模基础.ipynb",
+    "chapter": "第一章",
+    "cell": 81,
+    "url": "图片与数据来源.md",
+    "target": "第一章\\图片与数据来源.md",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 0,
+    "url": "../附录/阅读预览.html#appendix-F",
+    "target": "附录\\阅读预览.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 6,
+    "url": "2.1_预测问题、基线与线性回归/图片/图2-1-4_预测误差与平方损失.png",
+    "target": "第二章\\2.1_预测问题、基线与线性回归\\图片\\图2-1-4_预测误差与平方损失.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 6,
+    "url": "2.1_预测问题、基线与线性回归/图片/图2-1-5_均值基线的平方偏差.png",
+    "target": "第二章\\2.1_预测问题、基线与线性回归\\图片\\图2-1-5_均值基线的平方偏差.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 6,
+    "url": "2.1_预测问题、基线与线性回归/图片/图2-1-6_线性拟合的平方偏差.png",
+    "target": "第二章\\2.1_预测问题、基线与线性回归\\图片\\图2-1-6_线性拟合的平方偏差.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 13,
+    "url": "2.1_预测问题、基线与线性回归/互动/01_直线与损失工作台.html?mode=book",
+    "target": "第二章\\2.1_预测问题、基线与线性回归\\互动\\01_直线与损失工作台.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 13,
+    "url": "2.1_预测问题、基线与线性回归/互动/02_参数下降实验.html",
+    "target": "第二章\\2.1_预测问题、基线与线性回归\\互动\\02_参数下降实验.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 13,
+    "url": "2.1_预测问题、基线与线性回归/实验/线性回归与基线.ipynb",
+    "target": "第二章\\2.1_预测问题、基线与线性回归\\实验\\线性回归与基线.ipynb",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 24,
+    "url": "2.2_逻辑回归与二分类/互动/03_交叉熵与有限最优点.html",
+    "target": "第二章\\2.2_逻辑回归与二分类\\互动\\03_交叉熵与有限最优点.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 27,
+    "url": "2.2_逻辑回归与二分类/互动/01_概率与阈值工作台.html",
+    "target": "第二章\\2.2_逻辑回归与二分类\\互动\\01_概率与阈值工作台.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 27,
+    "url": "2.2_逻辑回归与二分类/互动/02_交叉熵实验.html",
+    "target": "第二章\\2.2_逻辑回归与二分类\\互动\\02_交叉熵实验.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 27,
+    "url": "2.2_逻辑回归与二分类/实验/逻辑回归与二分类.ipynb",
+    "target": "第二章\\2.2_逻辑回归与二分类\\实验\\逻辑回归与二分类.ipynb",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 27,
+    "url": "2.2_逻辑回归与二分类/互动/03_交叉熵与有限最优点.html",
+    "target": "第二章\\2.2_逻辑回归与二分类\\互动\\03_交叉熵与有限最优点.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 30,
+    "url": "2.3_KNN算法与距离度量/图片/图2-3-2_距离的几何意义.png",
+    "target": "第二章\\2.3_KNN算法与距离度量\\图片\\图2-3-2_距离的几何意义.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 38,
+    "url": "2.3_KNN算法与距离度量/互动/03_等距近邻与遍历顺序.html",
+    "target": "第二章\\2.3_KNN算法与距离度量\\互动\\03_等距近邻与遍历顺序.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 41,
+    "url": "2.3_KNN算法与距离度量/互动/01_移动样本观察近邻投票.html",
+    "target": "第二章\\2.3_KNN算法与距离度量\\互动\\01_移动样本观察近邻投票.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 41,
+    "url": "2.3_KNN算法与距离度量/互动/02_尺度与K值对照实验.html",
+    "target": "第二章\\2.3_KNN算法与距离度量\\互动\\02_尺度与K值对照实验.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 41,
+    "url": "2.3_KNN算法与距离度量/互动/03_等距近邻与遍历顺序.html",
+    "target": "第二章\\2.3_KNN算法与距离度量\\互动\\03_等距近邻与遍历顺序.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 41,
+    "url": "2.3_KNN算法与距离度量/实验/2.3_KNN距离与投票.ipynb",
+    "target": "第二章\\2.3_KNN算法与距离度量\\实验\\2.3_KNN距离与投票.ipynb",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 50,
+    "url": "2.4_决策树的原理与复杂度控制/互动/03_XOR与贪心划分.html",
+    "target": "第二章\\2.4_决策树的原理与复杂度控制\\互动\\03_XOR与贪心划分.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 54,
+    "url": "2.4_决策树的原理与复杂度控制/互动/01_移动阈值观察节点纯度.html",
+    "target": "第二章\\2.4_决策树的原理与复杂度控制\\互动\\01_移动阈值观察节点纯度.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 54,
+    "url": "2.4_决策树的原理与复杂度控制/互动/02_沿决策路径比较树深.html",
+    "target": "第二章\\2.4_决策树的原理与复杂度控制\\互动\\02_沿决策路径比较树深.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 54,
+    "url": "2.4_决策树的原理与复杂度控制/互动/03_XOR与贪心划分.html",
+    "target": "第二章\\2.4_决策树的原理与复杂度控制\\互动\\03_XOR与贪心划分.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 54,
+    "url": "2.4_决策树的原理与复杂度控制/实验/2.4_决策树规则与复杂度.ipynb",
+    "target": "第二章\\2.4_决策树的原理与复杂度控制\\实验\\2.4_决策树规则与复杂度.ipynb",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 67,
+    "url": "2.5_随机森林与梯度提升/互动/01_多树概率组合.html",
+    "target": "第二章\\2.5_随机森林与梯度提升\\互动\\01_多树概率组合.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 67,
+    "url": "2.5_随机森林与梯度提升/互动/02_残差逐轮叠加.html",
+    "target": "第二章\\2.5_随机森林与梯度提升\\互动\\02_残差逐轮叠加.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 67,
+    "url": "2.5_随机森林与梯度提升/实验/2.5_集成学习与残差实验.ipynb",
+    "target": "第二章\\2.5_随机森林与梯度提升\\实验\\2.5_集成学习与残差实验.ipynb",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 77,
+    "url": "2.6_模型选择与任务迁移/互动/01_候选模型证据比较.html",
+    "target": "第二章\\2.6_模型选择与任务迁移\\互动\\01_候选模型证据比较.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 77,
+    "url": "2.6_模型选择与任务迁移/互动/02_约束下的模型选择.html",
+    "target": "第二章\\2.6_模型选择与任务迁移\\互动\\02_约束下的模型选择.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 77,
+    "url": "2.6_模型选择与任务迁移/实验/2.6_模型选择与课堂提交.ipynb",
+    "target": "第二章\\2.6_模型选择与任务迁移\\实验\\2.6_模型选择与课堂提交.ipynb",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 93,
+    "url": "README.md",
+    "target": "第二章\\README.md",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 93,
+    "url": "图片与数据来源.md",
+    "target": "第二章\\图片与数据来源.md",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 93,
+    "url": "附录_数据集说明.md",
+    "target": "第二章\\附录_数据集说明.md",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 93,
+    "url": "图片/正文插图索引.md",
+    "target": "第二章\\图片\\正文插图索引.md",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 2 章 常用机器学习模型的原理与应用.ipynb",
+    "chapter": "第二章",
+    "cell": 93,
+    "url": "图片/参考插图索引.md",
+    "target": "第二章\\图片\\参考插图索引.md",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 3 章 评价指标与可信验证.ipynb",
+    "chapter": "第三章",
+    "cell": 0,
+    "url": "../附录/阅读预览.html#appendix-F",
+    "target": "附录\\阅读预览.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 3 章 评价指标与可信验证.ipynb",
+    "chapter": "第三章",
+    "cell": 11,
+    "url": "3.1_数据划分与可信比较/互动/01_划分与类别覆盖.html",
+    "target": "第三章\\3.1_数据划分与可信比较\\互动\\01_划分与类别覆盖.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 3 章 评价指标与可信验证.ipynb",
+    "chapter": "第三章",
+    "cell": 11,
+    "url": "3.1_数据划分与可信比较/互动/02_信息使用边界.html",
+    "target": "第三章\\3.1_数据划分与可信比较\\互动\\02_信息使用边界.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 3 章 评价指标与可信验证.ipynb",
+    "chapter": "第三章",
+    "cell": 11,
+    "url": "3.1_数据划分与可信比较/实验/数据划分与可信比较.ipynb",
+    "target": "第三章\\3.1_数据划分与可信比较\\实验\\数据划分与可信比较.ipynb",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 3 章 评价指标与可信验证.ipynb",
+    "chapter": "第三章",
+    "cell": 18,
+    "url": "3.2_回归评价指标与误差分析/互动/01_误差与四指标.html",
+    "target": "第三章\\3.2_回归评价指标与误差分析\\互动\\01_误差与四指标.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 3 章 评价指标与可信验证.ipynb",
+    "chapter": "第三章",
+    "cell": 18,
+    "url": "3.2_回归评价指标与误差分析/互动/02_大误差与模型排序.html",
+    "target": "第三章\\3.2_回归评价指标与误差分析\\互动\\02_大误差与模型排序.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 3 章 评价指标与可信验证.ipynb",
+    "chapter": "第三章",
+    "cell": 18,
+    "url": "3.2_回归评价指标与误差分析/实验/回归评价与误差分析.ipynb",
+    "target": "第三章\\3.2_回归评价指标与误差分析\\实验\\回归评价与误差分析.ipynb",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 3 章 评价指标与可信验证.ipynb",
+    "chapter": "第三章",
+    "cell": 32,
+    "url": "3.3_分类评价指标与错误代价/互动/混淆矩阵计数.html",
+    "target": "第三章\\3.3_分类评价指标与错误代价\\互动\\混淆矩阵计数.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 3 章 评价指标与可信验证.ipynb",
+    "chapter": "第三章",
+    "cell": 32,
+    "url": "3.3_分类评价指标与错误代价/互动/错误代价与指标选择.html",
+    "target": "第三章\\3.3_分类评价指标与错误代价\\互动\\错误代价与指标选择.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 3 章 评价指标与可信验证.ipynb",
+    "chapter": "第三章",
+    "cell": 32,
+    "url": "3.3_分类评价指标与错误代价/实验/分类评价实验.ipynb",
+    "target": "第三章\\3.3_分类评价指标与错误代价\\实验\\分类评价实验.ipynb",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 3 章 评价指标与可信验证.ipynb",
+    "chapter": "第三章",
+    "cell": 42,
+    "url": "3.4_概率评价、阈值与结果可靠性/互动/概率排序与确信程度.html",
+    "target": "第三章\\3.4_概率评价、阈值与结果可靠性\\互动\\概率排序与确信程度.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 3 章 评价指标与可信验证.ipynb",
+    "chapter": "第三章",
+    "cell": 42,
+    "url": "3.4_概率评价、阈值与结果可靠性/互动/验证阈值与冻结测试.html",
+    "target": "第三章\\3.4_概率评价、阈值与结果可靠性\\互动\\验证阈值与冻结测试.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 3 章 评价指标与可信验证.ipynb",
+    "chapter": "第三章",
+    "cell": 42,
+    "url": "3.4_概率评价、阈值与结果可靠性/实验/概率评价实验.ipynb",
+    "target": "第三章\\3.4_概率评价、阈值与结果可靠性\\实验\\概率评价实验.ipynb",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 3 章 评价指标与可信验证.ipynb",
+    "chapter": "第三章",
+    "cell": 59,
+    "url": "README.md",
+    "target": "第三章\\README.md",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 3 章 评价指标与可信验证.ipynb",
+    "chapter": "第三章",
+    "cell": 59,
+    "url": "附录_数据集说明.md",
+    "target": "第三章\\附录_数据集说明.md",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 3 章 评价指标与可信验证.ipynb",
+    "chapter": "第三章",
+    "cell": 59,
+    "url": "图片与数据来源.md",
+    "target": "第三章\\图片与数据来源.md",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第 3 章 评价指标与可信验证.ipynb",
+    "chapter": "第三章",
+    "cell": 59,
+    "url": "图片/参考插图浏览.html",
+    "target": "第三章\\图片\\参考插图浏览.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 0,
+    "url": "资源/拓展阅读.css",
+    "target": "第五章\\资源\\拓展阅读.css",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 0,
+    "url": "../附录/阅读预览.html#appendix-F",
+    "target": "附录\\阅读预览.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 0,
+    "url": "章末图片/疫苗接种用品.jpg",
+    "target": "第五章\\章末图片\\疫苗接种用品.jpg",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 0,
+    "url": "章末图片/填写问卷实景.jpg",
+    "target": "第五章\\章末图片\\填写问卷实景.jpg",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 0,
+    "url": "章末图片/本章学习路线.svg",
+    "target": "第五章\\章末图片\\本章学习路线.svg",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 0,
+    "url": "互动/疫苗机器学习实验台.html",
+    "target": "第五章\\互动\\疫苗机器学习实验台.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 2,
+    "url": "章末图片/数据前五条记录.png",
+    "target": "第五章\\章末图片\\数据前五条记录.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 2,
+    "url": "5.1_疫苗任务解析与可复现基线/图片/图5-1-2_任务与四项指标.png",
+    "target": "第五章\\5.1_疫苗任务解析与可复现基线\\图片\\图5-1-2_任务与四项指标.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 2,
+    "url": "5.1_疫苗任务解析与可复现基线/图片/图5-1-3_疫苗验证ROC.png",
+    "target": "第五章\\5.1_疫苗任务解析与可复现基线\\图片\\图5-1-3_疫苗验证ROC.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 3,
+    "url": "5.1_疫苗任务解析与可复现基线/图片/图5-1-4_数据职责与拟合边界.png",
+    "target": "第五章\\5.1_疫苗任务解析与可复现基线\\图片\\图5-1-4_数据职责与拟合边界.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 3,
+    "url": "5.1_疫苗任务解析与可复现基线/图片/图5-1-5_训练目标分布.png",
+    "target": "第五章\\5.1_疫苗任务解析与可复现基线\\图片\\图5-1-5_训练目标分布.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 3,
+    "url": "5.1_疫苗任务解析与可复现基线/图片/图5-1-6_训练字段缺失分布.png",
+    "target": "第五章\\5.1_疫苗任务解析与可复现基线\\图片\\图5-1-6_训练字段缺失分布.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 3,
+    "url": "5.1_疫苗任务解析与可复现基线/图片/图5-1-5_真实年龄组独热编码.png",
+    "target": "第五章\\5.1_疫苗任务解析与可复现基线\\图片\\图5-1-5_真实年龄组独热编码.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 4,
+    "url": "5.1_疫苗任务解析与可复现基线/图片/图5-1-6_基线比较.png",
+    "target": "第五章\\5.1_疫苗任务解析与可复现基线\\图片\\图5-1-6_基线比较.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 4,
+    "url": "5.1_疫苗任务解析与可复现基线/图片/图5-1-7_年龄组评价.png",
+    "target": "第五章\\5.1_疫苗任务解析与可复现基线\\图片\\图5-1-7_年龄组评价.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 4,
+    "url": "图片/拓展阅读/布拉德利埃弗龙_2007.jpg",
+    "target": "第五章\\图片\\拓展阅读\\布拉德利埃弗龙_2007.jpg",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 5,
+    "url": "5.1_疫苗任务解析与可复现基线/图片/图5-1-8_复现证据链.png",
+    "target": "第五章\\5.1_疫苗任务解析与可复现基线\\图片\\图5-1-8_复现证据链.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 6,
+    "url": "5.1_疫苗任务解析与可复现基线/互动/01_问卷预处理工坊.html",
+    "target": "第五章\\5.1_疫苗任务解析与可复现基线\\互动\\01_问卷预处理工坊.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 6,
+    "url": "5.1_疫苗任务解析与可复现基线/互动/02_基线训练与分组诊断.html",
+    "target": "第五章\\5.1_疫苗任务解析与可复现基线\\互动\\02_基线训练与分组诊断.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 6,
+    "url": "5.1_疫苗任务解析与可复现基线/实验/疫苗任务解析与可复现基线.ipynb",
+    "target": "第五章\\5.1_疫苗任务解析与可复现基线\\实验\\疫苗任务解析与可复现基线.ipynb",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 8,
+    "url": "5.2_控制变量与消融实验/图片/图5-2-1_受控模型对照.png",
+    "target": "第五章\\5.2_控制变量与消融实验\\图片\\图5-2-1_受控模型对照.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 9,
+    "url": "5.2_控制变量与消融实验/图片/图5-2-2_专业推荐与接种比例.png",
+    "target": "第五章\\5.2_控制变量与消融实验\\图片\\图5-2-2_专业推荐与接种比例.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 9,
+    "url": "5.2_控制变量与消融实验/图片/图5-2-2_四格消融重训.png",
+    "target": "第五章\\5.2_控制变量与消融实验\\图片\\图5-2-2_四格消融重训.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 9,
+    "url": "图片/拓展阅读/洛桑草地试验_未施肥与铵盐_1905.jpg",
+    "target": "第五章\\图片\\拓展阅读\\洛桑草地试验_未施肥与铵盐_1905.jpg",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 9,
+    "url": "图片/拓展阅读/洛桑草地试验_未施肥与铵盐_1905.jpg",
+    "target": "第五章\\图片\\拓展阅读\\洛桑草地试验_未施肥与铵盐_1905.jpg",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 11,
+    "url": "5.2_控制变量与消融实验/图片/图5-2-3_四指标消融.png",
+    "target": "第五章\\5.2_控制变量与消融实验\\图片\\图5-2-3_四指标消融.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 12,
+    "url": "5.2_控制变量与消融实验/图片/图5-2-4_年龄组消融.png",
+    "target": "第五章\\5.2_控制变量与消融实验\\图片\\图5-2-4_年龄组消融.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 12,
+    "url": "5.2_控制变量与消融实验/图片/图5-2-5_证据与决定.png",
+    "target": "第五章\\5.2_控制变量与消融实验\\图片\\图5-2-5_证据与决定.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 13,
+    "url": "5.2_控制变量与消融实验/互动/01_单因素对照设计与运行.html",
+    "target": "第五章\\5.2_控制变量与消融实验\\互动\\01_单因素对照设计与运行.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 13,
+    "url": "5.2_控制变量与消融实验/互动/02_四格消融与条件贡献.html",
+    "target": "第五章\\5.2_控制变量与消融实验\\互动\\02_四格消融与条件贡献.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 13,
+    "url": "5.2_控制变量与消融实验/实验/控制变量与消融实验.ipynb",
+    "target": "第五章\\5.2_控制变量与消融实验\\实验\\控制变量与消融实验.ipynb",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 14,
+    "url": "5.3_AI辅助建模与结果核查/图片/图5-3-1_建议审查与去留.png",
+    "target": "第五章\\5.3_AI辅助建模与结果核查\\图片\\图5-3-1_建议审查与去留.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 15,
+    "url": "5.3_AI辅助建模与结果核查/图片/图5-3-2_疫苗请求与假设卡.png",
+    "target": "第五章\\5.3_AI辅助建模与结果核查\\图片\\图5-3-2_疫苗请求与假设卡.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 16,
+    "url": "5.3_AI辅助建模与结果核查/图片/图5-3-3_四层核查.png",
+    "target": "第五章\\5.3_AI辅助建模与结果核查\\图片\\图5-3-3_四层核查.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 17,
+    "url": "5.3_AI辅助建模与结果核查/图片/图5-3-4_真实四记录手算核查.png",
+    "target": "第五章\\5.3_AI辅助建模与结果核查\\图片\\图5-3-4_真实四记录手算核查.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 19,
+    "url": "5.3_AI辅助建模与结果核查/互动/01_概率排序与AUC核查.html",
+    "target": "第五章\\5.3_AI辅助建模与结果核查\\互动\\01_概率排序与AUC核查.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 19,
+    "url": "5.3_AI辅助建模与结果核查/互动/02_建议修复与证据复核.html",
+    "target": "第五章\\5.3_AI辅助建模与结果核查\\互动\\02_建议修复与证据复核.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 19,
+    "url": "5.3_AI辅助建模与结果核查/实验/建议审查与指标复核.ipynb",
+    "target": "第五章\\5.3_AI辅助建模与结果核查\\实验\\建议审查与指标复核.ipynb",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 21,
+    "url": "5.4_模型定型预测交付与实验复盘/图片/图5-4-1_定型证据与选择.png",
+    "target": "第五章\\5.4_模型定型预测交付与实验复盘\\图片\\图5-4-1_定型证据与选择.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 21,
+    "url": "图片/拓展阅读/排行榜_Ladder阶梯反馈.svg",
+    "target": "第五章\\图片\\拓展阅读\\排行榜_Ladder阶梯反馈.svg",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 21,
+    "url": "图片/拓展阅读/排行榜_Ladder阶梯反馈.svg",
+    "target": "第五章\\图片\\拓展阅读\\排行榜_Ladder阶梯反馈.svg",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 21,
+    "url": "5.4_模型定型预测交付与实验复盘/图片/图5-4-2_数据职责与最终推理.png",
+    "target": "第五章\\5.4_模型定型预测交付与实验复盘\\图片\\图5-4-2_数据职责与最终推理.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 22,
+    "url": "5.4_模型定型预测交付与实验复盘/图片/图5-4-3_六列输出与编号关联.png",
+    "target": "第五章\\5.4_模型定型预测交付与实验复盘\\图片\\图5-4-3_六列输出与编号关联.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 22,
+    "url": "5.4_模型定型预测交付与实验复盘/图片/图5-4-4_预测分布与读回检查.png",
+    "target": "第五章\\5.4_模型定型预测交付与实验复盘\\图片\\图5-4-4_预测分布与读回检查.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 23,
+    "url": "5.4_模型定型预测交付与实验复盘/图片/图5-4-5_归一化与三任务汇总.png",
+    "target": "第五章\\5.4_模型定型预测交付与实验复盘\\图片\\图5-4-5_归一化与三任务汇总.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 24,
+    "url": "5.4_模型定型预测交付与实验复盘/图片/图5-4-6_真实意愿残差.png",
+    "target": "第五章\\5.4_模型定型预测交付与实验复盘\\图片\\图5-4-6_真实意愿残差.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 24,
+    "url": "5.4_模型定型预测交付与实验复盘/图片/图5-4-7_复盘诊断与证据边界.png",
+    "target": "第五章\\5.4_模型定型预测交付与实验复盘\\图片\\图5-4-7_复盘诊断与证据边界.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 25,
+    "url": "5.4_模型定型预测交付与实验复盘/互动/01_预测组装与提交自检.html",
+    "target": "第五章\\5.4_模型定型预测交付与实验复盘\\互动\\01_预测组装与提交自检.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 25,
+    "url": "5.4_模型定型预测交付与实验复盘/互动/02_评分换算与残差复盘.html",
+    "target": "第五章\\5.4_模型定型预测交付与实验复盘\\互动\\02_评分换算与残差复盘.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 25,
+    "url": "5.4_模型定型预测交付与实验复盘/实验/模型定型与提交自检.ipynb",
+    "target": "第五章\\5.4_模型定型预测交付与实验复盘\\实验\\模型定型与提交自检.ipynb",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 25,
+    "url": "5.4_模型定型预测交付与实验复盘/实验/实验复盘与证据报告.ipynb",
+    "target": "第五章\\5.4_模型定型预测交付与实验复盘\\实验\\实验复盘与证据报告.ipynb",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 27,
+    "url": "章末图片/本章思维导图.svg",
+    "target": "第五章\\章末图片\\本章思维导图.svg",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 29,
+    "url": "图片与数据来源.md",
+    "target": "第五章\\图片与数据来源.md",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 29,
+    "url": "附录_数据集说明.md",
+    "target": "第五章\\附录_数据集说明.md",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 29,
+    "url": "图片/参考插图浏览.html",
+    "target": "第五章\\图片\\参考插图浏览.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 29,
+    "url": "图片/精选插图索引.md",
+    "target": "第五章\\图片\\精选插图索引.md",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第五章.ipynb",
+    "chapter": "第五章",
+    "cell": 29,
+    "url": "README.md",
+    "target": "第五章\\README.md",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 0,
+    "url": "资源/拓展阅读.css",
+    "target": "第四章\\资源\\拓展阅读.css",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 0,
+    "url": "章末图片/图4-0-1_数字与筛查的诊断起点.png",
+    "target": "第四章\\章末图片\\图4-0-1_数字与筛查的诊断起点.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 0,
+    "url": "章末图片/图4-0-2_诊断路线.svg",
+    "target": "第四章\\章末图片\\图4-0-2_诊断路线.svg",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 0,
+    "url": "../附录/阅读预览.html#appendix-F",
+    "target": "附录\\阅读预览.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 1,
+    "url": "章末图片/数据表结构预览.png",
+    "target": "第四章\\章末图片\\数据表结构预览.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 1,
+    "url": "4.1_错误样本分析与少数类识别/图片/图4-1-2_数字样本.png",
+    "target": "第四章\\4.1_错误样本分析与少数类识别\\图片\\图4-1-2_数字样本.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 1,
+    "url": "4.1_错误样本分析与少数类识别/图片/图4-1-3_错误样本.png",
+    "target": "第四章\\4.1_错误样本分析与少数类识别\\图片\\图4-1-3_错误样本.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 1,
+    "url": "4.1_错误样本分析与少数类识别/图片/图4-1-4_混淆矩阵.png",
+    "target": "第四章\\4.1_错误样本分析与少数类识别\\图片\\图4-1-4_混淆矩阵.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 1,
+    "url": "4.1_错误样本分析与少数类识别/图片/图4-1-5_逐类表现.png",
+    "target": "第四章\\4.1_错误样本分析与少数类识别\\图片\\图4-1-5_逐类表现.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 1,
+    "url": "4.1_错误样本分析与少数类识别/图片/图4-1-6_筛查对照.png",
+    "target": "第四章\\4.1_错误样本分析与少数类识别\\图片\\图4-1-6_筛查对照.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 1,
+    "url": "图片/拓展阅读/查瓦拉_2016.jpg",
+    "target": "第四章\\图片\\拓展阅读\\查瓦拉_2016.jpg",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 1,
+    "url": "图片/拓展阅读/查瓦拉_2016.jpg",
+    "target": "第四章\\图片\\拓展阅读\\查瓦拉_2016.jpg",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 1,
+    "url": "图片/新增参考图/正文采用/R110.png",
+    "target": "第四章\\图片\\新增参考图\\正文采用\\R110.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 1,
+    "url": "4.1_错误样本分析与少数类识别/图片/图4-1-8_诊断路径.png",
+    "target": "第四章\\4.1_错误样本分析与少数类识别\\图片\\图4-1-8_诊断路径.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 1,
+    "url": "4.1_错误样本分析与少数类识别/互动/01_数字错例观察.html",
+    "target": "第四章\\4.1_错误样本分析与少数类识别\\互动\\01_数字错例观察.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 1,
+    "url": "4.1_错误样本分析与少数类识别/互动/02_少数类与总体表现.html",
+    "target": "第四章\\4.1_错误样本分析与少数类识别\\互动\\02_少数类与总体表现.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 1,
+    "url": "4.1_错误样本分析与少数类识别/实验/错误样本分析与少数类识别.ipynb",
+    "target": "第四章\\4.1_错误样本分析与少数类识别\\实验\\错误样本分析与少数类识别.ipynb",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 2,
+    "url": "4.2_欠拟合、过拟合与两类曲线/图片/图4-2-1_分类边界机制.png",
+    "target": "第四章\\4.2_欠拟合、过拟合与两类曲线\\图片\\图4-2-1_分类边界机制.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 2,
+    "url": "4.2_欠拟合、过拟合与两类曲线/图片/图4-2-2_数字训练进程.png",
+    "target": "第四章\\4.2_欠拟合、过拟合与两类曲线\\图片\\图4-2-2_数字训练进程.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 2,
+    "url": "4.2_欠拟合、过拟合与两类曲线/图片/图4-2-3_受控比较.png",
+    "target": "第四章\\4.2_欠拟合、过拟合与两类曲线\\图片\\图4-2-3_受控比较.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 2,
+    "url": "4.2_欠拟合、过拟合与两类曲线/图片/图4-2-4_验证曲线.png",
+    "target": "第四章\\4.2_欠拟合、过拟合与两类曲线\\图片\\图4-2-4_验证曲线.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 2,
+    "url": "4.2_欠拟合、过拟合与两类曲线/图片/图4-2-5_同样本预测.png",
+    "target": "第四章\\4.2_欠拟合、过拟合与两类曲线\\图片\\图4-2-5_同样本预测.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 2,
+    "url": "4.2_欠拟合、过拟合与两类曲线/图片/图4-2-6_嵌套实验.png",
+    "target": "第四章\\4.2_欠拟合、过拟合与两类曲线\\图片\\图4-2-6_嵌套实验.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 2,
+    "url": "4.2_欠拟合、过拟合与两类曲线/图片/图4-2-7_数字学习曲线.png",
+    "target": "第四章\\4.2_欠拟合、过拟合与两类曲线\\图片\\图4-2-7_数字学习曲线.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 2,
+    "url": "4.2_欠拟合、过拟合与两类曲线/图片/图4-2-8_学习曲线机制对照.png",
+    "target": "第四章\\4.2_欠拟合、过拟合与两类曲线\\图片\\图4-2-8_学习曲线机制对照.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 2,
+    "url": "图片/新增参考图/正文采用/R101.png",
+    "target": "第四章\\图片\\新增参考图\\正文采用\\R101.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 2,
+    "url": "4.2_欠拟合、过拟合与两类曲线/图片/图4-2-10_诊断判断.png",
+    "target": "第四章\\4.2_欠拟合、过拟合与两类曲线\\图片\\图4-2-10_诊断判断.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 2,
+    "url": "4.2_欠拟合、过拟合与两类曲线/互动/00_两类曲线与证据.html",
+    "target": "第四章\\4.2_欠拟合、过拟合与两类曲线\\互动\\00_两类曲线与证据.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 2,
+    "url": "4.2_欠拟合、过拟合与两类曲线/实验/两类曲线与拟合诊断.ipynb",
+    "target": "第四章\\4.2_欠拟合、过拟合与两类曲线\\实验\\两类曲线与拟合诊断.ipynb",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 2,
+    "url": "4.2_欠拟合、过拟合与两类曲线/互动/01_weight_decay与全局最优点.html",
+    "target": "第四章\\4.2_欠拟合、过拟合与两类曲线\\互动\\01_weight_decay与全局最优点.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 2,
+    "url": "4.2_欠拟合、过拟合与两类曲线/互动/02_MLP架构与分类边界.html",
+    "target": "第四章\\4.2_欠拟合、过拟合与两类曲线\\互动\\02_MLP架构与分类边界.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 3,
+    "url": "4.3_特征表示与数据预处理/图片/图4-3-1_像素与行列统计.png",
+    "target": "第四章\\4.3_特征表示与数据预处理\\图片\\图4-3-1_像素与行列统计.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 3,
+    "url": "4.3_特征表示与数据预处理/图片/图4-3-2_表示对照.png",
+    "target": "第四章\\4.3_特征表示与数据预处理\\图片\\图4-3-2_表示对照.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 3,
+    "url": "图片/拓展阅读/karl_pearson_1910.jpg",
+    "target": "第四章\\图片\\拓展阅读\\karl_pearson_1910.jpg",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 3,
+    "url": "4.3_特征表示与数据预处理/图片/图4-3-3_训练缺失统计.png",
+    "target": "第四章\\4.3_特征表示与数据预处理\\图片\\图4-3-3_训练缺失统计.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 3,
+    "url": "4.3_特征表示与数据预处理/图片/图4-3-4_混合字段处理.png",
+    "target": "第四章\\4.3_特征表示与数据预处理\\图片\\图4-3-4_混合字段处理.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 3,
+    "url": "4.3_特征表示与数据预处理/图片/图4-3-5_异常记录核查.png",
+    "target": "第四章\\4.3_特征表示与数据预处理\\图片\\图4-3-5_异常记录核查.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 3,
+    "url": "4.3_特征表示与数据预处理/图片/图4-3-6_像素与记录的质量核查.png",
+    "target": "第四章\\4.3_特征表示与数据预处理\\图片\\图4-3-6_像素与记录的质量核查.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 3,
+    "url": "4.3_特征表示与数据预处理/图片/图4-3-7_训练内处理流程.png",
+    "target": "第四章\\4.3_特征表示与数据预处理\\图片\\图4-3-7_训练内处理流程.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 3,
+    "url": "4.3_特征表示与数据预处理/互动/01_像素与行列统计.html",
+    "target": "第四章\\4.3_特征表示与数据预处理\\互动\\01_像素与行列统计.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 3,
+    "url": "4.3_特征表示与数据预处理/互动/02_训练内预处理.html",
+    "target": "第四章\\4.3_特征表示与数据预处理\\互动\\02_训练内预处理.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 3,
+    "url": "4.3_特征表示与数据预处理/实验/特征表示与预处理.ipynb",
+    "target": "第四章\\4.3_特征表示与数据预处理\\实验\\特征表示与预处理.ipynb",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 4,
+    "url": "4.4_权重衰减与超参数选择/图片/图4-4-1_参数与超参数.png",
+    "target": "第四章\\4.4_权重衰减与超参数选择\\图片\\图4-4-1_参数与超参数.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 4,
+    "url": "4.4_权重衰减与超参数选择/图片/图4-4-2_权重衰减_拟合对照.png",
+    "target": "第四章\\4.4_权重衰减与超参数选择\\图片\\图4-4-2_权重衰减_拟合对照.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 4,
+    "url": "图片/新增参考图/正文采用/R116.png",
+    "target": "第四章\\图片\\新增参考图\\正文采用\\R116.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 4,
+    "url": "图片/拓展阅读/吉洪诺夫_1975.jpg",
+    "target": "第四章\\图片\\拓展阅读\\吉洪诺夫_1975.jpg",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 4,
+    "url": "图片/拓展阅读/吉洪诺夫_1975.jpg",
+    "target": "第四章\\图片\\拓展阅读\\吉洪诺夫_1975.jpg",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 4,
+    "url": "4.4_权重衰减与超参数选择/图片/图4-4-4_数字系数对照.png",
+    "target": "第四章\\4.4_权重衰减与超参数选择\\图片\\图4-4-4_数字系数对照.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 4,
+    "url": "4.4_权重衰减与超参数选择/图片/图4-4-5_数字训练损失对照.png",
+    "target": "第四章\\4.4_权重衰减与超参数选择\\图片\\图4-4-5_数字训练损失对照.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 4,
+    "url": "4.4_权重衰减与超参数选择/图片/图4-4-6_正则化验证曲线.png",
+    "target": "第四章\\4.4_权重衰减与超参数选择\\图片\\图4-4-6_正则化验证曲线.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 4,
+    "url": "4.4_权重衰减与超参数选择/图片/图4-4-7_系数图对照.png",
+    "target": "第四章\\4.4_权重衰减与超参数选择\\图片\\图4-4-7_系数图对照.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 4,
+    "url": "4.4_权重衰减与超参数选择/图片/图4-4-8_类别权重混淆矩阵.png",
+    "target": "第四章\\4.4_权重衰减与超参数选择\\图片\\图4-4-8_类别权重混淆矩阵.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 4,
+    "url": "4.4_权重衰减与超参数选择/图片/图4-4-9_权重与阈值取舍.png",
+    "target": "第四章\\4.4_权重衰减与超参数选择\\图片\\图4-4-9_权重与阈值取舍.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 4,
+    "url": "4.4_权重衰减与超参数选择/互动/01_正则化选择.html",
+    "target": "第四章\\4.4_权重衰减与超参数选择\\互动\\01_正则化选择.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 4,
+    "url": "4.4_权重衰减与超参数选择/互动/02_权重与阈值.html",
+    "target": "第四章\\4.4_权重衰减与超参数选择\\互动\\02_权重与阈值.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 4,
+    "url": "4.4_权重衰减与超参数选择/实验/正则化与错误取舍.ipynb",
+    "target": "第四章\\4.4_权重衰减与超参数选择\\实验\\正则化与错误取舍.ipynb",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 5,
+    "url": "4.5_模型诊断与后续实验设计/图片/图4-5-1_诊断证据链.png",
+    "target": "第四章\\4.5_模型诊断与后续实验设计\\图片\\图4-5-1_诊断证据链.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 5,
+    "url": "4.5_模型诊断与后续实验设计/图片/图4-5-2_平移配对错例.png",
+    "target": "第四章\\4.5_模型诊断与后续实验设计\\图片\\图4-5-2_平移配对错例.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 5,
+    "url": "4.5_模型诊断与后续实验设计/图片/图4-5-3_扰动整体与逐类表现.png",
+    "target": "第四章\\4.5_模型诊断与后续实验设计\\图片\\图4-5-3_扰动整体与逐类表现.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 5,
+    "url": "4.5_模型诊断与后续实验设计/图片/图4-5-4_位置分布对照.png",
+    "target": "第四章\\4.5_模型诊断与后续实验设计\\图片\\图4-5-4_位置分布对照.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 5,
+    "url": "4.5_模型诊断与后续实验设计/图片/图4-5-5_类别比例情境.png",
+    "target": "第四章\\4.5_模型诊断与后续实验设计\\图片\\图4-5-5_类别比例情境.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 5,
+    "url": "4.5_模型诊断与后续实验设计/图片/图4-5-6_最小区分实验.png",
+    "target": "第四章\\4.5_模型诊断与后续实验设计\\图片\\图4-5-6_最小区分实验.png",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 5,
+    "url": "4.5_模型诊断与后续实验设计/互动/01_平移扰动与预测.html",
+    "target": "第四章\\4.5_模型诊断与后续实验设计\\互动\\01_平移扰动与预测.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 5,
+    "url": "4.5_模型诊断与后续实验设计/互动/02_诊断与实验选择.html",
+    "target": "第四章\\4.5_模型诊断与后续实验设计\\互动\\02_诊断与实验选择.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 5,
+    "url": "4.5_模型诊断与后续实验设计/实验/诊断与最小实验.ipynb",
+    "target": "第四章\\4.5_模型诊断与后续实验设计\\实验\\诊断与最小实验.ipynb",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 7,
+    "url": "章末图片/图4-0-3_本章思维导图.svg",
+    "target": "第四章\\章末图片\\图4-0-3_本章思维导图.svg",
+    "exists": true,
+    "image": true
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 9,
+    "url": "图片与数据来源.md",
+    "target": "第四章\\图片与数据来源.md",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 9,
+    "url": "附录_数据集说明.md",
+    "target": "第四章\\附录_数据集说明.md",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 9,
+    "url": "图片/参考插图浏览.html",
+    "target": "第四章\\图片\\参考插图浏览.html",
+    "exists": true,
+    "image": false
+  },
+  {
+    "notebook": "第四章.ipynb",
+    "chapter": "第四章",
+    "cell": 9,
+    "url": "README.md",
+    "target": "第四章\\README.md",
+    "exists": true,
+    "image": false
+  }
+]

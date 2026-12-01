@@ -1,0 +1,10 @@
+.reference-plate{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 20px;margin:28px 0 36px;align-items:start}
+.reference-figure{margin:0;padding:14px 14px 16px;border:1px solid #d6e3ee;border-radius:8px;background:#fff;break-inside:avoid}
+.reference-figure.wide{grid-column:1/-1}
+.reference-plate>.reference-figure:only-child:not(.wide){grid-column:1/-1;width:100%;max-width:680px;justify-self:center;box-sizing:border-box}
+.reference-figure img{width:auto;max-width:100%;max-height:760px;object-fit:contain;margin:0 auto 12px}
+.reference-figure a{display:block}
+.reference-figure figcaption{font-size:15px;line-height:1.8;color:#3e566c}
+.reference-figure figcaption strong{display:block;color:#174d82;margin:4px 0 7px}
+@media(max-width:700px){.reference-plate{grid-template-columns:1fr;gap:20px}.reference-figure{padding:10px}.reference-figure figcaption{font-size:14px}}
+@media print{.reference-plate{gap:15px}.reference-figure{border:0;padding:0}.reference-figure img{max-height:55vh}}

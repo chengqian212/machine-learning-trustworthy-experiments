@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="664.74pt" height="266.976pt" viewBox="0 0 664.74 266.976" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-14T10:25:21.027564</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 266.976 
+L 664.74 266.976 
+L 664.74 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 252.1575 79.928139 
+L 412.5825 79.928139 
+Q 414.7215 79.928139 414.7215 77.806957 
+L 414.7215 24.777391 
+Q 414.7215 22.656209 412.5825 22.656209 
+L 252.1575 22.656209 
+Q 250.0185 22.656209 250.0185 24.777391 
+L 250.0185 77.806957 
+Q 250.0185 79.928139 252.1575 79.928139 
+z
+" clip-path="url(#p592f67951e)" style="fill: #deebf7; stroke: #2474B5; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 35.58375 178.032835 
+L 228.09375 178.032835 
+Q 230.23275 178.032835 230.23275 175.911652 
+L 230.23275 120.230609 
+Q 230.23275 118.109426 228.09375 118.109426 
+L 35.58375 118.109426 
+Q 33.44475 118.109426 33.44475 120.230609 
+L 33.44475 175.911652 
+Q 33.44475 178.032835 35.58375 178.032835 
+z
+" clip-path="url(#p592f67951e)" style="fill: #deeee9; stroke: #2E9A76; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 436.64625 178.032835 
+L 629.15625 178.032835 
+Q 631.29525 178.032835 631.29525 175.911652 
+L 631.29525 120.230609 
+Q 631.29525 118.109426 629.15625 118.109426 
+L 436.64625 118.109426 
+Q 434.50725 118.109426 434.50725 120.230609 
+L 434.50725 175.911652 
+Q 434.50725 178.032835 436.64625 178.032835 
+z
+" clip-path="url(#p592f67951e)" style="fill: #faecd8; stroke: #E38A34; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 282.308176 80.955749 
+Q 212.051334 99.018761 143.418721 116.664184 
+" clip-path="url(#p592f67951e)" style="fill: none; stroke: #2474B5; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 149.102341 117.887483 
+L 143.418721 116.664184 
+L 147.807532 112.851267 
+z
+" clip-path="url(#p592f67951e)" style="fill: #2474B5; stroke: #2474B5; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 382.431824 80.955749 
+Q 452.688666 99.018761 521.321279 116.664184 
+" clip-path="url(#p592f67951e)" style="fill: none; stroke: #2474B5; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 516.932468 112.851267 
+L 521.321279 116.664184 
+L 515.637659 117.887483 
+z
+" clip-path="url(#p592f67951e)" style="fill: #2474B5; stroke: #2474B5; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58" transform="translate(269.791875 44.969733)">父节点 S：30 / 30 / 30</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58" transform="translate(296.731875 65.44649)">H(S) ≈ 1.585</text>
+   </g>
+   <g id="text_2">
+    <!-- 左节点 $S_L$：30 / 0 / 0 -->
+    <g style="fill: #243e58" transform="translate(73.39875 141.663377)">
+     <text>
+      <tspan x="0" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58">左</tspan>
+      <tspan x="12" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58">节</tspan>
+      <tspan x="24" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58">点</tspan>
+      <tspan x="36" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58"> </tspan>
+      <tspan x="52.175977" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58">：</tspan>
+      <tspan x="64.175977" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58">3</tspan>
+      <tspan x="71.213086" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58">0</tspan>
+      <tspan x="78.250195" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58"> </tspan>
+      <tspan x="81.800977" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58">/</tspan>
+      <tspan x="86.92793" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58"> </tspan>
+      <tspan x="90.478711" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58">0</tspan>
+      <tspan x="97.51582" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58"> </tspan>
+      <tspan x="101.066602" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58">/</tspan>
+      <tspan x="106.193555" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58"> </tspan>
+      <tspan x="109.744336" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58">0</tspan>
+      <tspan x="39.550781" y="-0.984375" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'; fill: #243e58">S</tspan>
+      <tspan x="47.167969" y="0.815619" style="font-style: oblique; font-size: 8.4px; font-family: 'DejaVu Sans'; fill: #243e58">L</tspan>
+     </text>
+    </g>
+    <!-- $H(S_L)=0$ -->
+    <g style="fill: #243e58" transform="translate(105.13875 162.278884)">
+     <text>
+      <tspan x="0" y="-0.890625" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'; fill: #243e58">H</tspan>
+      <tspan x="13.705078" y="-0.890625" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'; fill: #243e58">S</tspan>
+      <tspan x="9.023438" y="-0.890625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #243e58">(</tspan>
+      <tspan x="26.330273" y="-0.890625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #243e58">)</tspan>
+      <tspan x="33.349805" y="-0.890625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #243e58">=</tspan>
+      <tspan x="45.742383" y="-0.890625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #243e58">0</tspan>
+      <tspan x="21.322266" y="0.909369" style="font-style: oblique; font-size: 8.4px; font-family: 'DejaVu Sans'; fill: #243e58">L</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_3">
+    <!-- 右节点 $S_R$：0 / 30 / 30 -->
+    <g style="fill: #243e58" transform="translate(470.38125 141.663377)">
+     <text>
+      <tspan x="0" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58">右</tspan>
+      <tspan x="12" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58">节</tspan>
+      <tspan x="24" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58">点</tspan>
+      <tspan x="36" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58"> </tspan>
+      <tspan x="53.332617" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58">：</tspan>
+      <tspan x="65.332617" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58">0</tspan>
+      <tspan x="72.369727" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58"> </tspan>
+      <tspan x="75.920508" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58">/</tspan>
+      <tspan x="81.047461" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58"> </tspan>
+      <tspan x="84.598242" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58">3</tspan>
+      <tspan x="91.635352" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58">0</tspan>
+      <tspan x="98.672461" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58"> </tspan>
+      <tspan x="102.223242" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58">/</tspan>
+      <tspan x="107.350195" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58"> </tspan>
+      <tspan x="110.900977" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58">3</tspan>
+      <tspan x="117.938086" y="-0.984375" style="font-size: 12px; font-family: 'Microsoft YaHei'; fill: #243e58">0</tspan>
+      <tspan x="39.550781" y="-0.984375" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'; fill: #243e58">S</tspan>
+      <tspan x="47.167969" y="0.815619" style="font-style: oblique; font-size: 8.4px; font-family: 'DejaVu Sans'; fill: #243e58">R</tspan>
+     </text>
+    </g>
+    <!-- $H(S_R)=1$ -->
+    <g style="fill: #243e58" transform="translate(505.60125 162.278884)">
+     <text>
+      <tspan x="0" y="-0.890625" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'; fill: #243e58">H</tspan>
+      <tspan x="13.705078" y="-0.890625" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'; fill: #243e58">S</tspan>
+      <tspan x="9.023438" y="-0.890625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #243e58">(</tspan>
+      <tspan x="27.486914" y="-0.890625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #243e58">)</tspan>
+      <tspan x="34.506445" y="-0.890625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #243e58">=</tspan>
+      <tspan x="46.899023" y="-0.890625" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #243e58">1</tspan>
+      <tspan x="21.322266" y="0.909369" style="font-style: oblique; font-size: 8.4px; font-family: 'DejaVu Sans'; fill: #243e58">R</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_4">
+    <g id="patch_7">
+     <path d="M 145.995156 99.310597 
+L 240.674844 99.310597 
+L 240.674844 84.35298 
+L 145.995156 84.35298 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #243e58" x="193.335" y="94.776417" transform="rotate(-0 193.335 94.776417)">花瓣长度 ≤ 2.45 cm</text>
+   </g>
+   <g id="text_5">
+    <g id="patch_8">
+     <path d="M 424.065156 99.310597 
+L 518.744844 99.310597 
+L 518.744844 84.35298 
+L 424.065156 84.35298 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #243e58" x="471.405" y="94.776417" transform="rotate(-0 471.405 94.776417)">花瓣长度 &gt; 2.45 cm</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #243e58" x="332.37" y="214.092939" transform="rotate(-0 332.37 214.092939)">加权子节点熵 = (30/90) × 0 + (60/90) × 1 ≈ 0.667</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #8662AA" x="332.37" y="243.2592" transform="rotate(-0 332.37 243.2592)">信息增益 ΔH = 1.585 − 0.667 ≈ 0.918 bit</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p592f67951e">
+   <rect x="11.52" y="11.52" width="641.7" height="243.936"/>
+  </clipPath>
+ </defs>
+</svg>

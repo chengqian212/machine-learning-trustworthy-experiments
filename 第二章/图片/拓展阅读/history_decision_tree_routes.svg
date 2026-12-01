@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="750" viewBox="0 0 1120 750" role="img" aria-labelledby="title desc">
+  <title id="title">决策树发展的两条重要路线</title>
+  <desc id="desc">原创历史脉络示意。1984 年 CART 专著由布雷曼、弗里德曼、奥尔申和斯通合著，系统组织分类、回归与剪枝。另一条昆兰路线由 1986 年系统介绍 ID3 的论文，发展到 1993 年 C4.5 专著；两条路线分别显示，不表示 CART 继承为 ID3。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#25648b"/></marker>
+  </defs>
+  <style>
+    text { font-family: "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+    .title { font-size: 36px; font-weight: 700; fill: #173b56; }
+    .subtitle { font-size: 23px; fill: #496174; }
+    .lane { font-size: 28px; font-weight: 700; }
+    .year { font-size: 30px; font-weight: 700; }
+    .body { font-size: 25px; fill: #253e50; }
+    .note { font-size: 22px; fill: #496174; }
+  </style>
+  <rect width="1120" height="750" fill="#ffffff"/>
+  <text x="54" y="63" class="title">决策树发展的两条重要路线</text>
+  <text x="54" y="104" class="subtitle">从样本归纳可读规则，并控制树的复杂度</text>
+
+  <rect x="40" y="145" width="1040" height="232" rx="18" fill="#fff7ed"/>
+  <rect x="40" y="145" width="9" height="232" rx="4" fill="#ce782d"/>
+  <text x="77" y="213" class="lane" fill="#a95e20">CART 路线</text>
+  <text x="77" y="254" class="note">四位作者</text>
+  <text x="77" y="286" class="note">系统总结</text>
+  <rect x="284" y="171" width="758" height="180" rx="12" fill="#ffffff" stroke="#e6b78e" stroke-width="2"/>
+  <text x="314" y="214" class="year" fill="#a95e20">1984 · CART 专著</text>
+  <text x="314" y="255" class="body">布雷曼 · 弗里德曼 · 奥尔申 · 斯通</text>
+  <text x="314" y="296" class="body">统一分类与回归；以剪枝控制复杂度</text>
+  <text x="314" y="331" class="note">Classification and Regression Trees</text>
+
+  <rect x="40" y="405" width="1040" height="239" rx="18" fill="#eff6fb"/>
+  <rect x="40" y="405" width="9" height="239" rx="4" fill="#25648b"/>
+  <text x="77" y="475" class="lane" fill="#25648b">昆兰路线</text>
+  <text x="77" y="516" class="note">从规则归纳</text>
+  <text x="77" y="548" class="note">到实用系统</text>
+
+  <rect x="284" y="431" width="330" height="187" rx="12" fill="#ffffff" stroke="#a9cbdc" stroke-width="2"/>
+  <text x="309" y="475" class="year" fill="#25648b">1986 · ID3 论文</text>
+  <text x="309" y="516" class="body">罗斯·昆兰</text>
+  <text x="309" y="557" class="body">用信息指标选择判断</text>
+  <text x="309" y="592" class="note">系统介绍已有方法</text>
+
+  <path d="M 634 534 H 722" stroke="#25648b" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  <text x="658" y="507" class="note" fill="#25648b">扩展</text>
+
+  <rect x="746" y="431" width="296" height="187" rx="12" fill="#ffffff" stroke="#a9cbdc" stroke-width="2"/>
+  <text x="771" y="475" class="year" fill="#25648b">1993 · C4.5 专著</text>
+  <text x="771" y="516" class="body">罗斯·昆兰</text>
+  <text x="771" y="557" class="body">连续属性、缺失值</text>
+  <text x="771" y="592" class="body">与剪枝等处理</text>
+
+  <text x="54" y="691" class="note">年代为文献出版年份；ID3 的早期研究早于 1986 年。</text>
+  <text x="54" y="727" class="note">原创历史脉络示意</text>
+</svg>
